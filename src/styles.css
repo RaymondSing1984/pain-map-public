@@ -746,3 +746,17 @@ button {
   border-top: 1px solid var(--border);
   margin-top: 16px;
 }
+.flag.sameDay .flag-level {
+  color: var(--urgent);
+}
+.flag.on.sameDay {
+  background: var(--urgent-soft);
+  border-color: var(--urgent);
+}
+.checked-flags li.sameDay::marker {
+  color: var(--urgent);
+}
+.not-muscle.first {
+  border-left: 4px solid var(--urgent);
+  margin-bottom: 12px;
+}

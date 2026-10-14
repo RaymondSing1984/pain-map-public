@@ -12,6 +12,7 @@ import { PromptPanel } from './components/PromptPanel';
 
 const MAX_REGIONS = 3;
 const AGREED_KEY = 'painmap.agreed';
+const LEVEL_LABEL = { emergency: UI.levelEmergency, sameDay: UI.levelSameDay, urgent: UI.levelUrgent } as const;
 const LANG_NAMES: Record<Lang, string> = { zh: '中文', en: 'English', ja: '日本語' };
 
 interface Answers {
@@ -38,6 +39,7 @@ export default function App() {
   const [flags, setFlags] = useState<string[] | null>(null);
   const [showResults, setShowResults] = useState(false);
   const [notice, setNotice] = useState<L | null>(null);
+  const [showGeneral, setShowGeneral] = useState(false);
   const resultsRef = useRef<HTMLDivElement>(null);
 
   const regionIds = Object.keys(selection);
@@ -108,6 +110,7 @@ export default function App() {
 
   const toggleFlag = (id: string) => {
     setShowResults(false);
+    setShowGeneral(false);
     setFlags(prev => {
       const cur = prev ?? [];
       return cur.includes(id) ? cur.filter(f => f !== id) : [...cur, id];
@@ -121,7 +124,10 @@ export default function App() {
 
   const checkedFlags: RedFlag[] = (flags ?? []).map(id => RED_FLAG_MAP[id]);
   const hasEmergency = checkedFlags.some(f => f.level === 'emergency');
+  const hasSameDay = checkedFlags.some(f => f.level === 'sameDay');
   const hasUrgent = checkedFlags.some(f => f.level === 'urgent');
+  // 勾选“立即急救”项后，自我处理内容默认折叠，需用户确认已安排就医才展开
+  const gated = hasEmergency && !showGeneral;
 
   const guidanceIds = Array.from(new Set(regionIds.map(id => REGION_MAP[id].group)));
   const muscleNames = Array.from(
@@ -138,6 +144,7 @@ export default function App() {
     onset: optionText(UI.onsets, answers.onset),
     age: optionText(UI.ages, answers.age),
     flags: flags === null ? null : checkedFlags.map(f => t(f.text)),
+    emergency: hasEmergency,
     muscles: muscleNames,
   });
 
@@ -155,6 +162,7 @@ export default function App() {
     setSelection({});
     setAnswers({});
     setFlags(null);
+    setShowGeneral(false);
     setShowResults(false);
     setNotice(null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -188,7 +196,7 @@ export default function App() {
     return (
       <label key={id} className={`flag ${f.level} ${on ? 'on' : ''}`}>
         <input type="checkbox" checked={on} onChange={() => toggleFlag(id)} />
-        <span className="flag-level">{t(f.level === 'emergency' ? UI.levelEmergency : UI.levelUrgent)}</span>
+        <span className="flag-level">{t(LEVEL_LABEL[f.level])}</span>
         <span className="flag-text">{t(f.text)}</span>
       </label>
     );
@@ -320,10 +328,18 @@ export default function App() {
                     <p className="emergency-numbers">{t(UI.emergencyNumbers)}</p>
                   </section>
                 )}
-                {!hasEmergency && hasUrgent && (
+                {!hasEmergency && hasSameDay && (
+                  <section className="alert urgent" role="alert">
+                    <h3>{t(UI.alertSameDayTitle)}</h3>
+                    <p>{t(UI.alertSameDay)}</p>
+                    <p>{t(UI.cannotReachDoctor)}</p>
+                  </section>
+                )}
+                {!hasEmergency && !hasSameDay && hasUrgent && (
                   <section className="alert urgent" role="alert">
                     <h3>{t(UI.alertUrgentTitle)}</h3>
                     <p>{t(UI.alertUrgent)}</p>
+                    <p>{t(UI.cannotReachDoctor)}</p>
                   </section>
                 )}
                 {checkedFlags.length > 0 && (
@@ -335,6 +351,15 @@ export default function App() {
                     ))}
                   </ul>
                 )}
+                {gated && (
+                  <div className="row center">
+                    <button className="btn" onClick={() => setShowGeneral(true)}>
+                      {t(UI.showGeneralInfo)}
+                    </button>
+                  </div>
+                )}
+                {!gated && (
+                <>
                 {answers.severity === 2 && <p className="note">{t(UI.severeNote)}</p>}
                 {answers.onset === 2 && <p className="note">{t(UI.injuryNote)}</p>}
                 {answers.duration === 3 && <p className="note">{t(UI.chronicNote)}</p>}
@@ -343,9 +368,18 @@ export default function App() {
 
                 {regionIds.map(id => {
                   const r = REGION_MAP[id];
+                  // 胸腹部疼痛常来自内脏：把“也可能不是肌肉”放在肌肉列表之前
+                  const organFirst = r.group === 'chestAbdomen';
+                  const notMuscle = r.notMuscle && (
+                    <aside className={`not-muscle ${organFirst ? 'first' : ''}`}>
+                      <h4>{t(UI.notMuscleTitle)}</h4>
+                      <p>{t(r.notMuscle)}</p>
+                    </aside>
+                  );
                   return (
                     <section key={id} className="card region-result">
                       <h3>{areaText(id)}</h3>
+                      {organFirst && notMuscle}
                       <h4>{t(UI.possibleMuscles)}</h4>
                       <p className="muted small">{t(UI.musclesNote)}</p>
                       <div className="muscle-list">
@@ -353,12 +387,7 @@ export default function App() {
                           <MuscleCard key={rm.muscle} rm={rm} muscle={muscleOf(rm.muscle)} />
                         ))}
                       </div>
-                      {r.notMuscle && (
-                        <aside className="not-muscle">
-                          <h4>{t(UI.notMuscleTitle)}</h4>
-                          <p>{t(r.notMuscle)}</p>
-                        </aside>
-                      )}
+                      {!organFirst && notMuscle}
                     </section>
                   );
                 })}
@@ -395,6 +424,8 @@ export default function App() {
                 </section>
 
                 <PromptPanel prompt={prompt} />
+                </>
+                )}
 
                 <div className="row center">
                   <button className="btn" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>

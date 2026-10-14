@@ -11,7 +11,7 @@ export const MUSCLES: Muscle[] = [
     latin: 'Trapezius (upper fibres)',
     showOn: ['neckBack'],
     where: { zh: '从后脑勺和颈后延伸到肩膀顶部的大块肌肉，就是平时说的“肩颈”。', en: 'The large muscle running from the back of the head and neck to the top of the shoulder — the classic "neck-and-shoulder" area.', ja: '後頭部・首の後ろから肩の上まで広がる大きな筋肉。いわゆる「肩こり」の場所です。' },
-    pain: { zh: '肩颈酸胀、僵硬。也常把痛感投射到同侧太阳穴、耳后和头侧，是紧张型头痛的常见来源之一。', en: 'Aching and stiffness at the neck and top of the shoulder. It often sends pain to the temple, behind the ear and the side of the head — a common contributor to tension-type headache.', ja: '首〜肩のだるさ・こわばり。同じ側のこめかみ、耳の後ろ、頭の横に痛みが広がることがあり、緊張型頭痛の原因の一つになります。' },
+    pain: { zh: '肩颈酸胀、僵硬。按肌筋膜疼痛理论，它也可能把痛感投射到同侧太阳穴、耳后和头侧，常与紧张型头痛同时出现。', en: 'Aching and stiffness at the neck and top of the shoulder. According to myofascial pain descriptions, it may also send pain to the temple, behind the ear and the side of the head, and often goes along with tension-type headache.', ja: '首〜肩のだるさ・こわばり。筋膜性疼痛の考え方では、同じ側のこめかみ、耳の後ろ、頭の横に痛みが広がることがあり、緊張型頭痛と一緒に起こりやすいとされています。' },
     causes: {
       zh: ['长时间低头看手机或电脑', '精神紧张时不自觉耸肩', '长期单肩背重包'],
       en: ['Long periods looking down at a phone or computer', 'Shrugging the shoulders when stressed', 'Carrying a heavy bag on one shoulder'],
@@ -61,15 +61,15 @@ export const MUSCLES: Muscle[] = [
     latin: 'Sternocleidomastoideus',
     showOn: ['neckFront'],
     where: { zh: '颈部前侧，从耳后斜向下到锁骨和胸骨，转头时可以看到它鼓起。', en: 'At the front of the neck, running diagonally from behind the ear to the collarbone and breastbone — you can see it stand out when you turn your head.', ja: '首の前、耳の後ろから鎖骨・胸骨へ斜めに走る筋肉。首を回すと浮き上がって見えます。' },
-    pain: { zh: '可把痛感投射到眼眶周围、额头、耳朵和后脑勺，常与头痛混在一起；本身也会有颈前侧酸痛。', en: 'Can send pain around the eye, the forehead, the ear and the back of the head, often blending in with headaches; the front of the neck itself may also ache.', ja: '目のまわり、額、耳、後頭部に痛みが広がることがあり、頭痛と混ざりやすい。首の前側自体も痛むことがあります。' },
+    pain: { zh: '按肌筋膜疼痛理论，可能把痛感投射到眼眶周围、额头、耳朵和后脑勺，常与头痛混在一起；本身也会有颈前侧酸痛。', en: 'According to myofascial pain descriptions, it may send pain around the eye, the forehead, the ear and the back of the head, often blending in with headaches; the front of the neck itself may also ache.', ja: '筋膜性疼痛の考え方では、目のまわり、額、耳、後頭部に痛みが広がることがあり、頭痛と混ざりやすいとされています。首の前側自体も痛むことがあります。' },
     causes: {
       zh: ['头部前伸的姿势（“乌龟颈”）', '长时间仰头（如刷天花板）', '挥鞭样损伤、长期咳嗽'],
       en: ['Forward head posture', 'Looking up for long periods (e.g. painting a ceiling)', 'Whiplash or a long-lasting cough'],
-      ja: ['頭が前に出た姿勢（ストレートネック様の姿勢）', '長時間上を向く（天井の作業など）', 'むち打ち、長引くせき'],
+      ja: ['頭が前に出た姿勢（いわゆるスマホ首）', '長時間上を向く（天井の作業など）', 'むち打ち、長引くせき'],
     },
     exercises: ['chinTuck', 'neckRom', 'heat'],
     tips: {
-      zh: ['调整屏幕高度，减少仰头和低头', '长期咳嗽要就医查明原因'],
+      zh: ['调整屏幕高度，减少仰头和低头', '咳嗽超过 3 周要就医查明原因'],
       en: ['Adjust screen height to reduce looking up or down', 'See a doctor about a cough that lasts more than 3 weeks'],
       ja: ['画面の高さを調整し、見上げる・見下ろす時間を減らす', '3週間以上続くせきは受診して原因を調べる'],
     },
@@ -85,7 +85,7 @@ export const MUSCLES: Muscle[] = [
     latin: 'Musculi scaleni',
     showOn: ['neckFront'],
     where: { zh: '颈部两侧较深处，从颈椎连到第一、二肋骨。', en: 'Deep in the sides of the neck, from the neck bones to the first and second ribs.', ja: '首の両横の深いところ、首の骨から第1・第2肋骨につながる筋肉。' },
-    pain: { zh: '痛感可以投射到胸前、肩前、上臂、肩胛骨内侧缘，甚至手部。若伴手臂麻木刺痛，也可能是颈椎神经或胸廓出口处神经受压，需要就医评估。', en: 'Can send pain to the chest, the front of the shoulder, the upper arm, the inner edge of the shoulder blade and even the hand. If there is also numbness or tingling in the arm, a pinched nerve in the neck or at the thoracic outlet is possible and should be checked by a doctor.', ja: '胸、肩の前、上腕、肩甲骨の内側のふち、さらには手にまで痛みが広がることがあります。腕のしびれやピリピリ感を伴う場合は、首の神経や胸郭出口での神経の圧迫の可能性もあり、受診が必要です。' },
+    pain: { zh: '按肌筋膜疼痛理论，痛感可能投射到胸前、肩前、上臂和肩胛骨内侧缘。若伴手臂或手指麻木刺痛，更可能是颈椎神经或胸廓出口（锁骨与第一肋之间的通道）处神经受压，需要就医评估。', en: 'According to myofascial pain descriptions, it may send pain to the chest, the front of the shoulder, the upper arm and the inner edge of the shoulder blade. If there is numbness or tingling in the arm or fingers, a pinched nerve in the neck or at the thoracic outlet (the passage between the collarbone and first rib) is more likely and should be checked by a doctor.', ja: '筋膜性疼痛の考え方では、胸、肩の前、上腕、肩甲骨の内側のふちに痛みが広がることがあるとされています。腕や指のしびれ・ピリピリ感を伴う場合は、首の神経や胸郭出口（鎖骨と第1肋骨の間の通り道）での神経の圧迫の可能性が高く、受診が必要です。' },
     causes: {
       zh: ['精神紧张时用胸部浅快呼吸', '肩扛、手提重物', '挥鞭样损伤、睡姿不良'],
       en: ['Shallow, fast chest breathing when stressed', 'Carrying heavy loads on the shoulder or in the hands', 'Whiplash or an awkward sleeping position'],
@@ -207,7 +207,7 @@ export const MUSCLES: Muscle[] = [
     latin: 'Pectoralis minor',
     showOn: ['chest', 'shoulderFront'],
     where: { zh: '在胸大肌深层，从第 3–5 肋骨连到肩前方的喙突。', en: 'Beneath pectoralis major, running from ribs 3–5 up to a bony point at the front of the shoulder (the coracoid).', ja: '大胸筋の下、第3〜5肋骨から肩の前の骨の突起（烏口突起）につながる筋肉。' },
-    pain: { zh: '肩前和胸前疼痛，可沿手臂内侧向下；常与圆肩、肩胛骨前倾有关。', en: 'Pain at the front of the shoulder and chest, sometimes down the inner arm; often linked to rounded shoulders.', ja: '肩の前や胸の前の痛み。腕の内側に広がることも。巻き肩と関係しやすい筋肉です。' },
+    pain: { zh: '肩前和胸前疼痛，可沿手臂内侧向下；常与圆肩有关。', en: 'Pain at the front of the shoulder and chest, sometimes down the inner arm; often linked to rounded shoulders.', ja: '肩の前や胸の前の痛み。腕の内側に広がることも。巻き肩と関係しやすい筋肉です。' },
     causes: {
       zh: ['长时间伏案、含胸', '双肩背包过重', '用胸部浅呼吸'],
       en: ['Long hours hunched at a desk', 'Heavy backpacks', 'Shallow chest breathing'],
@@ -255,13 +255,13 @@ export const MUSCLES: Muscle[] = [
     latin: 'Rotator cuff',
     showOn: ['shoulderBlade', 'shoulderBack', 'shoulderFront'],
     where: { zh: '起自肩胛骨、包绕肱骨头的四块小肌肉，负责稳定肩关节。', en: 'Four small muscles that start on the shoulder blade and wrap around the top of the upper-arm bone, keeping the shoulder joint stable.', ja: '肩甲骨から始まり上腕骨の頭を包む4つの小さな筋肉で、肩関節を安定させます。' },
-    pain: { zh: '肩部深层酸痛，常在肩前外侧和上臂外侧；侧举手臂到中间角度时最痛（“疼痛弧”），向后摸背、夜间压着患侧睡觉时加重。这是肩痛最常见的原因。', en: 'A deep ache at the front-outer shoulder and outer upper arm; it hurts most in the middle of raising the arm sideways (a "painful arc"), and when reaching behind your back or lying on that side at night. This is the most common cause of shoulder pain.', ja: '肩の前外側や上腕の外側の深い痛み。腕を横から上げる途中の角度で最も痛み（有痛弧）、背中に手を回す動作や、夜にその側を下にして寝ると悪化します。肩の痛みで最も多い原因です。' },
+    pain: { zh: '肩部深层酸痛，常在肩前外侧和上臂外侧；侧举手臂到中间角度时最痛、举得更高反而减轻（“疼痛弧”），向后摸背、夜间压着患侧睡觉时加重。这是肩痛最常见的原因之一。', en: 'A deep ache at the front-outer shoulder and outer upper arm; it hurts most in the middle of raising the arm sideways and eases higher up (a "painful arc"), and when reaching behind your back or lying on that side at night. This is one of the most common causes of shoulder pain.', ja: '肩の前外側や上腕の外側の深い痛み。腕を横から上げる途中の角度で最も痛み、それより上では楽になります（有痛弧）。背中に手を回す動作や、夜にその側を下にして寝ると悪化します。肩の痛みで最も多い原因の一つです。' },
     causes: {
       zh: ['反复过头动作（晾衣服、粉刷、游泳、投掷）', '活动量突然增加', '随年龄出现的肌腱退变'],
       en: ['Repeated overhead movements (hanging laundry, painting, swimming, throwing)', 'A sudden increase in activity', 'Age-related tendon changes'],
       ja: ['頭上での動作の繰り返し（洗濯物干し、ペンキ塗り、水泳、投球）', '活動量の急な増加', '加齢による腱の変化'],
     },
-    check: { zh: '把手臂从体侧慢慢向外侧举起，如果在大约 60–120 度之间最痛，而举得更高反而减轻，提示与肩袖有关。', en: 'Slowly raise your arm out to the side. If it hurts most somewhere between about 60° and 120° and eases higher up, the rotator cuff is likely involved.', ja: '腕を体の横からゆっくり上げ、およそ60〜120度の間で最も痛く、それより上ではむしろ楽になる場合、回旋筋腱板の関与が考えられます。' },
+    check: { zh: '把手臂从体侧慢慢向外侧举起，如果在大约 60–120 度之间最痛，而举得更高反而减轻，提示与肩袖有关。', en: 'Slowly raise your arm out to the side. If it hurts most somewhere between about 60° and 120° and eases higher up, the rotator cuff may be involved.', ja: '腕を体の横からゆっくり上げ、およそ60〜120度の間で最も痛く、それより上ではむしろ楽になる場合、回旋筋腱板の関与が考えられます。' },
     exercises: ['pendulum', 'externalRotation', 'scapularSqueeze', 'wallSlide', 'crossBody'],
     tips: {
       zh: ['循序渐进的力量训练是首选治疗，通常需要 6–12 周见效', '夜间在患侧手臂下垫一个枕头', '保持在不加重疼痛的范围内活动'],
@@ -280,8 +280,8 @@ export const MUSCLES: Muscle[] = [
     name: { zh: '肱二头肌', en: 'Biceps', ja: '上腕二頭筋' },
     latin: 'Biceps brachii',
     showOn: ['upperArmFront'],
-    where: { zh: '上臂前侧，屈肘时鼓起的“小老鼠”。', en: 'The front of the upper arm — the muscle that bulges when you bend your elbow.', ja: '上腕の前側、ひじを曲げると盛り上がる「力こぶ」。' },
-    pain: { zh: '肩前方、上臂前侧或肘窝疼痛，掌心朝上提重物时加重。', en: 'Pain at the front of the shoulder, front of the upper arm or the crease of the elbow, worse lifting with the palm up.', ja: '肩の前、上腕の前、ひじの内側（ひじの曲がる所）の痛み。手のひらを上にして物を持ち上げると悪化します。' },
+    where: { zh: '上臂前侧，屈肘时鼓起的那块肌肉。', en: 'The front of the upper arm — the muscle that bulges when you bend your elbow.', ja: '上腕の前側、ひじを曲げると盛り上がる「力こぶ」。' },
+    pain: { zh: '肩前方、上臂前侧或肘窝疼痛，掌心朝上提重物时加重。', en: 'Pain at the front of the shoulder, front of the upper arm or the crease of the elbow, worse lifting with the palm up.', ja: '肩の前、上腕の前、ひじの前（ひじを曲げたときのくぼみ）の痛み。手のひらを上にして物を持ち上げると悪化します。' },
     causes: {
       zh: ['屈肘搬运重物', '突然开始做弯举、引体向上', '反复过头动作'],
       en: ['Carrying heavy loads with bent elbows', 'Suddenly starting curls or pull-ups', 'Repeated overhead movements'],
@@ -303,7 +303,7 @@ export const MUSCLES: Muscle[] = [
     id: 'tricepsBrachii',
     name: { zh: '肱三头肌', en: 'Triceps', ja: '上腕三頭筋' },
     latin: 'Triceps brachii',
-    showOn: ['upperArmBack', 'upperArmFront'],
+    showOn: ['upperArmBack'],
     where: { zh: '上臂后侧，伸直手肘时收缩。', en: 'The back of the upper arm; it works when you straighten the elbow.', ja: '上腕の後ろ側、ひじを伸ばすときに働く筋肉。' },
     pain: { zh: '上臂后侧、肩后方和肘后方疼痛。', en: 'Pain at the back of the upper arm, back of the shoulder and back of the elbow.', ja: '上腕の後ろ、肩の後ろ、ひじの後ろの痛み。' },
     causes: {
@@ -482,7 +482,7 @@ export const MUSCLES: Muscle[] = [
       en: ['Suddenly doing lots of sit-ups or crunches', 'A long-lasting hard cough', 'Twisting sports'],
       ja: ['急に大量の腹筋運動をした', '長引く激しいせき', 'ひねる動作の多いスポーツ'],
     },
-    check: { zh: '仰卧找到压痛点，然后抬头抬肩绷紧腹肌：如果疼痛更明显，更可能来自腹壁肌肉；如果减轻，可能来自内脏，应就医。这个方法不能代替医生检查。', en: 'Lying on your back, find the tender spot, then tense your abdomen by lifting your head and shoulders. If the pain gets worse, the abdominal wall muscle is more likely; if it eases, the cause may be an internal organ and you should see a doctor. This does not replace a medical examination.', ja: '仰向けで押すと痛い場所を見つけ、頭と肩を持ち上げて腹筋に力を入れます。痛みが強くなれば腹壁の筋肉の可能性が高く、弱くなれば内臓が原因の可能性があるので受診してください。この方法は医師の診察の代わりにはなりません。' },
+    check: { zh: '仰卧找到压痛点，然后抬头抬肩绷紧腹肌：如果疼痛减轻，可能来自内脏，应就医；如果加重，可能与腹壁有关，但也不能因此排除腹腔疾病。发热、呕吐、疼痛持续加重、腹部发硬或无法走动时，仍需就医。这个方法不能代替医生检查。', en: 'Lying on your back, find the tender spot, then tense your abdomen by lifting your head and shoulders. If the pain eases, the cause may be an internal organ — see a doctor. If it gets worse, the abdominal wall may be involved, but this does not rule out an abdominal-organ problem. With fever, vomiting, worsening pain, a hard belly or being unable to walk, still see a doctor. This does not replace a medical examination.', ja: '仰向けで押すと痛い場所を見つけ、頭と肩を持ち上げて腹筋に力を入れます。痛みが弱くなれば内臓が原因の可能性があるので受診してください。強くなれば腹壁が関係している可能性がありますが、お腹の臓器の病気を否定することはできません。発熱、嘔吐、痛みの悪化、お腹の硬さ、歩けないときは受診してください。この方法は医師の診察の代わりにはなりません。' },
     exercises: ['pelvicTilt', 'walking', 'heat'],
     tips: {
       zh: ['暂停高强度腹肌训练 1–2 周', '咳嗽、打喷嚏时用枕头按住腹部'],
@@ -575,7 +575,7 @@ export const MUSCLES: Muscle[] = [
     latin: 'Gluteus medius, gluteus minimus',
     showOn: ['buttock', 'thighOuter'],
     where: { zh: '臀部外上方、髋关节外侧，负责单腿站立时稳定骨盆。', en: 'At the upper-outer buttock and side of the hip; they keep the pelvis level when you stand on one leg.', ja: 'お尻の外上部〜股関節の外側。片脚で立つときに骨盤を安定させます。' },
-    pain: { zh: '髋外侧、臀部和下腰部疼痛；臀小肌的痛感可沿大腿外侧或后侧向下，甚至到小腿，容易被误认为“坐骨神经痛”。夜间侧躺压着患侧疼痛，常见于 40–60 岁女性（臀肌腱病/大转子疼痛综合征）。', en: 'Pain at the side of the hip, the buttock and the low back; gluteus minimus can send pain down the outer or back of the thigh, even to the calf, and is easily mistaken for sciatica. Pain lying on that side at night is common in women aged 40–60 (gluteal tendinopathy / greater trochanteric pain syndrome).', ja: '股関節の外側、お尻、腰の下部の痛み。小殿筋の痛みは太ももの外側や後ろ、ふくらはぎまで広がることがあり、「坐骨神経痛」と間違えやすい。夜にその側を下にして寝ると痛むのは40〜60歳の女性に多い（殿筋腱障害／大転子疼痛症候群）。' },
+    pain: { zh: '髋外侧（大腿根外侧的骨突处）、臀部和下腰部疼痛。夜间侧躺压着患侧疼痛，常见于 40–60 岁女性，多为臀肌肌腱的问题（臀肌腱病/大转子疼痛综合征）。按肌筋膜疼痛理论，臀小肌也可能把痛感投射到大腿外侧或后侧；但沿腿向下放射并伴麻木时，更可能来自腰椎神经，应就医。', en: 'Pain at the side of the hip (over the bony point at the top of the outer thigh), the buttock and the low back. Pain lying on that side at night is common in women aged 40–60 and is usually a gluteal tendon problem (gluteal tendinopathy / greater trochanteric pain syndrome). According to myofascial pain descriptions, gluteus minimus may also send pain down the outer or back of the thigh; but pain shooting down the leg with numbness more likely comes from a nerve in the lower back and should be checked by a doctor.', ja: '股関節の外側（太ももの付け根の外側の骨の出っぱり）、お尻、腰の下部の痛み。夜にその側を下にして寝ると痛むのは40〜60歳の女性に多く、お尻の筋肉の腱の問題（殿筋腱障害／大転子疼痛症候群）であることが多いです。筋膜性疼痛の考え方では、小殿筋が太ももの外側や後ろに痛みを広げることもあるとされますが、脚に沿って走りしびれを伴う痛みは腰の神経から来ている可能性が高く、受診が必要です。' },
     causes: {
       zh: ['站立时“挂”在一侧髋上', '跷二郎腿', '跑步加量、髋部肌力不足'],
       en: ['Standing with your weight "hanging" on one hip', 'Sitting with legs crossed', 'Increasing running, weak hip muscles'],
@@ -630,7 +630,7 @@ export const MUSCLES: Muscle[] = [
       en: ['A sudden increase in running, downhill running', 'Cycling', 'Weak hip muscles'],
       ja: ['走行距離の急な増加、下り坂のランニング', '自転車', '股関節まわりの筋力不足'],
     },
-    exercises: ['tflStretch', 'sideLegRaise', 'clamshell', 'ballRelease'],
+    exercises: ['sideLegRaise', 'clamshell', 'ballRelease', 'tflStretch'],
     tips: {
       zh: ['暂时减少跑量、避开下坡，再逐步增加', '用泡沫轴滚压髂胫束本身很痛且效果证据有限，优先做髋部力量训练'],
       en: ['Cut back running and avoid downhills for a while, then build back up gradually', 'Foam-rolling the IT band itself is very painful and evidence is limited — prioritise hip strengthening'],
@@ -671,14 +671,14 @@ export const MUSCLES: Muscle[] = [
     name: { zh: '腘绳肌', en: 'Hamstrings', ja: 'ハムストリング' },
     latin: 'Biceps femoris, semitendinosus, semimembranosus',
     showOn: ['thighBack', 'innerThighBack'],
-    where: { zh: '大腿后侧，从坐骨（坐着时硌到的骨头）连到膝盖下方。', en: 'The back of the thigh, from the sitting bone down to just below the knee.', ja: '太ももの裏、座骨（座ったときに当たる骨）からひざの下まで。' },
-    pain: { zh: '大腿后侧、膝盖后方或坐骨处疼痛；冲刺时突然出现的刺痛常是肌肉拉伤。', en: 'Pain at the back of the thigh, the back of the knee or the sitting bone; a sudden sharp pain while sprinting is usually a muscle strain.', ja: '太ももの裏、ひざの裏、座骨のあたりの痛み。ダッシュ中に突然起こる鋭い痛みは肉離れのことが多いです。' },
+    where: { zh: '大腿后侧，从坐骨（坐着时硌到的骨头）连到膝盖下方。', en: 'The back of the thigh, from the sitting bone down to just below the knee.', ja: '太ももの裏、坐骨（座ったときに当たる骨）からひざの下まで。' },
+    pain: { zh: '大腿后侧、膝盖后方或坐骨处疼痛；冲刺时突然出现的刺痛常是肌肉拉伤。', en: 'Pain at the back of the thigh, the back of the knee or the sitting bone; a sudden sharp pain while sprinting is usually a muscle strain.', ja: '太ももの裏、ひざの裏、坐骨のあたりの痛み。ダッシュ中に突然起こる鋭い痛みは肉離れのことが多いです。' },
     causes: {
       zh: ['冲刺、踢球', '久坐压迫坐骨处', '肌力不足、热身不够'],
       en: ['Sprinting, kicking', 'Long sitting pressing on the sitting bones', 'Weakness or poor warm-up'],
-      ja: ['ダッシュ、キック', '長時間座って座骨を圧迫', '筋力不足、準備運動不足'],
+      ja: ['ダッシュ、キック', '長時間座って坐骨を圧迫', '筋力不足、準備運動不足'],
     },
-    check: { zh: '如果疼痛是运动中突然出现、有“啪”的感觉或大片淤青，属于拉伤；行走困难时应就医。', en: 'If the pain started suddenly during sport with a "pop" or large bruising, it is a strain; if walking is difficult, see a doctor.', ja: 'スポーツ中に突然「ブチッ」という感覚や大きなあざとともに起きた場合は肉離れです。歩くのがつらい場合は受診してください。' },
+    check: { zh: '运动中突然出现的疼痛多为拉伤。如果是滑倒劈叉或突然发力时在坐骨处“啪”一声，之后大腿后侧大片淤青、坐下很痛或无法正常走路，可能是肌腱从骨头上撕脱，请在 1 周内就医（部分需要尽早手术）。', en: 'Pain that starts suddenly during sport is usually a strain. If you felt a pop at the sitting bone (e.g. slipping into the splits) followed by large bruising, pain on sitting or difficulty walking, the tendon may have torn off the bone — see a doctor within a week (some need early surgery).', ja: 'スポーツ中に突然起こる痛みは多くが肉離れです。滑って股が開いたときなどに坐骨のあたりで「ブチッ」となり、その後太もも裏に大きなあざ、座ると強く痛む、普通に歩けない場合は腱が骨からはがれた可能性があり、1週間以内に受診を（早期手術が必要な場合あり）。' },
     exercises: ['hamstringStretch', 'bridge', 'walking'],
     tips: {
       zh: ['急性拉伤后前几天以散步等轻活动为主，再逐步加入力量训练', '恢复跑步要循序渐进'],
@@ -746,7 +746,7 @@ export const MUSCLES: Muscle[] = [
     latin: 'Soleus, tendo calcaneus',
     showOn: ['calf', 'achilles'],
     where: { zh: '腓肠肌深层，小腿下半部，与腓肠肌一起汇成跟腱连到脚跟。', en: 'Beneath the gastrocnemius in the lower calf; together they form the Achilles tendon, which attaches to the heel.', ja: '腓腹筋の下、ふくらはぎの下部にあり、腓腹筋とともにアキレス腱となってかかとにつきます。' },
-    pain: { zh: '小腿下段、跟腱或脚跟疼痛；跟腱病典型表现是晨起或运动开始时跟腱僵痛，活动后稍缓解。', en: 'Pain in the lower calf, Achilles tendon or heel. Achilles tendinopathy typically causes stiffness and pain in the tendon first thing in the morning or at the start of exercise, easing a little as you warm up.', ja: 'ふくらはぎの下部、アキレス腱、かかとの痛み。アキレス腱症は、朝起きたときや運動の始めにアキレス腱がこわばって痛み、動くと少し楽になるのが典型です。' },
+    pain: { zh: '小腿下段、跟腱或脚跟疼痛；跟腱病典型表现是晨起或运动开始时跟腱僵痛，活动后稍缓解。比目鱼肌附着在胫骨内侧缘，跑量突增后胫骨内侧缘疼痛（胫骨内侧应力综合征，俗称“胫骨疼痛 / shin splints”）也与它有关。', en: 'Pain in the lower calf, Achilles tendon or heel. Achilles tendinopathy typically causes stiffness and pain in the tendon first thing in the morning or at the start of exercise, easing a little as you warm up. The soleus attaches along the inner edge of the shinbone, so pain there after a jump in running (medial tibial stress syndrome, "shin splints") is also linked to it.', ja: 'ふくらはぎの下部、アキレス腱、かかとの痛み。アキレス腱症は、朝起きたときや運動の始めにアキレス腱がこわばって痛み、動くと少し楽になるのが典型です。ヒラメ筋はすねの骨の内側のふちに付いているため、ランニング量を急に増やした後のすねの内側の痛み（シンスプリント）にも関係します。' },
     causes: {
       zh: ['跑步距离或强度突然增加', '上坡、长时间站立'],
       en: ['A sudden increase in running distance or intensity', 'Uphill running, long standing'],
@@ -770,7 +770,7 @@ export const MUSCLES: Muscle[] = [
     latin: 'Tibialis anterior',
     showOn: ['shin'],
     where: { zh: '小腿前侧，紧贴胫骨（迎面骨）外侧，负责勾脚。', en: 'The front of the lower leg, just to the outside of the shinbone; it lifts the foot.', ja: 'すねの前、脛骨（すねの骨）のすぐ外側にあり、つま先を上げる筋肉。' },
-    pain: { zh: '小腿前侧、脚踝前方和大脚趾疼痛；跑步加量后的“胫骨疼痛”（胫骨应力综合征）也常出现在这一带。', en: 'Pain at the front of the shin, the front of the ankle and the big toe; "shin splints" (medial tibial stress syndrome) after increasing running also occur around here.', ja: 'すねの前、足首の前、足の親指の痛み。ランニングを増やした後の「シンスプリント」（脛骨過労性骨膜炎）もこのあたりに起こります。' },
+    pain: { zh: '小腿前外侧、脚踝前方疼痛，勾脚时加重。跑步时越跑越胀、停下后十几分钟才缓解的小腿前外侧痛，可能是慢性骨筋膜室综合征，应就医。', en: 'Pain at the front-outer shin and front of the ankle, worse when pulling the foot up. Front-outer shin pain that builds up the longer you run and takes 10+ minutes to settle after stopping may be chronic exertional compartment syndrome — see a doctor.', ja: 'すねの前外側や足首の前の痛みで、つま先を上げると悪化します。走るほど張ってきて、止まってから十数分たたないと治まらないすねの前外側の痛みは、慢性コンパートメント症候群の可能性があり受診が必要です。' },
     causes: {
       zh: ['跑量突然增加、在硬地面跑', '下坡跑', '换了新鞋'],
       en: ['A sudden increase in running, running on hard surfaces', 'Downhill running', 'New shoes'],

@@ -12,14 +12,16 @@ export interface PromptInput {
   age?: string;
   /** 用户勾选的危险信号文本；null 表示尚未作答 */
   flags: string[] | null;
+  /** 勾选项中是否含“立即急救”级别 */
+  emergency?: boolean;
   muscles: string[];
 }
 
 const T = {
   intro: {
-    zh: '你是一位经验丰富、做事谨慎的骨科与康复医学顾问。我没有医学背景，暂时无法方便地看医生，希望你帮我分析疼痛原因，并给出安全、以主流临床指南为依据的自我处理建议。',
-    en: 'You are an experienced and careful orthopaedic and rehabilitation medicine adviser. I have no medical background and cannot easily see a doctor at the moment. Please help me understand the possible causes of my pain and give safe self-care advice based on mainstream clinical guidelines.',
-    ja: 'あなたは経験豊富で慎重な整形外科・リハビリテーション医学のアドバイザーです。私は医学の知識がなく、今はすぐに医師にかかることが難しい状況です。痛みの原因を一緒に考え、主要な診療ガイドラインに基づいた安全なセルフケアの助言をください。',
+    zh: '请你作为一个谨慎的健康信息助手（你不是我的医生）回答。我没有医学背景，暂时不方便看医生，希望你帮我分析疼痛的可能原因，并给出安全、以主流临床指南为依据的自我处理建议。但请不要因为我看医生不方便而降低就医建议的标准：只要有需要急诊或当天就医的可能，请在第一句话就明确告诉我，并且不要提供替代就医的居家方案。',
+    en: 'Please answer as a careful health-information assistant (you are not my doctor). I have no medical background and it is hard for me to see a doctor at the moment. Please help me understand the possible causes of my pain and give safe self-care advice based on mainstream clinical guidelines. But do not lower your standard for recommending medical care because access is hard for me: if anything suggests I need emergency or same-day care, tell me clearly in your first sentence and do not offer home care as a substitute.',
+    ja: '慎重な健康情報アシスタントとして（あなたは私の主治医ではありません）答えてください。私は医学の知識がなく、今はすぐに医師にかかることが難しい状況です。痛みの考えられる原因を一緒に考え、主要な診療ガイドラインに基づいた安全なセルフケアの助言をください。ただし、受診が難しいからといって受診の助言の基準は下げないでください。救急や当日受診が必要な可能性があれば、最初の一文ではっきり伝え、受診の代わりになるセルフケアは示さないでください。',
   },
   situation: { zh: '【我的情况】', en: '[My situation]', ja: '【私の状況】' },
   areas: { zh: '疼痛部位', en: 'Where it hurts', ja: '痛む場所' },
@@ -30,6 +32,7 @@ const T = {
   unknown: { zh: '未填写', en: 'not given', ja: '未回答' },
   flagsNone: { zh: '危险信号自查：网页列出的危险信号都没有', en: 'Warning-sign check: none of the listed warning signs apply', ja: '危険なサインのチェック：表示された危険なサインはどれも当てはまらない' },
   flagsSome: { zh: '危险信号自查：我勾选了以下几项', en: 'Warning-sign check: I ticked the following', ja: '危険なサインのチェック：次の項目にチェックした' },
+  flagsEmergency: { zh: '注意：我勾选了需要立即急救的危险信号', en: 'Note: I ticked a warning sign that needs emergency care', ja: '注意：今すぐ救急が必要な危険なサインにチェックした' },
   flagsSkipped: { zh: '危险信号自查：未完成', en: 'Warning-sign check: not completed', ja: '危険なサインのチェック：未完了' },
   muscles: { zh: '一个疼痛地图网页提示可能相关的肌肉（仅供参考，不一定正确）', en: 'A pain-map website suggested these muscles may be involved (for reference only; may be wrong)', ja: '痛みマップのサイトが示した関係しそうな筋肉（参考のみ・正しいとは限らない）' },
   extra: { zh: '【补充说明（请自己填写，不知道的可以删掉）】', en: '[Additional details (fill in yourself; delete what you do not know)]', ja: '【補足（自分で記入してください。わからない項目は削除してOK）】' },
@@ -38,32 +41,38 @@ const T = {
 
 const EXTRA_FIELDS: LList = {
   zh: [
+    '具体年龄：',
     '性别：',
     '疼痛的感觉（酸痛 / 刺痛 / 烧灼 / 沿某处放射 / 麻木）：',
     '什么动作或姿势会加重，什么会减轻：',
     '早上、白天、夜间哪个时候最痛：',
     '是否有麻木、无力、发热、体重下降等其他症状：',
-    '既往疾病、正在服用的药物、是否怀孕：',
+    '既往疾病（如糖尿病、骨质疏松、癌症）、是否怀孕：',
+    '正在服用的药物（尤其抗凝/抗血小板药、他汀类、激素）：',
     '职业和日常活动（例如每天坐多久、做什么运动）：',
     '已经尝试过的方法及效果：',
   ],
   en: [
+    'Exact age:',
     'Sex:',
     'What the pain feels like (aching / sharp / burning / shooting along somewhere / numb):',
     'Which movements or positions make it worse, and what eases it:',
     'When is it worst — morning, daytime or night:',
     'Any numbness, weakness, fever, weight loss or other symptoms:',
-    'Past medical conditions, current medicines, pregnancy:',
+    'Past medical conditions (e.g. diabetes, osteoporosis, cancer), pregnancy:',
+    'Current medicines (especially blood thinners/antiplatelets, statins, steroids):',
     'Job and daily activities (e.g. hours sitting per day, sports):',
     'What I have already tried and how it worked:',
   ],
   ja: [
+    '年齢：',
     '性別：',
     '痛みの感じ（だるい／刺すような／焼けるような／どこかへ走る／しびれ）：',
     '悪化する動作・姿勢、楽になること：',
     '朝・日中・夜のどの時間帯がいちばん痛いか：',
     'しびれ、脱力、発熱、体重減少などほかの症状の有無：',
-    '持病、服用中の薬、妊娠の有無：',
+    '持病（糖尿病・骨粗しょう症・がんなど）、妊娠の有無：',
+    '服用中の薬（特に抗凝固薬・抗血小板薬、スタチン、ステロイド）：',
     '仕事と日常の活動（1日に座っている時間、している運動など）：',
     'すでに試したことと、その効果：',
   ],
@@ -77,7 +86,9 @@ const ANSWER_RULES: LList = {
     '告诉我应该避免什么，以及练习时如何判断强度是否合适。',
     '明确说明出现哪些情况、或多长时间没有改善时必须就医，以及应该挂哪个科。',
     '使用通俗易懂的语言，尽量避免专业术语；必须使用时请解释。',
-    '如果提到任何药物，请说明常见禁忌，并提醒我先咨询药师或医生。',
+    '如果提到任何药物，请说明常见禁忌，不要给具体剂量，并提醒我先咨询药师或医生。',
+    '如果我未满 18 岁或正在怀孕，请按儿童或孕期的更保守标准回答。',
+    '请用我写这段话的语言回答。',
   ],
   en: [
     'First decide whether any of my information suggests I need emergency or prompt medical care. If you do not have enough information, ask me the 3–5 most important questions first and wait for my answers.',
@@ -86,7 +97,9 @@ const ANSWER_RULES: LList = {
     'Tell me what to avoid and how to judge whether the exercise intensity is right.',
     'Say clearly which signs, or how long without improvement, mean I must see a doctor, and which kind of doctor or department.',
     'Use plain language and avoid jargon; explain any technical terms you must use.',
-    'If you mention any medicine, list the common reasons not to take it and remind me to check with a pharmacist or doctor first.',
+    'If you mention any medicine, list the common reasons not to take it, do not give specific doses, and remind me to check with a pharmacist or doctor first.',
+    'If I am under 18 or pregnant, use the more cautious standards for children or pregnancy.',
+    'Please answer in the language I wrote this in.',
   ],
   ja: [
     'まず、私の情報から、すぐに救急受診や早めの受診が必要な危険なサインがないか判断してください。情報が足りなければ、最も重要な質問を3〜5個先に聞き、私の回答を待ってから続けてください。',
@@ -95,7 +108,9 @@ const ANSWER_RULES: LList = {
     '避けるべきこと、運動の強さが適切かどうかの判断方法を教えてください。',
     'どんな症状が出たら、またはどのくらい改善しなければ受診すべきか、何科を受診すべきかをはっきり示してください。',
     '専門用語はできるだけ避け、わかりやすい言葉で。使う場合は説明を加えてください。',
-    '薬に触れる場合は、よくある禁忌を説明し、まず薬剤師か医師に相談するよう促してください。',
+    '薬に触れる場合は、よくある禁忌を説明し、具体的な用量は示さず、まず薬剤師か医師に相談するよう促してください。',
+    '私が18歳未満または妊娠中の場合は、子どもや妊娠中向けのより慎重な基準で答えてください。',
+    'この文章と同じ言語で答えてください。',
   ],
 };
 
@@ -110,6 +125,7 @@ export function buildPrompt(p: PromptInput): string {
   lines.push(`- ${T.severity[l]}${sep}${p.severity ?? T.unknown[l]}`);
   lines.push(`- ${T.onset[l]}${sep}${p.onset ?? T.unknown[l]}`);
   lines.push(`- ${T.age[l]}${sep}${p.age ?? T.unknown[l]}`);
+  if (p.emergency) lines.push(`- ${T.flagsEmergency[l]}`);
   if (p.flags === null) lines.push(`- ${T.flagsSkipped[l]}`);
   else if (p.flags.length === 0) lines.push(`- ${T.flagsNone[l]}`);
   else {
@@ -138,25 +154,25 @@ export const MODELS: ModelSuggestion[] = [
     name: 'DeepSeek',
     url: 'https://chat.deepseek.com',
     region: 'cn',
-    note: { zh: '中国大陆可直接使用，免费，可开启“深度思考”', en: 'Available in mainland China, free, has a "DeepThink" mode', ja: '中国本土で利用可、無料、「深度思考」モードあり' },
+    note: { zh: '中国大陆可直接使用，目前有免费版（以官网为准），可开启“深度思考”', en: 'Available in mainland China, currently has a free tier (check the website), has a "DeepThink" mode', ja: '中国本土で利用可、現在は無料版あり（公式サイトで確認）、「深度思考」モードあり' },
   },
   {
     name: '通义千问 Qwen',
     url: 'https://tongyi.aliyun.com',
     region: 'cn',
-    note: { zh: '中国大陆可直接使用，免费', en: 'Available in mainland China, free', ja: '中国本土で利用可、無料' },
+    note: { zh: '中国大陆可直接使用，目前有免费版（以官网为准）', en: 'Available in mainland China, currently has a free tier (check the website)', ja: '中国本土で利用可、現在は無料版あり（公式サイトで確認）' },
   },
   {
     name: 'Kimi',
     url: 'https://www.kimi.com',
     region: 'cn',
-    note: { zh: '中国大陆可直接使用，免费', en: 'Available in mainland China, free', ja: '中国本土で利用可、無料' },
+    note: { zh: '中国大陆可直接使用，目前有免费版（以官网为准）', en: 'Available in mainland China, currently has a free tier (check the website)', ja: '中国本土で利用可、現在は無料版あり（公式サイトで確認）' },
   },
   {
     name: '豆包 Doubao',
     url: 'https://www.doubao.com',
     region: 'cn',
-    note: { zh: '中国大陆可直接使用，免费，可开启深度思考', en: 'Available in mainland China, free, has a deep-thinking mode', ja: '中国本土で利用可、無料、深い思考モードあり' },
+    note: { zh: '中国大陆可直接使用，目前有免费版（以官网为准），可开启深度思考', en: 'Available in mainland China, currently has a free tier (check the website), has a deep-thinking mode', ja: '中国本土で利用可、現在は無料版あり（公式サイトで確認）、深い思考モードあり' },
   },
   {
     name: 'Claude',

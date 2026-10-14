@@ -42,9 +42,9 @@ export const EXERCISES: Exercise[] = [
     pose: 'chinTuck',
     name: { zh: '收下巴（颈深屈肌训练）', en: 'Chin tuck (deep neck flexor exercise)', ja: 'あご引き運動（首の深層筋トレーニング）' },
     steps: {
-      zh: ['坐直或站直，眼睛平视前方。', '下巴水平向后收，像做出“双下巴”，不要低头。', '保持 5 秒后放松。', '熟练后可仰卧在床上做：收下巴后把头微微抬离枕头 1–2 厘米，保持 5–10 秒。'],
-      en: ['Sit or stand tall, looking straight ahead.', 'Glide your chin straight back, making a "double chin" — do not tip your head down.', 'Hold 5 seconds, then relax.', 'Once easy, do it lying on your back: tuck the chin, then lift the head 1–2 cm off the pillow and hold 5–10 seconds.'],
-      ja: ['背すじを伸ばして座るか立ち、まっすぐ前を見ます。', 'あごを水平に後ろへ引き「二重あご」を作ります。下を向かないように。', '5秒キープして力を抜きます。', '慣れたら仰向けで：あごを引いたまま頭を枕から1〜2cm浮かせ、5〜10秒キープ。'],
+      zh: ['坐直或站直，眼睛平视前方。', '下巴水平向后收，像做出“双下巴”，不要低头。', '保持 5 秒后放松。', '只在上面的动作做得很轻松、颈前不发抖时再进阶，仰卧在床上做：收下巴后把头微微抬离枕头 1–2 厘米，保持 5–10 秒。'],
+      en: ['Sit or stand tall, looking straight ahead.', 'Glide your chin straight back, making a "double chin" — do not tip your head down.', 'Hold 5 seconds, then relax.', 'Only when this is easy and the front of your neck does not shake, progress to lying on your back: tuck the chin, then lift the head 1–2 cm off the pillow and hold 5–10 seconds.'],
+      ja: ['背すじを伸ばして座るか立ち、まっすぐ前を見ます。', 'あごを水平に後ろへ引き「二重あご」を作ります。下を向かないように。', '5秒キープして力を抜きます。', '楽にでき、首の前が震えなくなってから、仰向けで：あごを引いたまま頭を枕から1〜2cm浮かせ、5〜10秒キープ。'],
     },
     dose: { zh: '10 次为一组，每天 2–3 组', en: '10 repetitions per set, 2–3 sets a day', ja: '10回を1セット、1日2〜3セット' },
   },
@@ -54,9 +54,9 @@ export const EXERCISES: Exercise[] = [
     pose: 'scaleneStretch',
     name: { zh: '斜角肌拉伸', en: 'Scalene stretch', ja: '斜角筋のストレッチ' },
     steps: {
-      zh: ['坐直，右手抓住椅子边缘或压在臀下。', '头向左侧倾斜。', '再把脸稍微转向右上方（看向右侧天花板），感觉右侧颈前侧有牵拉。', '动作要慢、幅度要小，换边重复。'],
-      en: ['Sit tall and hold the chair edge with your right hand (or sit on it).', 'Tilt your head to the left.', 'Then turn your face slightly up and to the right (towards the right side of the ceiling) until you feel a stretch at the front-side of the right neck.', 'Move slowly and keep it small. Switch sides.'],
-      ja: ['背すじを伸ばして座り、右手でいすの端をつかむ（またはお尻の下に敷く）。', '頭を左に倒します。', 'さらに顔を少し右上（右側の天井）に向け、右の首の前横が伸びるのを感じます。', 'ゆっくり小さな動きで。反対側も行います。'],
+      zh: ['坐直，右手抓住椅子边缘或压在臀下。', '头向左侧倾斜。', '再把脸稍微转向右上方，下巴只抬一点点、不要后仰，感觉右侧颈前侧有牵拉。', '动作要慢、幅度要小，换边重复。'],
+      en: ['Sit tall and hold the chair edge with your right hand (or sit on it).', 'Tilt your head to the left.', 'Then turn your face slightly up and to the right — lift the chin only a little, do not tip your head back — until you feel a stretch at the front-side of the right neck.', 'Move slowly and keep it small. Switch sides.'],
+      ja: ['背すじを伸ばして座り、右手でいすの端をつかむ（またはお尻の下に敷く）。', '頭を左に倒します。', 'さらに顔を少し右上に向けます（あごはほんの少し上げるだけで、頭を後ろに反らさない）。右の首の前横が伸びるのを感じます。', 'ゆっくり小さな動きで。反対側も行います。'],
     },
     dose: STRETCH_DOSE,
     caution: { zh: '出现头晕、视物模糊或手臂发麻立即停止；老年人及有颈椎病者幅度要更小。', en: 'Stop at once if you feel dizzy, have blurred vision or arm tingling. Older adults and people with known neck arthritis should keep the movement very small.', ja: 'めまい、かすみ目、腕のしびれが出たらすぐ中止。高齢者や頸椎の病気がある人はさらに小さな動きで。' },
@@ -98,6 +98,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['あごの安静位を覚えます：唇は軽く閉じ、上下の歯は離し、舌先は上の前歯のすぐ後ろの上あごに軽くつける。日中、歯を食いしばっていないかときどき確認します。', '指先で頬の咬筋（強く噛むと盛り上がる所）をゆっくり円を描くようにもみほぐします。', '次にこめかみ（側頭筋）をもみほぐします。', 'マッサージ中は口を少し開けて力を抜きます。'],
     },
     dose: { zh: '按摩每处 1 分钟，每天 2–3 次；休息位随时练习', en: '1 minute per spot, 2–3 times a day; practise the rest position all day', ja: '各部位1分、1日2〜3回。安静位は一日中意識する' },
+    caution: { zh: '如果按压太阳穴或头皮时有明显压痛（尤其 50 岁以上），不要按揉，先就医。', en: 'If pressing the temple or scalp is clearly tender (especially over age 50), do not massage it — see a doctor first.', ja: 'こめかみや頭皮を押すと強く痛む場合（特に50歳以上）は、もみほぐさず先に受診してください。' },
   },
   // ======================= 胸 / 肩 / 上背 =======================
   {
@@ -106,9 +107,9 @@ export const EXERCISES: Exercise[] = [
     pose: 'doorwayStretch',
     name: { zh: '门框胸肌拉伸', en: 'Doorway chest stretch', ja: 'ドア枠を使った胸のストレッチ' },
     steps: {
-      zh: ['站在门口，双前臂贴在门框两侧，肘部约与肩同高、弯成 90 度。', '一只脚向前迈一小步，身体慢慢前倾，直到胸前有牵拉感。', '手肘位置抬高一些，可以拉到更深的胸小肌。', '保持躯干挺直，不要塌腰。'],
-      en: ['Stand in a doorway with both forearms on the frame, elbows bent 90° at about shoulder height.', 'Step one foot forward and slowly lean in until you feel a stretch across the chest.', 'Placing the elbows a little higher stretches the deeper pectoralis minor.', 'Keep your trunk upright; do not arch your lower back.'],
-      ja: ['出入口に立ち、両前腕をドア枠に当てます（ひじは肩の高さで90度）。', '片足を一歩前に出し、胸が伸びるまでゆっくり体を前に傾けます。', 'ひじの位置を少し高くすると、深い小胸筋が伸びます。', '体はまっすぐに保ち、腰を反らせないように。'],
+      zh: ['站在门口，双前臂贴在门框两侧，肘部约与肩同高、弯成 90 度。', '一只脚向前迈一小步，身体慢慢前倾，直到胸前有牵拉感。', '把手肘抬到略高于肩，可以拉到胸上部靠近锁骨处更深的胸小肌。', '保持躯干挺直，不要塌腰。'],
+      en: ['Stand in a doorway with both forearms on the frame, elbows bent 90° at about shoulder height.', 'Step one foot forward and slowly lean in until you feel a stretch across the chest.', 'Placing the elbows a little above shoulder height stretches the deeper pectoralis minor, felt high on the chest near the collarbone.', 'Keep your trunk upright; do not arch your lower back.'],
+      ja: ['出入口に立ち、両前腕をドア枠に当てます（ひじは肩の高さで90度）。', '片足を一歩前に出し、胸が伸びるまでゆっくり体を前に傾けます。', 'ひじを肩より少し高くすると、鎖骨の近くの胸の上部にある深い小胸筋が伸びます。', '体はまっすぐに保ち、腰を反らせないように。'],
     },
     dose: STRETCH_DOSE,
     caution: { zh: '肩前方刺痛或手臂发麻时降低手肘高度或停止。', en: 'If you feel a sharp pain at the front of the shoulder or tingling in the arm, lower the elbows or stop.', ja: '肩の前に鋭い痛みや腕のしびれが出たら、ひじを下げるか中止します。' },
@@ -143,9 +144,9 @@ export const EXERCISES: Exercise[] = [
     pose: 'externalRotation',
     name: { zh: '肩外旋力量训练', en: 'Shoulder external rotation strengthening', ja: '肩の外旋トレーニング' },
     steps: {
-      zh: ['站立，疼痛侧手肘贴住腰侧弯成 90 度，可在肘与身体间夹一条毛巾。', '手握弹力带另一端固定在对侧（或用 0.5–1 公斤水瓶侧卧练习）。', '手肘不离开身体，前臂慢慢向外转开。', '再用 3 秒慢慢回到起始位置。'],
-      en: ['Stand with the elbow of the painful side bent 90° and tucked against your waist; a rolled towel between elbow and body helps.', 'Hold a resistance band anchored on the other side (or lie on your side holding a 0.5–1 kg water bottle).', 'Keeping the elbow at your side, slowly rotate the forearm outwards.', 'Return slowly over 3 seconds.'],
-      ja: ['立った姿勢で、痛む側のひじを90度に曲げて脇腹につけます（ひじと体の間にタオルをはさむとよい）。', '反対側に固定したチューブを持ちます（または横向きに寝て0.5〜1kgの水入りペットボトルを持つ）。', 'ひじを体から離さずに、前腕をゆっくり外へ開きます。', '3秒かけてゆっくり戻します。'],
+      zh: ['站立，疼痛侧手肘贴住腰侧弯成 90 度，可在肘与身体间夹一条毛巾。', '把弹力带一端固定在身体另一侧、约腰高的门把手上，疼痛侧的手握住另一端（或侧卧手拿 0.5–1 公斤水瓶练习）。', '手肘不离开身体，前臂慢慢向外转开。', '再用 3 秒慢慢回到起始位置。'],
+      en: ['Stand with the elbow of the painful side bent 90° and tucked against your waist; a rolled towel between elbow and body helps.', 'Tie one end of a resistance band to a door handle at waist height on your other side and hold the free end in the hand of the painful side (or lie on your side holding a 0.5–1 kg water bottle).', 'Keeping the elbow at your side, slowly rotate the forearm outwards.', 'Return slowly over 3 seconds.'],
+      ja: ['立った姿勢で、痛む側のひじを90度に曲げて脇腹につけます（ひじと体の間にタオルをはさむとよい）。', '体の反対側の腰の高さのドアノブにチューブの一端を結び、痛む側の手でもう一端を持ちます（または横向きに寝て0.5〜1kgの水入りペットボトルを持つ）。', 'ひじを体から離さずに、前腕をゆっくり外へ開きます。', '3秒かけてゆっくり戻します。'],
     },
     dose: { zh: '10–15 次 × 2–3 组，隔天一次；逐周缓慢加量', en: '10–15 repetitions × 2–3 sets, every other day; increase slowly week by week', ja: '10〜15回×2〜3セット、1日おき。週ごとに少しずつ負荷を上げる' },
   },
@@ -191,7 +192,7 @@ export const EXERCISES: Exercise[] = [
     id: 'latStretch',
     kind: 'stretch',
     pose: 'latStretch',
-    name: { zh: '背阔肌拉伸（跪姿侧伸）', en: 'Latissimus stretch (kneeling side reach)', ja: '広背筋のストレッチ（四つ這いで横に伸ばす）' },
+    name: { zh: '背阔肌拉伸（跪姿侧伸）', en: 'Latissimus stretch (kneeling side reach)', ja: '広背筋のストレッチ（正座から上体を前に倒して横に伸ばす）' },
     steps: {
       zh: ['跪在地垫上，臀部向后坐向脚跟，双手向前伸直放在地上。', '双手一起向左侧移动，感觉右侧腋下到腰侧有牵拉。', '保持后换另一侧。'],
       en: ['Kneel on a mat, sit your hips back towards your heels and stretch both arms forward on the floor.', 'Walk both hands over to the left until you feel a stretch from the right armpit down the side.', 'Hold, then switch sides.'],
@@ -237,6 +238,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['腕を前にまっすぐ伸ばし、手のひらを下に向けます。', 'もう一方の手で手の甲を持ち、手首をやさしく下に曲げます（指先が床を向く）。', '前腕の外側（手の甲側）が伸びるのを感じます。'],
     },
     dose: STRETCH_DOSE,
+    caution: { zh: '可选动作。网球肘以力量训练为主；如果拉伸让肘外侧更痛，就跳过。', en: 'Optional. Strengthening is the main treatment for tennis elbow; skip this if it makes the outer elbow hurt more.', ja: '任意の運動です。テニス肘の中心は筋トレなので、ストレッチでひじの外側の痛みが増す場合は行わないでください。' },
   },
   {
     id: 'wristFlexorStretch',
@@ -294,12 +296,12 @@ export const EXERCISES: Exercise[] = [
     kind: 'general',
     name: { zh: '热敷', en: 'Heat', ja: '温める' },
     steps: {
-      zh: ['用热水袋、暖贴或热毛巾敷在酸痛处，隔一层布，温热不烫。', '每次 15–20 分钟。', '新鲜扭伤、明显红肿发热的前 48 小时不要热敷，可改用冷敷（冰袋包毛巾，每次 10–15 分钟）。'],
-      en: ['Apply a hot-water bottle, heat pad or warm towel over the sore area, with a layer of cloth — warm, not hot.', '15–20 minutes at a time.', 'Do not use heat in the first 48 hours of a fresh sprain or a red, hot, swollen area — use cold instead (ice pack wrapped in a towel, 10–15 minutes).'],
-      ja: ['湯たんぽ、カイロ、温かいタオルを布1枚越しに痛む所に当てます（温かい程度で、熱くしない）。', '1回15〜20分。', '新しい捻挫や赤く腫れて熱をもった部分には最初の48時間は温めず、冷やします（タオルで包んだ保冷剤で10〜15分）。'],
+      zh: ['用热水袋、暖贴或热毛巾敷在酸痛处，隔一层布，温热不烫。', '每次 15–20 分钟。', '新鲜扭伤或明显红肿发热的部位不要热敷。冷敷只能暂时缓解不适，对愈合没有帮助（隔着毛巾，每次不超过 10–15 分钟）。关节红肿发热伴发烧时请当天就医。'],
+      en: ['Apply a hot-water bottle, heat pad or warm towel over the sore area, with a layer of cloth — warm, not hot.', '15–20 minutes at a time.', 'Do not use heat on a fresh sprain or a red, hot, swollen area. Cold may ease discomfort for a while but does not speed healing (wrapped in a towel, 10–15 minutes at most). A red, hot, swollen joint with fever needs a doctor the same day.'],
+      ja: ['湯たんぽ、カイロ、温かいタオルを布1枚越しに痛む所に当てます（温かい程度で、熱くしない）。', '1回15〜20分。', '新しい捻挫や、赤く腫れて熱をもった部分は温めないでください。冷やすのは一時的に楽にするだけで、治りを早める根拠はありません（タオルで包んで10〜15分まで）。関節が赤く腫れて熱く、発熱がある場合は当日中に受診してください。'],
     },
     dose: { zh: '每天 2–3 次，按需', en: '2–3 times a day as needed', ja: '必要に応じて1日2〜3回' },
-    caution: { zh: '皮肤感觉减退、糖尿病足、血液循环差者慎用，防止烫伤；不要带着热源睡着。', en: 'Take care if you have reduced skin sensation, diabetes affecting the feet or poor circulation — risk of burns. Do not fall asleep on a heat source.', ja: '皮膚の感覚が鈍い人、糖尿病の足、血行が悪い人はやけどに注意。熱源を当てたまま寝ないこと。' },
+    caution: { zh: '皮肤感觉减退、糖尿病足、血液循环差者慎用，防止烫伤；暖贴不要直接贴在皮肤上、不要长时间贴在同一位置（防低温烫伤）；不要带着热源睡着。', en: 'Take care if you have reduced skin sensation, diabetes affecting the feet or poor circulation — risk of burns. Do not stick heat patches directly on the skin or leave them in one place for long (low-temperature burns). Do not fall asleep on a heat source.', ja: '皮膚の感覚が鈍い人、糖尿病の足、血行が悪い人はやけどに注意。カイロは直接肌に貼らず、同じ場所に長時間当てない（低温やけど）。熱源を当てたまま寝ないこと。' },
   },
   {
     id: 'ballRelease',
@@ -312,7 +314,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['テニスボールやマッサージボールを、痛む筋肉と壁（または床）の間に置きます。', 'ゆっくり体を動かして、いちばん張っている所を探します。', 'その点で中くらいの圧（痛気持ちいい程度・10段階で5くらい、呼吸は楽に）を30〜90秒かけます。', '次の点に移ります。'],
     },
     dose: { zh: '每处 30–90 秒，每天 1 次', en: '30–90 seconds per spot, once a day', ja: '1か所30〜90秒、1日1回' },
-    caution: { zh: '只用于肌肉。不要压骨头、关节、脊柱正中、颈部前侧和侧面、腹股沟、腘窝（膝盖后方）；按后出现麻木或淤青说明力度过大。研究证据有限，主要作用是缓解不适。', en: 'Use only on muscle. Avoid bones, joints, the middle of the spine, the front and sides of the neck, the groin and the back of the knee. Numbness or bruising afterwards means too much pressure. Evidence is limited; the main benefit is short-term relief.', ja: '筋肉にのみ使用。骨、関節、背骨の真ん中、首の前と横、足の付け根、ひざの裏は避けます。しびれやあざが出たら圧が強すぎます。科学的根拠は限られており、主な効果は一時的な楽さです。' },
+    caution: { zh: '只用于肌肉。不要压骨头、关节、脊柱正中、颈部前侧和侧面、腋下、腹股沟、腘窝（膝盖后方）；臀部只压外上方肌肉厚的地方，出现腿麻或放射痛立即移开。服用抗凝药者力度要轻；骨质疏松、皮肤脆弱，或一侧小腿肿胀发热（怀疑血栓）时不要使用。“约 5/10”指按压的酸胀感，不是疼痛。按后出现麻木或淤青说明力度过大。研究证据有限，主要作用是短期缓解不适。', en: 'Use only on muscle. Avoid bones, joints, the middle of the spine, the front and sides of the neck, the armpit, the groin and the back of the knee. On the buttock, press only the thick muscle at the upper-outer part, and move off at once if you get leg numbness or shooting pain. Use light pressure if you take blood thinners; do not use it with osteoporosis, fragile skin, or a swollen, warm calf (possible clot). "About 5/10" describes pressure discomfort, not pain. Numbness or bruising afterwards means too much pressure. Evidence is limited; the main benefit is short-term relief.', ja: '筋肉にのみ使用。骨、関節、背骨の真ん中、首の前と横、脇の下、足の付け根、ひざの裏は避けます。お尻は筋肉の厚い外上部だけに当て、脚のしびれや走る痛みが出たらすぐ外します。抗凝固薬を飲んでいる人は弱めに。骨粗しょう症、皮膚が弱い、片側のふくらはぎが腫れて熱い（血栓の疑い）場合は使わないこと。「5くらい」は圧迫による張りの強さで、痛みではありません。しびれやあざが出たら圧が強すぎます。科学的根拠は限られており、主な効果は一時的な楽さです。' },
   },
   {
     id: 'catCow',
@@ -325,6 +327,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['四つ這いになり、手は肩の真下、ひざは股関節の真下に。', '息を吐きながら頭を下げ、背中を丸めます（キャット）。', '息を吸いながら頭を上げ、お腹をゆっくり沈めます（カウ）。', '痛くない範囲でゆっくり繰り返します。'],
     },
     dose: { zh: '10 次，每天 1–2 轮', en: '10 repetitions, 1–2 rounds a day', ja: '10回、1日1〜2セット' },
+    caution: { zh: '已知骨质疏松者避免用力弯腰；如果做完后沿腿向下的放射痛加重，请停止。', en: 'If you have osteoporosis, avoid forceful forward bending; stop if pain down the leg gets worse afterwards.', ja: '骨粗しょう症がある人は強く背中を丸めないこと。脚に走る痛みが強くなったら中止。' },
   },
   {
     id: 'kneeToChest',
@@ -337,6 +340,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['仰向けになり両ひざを立てます。', '片ひざを両手で抱え、胸の方へゆっくり引き寄せ、腰やお尻が伸びるのを感じます。', 'キープしたら反対側も。楽にできれば両ひざを一緒に抱えます。'],
     },
     dose: STRETCH_DOSE,
+    caution: { zh: '已知骨质疏松者避免用力弯腰；如果做完后沿腿向下的放射痛加重，请停止。髋关节置换术后须遵医嘱。', en: 'If you have osteoporosis, avoid forceful forward bending; stop if pain down the leg gets worse afterwards. After a hip replacement, follow your surgeon\'s advice.', ja: '骨粗しょう症がある人は強く背中を丸めないこと。脚に走る痛みが強くなったら中止。人工股関節の手術後は医師の指示に従うこと。' },
   },
   {
     id: 'pelvicTilt',
@@ -423,7 +427,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['仰向けで両ひざを立てます。', '右足首を左ひざの上にのせ「4」の字を作ります。', '両手で左太ももの裏を抱え、胸の方へゆっくり引き寄せ、右のお尻が伸びるのを感じます。', '反対側も行います。'],
     },
     dose: STRETCH_DOSE,
-    caution: { zh: '髋关节置换术后患者不要做此动作，除非医生允许。', en: 'Do not do this after a hip replacement unless your surgeon has cleared it.', ja: '人工股関節の手術後は、医師の許可がない限り行わないでください。' },
+    caution: { zh: '髋关节置换术后患者不要做此动作，除非医生允许。如果疼痛在髋部外侧骨突处、侧躺压着会痛（可能是臀肌腱病），也不要做。', en: 'Do not do this after a hip replacement unless your surgeon has cleared it. Also skip it if the pain is over the bony point on the side of the hip and hurts when you lie on it (possible gluteal tendinopathy).', ja: '人工股関節の手術後は、医師の許可がない限り行わないでください。股関節の外側の骨の出っぱりが痛み、その側を下にして寝ると痛む場合（殿筋腱障害の可能性）も行わないでください。' },
   },
   {
     id: 'hipFlexorStretch',
@@ -443,11 +447,12 @@ export const EXERCISES: Exercise[] = [
     pose: 'tflStretch',
     name: { zh: '大腿外侧拉伸（交叉腿侧倾）', en: 'Outer hip stretch (crossed-leg side lean)', ja: '太もも外側のストレッチ（脚を交差して横に倒す）' },
     steps: {
-      zh: ['站在墙边，要拉伸的腿在后方交叉到另一条腿后面。', '靠墙一侧的手扶墙，髋部慢慢向墙的方向推出。', '感觉后面那条腿的髋外侧有牵拉。'],
-      en: ['Stand beside a wall and cross the leg to be stretched behind the other leg.', 'With the hand nearest the wall supporting you, slowly push your hip out towards the wall.', 'Feel a stretch on the outside of the hip of the back leg.'],
-      ja: ['壁の横に立ち、伸ばしたい脚をもう一方の脚の後ろで交差させます。', '壁側の手を壁につき、腰をゆっくり壁の方へ押し出します。', '後ろの脚の腰の外側が伸びるのを感じます。'],
+      zh: ['侧身站在墙边，要拉伸的那条腿靠近墙，把它在后方交叉到另一条腿后面。', '靠墙一侧的手扶墙，髋部慢慢向墙的方向推出。', '感觉后面那条腿的髋外侧有牵拉。'],
+      en: ['Stand side-on to a wall with the leg to be stretched nearest the wall, and cross it behind the other leg.', 'With the hand nearest the wall supporting you, slowly push your hip out towards the wall.', 'Feel a stretch on the outside of the hip of the back leg.'],
+      ja: ['伸ばしたい脚が壁側になるように壁の横に立ち、その脚をもう一方の脚の後ろで交差させます。', '壁側の手を壁につき、腰をゆっくり壁の方へ押し出します。', '後ろの脚の股関節〜お尻の外側が伸びるのを感じます。'],
     },
     dose: STRETCH_DOSE,
+    caution: { zh: '如果疼痛在髋部外侧骨突（大转子）处、侧躺压着会痛，可能是臀肌腱病，请不要做这个拉伸，改做蚌式开合、侧卧抬腿、臀桥等力量练习。', en: 'If the pain is over the bony point on the side of the hip and hurts when you lie on it, it may be gluteal tendinopathy — skip this stretch and do strengthening such as clamshells, side-lying leg raises and bridges instead.', ja: '股関節の外側の骨の出っぱり（大転子）が痛み、その側を下にして寝ると痛む場合は殿筋腱障害の可能性があるため、このストレッチは行わず、クラムシェル、横向きの脚上げ、ヒップリフトなどの筋トレにしてください。' },
   },
   {
     id: 'quadStretch',
@@ -473,7 +478,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['仰向けになり、タオルやベルトを片足の足裏にかけます。', 'ひざを伸ばしたまま、タオルで脚をゆっくり引き上げ、太ももの裏が伸びるのを感じます。', 'もう一方の脚はひざを立てて足裏を床につけてOK。'],
     },
     dose: STRETCH_DOSE,
-    caution: { zh: '如出现沿腿向下放射的麻痛（可能是坐骨神经受刺激），降低高度。', en: 'If you get shooting or tingling pain down the leg (possible sciatic nerve irritation), lower the leg.', ja: '脚に沿って走るしびれや痛み（坐骨神経の刺激の可能性）が出たら、脚を下げます。' },
+    caution: { zh: '如出现沿腿向下放射的麻痛（可能是坐骨神经受刺激），降低高度。急性拉伤后的头几天、或疼痛就在坐骨（坐着时硌到的骨头）处时，先不要做。', en: 'If you get shooting or tingling pain down the leg (possible sciatic nerve irritation), lower the leg. Skip it in the first few days after a strain, or if the pain is right at the sitting bone.', ja: '脚に沿って走るしびれや痛み（坐骨神経の刺激の可能性）が出たら、脚を下げます。肉離れ直後の数日間や、痛みが坐骨（座ったときに当たる骨）そのものにある場合は行わないでください。' },
   },
   {
     id: 'butterflyStretch',
@@ -486,6 +491,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['床に座り、両足の裏を合わせてかかとを体に引き寄せます。', '背すじを伸ばし、ひざを自然に外へ下ろします。', 'ひじで太ももの内側を軽く押すとより伸びます。'],
     },
     dose: STRETCH_DOSE,
+    caution: { zh: '急性拉伤、髋关节内有卡住感或有疝气时不要做；只在无痛范围内轻柔进行。', en: 'Skip it with an acute groin strain, a catching feeling in the hip, or a hernia; keep it gentle and pain-free.', ja: '急性の肉離れ、股関節の引っかかり感、ヘルニアがあるときは行わず、痛みのない範囲でやさしく行ってください。' },
   },
   {
     id: 'adductorSqueeze',
@@ -556,9 +562,9 @@ export const EXERCISES: Exercise[] = [
     pose: 'heelRaise',
     name: { zh: '提踵（小腿力量）', en: 'Heel raise (calf strengthening)', ja: 'かかと上げ（ふくらはぎの筋トレ）' },
     steps: {
-      zh: ['双手扶墙或椅背站立。', '用约 2 秒踮起脚尖到最高处。', '再用约 3 秒慢慢放下脚跟。', '双脚轻松后改为单脚；跟腱痛者可站在台阶边缘，让脚跟慢慢降到台阶以下（逐步进阶）。'],
-      en: ['Stand holding a wall or chair back.', 'Rise up onto your toes over about 2 seconds.', 'Lower your heels slowly over about 3 seconds.', 'When easy on two feet, progress to one foot. For Achilles pain you can later stand on a step edge and lower the heel below the step (build up gradually).'],
-      ja: ['壁やいすの背につかまって立ちます。', '約2秒かけてつま先立ちになります。', '約3秒かけてゆっくりかかとを下ろします。', '両足で楽になったら片足へ。アキレス腱の痛みには、慣れてから段差のふちに立ち、かかとを段差より下まで下ろす方法へ（少しずつ進める）。'],
+      zh: ['双手扶墙或椅背站立。', '用约 2 秒踮起脚尖到最高处。', '再用约 3 秒慢慢放下脚跟。', '双脚轻松后改为单脚；跟腱中段痛者可站在台阶边缘，让脚跟慢慢降到台阶以下（逐步进阶）；如果疼痛就在脚跟骨头附着处，不要让脚跟低于台阶。'],
+      en: ['Stand holding a wall or chair back.', 'Rise up onto your toes over about 2 seconds.', 'Lower your heels slowly over about 3 seconds.', 'When easy on two feet, progress to one foot. For pain in the middle of the Achilles you can later stand on a step edge and lower the heel below the step (build up gradually); if the pain is right where the tendon meets the heel bone, do not drop the heel below the step.'],
+      ja: ['壁やいすの背につかまって立ちます。', '約2秒かけてつま先立ちになります。', '約3秒かけてゆっくりかかとを下ろします。', '両足で楽になったら片足へ。アキレス腱の中ほどが痛む場合は、慣れてから段差のふちに立ち、かかとを段差より下まで下ろす方法へ（少しずつ進める）。痛みがかかとの骨の付け根にある場合は、かかとを段差より下げないこと。'],
     },
     dose: { zh: '15 次 × 3 组，每天或隔天；跟腱问题通常需坚持 12 周', en: '15 repetitions × 3 sets, daily or every other day; Achilles problems usually need about 12 weeks', ja: '15回×3セット、毎日または1日おき。アキレス腱の問題は通常12週ほど続ける' },
     caution: { zh: '练习时疼痛不超过 3/10，次日晨起不加重。', en: 'Keep pain at or below 3/10, and not worse the next morning.', ja: '痛みは10段階で3以下、翌朝に悪化しないこと。' },
@@ -574,6 +580,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['座って、痛む足をもう一方のひざの上にのせます。', '片手で足指をすねの方へ反らせ、土踏まずが伸びるのを感じます。もう一方の手で土踏まずをもみほぐします。', '朝、最初の一歩の前に1回行います。', '座ったまま凍らせたペットボトルやテニスボールを足裏で1〜2分転がしてもOK。'],
     },
     dose: { zh: '每次 10 秒 × 10 次，每天 3 次', en: '10 seconds × 10 times, 3 times a day', ja: '10秒×10回、1日3回' },
+    caution: { zh: '足部感觉减退（如糖尿病）者不要用冰水瓶，以免冻伤。', en: 'Do not use a frozen bottle if you have reduced feeling in your feet (e.g. from diabetes) — risk of frostbite.', ja: '足の感覚が鈍い人（糖尿病など）は凍ったペットボトルを使わないでください（凍傷のおそれ）。' },
   },
   {
     id: 'toeRaise',

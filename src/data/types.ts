@@ -60,7 +60,8 @@ export interface Exercise {
   pose?: string;
 }
 
-export type RedFlagLevel = 'emergency' | 'urgent';
+/** emergency=立即急救；sameDay=当天就医；urgent=尽快（数天内）就医 */
+export type RedFlagLevel = 'emergency' | 'sameDay' | 'urgent';
 
 export interface RedFlag {
   id: string;
