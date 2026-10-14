@@ -1,0 +1,185 @@
+// 生成供用户复制到 AI 聊天工具的提示词，以及推荐模型列表。
+// 产品决策：暂不在站内直接调用 AI（无后端、无费用、无隐私数据上传），由用户自行复制粘贴。
+import type { Lang, LList } from './types';
+
+export interface PromptInput {
+  lang: Lang;
+  /** 已格式化的部位描述，例如 “腰部（下背部）（左侧）” */
+  areas: string[];
+  duration?: string;
+  severity?: string;
+  onset?: string;
+  age?: string;
+  /** 用户勾选的危险信号文本；null 表示尚未作答 */
+  flags: string[] | null;
+  muscles: string[];
+}
+
+const T = {
+  intro: {
+    zh: '你是一位经验丰富、做事谨慎的骨科与康复医学顾问。我没有医学背景，暂时无法方便地看医生，希望你帮我分析疼痛原因，并给出安全、以主流临床指南为依据的自我处理建议。',
+    en: 'You are an experienced and careful orthopaedic and rehabilitation medicine adviser. I have no medical background and cannot easily see a doctor at the moment. Please help me understand the possible causes of my pain and give safe self-care advice based on mainstream clinical guidelines.',
+    ja: 'あなたは経験豊富で慎重な整形外科・リハビリテーション医学のアドバイザーです。私は医学の知識がなく、今はすぐに医師にかかることが難しい状況です。痛みの原因を一緒に考え、主要な診療ガイドラインに基づいた安全なセルフケアの助言をください。',
+  },
+  situation: { zh: '【我的情况】', en: '[My situation]', ja: '【私の状況】' },
+  areas: { zh: '疼痛部位', en: 'Where it hurts', ja: '痛む場所' },
+  duration: { zh: '持续时间', en: 'How long', ja: '期間' },
+  severity: { zh: '疼痛程度', en: 'Severity', ja: '痛みの強さ' },
+  onset: { zh: '起因', en: 'How it started', ja: 'きっかけ' },
+  age: { zh: '年龄段', en: 'Age group', ja: '年齢層' },
+  unknown: { zh: '未填写', en: 'not given', ja: '未回答' },
+  flagsNone: { zh: '危险信号自查：网页列出的危险信号都没有', en: 'Warning-sign check: none of the listed warning signs apply', ja: '危険なサインのチェック：表示された危険なサインはどれも当てはまらない' },
+  flagsSome: { zh: '危险信号自查：我勾选了以下几项', en: 'Warning-sign check: I ticked the following', ja: '危険なサインのチェック：次の項目にチェックした' },
+  flagsSkipped: { zh: '危险信号自查：未完成', en: 'Warning-sign check: not completed', ja: '危険なサインのチェック：未完了' },
+  muscles: { zh: '一个疼痛地图网页提示可能相关的肌肉（仅供参考，不一定正确）', en: 'A pain-map website suggested these muscles may be involved (for reference only; may be wrong)', ja: '痛みマップのサイトが示した関係しそうな筋肉（参考のみ・正しいとは限らない）' },
+  extra: { zh: '【补充说明（请自己填写，不知道的可以删掉）】', en: '[Additional details (fill in yourself; delete what you do not know)]', ja: '【補足（自分で記入してください。わからない項目は削除してOK）】' },
+  answer: { zh: '【请你这样回答】', en: '[How I would like you to answer]', ja: '【回答の仕方】' },
+};
+
+const EXTRA_FIELDS: LList = {
+  zh: [
+    '性别：',
+    '疼痛的感觉（酸痛 / 刺痛 / 烧灼 / 沿某处放射 / 麻木）：',
+    '什么动作或姿势会加重，什么会减轻：',
+    '早上、白天、夜间哪个时候最痛：',
+    '是否有麻木、无力、发热、体重下降等其他症状：',
+    '既往疾病、正在服用的药物、是否怀孕：',
+    '职业和日常活动（例如每天坐多久、做什么运动）：',
+    '已经尝试过的方法及效果：',
+  ],
+  en: [
+    'Sex:',
+    'What the pain feels like (aching / sharp / burning / shooting along somewhere / numb):',
+    'Which movements or positions make it worse, and what eases it:',
+    'When is it worst — morning, daytime or night:',
+    'Any numbness, weakness, fever, weight loss or other symptoms:',
+    'Past medical conditions, current medicines, pregnancy:',
+    'Job and daily activities (e.g. hours sitting per day, sports):',
+    'What I have already tried and how it worked:',
+  ],
+  ja: [
+    '性別：',
+    '痛みの感じ（だるい／刺すような／焼けるような／どこかへ走る／しびれ）：',
+    '悪化する動作・姿勢、楽になること：',
+    '朝・日中・夜のどの時間帯がいちばん痛いか：',
+    'しびれ、脱力、発熱、体重減少などほかの症状の有無：',
+    '持病、服用中の薬、妊娠の有無：',
+    '仕事と日常の活動（1日に座っている時間、している運動など）：',
+    'すでに試したことと、その効果：',
+  ],
+};
+
+const ANSWER_RULES: LList = {
+  zh: [
+    '先根据我的信息判断是否有需要立即就医或尽快就医的危险信号。如果信息不足，请先向我提出 3–5 个最关键的问题，等我回答后再继续。',
+    '列出最可能的几种原因（包括肌肉以外的原因，如关节、神经、内脏），说明各自支持和不支持的理由。不要给出确定诊断。',
+    '给出以主流临床指南（如 NICE、JOSPT、WHO 等）为依据的自我处理方案：每个练习的动作要点、次数、频率、如何进阶，以及日常生活中的调整。',
+    '告诉我应该避免什么，以及练习时如何判断强度是否合适。',
+    '明确说明出现哪些情况、或多长时间没有改善时必须就医，以及应该挂哪个科。',
+    '使用通俗易懂的语言，尽量避免专业术语；必须使用时请解释。',
+    '如果提到任何药物，请说明常见禁忌，并提醒我先咨询药师或医生。',
+  ],
+  en: [
+    'First decide whether any of my information suggests I need emergency or prompt medical care. If you do not have enough information, ask me the 3–5 most important questions first and wait for my answers.',
+    'List the most likely causes (including non-muscle causes such as joints, nerves and internal organs), with the reasons for and against each. Do not give a definite diagnosis.',
+    'Give a self-care plan based on mainstream clinical guidelines (e.g. NICE, JOSPT, WHO): key points for each exercise, repetitions, frequency, how to progress, and changes to daily life.',
+    'Tell me what to avoid and how to judge whether the exercise intensity is right.',
+    'Say clearly which signs, or how long without improvement, mean I must see a doctor, and which kind of doctor or department.',
+    'Use plain language and avoid jargon; explain any technical terms you must use.',
+    'If you mention any medicine, list the common reasons not to take it and remind me to check with a pharmacist or doctor first.',
+  ],
+  ja: [
+    'まず、私の情報から、すぐに救急受診や早めの受診が必要な危険なサインがないか判断してください。情報が足りなければ、最も重要な質問を3〜5個先に聞き、私の回答を待ってから続けてください。',
+    '考えられる原因を可能性の高い順に挙げ（関節、神経、内臓など筋肉以外も含む）、それぞれ支持する点・否定する点を説明してください。確定診断はしないでください。',
+    '主要な診療ガイドライン（NICE、JOSPT、WHOなど）に基づくセルフケアの計画を示してください：各運動のポイント、回数、頻度、進め方、日常生活での工夫。',
+    '避けるべきこと、運動の強さが適切かどうかの判断方法を教えてください。',
+    'どんな症状が出たら、またはどのくらい改善しなければ受診すべきか、何科を受診すべきかをはっきり示してください。',
+    '専門用語はできるだけ避け、わかりやすい言葉で。使う場合は説明を加えてください。',
+    '薬に触れる場合は、よくある禁忌を説明し、まず薬剤師か医師に相談するよう促してください。',
+  ],
+};
+
+export function buildPrompt(p: PromptInput): string {
+  const l = p.lang;
+  const sep = l === 'en' ? ': ' : '：';
+  const list = (xs: string[]) => xs.join(l === 'en' ? '; ' : '；');
+  const lines: string[] = [];
+  lines.push(T.intro[l], '', T.situation[l]);
+  lines.push(`- ${T.areas[l]}${sep}${list(p.areas)}`);
+  lines.push(`- ${T.duration[l]}${sep}${p.duration ?? T.unknown[l]}`);
+  lines.push(`- ${T.severity[l]}${sep}${p.severity ?? T.unknown[l]}`);
+  lines.push(`- ${T.onset[l]}${sep}${p.onset ?? T.unknown[l]}`);
+  lines.push(`- ${T.age[l]}${sep}${p.age ?? T.unknown[l]}`);
+  if (p.flags === null) lines.push(`- ${T.flagsSkipped[l]}`);
+  else if (p.flags.length === 0) lines.push(`- ${T.flagsNone[l]}`);
+  else {
+    lines.push(`- ${T.flagsSome[l]}${sep}`);
+    p.flags.forEach(f => lines.push(`  · ${f}`));
+  }
+  if (p.muscles.length) lines.push(`- ${T.muscles[l]}${sep}${list(p.muscles)}`);
+  lines.push('', T.extra[l]);
+  EXTRA_FIELDS[l].forEach(f => lines.push(`- ${f}`));
+  lines.push('', T.answer[l]);
+  ANSWER_RULES[l].forEach((r, i) => lines.push(`${i + 1}. ${r}`));
+  return lines.join('\n');
+}
+
+export interface ModelSuggestion {
+  name: string;
+  url: string;
+  /** 适用地区/特点，三语 */
+  note: Record<Lang, string>;
+  region: 'cn' | 'intl';
+}
+
+// 只列服务名称，不写具体版本号（版本更新快）；界面提示用户选择最新最强模型并开启深度思考。
+export const MODELS: ModelSuggestion[] = [
+  {
+    name: 'DeepSeek',
+    url: 'https://chat.deepseek.com',
+    region: 'cn',
+    note: { zh: '中国大陆可直接使用，免费，可开启“深度思考”', en: 'Available in mainland China, free, has a "DeepThink" mode', ja: '中国本土で利用可、無料、「深度思考」モードあり' },
+  },
+  {
+    name: '通义千问 Qwen',
+    url: 'https://tongyi.aliyun.com',
+    region: 'cn',
+    note: { zh: '中国大陆可直接使用，免费', en: 'Available in mainland China, free', ja: '中国本土で利用可、無料' },
+  },
+  {
+    name: 'Kimi',
+    url: 'https://www.kimi.com',
+    region: 'cn',
+    note: { zh: '中国大陆可直接使用，免费', en: 'Available in mainland China, free', ja: '中国本土で利用可、無料' },
+  },
+  {
+    name: '豆包 Doubao',
+    url: 'https://www.doubao.com',
+    region: 'cn',
+    note: { zh: '中国大陆可直接使用，免费，可开启深度思考', en: 'Available in mainland China, free, has a deep-thinking mode', ja: '中国本土で利用可、無料、深い思考モードあり' },
+  },
+  {
+    name: 'Claude',
+    url: 'https://claude.ai',
+    region: 'intl',
+    note: { zh: '中国大陆以外地区可用，可开启扩展思考', en: 'Available outside mainland China, has extended thinking', ja: '中国本土以外で利用可、拡張思考モードあり' },
+  },
+  {
+    name: 'ChatGPT',
+    url: 'https://chatgpt.com',
+    region: 'intl',
+    note: { zh: '中国大陆以外地区可用，可选择推理模型', en: 'Available outside mainland China, has reasoning models', ja: '中国本土以外で利用可、推論モデルを選択可' },
+  },
+  {
+    name: 'Gemini',
+    url: 'https://gemini.google.com',
+    region: 'intl',
+    note: { zh: '中国大陆以外地区可用', en: 'Available outside mainland China', ja: '中国本土以外で利用可' },
+  },
+];
+
+/** 中文界面优先展示国内可用的模型，英/日文界面优先展示国际模型 */
+export function modelsFor(lang: Lang): ModelSuggestion[] {
+  const first = lang === 'zh' ? 'cn' : 'intl';
+  return [...MODELS.filter(m => m.region === first), ...MODELS.filter(m => m.region !== first)];
+}
