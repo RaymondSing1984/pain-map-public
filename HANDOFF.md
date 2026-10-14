@@ -1,6 +1,6 @@
 # 疼痛地图（Pain Map）交接文档
 
-> 版本 v0.2（已完成多模型医学审核）· 2026-10-15 · 面向接手开发者 / 内容维护者 / 医学审核者
+> 版本 v0.3（已完成 2 轮医学审核）· 2026-10-15 · 面向接手开发者 / 内容维护者 / 医学审核者
 
 ## 1. 项目是什么
 
@@ -34,6 +34,7 @@ npm install
 npm run dev        # 开发：http://localhost:5173
 npm test           # 数据完整性测试（三语齐全、引用不悬空等）
 npm run build      # 类型检查 + 构建到 dist/
+npm run export:content   # 导出全部医疗内容到 docs/medical-review/content-export.md（供外部审核）
 ```
 
 - 需要 Node 18+（开发时用的是 Node 24）。
@@ -69,7 +70,7 @@ src/
     regions.ts            29 个体表区域 → 候选肌肉 / 区域危险信号 / 非肌肉原因
     muscles.ts            34 块肌肉（组）
     exercises.ts          48 个练习
-    redFlags.ts           49 条危险信号（15 条全局 + 34 条区域特有），三级：立即急救 / 当天就医 / 尽快就医
+    redFlags.ts           55 条危险信号（16 条全局 + 39 条区域特有），三级：立即急救 / 当天就医 / 尽快就医
     guidance.ts           8 组指南共识 + 出处
     ui.ts                 界面文字、免责声明、分诊提示、练习须知
     prompt.ts             AI 提示词模板、推荐模型列表
@@ -83,7 +84,7 @@ docs/medical-review/      多模型医学审核报告（见第 6 节）
 - **区域（Region）**：`id` 必须与 `bodyModel.ts` 中多边形的 `region` 一致；`muscles` 按常见程度排序，`kind: 'local' | 'referred'`；`redFlags` 引用 `redFlags.ts` 的 id；`group` 决定显示哪组指南共识；`notMuscle` 提示非肌肉原因。
 - **肌肉（Muscle）**：`showOn` 决定肌肉位置小图高亮哪些区域；`exercises` 引用练习 id。
 - **练习（Exercise）**：`pose` 引用简笔画 id（可多个练习共用一个姿势，如 `wristCurl`）。没有 `pose` 时不显示配图（例如“热敷”）。
-- **危险信号（RedFlag）**：`level` 为 `'emergency'`（立即急救）、`'sameDay'`（当天就医）或 `'urgent'`（尽快就医）。勾选任一 emergency 项后，结果页只显示急救警示，其余内容折叠。`GLOBAL_RED_FLAGS` 中的条目对所有部位显示。
+- **危险信号（RedFlag）**：`level` 为 `'emergency'`（立即急救）、`'sameDay'`（当天就医）或 `'urgent'`（尽快就医）。勾选任一 emergency 项后，结果页只显示急救警示，其余内容折叠。区域信号按紧急程度排序；更改部位后若出现新信号，需重新确认后才能查看结果。`GLOBAL_RED_FLAGS` 中的条目对所有部位显示。
 - **三语规则**：每个 `L` 对象必须有 zh/en/ja；每个 `LList` 三种语言条目数必须相同。`npm test` 会检查这些规则以及所有 id 引用是否存在。
 
 ### 新增一块肌肉的步骤
@@ -106,9 +107,9 @@ docs/medical-review/      多模型医学审核报告（见第 6 节）
 
 ### 审核流程（本次执行情况见下方“审核记录”）
 1. 由 Claude Opus 5.5 编写全部医疗内容；
-2. 以**相同的审核提示**（安全 → 指南准确性 → 区域-肌肉映射 → 三语翻译 → 可读性）分别交给多个不同模型独立审核，报告存放在 `docs/medical-review/`；
-3. 汇总各报告，按“多数意见 + 安全优先”原则修改，修改记录写入 `docs/medical-review/SUMMARY.md`；
-4. `npm test` 通过后提交。
+2. **项目内审核只使用 Claude Opus**（产品方决定，2026-10-15 起）：按固定审核标准（安全 → 指南准确性 → 区域-肌肉映射 → 三语翻译 → 可读性）独立审核，报告存放在 `docs/medical-review/`；
+3. **其他模型的交叉审核由产品方自行进行**：运行 `npm run export:content` 生成 `docs/medical-review/content-export.md`，按 [EXTERNAL_REVIEW.md](docs/medical-review/EXTERNAL_REVIEW.md) 中的提示词交给其他模型；
+4. 汇总各报告，按“安全优先”原则修改，修改记录写入 `docs/medical-review/SUMMARY.md`；`npm test` 通过后提交。
 
 ### 审核记录
 
@@ -116,13 +117,17 @@ docs/medical-review/      多模型医学审核报告（见第 6 节）
 |---|---|---|
 | v0.1 → v0.2 | Claude Opus 5.5 / Sonnet 5.5 / Haiku 5.5（独立审核，同一提示） | 共发现严重 16、中等 38、轻微 42 项（含重复）；全部“严重”项已修复。逐条处理记录见 [SUMMARY.md](docs/medical-review/SUMMARY.md) |
 | — | Claude Fable 5.1 | 因账户无该模型用量额度未能完成，以 Haiku 替代 |
+| v0.2 → v0.3 | Claude Opus 5.5（第 2 轮，核对 v0.2 改动） | 严重 2、中等 11、轻微 11，全部采纳。见 [review-opus-r2.md](docs/medical-review/review-opus-r2.md) 与 SUMMARY.md 第四节 |
 
-**重要**：三个审核者同属 Claude 模型家族、无法联网核对文献，独立性有限。SUMMARY.md 第三节列出了需要人工核实的事项。
+**重要**：以上审核者同属 Claude 模型家族、无法联网核对文献，独立性有限——这正是需要产品方用其他厂商模型交叉审核、并请真人医生审核的原因。SUMMARY.md 第三节列出了需要人工核实的事项。
+
+第 1 轮使用了 Opus / Sonnet / Haiku 三个 Claude 模型；从第 2 轮起项目内只使用 Opus。
 
 ### 修改医疗内容后的再审流程
 1. 修改 `src/data/` 后运行 `npm test`；
-2. 用 `docs/medical-review/` 中任一报告开头的审核标准，让至少两个不同模型（最好来自不同厂商）独立审核**改动部分**；
-3. 在 SUMMARY.md 末尾追加一轮记录（采纳/不采纳及理由）。
+2. 让 Claude Opus 按同一审核标准独立审核**改动部分**；
+3. `npm run export:content` 重新导出，产品方用其他模型按 EXTERNAL_REVIEW.md 交叉审核；
+4. 在 SUMMARY.md 末尾追加一轮记录（采纳/不采纳及理由）。
 
 ## 7. 已知限制与后续建议（按优先级）
 

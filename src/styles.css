@@ -760,3 +760,30 @@ button {
   border-left: 4px solid var(--urgent);
   margin-bottom: 12px;
 }
+
+/* 当天就医：介于急救红与尽快橙之间 */
+:root {
+  --sameday: #c2410c;
+  --sameday-soft: #fde4d4;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --sameday: #ff9a5c;
+    --sameday-soft: #3d2216;
+  }
+}
+.flag.sameDay .flag-level,
+.alert.sameDay h3 {
+  color: var(--sameday);
+}
+.flag.on.sameDay {
+  background: var(--sameday-soft);
+  border-color: var(--sameday);
+}
+.checked-flags li.sameDay::marker {
+  color: var(--sameday);
+}
+.alert.sameDay {
+  background: var(--sameday-soft);
+  border-color: var(--sameday);
+}

@@ -15,11 +15,11 @@ export const REGIONS: Region[] = [
       { muscle: 'suboccipitals', kind: 'referred' },
       { muscle: 'sternocleidomastoid', kind: 'referred' },
     ],
-    redFlags: ['thunderclap', 'neckArtery', 'acuteGlaucoma', 'feverStiffNeck', 'headInjury', 'gca', 'preeclampsia', 'progressiveHeadache', 'shingles', 'cardiacExertion'],
+    redFlags: ['thunderclap', 'neckArtery', 'acuteGlaucoma', 'feverStiffNeck', 'headInjury', 'gca', 'preeclampsia', 'progressiveHeadache', 'shinglesEye', 'cardiacExertion'],
     notMuscle: {
-      zh: '头面部疼痛也常见于偏头痛、鼻窦炎、牙齿问题、眼部问题、高血压，以及止痛药吃得过多（每月超过 10–15 天；复方或含可待因的药更少天数即可引起）导致的“药物过度使用性头痛”。牙痛样疼痛请先看牙医。',
-      en: 'Head and face pain is also common with migraine, sinusitis, dental problems, eye problems, high blood pressure, and "medication-overuse headache" from taking painkillers on more than 10–15 days a month (fewer days for combination or codeine-containing products). For toothache-like pain, see a dentist first.',
-      ja: '頭や顔の痛みは、片頭痛、副鼻腔炎、歯の問題、目の問題、高血圧、そして痛み止めの飲みすぎ（月に10〜15日以上。配合剤やコデイン入りの薬ではより少ない日数でも）による「薬剤の使用過多による頭痛（薬物乱用頭痛）」でもよく起こります。歯痛のような痛みはまず歯科へ。',
+      zh: '头面部疼痛也常见于偏头痛、鼻窦炎、牙齿问题、眼部问题、高血压，以及止痛药吃得过多（单一成分止痛药每月 15 天以上，或复方止痛药、含可待因的药、曲坦类每月 10 天以上，持续超过 3 个月）导致的“药物过度使用性头痛”。牙痛样疼痛请先看牙医。',
+      en: 'Head and face pain is also common with migraine, sinusitis, dental problems, eye problems, high blood pressure, and "medication-overuse headache" from taking simple painkillers on 15 or more days a month, or combination painkillers, codeine-containing products or triptans on 10 or more days a month, for over 3 months. For toothache-like pain, see a dentist first.',
+      ja: '頭や顔の痛みは、片頭痛、副鼻腔炎、歯の問題、目の問題、高血圧、そして痛み止めの飲みすぎ（単一成分の痛み止めを月15日以上、または配合剤・コデイン入りの薬・トリプタン系を月10日以上、3か月を超えて使用）による「薬剤の使用過多による頭痛（薬物乱用頭痛）」でもよく起こります。歯痛のような痛みはまず歯科へ。',
     },
   },
   {
@@ -65,7 +65,7 @@ export const REGIONS: Region[] = [
       { muscle: 'pectoralisMinor', kind: 'local' },
       { muscle: 'scalenes', kind: 'referred' },
     ],
-    redFlags: ['cardiacExertion', 'aorta', 'shoulderInjury', 'bicepsRupture'],
+    redFlags: ['cardiacExertion', 'aorta', 'shoulderInjury', 'bicepsRupture', 'pregnancy'],
     notMuscle: {
       zh: '如果肩膀在各个方向（尤其向外旋转）都越来越僵硬，可能是“冻结肩”（肩周炎），常见于 40–60 岁和糖尿病患者，需要就医。50 岁以上双肩（或双髋）同时疼痛、早上僵硬超过 45 分钟，可能是风湿性多肌痛，需要就医验血。肩痛（左右均可能）若与活动用力相关，要警惕心脏问题。',
       en: 'If the shoulder is getting stiffer in every direction (especially turning the arm outwards), it may be "frozen shoulder", common at ages 40–60 and in people with diabetes — see a doctor. Pain in both shoulders (or both hips) after age 50 with morning stiffness over 45 minutes may be polymyalgia rheumatica — see a doctor for blood tests. Shoulder pain (either side) linked to exertion can be a heart warning sign.',
@@ -97,7 +97,7 @@ export const REGIONS: Region[] = [
       { muscle: 'wristFlexors', kind: 'local' },
       { muscle: 'bicepsBrachii', kind: 'local' },
     ],
-    redFlags: ['bicepsRupture', 'compartment', 'coldLimb'],
+    redFlags: ['bicepsRupture', 'compartment', 'coldLimb', 'handBite'],
     notMuscle: {
       zh: '前臂和手的麻木、无力可能是神经受压（腕管、肘管或颈椎）。',
       en: 'Numbness or weakness in the forearm and hand may be a trapped nerve (at the wrist, the elbow or in the neck).',
@@ -112,7 +112,7 @@ export const REGIONS: Region[] = [
       { muscle: 'wristFlexors', kind: 'referred' },
       { muscle: 'wristExtensors', kind: 'referred' },
     ],
-    redFlags: ['handInfection', 'scaphoid', 'compartment', 'coldLimb'],
+    redFlags: ['handInfection', 'scaphoid', 'compartment', 'coldLimb', 'handBite'],
     notMuscle: {
       zh: '手部疼痛多数不是肌肉问题：拇指、食指、中指麻木且夜间加重，常见于腕管综合征（夜间佩戴手腕中立位支具有帮助）；手腕拇指一侧疼痛可能是腱鞘炎；手指关节疼痛僵硬可能是关节炎；手指弯曲时卡住是“扳机指”。',
       en: 'Hand pain is usually not a muscle problem. Numbness in the thumb, index and middle fingers that is worse at night is typical of carpal tunnel syndrome (a wrist splint worn at night helps). Pain on the thumb side of the wrist may be tendon inflammation (De Quervain\'s). Painful, stiff finger joints may be arthritis, and a finger that catches when bending is "trigger finger".',
@@ -128,7 +128,7 @@ export const REGIONS: Region[] = [
       { muscle: 'obliques', kind: 'local' },
       { muscle: 'iliopsoas', kind: 'local' },
     ],
-    redFlags: ['appendicitis', 'aorta', 'cardiacExertion', 'gallbladder', 'kidney', 'testicular', 'pregnancy', 'preeclampsia', 'hernia'],
+    redFlags: ['appendicitis', 'aorta', 'cardiacExertion', 'gallbladder', 'kidney', 'testicular', 'ovarianTorsion', 'pregnancy', 'preeclampsia', 'hernia'],
     notMuscle: {
       zh: '绝大多数腹痛来自内脏（胃、肠、阑尾、胆囊、泌尿系统、妇科等）。只有在明确由运动、咳嗽或外伤引起，且没有任何危险信号时，才考虑腹肌问题。',
       en: 'Most abdominal pain comes from internal organs (stomach, bowel, appendix, gallbladder, urinary tract, gynaecological organs, etc.). Only consider an abdominal muscle problem when it clearly started after exercise, coughing or an injury and there are no warning signs.',
@@ -159,7 +159,7 @@ export const REGIONS: Region[] = [
       { muscle: 'adductors', kind: 'local' },
       { muscle: 'iliopsoas', kind: 'local' },
     ],
-    redFlags: ['hernia', 'testicular', 'hipFracture', 'childFeverLimp', 'childLimp', 'pregnancy', 'dvt'],
+    redFlags: ['hernia', 'testicular', 'ovarianTorsion', 'hipFracture', 'hipFractureWalk', 'childFeverLimp', 'childLimp', 'pregnancy', 'dvt', 'kidney'],
     notMuscle: {
       zh: '腹股沟痛也常来自髋关节（如 50 岁以上走路时腹股沟痛、晨僵，可能是髋关节骨关节炎）、疝气、淋巴结或泌尿生殖系统。运动员的腹股沟痛还可能来自耻骨或髋臼撞击；走路或转身时髋内“卡住”、弹响提示关节问题。',
       en: 'Groin pain also often comes from the hip joint (e.g. groin pain on walking and morning stiffness after age 50 may be hip osteoarthritis), a hernia, lymph nodes or the urinary/genital organs. In athletes it can also come from the pubic bone or hip impingement; a catching or clicking feeling deep in the hip when walking or turning suggests a joint problem.',
@@ -175,7 +175,7 @@ export const REGIONS: Region[] = [
       { muscle: 'iliopsoas', kind: 'referred' },
       { muscle: 'adductors', kind: 'local' },
     ],
-    redFlags: ['hipFracture', 'childFeverLimp', 'childLimp', 'dvt'],
+    redFlags: ['hipFracture', 'hipFractureWalk', 'childFeverLimp', 'childLimp', 'dvt'],
     notMuscle: {
       zh: '大腿前侧也可能是髋关节问题或腰椎神经受压引起的牵涉痛；大腿外侧一片区域烧灼、麻木多为皮神经受压（感觉异常性股痛）。',
       en: 'Front-of-thigh pain may also be referred from the hip joint or a pinched nerve in the lower back; a burning or numb patch on the outer thigh is usually a compressed skin nerve (meralgia paresthetica).',
@@ -191,7 +191,7 @@ export const REGIONS: Region[] = [
       { muscle: 'tensorFasciaeLatae', kind: 'local' },
       { muscle: 'quadriceps', kind: 'local' },
     ],
-    redFlags: ['hipFracture', 'childLimp'],
+    redFlags: ['hipFracture', 'hipFractureWalk', 'childLimp', 'childFeverLimp'],
     notMuscle: {
       zh: '大腿外侧一片皮肤烧灼、麻木，可能是股外侧皮神经受压（裤腰带过紧、体重增加时常见）。',
       en: 'A burning, numb patch of skin on the outer thigh may be a compressed nerve (meralgia paresthetica), often with tight belts or weight gain.',
@@ -223,7 +223,7 @@ export const REGIONS: Region[] = [
       { muscle: 'fibularis', kind: 'local' },
       { muscle: 'soleus', kind: 'local' },
     ],
-    redFlags: ['compartment', 'coldLimb', 'stressFracture', 'childLimp'],
+    redFlags: ['compartment', 'coldLimb', 'stressFracture', 'childLimp', 'childFeverLimp'],
     notMuscle: {
       zh: '跑步后胫骨内侧缘疼痛多为骨膜应力反应（胫骨应力综合征）；骨头上一个点的压痛要警惕疲劳性骨折；小腿外侧伴足背麻木可能来自腰椎神经。',
       en: 'Pain along the inner edge of the shinbone after running is usually a bone-stress reaction (medial tibial stress syndrome); tenderness on one spot of the bone may be a stress fracture; outer-leg pain with numbness on top of the foot may come from a nerve in the lower back.',
@@ -239,7 +239,7 @@ export const REGIONS: Region[] = [
       { muscle: 'fibularis', kind: 'local' },
       { muscle: 'plantarFascia', kind: 'local' },
     ],
-    redFlags: ['ankleInjury', 'diabeticFoot', 'coldLimb', 'childLimp'],
+    redFlags: ['ankleInjury', 'diabeticFoot', 'coldLimb', 'childLimp', 'childFeverLimp'],
     notMuscle: {
       zh: '踝关节扭伤主要伤的是韧带；大脚趾根部突然红肿热痛常是痛风；前脚掌（脚趾根部）疼痛、足趾间麻木可能是莫顿神经瘤；长时间走路后足背骨头痛要警惕疲劳性骨折。',
       en: 'Ankle sprains mainly injure ligaments. Sudden red, hot, swollen pain at the base of the big toe is often gout. Pain in the ball of the foot with numbness between the toes may be Morton\'s neuroma. Bone pain on top of the foot after a lot of walking may be a stress fracture.',
@@ -273,7 +273,7 @@ export const REGIONS: Region[] = [
       { muscle: 'scalenes', kind: 'referred' },
       { muscle: 'rhomboidsMidTrap', kind: 'referred' },
     ],
-    redFlags: ['neckTrauma', 'neckArtery', 'feverStiffNeck', 'cardiacExertion'],
+    redFlags: ['neckTrauma', 'neckArtery', 'feverStiffNeck', 'cardiacExertion', 'spinalInfection'],
     notMuscle: {
       zh: '颈痛也常与颈椎关节、椎间盘有关。若疼痛沿手臂放射到手指、伴麻木或无力，可能是颈神经根受压，需要就医评估。',
       en: 'Neck pain is also often related to the neck joints and discs. If pain shoots down the arm into the fingers with numbness or weakness, a nerve root in the neck may be compressed and should be assessed by a doctor.',
@@ -308,7 +308,7 @@ export const REGIONS: Region[] = [
       { muscle: 'latissimusDorsi', kind: 'local' },
       { muscle: 'scalenes', kind: 'referred' },
     ],
-    redFlags: ['cardiacExertion', 'aorta', 'gallbladder', 'shingles', 'fragility'],
+    redFlags: ['cardiacExertion', 'aorta', 'gallbladder', 'shingles', 'fragility', 'spinalInfection'],
     notMuscle: {
       zh: '肩胛骨区域的疼痛常是颈椎的牵涉痛；也可能来自心脏、肺、胆囊（右侧）或带状疱疹。65 岁以上、长期服用激素或绝经后女性，轻微用力或咳嗽后突然背痛，可能是椎体压缩骨折。',
       en: 'Pain around the shoulder blade is often referred from the neck; it can also come from the heart, lungs, gallbladder (right side) or shingles. Sudden back pain after a minor strain or cough in someone over 65, on long-term steroids or after menopause may be a vertebral compression fracture.',
@@ -340,7 +340,7 @@ export const REGIONS: Region[] = [
       { muscle: 'wristExtensors', kind: 'local' },
       { muscle: 'tricepsBrachii', kind: 'local' },
     ],
-    redFlags: ['compartment', 'coldLimb'],
+    redFlags: ['compartment', 'coldLimb', 'handBite'],
     notMuscle: {
       zh: '肘尖处出现柔软的肿包多为鹰嘴滑囊炎；若红、热、痛明显，可能是感染，需要就医。',
       en: 'A soft swelling at the tip of the elbow is usually olecranon bursitis; if it is red, hot and very painful it may be infected and needs a doctor.',
@@ -357,7 +357,7 @@ export const REGIONS: Region[] = [
       { muscle: 'gluteusMediusMinimus', kind: 'referred' },
       { muscle: 'iliopsoas', kind: 'referred' },
     ],
-    redFlags: ['aorta', 'kidney', 'fragility', 'shingles', 'pregnancy'],
+    redFlags: ['aorta', 'kidney', 'fragility', 'shingles', 'pregnancy', 'spinalInfection'],
     notMuscle: {
       zh: '多数腰痛属于非特异性腰痛，无法也无需确定是哪一块组织。疼痛放射到膝盖以下并伴麻木，是坐骨神经痛（多来自腰椎）；45 岁以下、晨僵超过 30 分钟、活动后反而减轻的长期腰痛，可能是炎症性腰背痛（如强直性脊柱炎），应就医。',
       en: 'Most low back pain is non-specific — the exact tissue cannot (and need not) be identified. Pain spreading below the knee with numbness is sciatica (usually from the lower spine). Long-lasting back pain starting before 45, with morning stiffness over 30 minutes that improves with exercise, may be inflammatory back pain (such as ankylosing spondylitis) and should be seen by a doctor.',
@@ -374,7 +374,7 @@ export const REGIONS: Region[] = [
       { muscle: 'piriformis', kind: 'local' },
       { muscle: 'quadratusLumborum', kind: 'referred' },
     ],
-    redFlags: ['hipFracture'],
+    redFlags: ['hipFracture', 'hipFractureWalk', 'spinalInfection'],
     notMuscle: {
       zh: '臀部痛也常来自腰椎（坐骨神经痛）、骶髂关节、髋关节或尾骨。',
       en: 'Buttock pain also often comes from the lower spine (sciatica), the sacroiliac joint, the hip joint or the tailbone.',
@@ -420,7 +420,7 @@ export const REGIONS: Region[] = [
       { muscle: 'gastrocnemius', kind: 'local' },
       { muscle: 'hamstrings', kind: 'local' },
     ],
-    redFlags: ['dvt', 'kneeInjury'],
+    redFlags: ['dvt', 'kneeInjury', 'coldLimb'],
     notMuscle: {
       zh: '腘窝鼓包可能是腘窝囊肿（贝克囊肿），破裂时小腿肿痛，与下肢静脉血栓表现相似，需要就医区分。',
       en: 'A swelling behind the knee may be a Baker\'s cyst; if it bursts the calf becomes swollen and painful, which looks like a blood clot and needs a doctor to tell them apart.',
@@ -435,7 +435,7 @@ export const REGIONS: Region[] = [
       { muscle: 'gastrocnemius', kind: 'local' },
       { muscle: 'soleus', kind: 'local' },
     ],
-    redFlags: ['dvt', 'compartment', 'coldLimb'],
+    redFlags: ['dvt', 'compartment', 'coldLimb', 'achillesRupture'],
     notMuscle: {
       zh: '一侧小腿肿胀发热要先排除静脉血栓。走一段路就小腿痛、停下休息几分钟缓解（尤其吸烟或糖尿病患者）可能是下肢动脉供血不足，应就医。小腿后侧放射痛伴麻木也可能来自腰椎神经。',
       en: 'A swollen, warm calf on one side must first be checked for a blood clot. Calf pain that comes on after walking a certain distance and goes away after a few minutes\' rest (especially in smokers or people with diabetes) may be poor blood supply to the leg — see a doctor. Shooting calf pain with numbness may also come from a nerve in the lower back.',
@@ -466,7 +466,7 @@ export const REGIONS: Region[] = [
       { muscle: 'soleus', kind: 'local' },
       { muscle: 'gastrocnemius', kind: 'local' },
     ],
-    redFlags: ['stressFracture', 'diabeticFoot'],
+    redFlags: ['stressFracture', 'diabeticFoot', 'achillesRupture'],
     notMuscle: {
       zh: '小腿肌肉紧张会增加足底筋膜的负担，所以小腿也列在这里。脚跟痛也可能是足跟脂肪垫问题、跟骨疲劳性骨折，或神经受压（足底烧灼、麻木）。',
       en: 'Tight calf muscles increase the load on the plantar fascia, which is why they are listed here. Heel pain can also be a heel fat-pad problem, a stress fracture of the heel bone, or a trapped nerve (burning or numbness in the sole).',

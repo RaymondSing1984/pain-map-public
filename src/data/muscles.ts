@@ -109,7 +109,7 @@ export const MUSCLES: Muscle[] = [
     latin: 'Musculi suboccipitales',
     showOn: ['headBack'],
     where: { zh: '后脑勺下沿与颈部交界处的一组小肌肉。', en: 'A group of small muscles where the base of the skull meets the neck.', ja: '後頭部の下のふちと首の境目にある小さな筋肉の集まり。' },
-    pain: { zh: '后脑勺发紧，痛感常从后脑向头侧、眼眶后方和额头延伸，像“箍着一条带子”。', en: 'Tightness at the back of the head; the pain often wraps from the back of the head to the side, behind the eye and the forehead, like a tight band.', ja: '後頭部の締めつけ感。痛みは後頭部から頭の横、目の奥、額へと広がり、「はちまきで締めつけられる」ように感じます。' },
+    pain: { zh: '后脑勺发紧；按肌筋膜疼痛理论，痛感可能从后脑向头侧、眼眶后方和额头延伸，像“箍着一条带子”。', en: 'Tightness at the back of the head; according to myofascial pain descriptions, the pain may wrap from the back of the head to the side, behind the eye and the forehead, like a tight band.', ja: '後頭部の締めつけ感。筋膜性疼痛の考え方では、痛みが後頭部から頭の横、目の奥、額へと広がり、「はちまきで締めつけられる」ように感じることがあるとされています。' },
     causes: {
       zh: ['头部前伸、下巴前探地看屏幕', '视力矫正不足、长时间眯眼', '精神紧张、睡眠不足'],
       en: ['Poking the chin forward to look at a screen', 'Uncorrected vision or squinting for long periods', 'Stress and poor sleep'],
@@ -451,7 +451,7 @@ export const MUSCLES: Muscle[] = [
     latin: 'Quadratus lumborum',
     showOn: ['lowerBack', 'flank'],
     where: { zh: '腰部深层两侧，连接最下面的肋骨和骨盆上缘。', en: 'Deep at each side of the low back, connecting the lowest rib to the top of the pelvis.', ja: '腰の両側の深いところ、いちばん下の肋骨と骨盤の上のふちをつなぐ筋肉。' },
-    pain: { zh: '一侧腰部深层酸痛，可扩散到臀部和髋外侧；床上翻身、坐着起身、咳嗽时加重。', en: 'A deep ache on one side of the low back that may spread to the buttock and side of the hip; worse turning over in bed, getting up from sitting or coughing.', ja: '片側の腰の深い痛み。お尻や股関節の外側に広がることも。寝返り、座った姿勢から立ち上がる、せきで悪化します。' },
+    pain: { zh: '一侧腰部深层酸痛，按肌筋膜疼痛理论可能扩散到臀部和髋外侧；床上翻身、坐着起身、咳嗽时加重。', en: 'A deep ache on one side of the low back that, according to myofascial pain descriptions, may spread to the buttock and side of the hip; worse turning over in bed, getting up from sitting or coughing.', ja: '片側の腰の深い痛み。筋膜性疼痛の考え方では、お尻や股関節の外側に広がることもあるとされています。寝返り、座った姿勢から立ち上がる、せきで悪化します。' },
     causes: {
       zh: ['侧弯着搬东西', '站立时总把重心放在一条腿上', '单手提重物'],
       en: ['Lifting while bending sideways', 'Always standing with your weight on one leg', 'Carrying heavy things in one hand'],
@@ -582,7 +582,7 @@ export const MUSCLES: Muscle[] = [
       ja: ['片側の股関節に「もたれて」立つ', '脚を組んで座る', 'ランニングの増加、股関節まわりの筋力不足'],
     },
     check: { zh: '单腿站立 30 秒，或侧躺压着患侧，若引出髋外侧熟悉的疼痛，提示与此有关。', en: 'Stand on the painful leg for 30 seconds, or lie on that side. If this brings on your familiar outer-hip pain, these muscles or their tendons may be involved.', ja: '痛む側の脚で30秒片脚立ちをする、またはその側を下にして横になり、いつもの股関節外側の痛みが出れば、これらの筋肉や腱が関係しているかもしれません。' },
-    exercises: ['clamshell', 'sideLegRaise', 'bridge', 'walking', 'ballRelease'],
+    exercises: ['clamshell', 'sideLegRaise', 'bridge', 'walking'],
     tips: {
       zh: ['侧睡时两膝之间夹枕头', '站立时两腿平均负重'],
       en: ['When side-lying, put a pillow between your knees', 'Stand with weight evenly on both legs'],
@@ -746,7 +746,7 @@ export const MUSCLES: Muscle[] = [
     latin: 'Soleus, tendo calcaneus',
     showOn: ['calf', 'achilles'],
     where: { zh: '腓肠肌深层，小腿下半部，与腓肠肌一起汇成跟腱连到脚跟。', en: 'Beneath the gastrocnemius in the lower calf; together they form the Achilles tendon, which attaches to the heel.', ja: '腓腹筋の下、ふくらはぎの下部にあり、腓腹筋とともにアキレス腱となってかかとにつきます。' },
-    pain: { zh: '小腿下段、跟腱或脚跟疼痛；跟腱病典型表现是晨起或运动开始时跟腱僵痛，活动后稍缓解。比目鱼肌附着在胫骨内侧缘，跑量突增后胫骨内侧缘疼痛（胫骨内侧应力综合征，俗称“胫骨疼痛 / shin splints”）也与它有关。', en: 'Pain in the lower calf, Achilles tendon or heel. Achilles tendinopathy typically causes stiffness and pain in the tendon first thing in the morning or at the start of exercise, easing a little as you warm up. The soleus attaches along the inner edge of the shinbone, so pain there after a jump in running (medial tibial stress syndrome, "shin splints") is also linked to it.', ja: 'ふくらはぎの下部、アキレス腱、かかとの痛み。アキレス腱症は、朝起きたときや運動の始めにアキレス腱がこわばって痛み、動くと少し楽になるのが典型です。ヒラメ筋はすねの骨の内側のふちに付いているため、ランニング量を急に増やした後のすねの内側の痛み（シンスプリント）にも関係します。' },
+    pain: { zh: '小腿下段、跟腱或脚跟疼痛；跟腱病典型表现是晨起或运动开始时跟腱僵痛，活动后稍缓解。比目鱼肌附着在胫骨内侧缘，跑量突增后胫骨内侧缘疼痛（胫骨内侧应力综合征，俗称“胫骨疼痛 / shin splints”）也与它有关。', en: 'Pain in the lower calf, Achilles tendon or heel. Achilles tendinopathy typically causes stiffness and pain in the tendon first thing in the morning or at the start of exercise, easing a little as you warm up. The soleus attaches along the inner edge of the shinbone, so pain there after a sudden increase in running (medial tibial stress syndrome, "shin splints") is also linked to it.', ja: 'ふくらはぎの下部、アキレス腱、かかとの痛み。アキレス腱症は、朝起きたときや運動の始めにアキレス腱がこわばって痛み、動くと少し楽になるのが典型です。ヒラメ筋はすねの骨の内側のふちに付いているため、ランニング量を急に増やした後のすねの内側の痛み（シンスプリント）にも関係します。' },
     causes: {
       zh: ['跑步距离或强度突然增加', '上坡、长时间站立'],
       en: ['A sudden increase in running distance or intensity', 'Uphill running, long standing'],

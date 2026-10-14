@@ -28,9 +28,31 @@ export const UI = {
     ],
   } as LList,
   emergencyNumbers: {
-    zh: '急救电话：中国大陆 120 · 香港/澳门 999 · 台湾 119 · 日本 119 · 美国/加拿大 911 · 英国 999 · 澳大利亚 000 · 欧盟 112',
+    zh: '急救电话：中国大陆 120 · 香港/澳门 999 · 台湾 119 · 日本 119 · 美国/加拿大 911 · 英国 999 · 澳大利亚 000 · 欧盟/印度 112',
     en: 'Emergency numbers: China 120 · Hong Kong/Macau 999 · Taiwan 119 · Japan 119 · US/Canada 911 · UK 999 · Australia 000 · EU/India 112',
-    ja: '救急番号：日本 119（救急車を呼ぶか迷ったら #7119・対応地域のみ）· 中国本土 120 · 香港/マカオ 999 · 台湾 119 · アメリカ/カナダ 911 · EU 112',
+    ja: '救急番号：日本 119（救急車を呼ぶか迷ったら #7119・対応地域のみ）· 中国本土 120 · 香港/マカオ 999 · 台湾 119 · アメリカ/カナダ 911 · イギリス 999 · オーストラリア 000 · EU/インド 112',
+  },
+  // 急救警示框专用：不含 #7119 等“先咨询”入口，避免拖延呼叫急救
+  emergencyNumbersAlert: {
+    zh: '急救电话：中国大陆 120 · 香港/澳门 999 · 台湾 119 · 日本 119 · 美国/加拿大 911 · 英国 999 · 澳大利亚 000 · 欧盟/印度 112',
+    en: 'Emergency numbers: China 120 · Hong Kong/Macau 999 · Taiwan 119 · Japan 119 · US/Canada 911 · UK 999 · Australia 000 · EU/India 112',
+    ja: '救急番号：日本 119 · 中国本土 120 · 香港/マカオ 999 · 台湾 119 · アメリカ/カナダ 911 · イギリス 999 · オーストラリア 000 · EU/インド 112',
+  },
+  noAmbulance: {
+    zh: '如果叫不到救护车，请让他人陪同，尽快前往最近有急诊的医院；有胸痛、卒中症状或晕厥时不要自己开车。',
+    en: 'If an ambulance is not available, have someone take you to the nearest hospital with an emergency department as fast as possible — do not drive yourself if you have chest pain, stroke symptoms or have fainted.',
+    ja: '救急車が呼べない場合は、誰かに付き添ってもらい、救急外来のある最寄りの病院へできるだけ早く向かってください。胸痛・脳卒中の症状・失神があるときは自分で運転しないでください。',
+  },
+  flagsChanged: {
+    zh: '你更改了部位，出现了新的危险信号，请重新确认。',
+    en: 'You changed the areas and new warning signs have appeared — please check them again.',
+    ja: '部位を変更したため新しい危険なサインが表示されました。もう一度確認してください。',
+  },
+  medSafetyTitle: { zh: '用药安全', en: 'Medicine safety', ja: '薬の安全' },
+  medSafety: {
+    zh: '如考虑使用止痛药，请先咨询药师或医生。布洛芬等口服抗炎药不适合：有胃溃疡或胃出血史、肾病、心脏病或心衰、高血压控制不好、服后哮喘加重、怀孕（尤其 20 周后）、65 岁以上，或正在服用抗凝/抗血小板药（包括阿司匹林）者。对乙酰氨基酚不要超过说明书每日最大量，注意很多复方感冒药里也含这种成分。',
+    en: 'If you are thinking of taking painkillers, ask a pharmacist or doctor first. Anti-inflammatory tablets such as ibuprofen are not suitable if you have had a stomach ulcer or bleed, have kidney disease, heart disease or heart failure, poorly controlled blood pressure, asthma made worse by these drugs, are pregnant (especially after 20 weeks), are over 65, or take any blood thinner or antiplatelet (including aspirin). Never take more paracetamol than the daily maximum on the leaflet — many cold and flu remedies also contain it.',
+    ja: '痛み止めを使う場合は、まず薬剤師か医師に相談してください。イブプロフェンなどの飲み薬の消炎鎮痛薬は、胃潰瘍・胃出血の既往、腎臓病、心臓病・心不全、コントロール不良の高血圧、（服用で悪化する）ぜんそく、妊娠中（特に20週以降）、65歳以上、抗凝固薬・抗血小板薬（アスピリンを含む）を服用中の人には適しません。アセトアミノフェンは添付文書の1日最大量を超えないこと。多くの総合感冒薬にも含まれているので注意してください。',
   },
   agree: { zh: '我已了解，开始使用', en: 'I understand — start', ja: '理解しました。はじめる' },
   // ---- 步骤 ----
@@ -106,9 +128,9 @@ export const UI = {
   showGeneralInfo: { zh: '我已经安排就医，仍想查看一般信息', en: 'I have arranged medical care and still want to see the general information', ja: '受診の手配をしたうえで、一般的な情報を見る' },
   alertSameDayTitle: { zh: '请今天就医', en: 'Please see a doctor today', ja: '今日中に受診してください' },
   alertSameDay: {
-    zh: '你勾选的情况需要在今天内由医生当面评估。在就医前，不要做会加重疼痛的练习。',
-    en: 'What you ticked needs to be assessed in person by a doctor today. Until then, avoid any exercise that makes the pain worse.',
-    ja: 'チェックした内容は、今日中に医師による直接の診察が必要です。受診するまでは、痛みが悪化する運動は行わないでください。',
+    zh: '你勾选的情况需要在今天内由医生当面评估。在就医前，不要做会加重疼痛的练习。如果你勾选的条目中括号里写的“请去急诊”的情况也符合，请按急诊处理。',
+    en: 'What you ticked needs to be assessed in person by a doctor today. Until then, avoid any exercise that makes the pain worse. If the part in brackets that says "go to the emergency department" also applies to you, treat it as an emergency.',
+    ja: 'チェックした内容は、今日中に医師による直接の診察が必要です。受診するまでは、痛みが悪化する運動は行わないでください。チェックした項目のかっこ内にある「救急へ」の条件にも当てはまる場合は、救急として対応してください。',
   },
   cannotReachDoctor: {
     zh: '如果无法在建议时间内看医生，可先电话咨询医院、社区医生或药师；一旦症状加重，或出现发热寒战、气短、意识改变、无法行走，请直接去急诊。',
@@ -152,7 +174,7 @@ export const UI = {
     en: 'Listed roughly from most to least common (a guide only). "Referred" means the muscle is not at the painful spot but may send pain there. Referred-pain maps come from clinical experience and the scientific evidence is limited — use them as a guide only.',
     ja: 'おおよそよくある順に並べています（目安です）。「関連痛」は、その筋肉は痛む場所にはないものの、そこに痛みを感じさせることがあるという意味です。関連痛の地図は臨床経験に基づくもので科学的根拠は限られているため、参考程度にしてください。',
   },
-  kindLocal: { zh: '就在痛处', en: 'At the spot', ja: '局所' },
+  kindLocal: { zh: '就在痛处', en: 'At the spot', ja: '痛む場所そのもの' },
   kindReferred: { zh: '牵涉痛', en: 'Referred', ja: '関連痛' },
   notMuscleTitle: { zh: '也可能不是肌肉', en: 'It may not be a muscle', ja: '筋肉以外の可能性' },
   where: { zh: '位置', en: 'Where it is', ja: '場所' },

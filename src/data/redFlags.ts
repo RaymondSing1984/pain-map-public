@@ -82,9 +82,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'acuteAbdomen',
     level: 'emergency',
     text: {
-      zh: '剧烈腹痛伴腹部发硬、呕血、黑便或便血、晕厥',
-      en: 'Severe abdominal pain with a hard, rigid belly, vomiting blood, black or bloody stools, or fainting',
-      ja: 'お腹が板のように硬くなる激しい腹痛、吐血、黒色便・血便、失神',
+      zh: '剧烈腹痛伴腹部发硬、呕血、黑便或便血、晕厥；或腹痛伴肚子胀、反复呕吐，且不排气、不排便',
+      en: 'Severe abdominal pain with a hard, rigid belly, vomiting blood, black or bloody stools, or fainting; or abdominal pain with a swollen belly, repeated vomiting and not passing wind or stools',
+      ja: 'お腹が板のように硬くなる激しい腹痛、吐血、黒色便・血便、失神。またはお腹の張りと繰り返す嘔吐があり、おならや便が出ない腹痛',
     },
   },
   {
@@ -93,7 +93,16 @@ export const RED_FLAGS: RedFlag[] = [
     text: {
       zh: '剧烈或不习惯的运动、挤压伤或高温后，肌肉剧痛、肿胀、明显无力，并出现浓茶色或可乐色尿、尿量减少',
       en: 'Severe muscle pain, swelling or marked weakness after hard or unaccustomed exercise, a crush injury or heat exposure, with tea- or cola-coloured urine or passing little urine',
-      ja: '激しい・慣れない運動、圧迫によるけが、暑さの後に、筋肉の激痛・腫れ・強い脱力があり、紅茶やコーラのような色の尿や尿量の減少を伴う',
+      ja: '激しい・慣れない運動、重い物に挟まれる・下敷きになるけが、暑さの後に、筋肉の激痛・腫れ・強い脱力があり、紅茶やコーラのような色の尿や尿量の減少を伴う',
+    },
+  },
+  {
+    id: 'softTissueInfection',
+    level: 'emergency',
+    text: {
+      zh: '皮肤红肿迅速扩散（数小时内明显变大），疼痛剧烈且远超外表看起来的程度，或伴发热、皮肤发紫发黑、起水疱、精神很差（可能是严重的软组织感染）',
+      en: 'Red, swollen skin that spreads fast (clearly bigger within hours), pain far worse than the skin looks, or with fever, purple or dark skin, blisters, or feeling very unwell (possible severe soft-tissue infection)',
+      ja: '皮膚の赤みや腫れが急速に広がる（数時間ではっきり大きくなる）、見た目よりはるかに強い痛み、または発熱・皮膚の紫色や黒ずみ・水ぶくれ・ぐったりを伴う（重い軟部組織の感染症の可能性）',
     },
   },
   // ---------- 全身通用：当天 / 尽快就医 ----------
@@ -110,9 +119,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'systemic',
     level: 'urgent',
     text: {
-      zh: '发热、寒战、夜间盗汗或不明原因的体重下降（发热同时有剧烈背痛，或有静脉注射药物史时，请当天就医）',
-      en: 'Fever, chills, night sweats or unexplained weight loss (if fever comes with severe back pain, or you inject drugs, see a doctor the same day)',
-      ja: '発熱、悪寒、寝汗、原因不明の体重減少（発熱と強い背中の痛みがある、または薬物を静脈注射している場合は当日中に受診）',
+      zh: '发热、寒战、夜间盗汗或不明原因的体重下降',
+      en: 'Fever, chills, night sweats or unexplained weight loss',
+      ja: '発熱、悪寒、寝汗、原因不明の体重減少',
     },
   },
   {
@@ -173,11 +182,11 @@ export const RED_FLAGS: RedFlag[] = [
   },
   {
     id: 'progressiveHeadache',
-    level: 'urgent',
+    level: 'sameDay',
     text: {
-      zh: '数周内越来越重的头痛，早上或躺下时加重并伴呕吐，咳嗽用力时加重，或伴性格改变、抽搐',
-      en: 'A headache getting steadily worse over weeks, worse in the morning or lying down with vomiting, worse with coughing or straining, or with personality change or seizures',
-      ja: '数週間でだんだん悪化する頭痛、朝や横になると悪化し嘔吐を伴う、せきやいきみで悪化する、性格の変化やけいれんを伴う',
+      zh: '数周内越来越重的头痛，早上或躺下时加重并伴呕吐，咳嗽或用力时加重，或伴性格、行为改变（需当天就医；如出现抽搐、意识改变或一侧肢体无力，请立即急诊）',
+      en: 'A headache getting steadily worse over weeks, worse in the morning or lying down with vomiting, worse with coughing or straining, or with changes in personality or behaviour (see a doctor the same day; if there is a seizure, confusion or weakness on one side, go to the emergency department now)',
+      ja: '数週間でだんだん悪化する頭痛で、朝や横になると悪化し嘔吐を伴う、せきやいきみで悪化する、または性格・行動の変化を伴う（当日中に受診。けいれん、意識の変化、片側の手足の脱力があればすぐ救急へ）',
     },
   },
   {
@@ -265,36 +274,54 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'handInfection',
     level: 'emergency',
     text: {
-      zh: '手指或手掌红肿、发热、剧痛，手指半弯着、伸直就剧痛，或被人/动物咬伤后',
-      en: 'A red, hot, very painful, swollen finger or palm, a finger held bent that hurts to straighten, or any human or animal bite',
-      ja: '指や手のひらの赤み・熱感・激痛・腫れ、指が曲がったまま伸ばすと激痛、または人や動物にかまれた後',
+      zh: '手指或手掌红肿、发热、剧痛，手指半弯着、一伸直就剧痛，或红肿迅速扩散、伴发热',
+      en: 'A red, hot, very painful, swollen finger or palm, a finger held bent that hurts badly to straighten, or redness spreading fast or with fever',
+      ja: '指や手のひらの赤み・熱感・激痛・腫れ、指が曲がったまま伸ばすと激痛、または赤みが急に広がる・発熱を伴う',
+    },
+  },
+  {
+    id: 'handBite',
+    level: 'sameDay',
+    text: {
+      zh: '被人或动物（包括猫、狗）咬伤、抓伤，或打架时拳头撞到对方牙齿（需当天就医清洗伤口，评估是否需要抗生素和破伤风针；被动物咬伤可能还需要狂犬病疫苗，越早越好）',
+      en: 'A human or animal bite or scratch (including cats and dogs), or a punch injury against someone\'s teeth (see a doctor the same day for wound cleaning and to check whether you need antibiotics or a tetanus shot; animal bites may also need rabies vaccine — the sooner the better)',
+      ja: '人や動物（犬・猫を含む）にかまれた・ひっかかれた、またはけんかでこぶしが相手の歯に当たった（当日中に受診し、傷の洗浄と、抗菌薬・破傷風の予防が必要か確認を。動物の場合は狂犬病ワクチンが必要なこともあり、早いほどよい）',
     },
   },
   {
     id: 'gallbladder',
     level: 'sameDay',
     text: {
-      zh: '右上腹或右肩胛骨处剧痛（常在油腻饮食后出现）持续数小时，或伴发热、皮肤/眼白发黄（发热伴寒战、黄疸或精神差时请去急诊）',
-      en: 'Severe pain in the upper right belly or right shoulder blade (often after fatty meals) lasting hours, or with fever or yellowing of the skin or eyes (go to the emergency department if there is fever with shivering, jaundice or you feel very unwell)',
-      ja: '右上腹部や右肩甲骨の激しい痛み（脂っこい食事の後に起こりやすい）が数時間続く、または発熱・皮膚や白目の黄ばみを伴う（悪寒を伴う発熱、黄疸、ぐったりしている場合は救急へ）',
+      zh: '右上腹或右肩胛骨处剧痛（常在油腻饮食后出现）持续数小时不缓解（需当天就医）；如伴发热、寒战、皮肤或眼白发黄，或精神很差，请立即去急诊',
+      en: 'Severe pain in the upper right belly or right shoulder blade (often after fatty meals) lasting hours (see a doctor the same day); if there is also fever, shivering, yellowing of the skin or eyes, or you feel very unwell, go to the emergency department now',
+      ja: '右上腹部や右肩甲骨の激しい痛み（脂っこい食事の後に起こりやすい）が数時間続く（当日中に受診）。発熱・悪寒、皮膚や白目の黄ばみがある、またはぐったりしている場合はすぐ救急へ',
     },
   },
   {
     id: 'kidney',
     level: 'sameDay',
     text: {
-      zh: '腰侧（肋骨下方）痛伴发热、尿痛、尿中带血，或阵发性剧烈绞痛（发热伴寒战或精神差时请去急诊）',
-      en: 'Flank pain (below the ribs at the side of the back) with fever, painful urination, blood in the urine, or waves of severe cramping pain (go to the emergency department if there is fever with shivering or you feel very unwell)',
-      ja: 'わき腹〜腰の横（肋骨の下）の痛みに、発熱・排尿痛・血尿を伴う、または波のように来る激痛（悪寒を伴う発熱、ぐったりしている場合は救急へ）',
+      zh: '腰侧（肋骨下方）痛伴发热、尿痛、尿中带血，或阵发性剧烈绞痛（发热伴寒战、精神很差、无法排尿、只有一个肾或正在怀孕时请去急诊；50 岁以上第一次出现这种剧痛，也请去急诊排除主动脉问题）',
+      en: 'Flank pain (below the ribs at the side of the back) with fever, painful urination, blood in the urine, or waves of severe cramping pain (go to the emergency department if there is fever with shivering, you feel very unwell, cannot pass urine, have only one kidney or are pregnant; if you are over 50 and this is the first time, also go to the emergency department to rule out an aortic problem)',
+      ja: 'わき腹〜腰の横（肋骨の下）の痛みに、発熱・排尿痛・血尿を伴う、または波のように来る激痛（悪寒を伴う発熱、ぐったりしている、尿が出ない、腎臓が1つしかない、妊娠中の場合は救急へ。50歳以上で初めてこのような激痛が起きた場合も、大動脈の病気を除外するため救急へ）',
     },
   },
   {
     id: 'shingles',
     level: 'urgent',
     text: {
-      zh: '身体一侧呈带状分布的烧灼痛或刺痛，随后出现成簇水疱（带状疱疹：出疹后 72 小时内开始抗病毒药效果最好；长在额头、眼周或鼻尖时请当天就医）',
-      en: 'Burning or stabbing pain in a band on one side of the body, followed by a blistering rash (shingles — antiviral treatment works best if started within 72 hours of the rash; if it is on the forehead, around the eye or the tip of the nose, see a doctor the same day)',
-      ja: '体の片側に帯状に広がる焼けるような痛み・刺す痛みの後に、水ぶくれの発疹が出る（帯状疱疹：発疹から72時間以内に抗ウイルス薬を始めると効果的。額・目のまわり・鼻先に出た場合は当日中に受診）',
+      zh: '身体一侧呈带状分布的烧灼痛或刺痛，随后出现成簇水疱（带状疱疹：抗病毒药在出疹后 72 小时内开始效果最好，请在 1–2 天内就医；免疫力低下者请当天就医）',
+      en: 'Burning or stabbing pain in a band on one side of the body, followed by a blistering rash (shingles — antiviral treatment works best if started within 72 hours of the rash, so see a doctor within 1–2 days; if your immune system is weakened, see a doctor the same day)',
+      ja: '体の片側に帯状に広がる焼けるような痛み・刺す痛みの後に、水ぶくれの発疹が出る（帯状疱疹：抗ウイルス薬は発疹から72時間以内に始めると効果的なので1〜2日以内に受診。免疫力が低下している人は当日中に受診）',
+    },
+  },
+  {
+    id: 'shinglesEye',
+    level: 'sameDay',
+    text: {
+      zh: '额头、眼周或鼻尖一侧出现疼痛和水疱，或同时眼睛发红、疼痛、看东西模糊（可能是眼部带状疱疹，需当天就医，可能需要眼科检查）',
+      en: 'Pain and blisters on one side of the forehead, around the eye or on the tip of the nose, or with a red, painful eye or blurred vision (possible shingles affecting the eye — see a doctor the same day; an eye check may be needed)',
+      ja: '片側の額・目のまわり・鼻先の痛みと水ぶくれ、または目の充血・痛み・見えにくさを伴う（眼部帯状疱疹の可能性。当日中に受診し、眼科の診察が必要なことがあります）',
     },
   },
   {
@@ -304,6 +331,15 @@ export const RED_FLAGS: RedFlag[] = [
       zh: '65 岁以上、骨质疏松或长期服用激素者，在轻微用力、咳嗽或轻微摔倒后突然出现剧烈背痛',
       en: 'Sudden severe back pain after a minor strain, cough or small fall in someone over 65, or with osteoporosis or long-term steroid use',
       ja: '65歳以上、骨粗しょう症、ステロイド長期使用の人が、軽い動作・せき・軽い転倒の後に突然起こる激しい背中の痛み',
+    },
+  },
+  {
+    id: 'spinalInfection',
+    level: 'sameDay',
+    text: {
+      zh: '发热（或近期有感染、静脉注射毒品、近期做过脊柱手术或注射）同时出现剧烈、持续加重的背痛或颈痛，或脊柱某一点明显压痛（可能是脊柱感染，需当天就医；伴手脚无力、麻木或排尿异常时请立即急诊）',
+      en: 'Fever (or a recent infection, injecting drugs, or recent spinal surgery or injection) with severe, worsening back or neck pain, or marked tenderness over one spot of the spine (possible spinal infection — see a doctor the same day; if you also have arm or leg weakness, numbness or bladder problems, go to the emergency department now)',
+      ja: '発熱（または最近の感染症、薬物の静脈注射、最近の背骨の手術・注射）に加えて、強くだんだん悪化する背中や首の痛み、または背骨の一点の強い圧痛がある（脊椎の感染の可能性があり当日中に受診。手足の脱力・しびれ・排尿の異常を伴う場合はすぐ救急へ）',
     },
   },
   {
@@ -348,16 +384,34 @@ export const RED_FLAGS: RedFlag[] = [
     text: {
       zh: '突然发生的睾丸/阴囊剧痛或肿胀（男孩和青少年可能只说下腹痛并恶心呕吐，请检查阴囊）；睾丸扭转需在约 6 小时内处理',
       en: 'Sudden severe pain or swelling in a testicle or the scrotum (boys and teenagers may only complain of lower tummy pain with nausea or vomiting — check the scrotum). Torsion must be treated within about 6 hours',
-      ja: '突然の精巣・陰のうの激痛や腫れ（男の子や10代は下腹部の痛みと吐き気しか訴えないことがあるので陰のうを確認）。精巣捻転は約6時間以内の処置が必要',
+      ja: '突然の精巣・陰のうの激痛や腫れ（男の子や10代は下腹部の痛みと吐き気しか訴えないことがあるので陰のうを確認）。精巣捻転は約6時間以内の手術が必要なことがあります',
+    },
+  },
+  {
+    id: 'ovarianTorsion',
+    level: 'emergency',
+    text: {
+      zh: '女性（包括女孩）突然发生的一侧下腹剧痛，常伴恶心呕吐（可能是卵巢扭转或卵巢囊肿破裂）',
+      en: 'In a woman or girl: sudden severe pain on one side of the lower belly, often with nausea or vomiting (possible ovarian torsion or a burst ovarian cyst)',
+      ja: '女性（女の子を含む）の突然の片側の下腹部の激痛で、吐き気や嘔吐を伴うことが多い（卵巣捻転や卵巣のう腫の破裂の可能性）',
     },
   },
   {
     id: 'hipFracture',
     level: 'emergency',
     text: {
-      zh: '老年人摔倒后髋部、臀部、大腿或腹股沟疼痛，无法站立或行走（即使还能走，但负重时疼痛，也应当天拍片）',
-      en: 'An older person with hip, buttock, thigh or groin pain after a fall who cannot stand or walk (even if they can still walk but it hurts to bear weight, get an X-ray the same day)',
-      ja: '高齢者が転倒後に股関節・お尻・太もも・足の付け根が痛み、立つことや歩くことができない（歩けても体重をかけると痛む場合は当日中にレントゲンを）',
+      zh: '老年人摔倒后髋部、臀部、大腿或腹股沟疼痛，无法站立或行走',
+      en: 'An older person with hip, buttock, thigh or groin pain after a fall who cannot stand or walk',
+      ja: '高齢者が転倒後に股関節・お尻・太もも・足の付け根が痛み、立つことや歩くことができない',
+    },
+  },
+  {
+    id: 'hipFractureWalk',
+    level: 'sameDay',
+    text: {
+      zh: '老年人摔倒后还能走，但髋部、腹股沟或大腿负重时疼痛（可能是不明显的髋部骨折，需当天拍片）',
+      en: 'An older person who can still walk after a fall but has hip, groin or thigh pain when bearing weight (possible hidden hip fracture — needs an X-ray the same day)',
+      ja: '高齢者が転倒後に歩けるものの、体重をかけると股関節・足の付け根・太ももが痛む（見逃されやすい股関節の骨折の可能性。当日中にレントゲンを）',
     },
   },
   {
@@ -425,11 +479,11 @@ export const RED_FLAGS: RedFlag[] = [
   },
   {
     id: 'achillesRupture',
-    level: 'urgent',
+    level: 'sameDay',
     text: {
-      zh: '脚跟后方突然“啪”一声或像被踢了一下，之后无法踮脚（请当天或次日就医，期间尽量不负重）',
-      en: 'A sudden "pop" or feeling of being kicked at the back of the heel, then being unable to stand on tiptoe (see a doctor the same or next day and keep weight off it meanwhile)',
-      ja: 'かかとの後ろで突然「バチッ」と音がした、または蹴られたような感覚があり、その後つま先立ちができない（当日か翌日に受診し、それまでできるだけ体重をかけない）',
+      zh: '脚跟后方突然“啪”一声或像被踢了一下，之后无法踮脚（可能是跟腱断裂，请当天就医，最迟不超过次日；期间尽量不负重）',
+      en: 'A sudden "pop" or feeling of being kicked at the back of the heel, then being unable to stand on tiptoe (possible Achilles rupture — see a doctor today, or at the latest tomorrow, and keep weight off it meanwhile)',
+      ja: 'かかとの後ろで突然「バチッ」と音がした、または蹴られたような感覚があり、その後つま先立ちができない（アキレス腱断裂の可能性。今日中、遅くとも翌日には受診し、それまでできるだけ体重をかけない）',
     },
   },
   {
@@ -462,6 +516,7 @@ export const GLOBAL_RED_FLAGS = [
   'pe',
   'acuteAbdomen',
   'rhabdo',
+  'softTissueInfection',
   'hotJoint',
   'systemic',
   'cancerHistory',

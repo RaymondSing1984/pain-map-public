@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useLang } from './i18n';
 import { UI } from './data/ui';
 import { LANGS, type L, type Lang, type RedFlag, type View } from './data/types';
@@ -12,6 +12,7 @@ import { PromptPanel } from './components/PromptPanel';
 
 const MAX_REGIONS = 3;
 const AGREED_KEY = 'painmap.agreed';
+const LEVEL_ORDER = { emergency: 0, sameDay: 1, urgent: 2 } as const;
 const LEVEL_LABEL = { emergency: UI.levelEmergency, sameDay: UI.levelSameDay, urgent: UI.levelUrgent } as const;
 const LANG_NAMES: Record<Lang, string> = { zh: '中文', en: 'English', ja: '日本語' };
 
@@ -40,6 +41,8 @@ export default function App() {
   const [showResults, setShowResults] = useState(false);
   const [notice, setNotice] = useState<L | null>(null);
   const [showGeneral, setShowGeneral] = useState(false);
+  /** 部位变化后出现了新的危险信号，需要用户重新确认 */
+  const [flagsStale, setFlagsStale] = useState(false);
   const resultsRef = useRef<HTMLDivElement>(null);
 
   const regionIds = Object.keys(selection);
@@ -105,11 +108,33 @@ export default function App() {
         }
       }
     }
-    return out;
+    // 按紧急程度排序：立即急救 → 当天 → 尽快（稳定排序保持原有相对顺序）
+    return out.sort((a, b) => LEVEL_ORDER[RED_FLAG_MAP[a].level] - LEVEL_ORDER[RED_FLAG_MAP[b].level]);
   }, [regionIds.join('|')]);
+
+  // 部位变化后：去掉已不可见的勾选项；若出现了作答时没见过的新区域信号，要求重新确认
+  const prevRegionFlags = useRef<string[]>(regionFlagIds);
+  useEffect(() => {
+    const before = new Set(prevRegionFlags.current);
+    prevRegionFlags.current = regionFlagIds;
+    const visible = new Set([...GLOBAL_RED_FLAGS, ...regionFlagIds]);
+    const hasNew = regionFlagIds.some(id => !before.has(id));
+    setFlags(prev => {
+      if (prev === null) return null;
+      const kept = prev.filter(id => visible.has(id));
+      if (hasNew) {
+        setFlagsStale(true);
+        setNotice(UI.flagsChanged);
+        return kept.length ? kept : null;
+      }
+      return kept;
+    });
+  }, [regionFlagIds]);
 
   const toggleFlag = (id: string) => {
     setShowResults(false);
+    setFlagsStale(false);
+    if (notice === UI.flagsChanged) setNotice(null);
     setShowGeneral(false);
     setFlags(prev => {
       const cur = prev ?? [];
@@ -118,9 +143,11 @@ export default function App() {
   };
   const noneApply = () => {
     setShowResults(false);
+    setFlagsStale(false);
+    if (notice === UI.flagsChanged) setNotice(null);
     setFlags([]);
   };
-  const flagsAnswered = flags !== null;
+  const flagsAnswered = flags !== null && !flagsStale;
 
   const checkedFlags: RedFlag[] = (flags ?? []).map(id => RED_FLAG_MAP[id]);
   const hasEmergency = checkedFlags.some(f => f.level === 'emergency');
@@ -150,7 +177,7 @@ export default function App() {
 
   const seeResults = () => {
     if (!flagsAnswered) {
-      setNotice(UI.mustAnswerFlags);
+      setNotice(flagsStale ? UI.flagsChanged : UI.mustAnswerFlags);
       return;
     }
     setNotice(null);
@@ -162,6 +189,7 @@ export default function App() {
     setSelection({});
     setAnswers({});
     setFlags(null);
+    setFlagsStale(false);
     setShowGeneral(false);
     setShowResults(false);
     setNotice(null);
@@ -299,14 +327,14 @@ export default function App() {
                       )}
                       <h4 className="flag-group">{t(UI.generalFlags)}</h4>
                       {GLOBAL_RED_FLAGS.map(renderFlag)}
-                      <label className={`flag none ${flags !== null && flags.length === 0 ? 'on' : ''}`}>
-                        <input type="checkbox" checked={flags !== null && flags.length === 0} onChange={noneApply} />
+                      <label className={`flag none ${flags !== null && flags.length === 0 && !flagsStale ? 'on' : ''}`}>
+                        <input type="checkbox" checked={flags !== null && flags.length === 0 && !flagsStale} onChange={noneApply} />
                         <span className="flag-text">{t(UI.noneApply)}</span>
                       </label>
                       <button className="btn primary big" onClick={seeResults}>
                         {t(UI.seeResults)}
                       </button>
-                      {notice === UI.mustAnswerFlags && (
+                      {(notice === UI.mustAnswerFlags || notice === UI.flagsChanged) && (
                         <p className="notice" role="alert">
                           {t(notice)}
                         </p>
@@ -325,11 +353,12 @@ export default function App() {
                   <section className="alert emergency" role="alert">
                     <h3>{t(UI.alertEmergencyTitle)}</h3>
                     <p>{t(UI.alertEmergency)}</p>
-                    <p className="emergency-numbers">{t(UI.emergencyNumbers)}</p>
+                    <p className="emergency-numbers">{t(UI.emergencyNumbersAlert)}</p>
+                    <p>{t(UI.noAmbulance)}</p>
                   </section>
                 )}
                 {!hasEmergency && hasSameDay && (
-                  <section className="alert urgent" role="alert">
+                  <section className="alert sameDay" role="alert">
                     <h3>{t(UI.alertSameDayTitle)}</h3>
                     <p>{t(UI.alertSameDay)}</p>
                     <p>{t(UI.cannotReachDoctor)}</p>
@@ -421,6 +450,11 @@ export default function App() {
                       <li key={i}>{a}</li>
                     ))}
                   </ul>
+                </section>
+
+                <section className="card med-safety">
+                  <h3>{t(UI.medSafetyTitle)}</h3>
+                  <p>{t(UI.medSafety)}</p>
                 </section>
 
                 <PromptPanel prompt={prompt} />
