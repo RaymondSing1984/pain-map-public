@@ -66,6 +66,7 @@ export const UI = {
   back: { zh: '背面', en: 'Back', ja: '背面' },
   viewNoteFront: { zh: '正面图：画面左侧是你身体的右侧', en: 'Front view: the left of the picture is your right side', ja: '前面図：画面の左側があなたの体の右側です' },
   viewNoteBack: { zh: '背面图：画面左侧是你身体的左侧', en: 'Back view: the left of the picture is your left side', ja: '背面図：画面の左側があなたの体の左側です' },
+  nextStep: { zh: '下一步：回答问题 ↓', en: 'Next: a few questions ↓', ja: '次へ：質問に答える ↓' },
   selected: { zh: '已选部位', en: 'Selected areas', ja: '選んだ部位' },
   noneSelected: { zh: '还没有选择部位', en: 'No area selected yet', ja: 'まだ部位が選ばれていません' },
   maxReached: { zh: '最多选择 3 处，请先移除一处', en: 'You can select up to 3 areas — remove one first', ja: '最大3か所までです。先に1か所外してください' },

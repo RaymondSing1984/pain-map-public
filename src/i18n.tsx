@@ -3,6 +3,7 @@ import { LANGS, type L, type Lang, type LList } from './data/types';
 
 const STORAGE_KEY = 'painmap.lang';
 const HTML_LANG: Record<Lang, string> = { zh: 'zh-CN', en: 'en', ja: 'ja' };
+const TITLE: Record<Lang, string> = { zh: '疼痛地图', en: 'Pain Map', ja: '痛みマップ' };
 
 function detect(): Lang {
   try {
@@ -32,6 +33,7 @@ export function LangProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     // lang 属性决定中日文字形（同一汉字在中/日字体中写法不同）
     document.documentElement.lang = HTML_LANG[lang];
+    document.title = TITLE[lang];
   }, [lang]);
 
   const setLang = (l: Lang) => {

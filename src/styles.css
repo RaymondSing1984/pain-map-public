@@ -787,3 +787,17 @@ button {
   background: var(--sameday-soft);
   border-color: var(--sameday);
 }
+
+.next-step {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+@media (min-width: 900px) {
+  .next-step {
+    display: none;
+  }
+}
+.step2 {
+  scroll-margin-top: 64px;
+}

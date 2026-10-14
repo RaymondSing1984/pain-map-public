@@ -1,0 +1,10 @@
+{
+  "name": "Pain Map · 疼痛地图 · 痛みマップ",
+  "short_name": "Pain Map",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f4",
+  "theme_color": "#c4532f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

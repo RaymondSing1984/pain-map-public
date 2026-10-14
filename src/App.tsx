@@ -44,6 +44,7 @@ export default function App() {
   /** 部位变化后出现了新的危险信号，需要用户重新确认 */
   const [flagsStale, setFlagsStale] = useState(false);
   const resultsRef = useRef<HTMLDivElement>(null);
+  const step2Ref = useRef<HTMLElement>(null);
 
   const regionIds = Object.keys(selection);
 
@@ -284,6 +285,12 @@ export default function App() {
                   <BodyMap view={view} selection={selection} onPick={pick} label={t(UI.step1)} />
                 </div>
                 <p className="view-note">{t(view === 'front' ? UI.viewNoteFront : UI.viewNoteBack)}</p>
+                {regionIds.length > 0 && (
+                  // 手机上问题在人体图下方较远处，提供跳转按钮（桌面双栏布局时隐藏）
+                  <button className="btn primary next-step" onClick={() => step2Ref.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>
+                    {t(UI.nextStep)}
+                  </button>
+                )}
               </section>
 
               <div className="side-col">
@@ -308,7 +315,7 @@ export default function App() {
 
                 {regionIds.length > 0 && (
                   <>
-                    <section className="card">
+                    <section className="card step2" ref={step2Ref}>
                       <h3>{t(UI.step2)}</h3>
                       {renderQuestion('duration', UI.qDuration, UI.durations)}
                       {renderQuestion('severity', UI.qSeverity, UI.severities)}

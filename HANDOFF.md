@@ -34,12 +34,15 @@ npm install
 npm run dev        # 开发：http://localhost:5173
 npm test           # 数据完整性测试（三语齐全、引用不悬空等）
 npm run build      # 类型检查 + 构建到 dist/
-npm run export:content   # 导出全部医疗内容到 docs/medical-review/content-export.md（供外部审核）
+npm run export:content   # 导出全部医疗内容到 docs/medical-review/content-export.md（可选工具，便于人工通读）
 ```
 
 - 需要 Node 18+（开发时用的是 Node 24）。
 - 构建产物是纯静态文件（`dist/`），`vite.config.ts` 中 `base: './'`，可直接放到 GitHub Pages、Cloudflare Pages、Netlify、对象存储（OSS/COS/S3）等任意静态托管。**无后端、无数据库、不收集任何用户数据。**
 - 中国大陆部署需注意：如使用境内服务器/域名需 ICP 备案；页面不依赖任何境外 CDN 或字体（全部本地打包），境内可正常访问。
+- **GitHub Pages**：已提供 `.github/workflows/deploy.yml`，推送到 `main` 后自动测试、构建、发布（首次需在仓库 Settings → Pages 把 Source 设为 GitHub Actions）。
+- **离线**：`public/sw.js` 在生产环境注册：页面网络优先、失败时用缓存，带哈希的静态资源缓存优先；访问过一次后即可离线打开。发布新版本时通常无需改动；如需强制清除旧缓存，修改 `sw.js` 中的 `CACHE` 名称。`public/manifest.webmanifest` 支持“添加到主屏幕”。
+- 本地验证生产构建：`npm run build && npm run preview`。
 - 开发辅助页：`/gallery.html` 一次性展示所有简笔画和正/背面人体图，用于检查姿势绘制（不会打包进生产构建）。
 
 ## 3. 技术选型与“基于现有开源项目二次开发”
@@ -108,7 +111,7 @@ docs/medical-review/      多模型医学审核报告（见第 6 节）
 ### 审核流程（本次执行情况见下方“审核记录”）
 1. 由 Claude Opus 5.5 编写全部医疗内容；
 2. **项目内审核只使用 Claude Opus**（产品方决定，2026-10-15 起）：按固定审核标准（安全 → 指南准确性 → 区域-肌肉映射 → 三语翻译 → 可读性）独立审核，报告存放在 `docs/medical-review/`；
-3. **其他模型的交叉审核由产品方自行进行**：运行 `npm run export:content` 生成 `docs/medical-review/content-export.md`，按 [EXTERNAL_REVIEW.md](docs/medical-review/EXTERNAL_REVIEW.md) 中的提示词交给其他模型；
+3. **当前医疗内容（v0.3）为定稿版本**：产品方决定暂不进行其他模型审核，以 Claude 编写并经 Opus 两轮审核的内容为准（2026-10-15）。如将来需要外部审核，可使用 `npm run export:content` 与 [EXTERNAL_REVIEW.md](docs/medical-review/EXTERNAL_REVIEW.md)；
 4. 汇总各报告，按“安全优先”原则修改，修改记录写入 `docs/medical-review/SUMMARY.md`；`npm test` 通过后提交。
 
 ### 审核记录
@@ -126,19 +129,19 @@ docs/medical-review/      多模型医学审核报告（见第 6 节）
 ### 修改医疗内容后的再审流程
 1. 修改 `src/data/` 后运行 `npm test`；
 2. 让 Claude Opus 按同一审核标准独立审核**改动部分**；
-3. `npm run export:content` 重新导出，产品方用其他模型按 EXTERNAL_REVIEW.md 交叉审核；
+3. （可选）`npm run export:content` 导出全文供人工通读；
 4. 在 SUMMARY.md 末尾追加一轮记录（采纳/不采纳及理由）。
 
 ## 7. 已知限制与后续建议（按优先级）
 
-1. **真人专业审核**：模型交叉审核不能替代执业医师 / 康复治疗师审核。上线前强烈建议至少请一位康复科医生或物理治疗师、以及一位母语为日语的医疗从业者审阅 `src/data/`。
+1. **专业审核（可选）**：当前内容由模型编写和审核，未经执业医师审阅。产品方已决定以现有内容为准；如条件允许，日后请康复科医生 / 物理治疗师及日语母语医疗从业者通读 `src/data/` 会进一步降低风险。
 2. **合规**：页面定位为健康科普并有免责声明。若将来加入“根据症状给出诊断结论”或站内直接调用 AI 给建议，在中国可能被认定为医疗器械软件（需 NMPA 注册），在日本可能涉及《医薬品医療機器等法》（プログラム医療機器）——届时需法务评估。
 3. **配图**：简笔画是示意性质。如有预算，建议委托插画师按 `pictograms.ts` 的姿势清单绘制统一风格的正式插图（替换 `Pictogram` 组件即可，数据结构不变）。
 4. **人体图精度**：沿用开源多边形，区域较粗（符合“输入不能太细”的需求）。头面部、手、足没有再细分；侧面图（髋外侧、肩外侧）没有单独视图。
 5. **AI 推荐模型**：`prompt.ts` 的 `MODELS` 只写服务名与网址，不写版本号。各服务在不同地区的可用性会变化，建议每季度检查一次。
 6. **无数据统计**：目前不收集任何数据。如需了解哪些部位最常被点击，可接入隐私友好的统计（如自托管 Plausible / Umami），注意不要记录危险信号勾选等健康信息，或事先取得同意。
 7. **可访问性**：人体图多边形支持键盘（Tab + Enter）与读屏标签；未做完整的 WCAG 审计。
-8. **离线**：未做 PWA。若目标用户网络不稳定，可加 service worker 缓存（内容全部静态，改造成本低）。
+8. **离线图标**：manifest 目前只提供 SVG 图标，部分旧版 Android / iOS 的“添加到主屏幕”可能显示默认图标；如需要可补 192×192、512×512 PNG。
 
 ## 8. 联系与交接清单
 
@@ -146,4 +149,4 @@ docs/medical-review/      多模型医学审核报告（见第 6 节）
 - [ ] `npm install && npm test && npm run build` 通过
 - [ ] 在手机上实际走一遍：选部位 → 自查 → 结果 → 复制提示词
 - [ ] 确认部署目标（境内需备案）
-- [ ] 安排真人医学审核（第 7 节第 1 条）
+- [ ] （可选）安排真人医学审核（第 7 节第 1 条）

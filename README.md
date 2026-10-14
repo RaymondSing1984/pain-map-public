@@ -1,0 +1,39 @@
+# 疼痛地图 · Pain Map · 痛みマップ
+
+在人体肌肉图上点击大致的疼痛位置，了解可能相关的肌肉、需要立即就医的危险信号，以及以临床指南为依据的自我康复方法（文字 + 简笔画配图）。支持中文 / English / 日本語，适配手机，可离线使用。
+
+> ⚠️ 本工具为健康科普，不能诊断疾病，也不能代替医生面诊。
+
+## 功能
+
+- **点选部位**：正面 / 背面 2D 人体图，29 个体表区域，点空白处自动吸附最近区域，最多选 3 处并区分左右。
+- **危险信号自查**：55 条，分“立即急救 / 当天就医 / 尽快就医”三级；勾选急救项后只显示急救指引。
+- **结果**：34 块候选肌肉（区分局部痛 / 牵涉痛）、48 个康复练习、“也可能不是肌肉”的提示、按部位的指南共识、用药安全提示。
+- **AI 提示词**：根据用户选择生成一段提示词，复制到 DeepSeek、通义千问、Kimi、豆包、Claude、ChatGPT、Gemini 等工具继续咨询。
+- **隐私**：纯静态前端，无后端、无统计、不上传任何数据。
+
+## 开发
+
+```bash
+npm install
+npm run dev              # 开发服务器
+npm test                 # 数据完整性测试（三语齐全、引用不悬空）
+npm run build            # 类型检查 + 生产构建 → dist/
+npm run preview          # 本地预览生产构建（含离线缓存）
+npm run export:content   # 导出全部医疗内容为一个 Markdown 文件，便于通读
+```
+
+开发时访问 `/gallery.html` 可查看全部简笔画与人体图。
+
+## 部署
+
+`dist/` 是纯静态文件，可放到任意静态托管（GitHub Pages、Cloudflare Pages、Netlify、OSS/COS 等）。
+
+- **GitHub Pages**：仓库已包含 `.github/workflows/deploy.yml`，推送到 `main` 后自动测试、构建、发布（首次需在 Settings → Pages 把 Source 设为 GitHub Actions）。
+- **中国大陆**：使用境内服务器 / 域名需 ICP 备案；页面不依赖任何境外 CDN 或字体。
+
+## 文档
+
+- [HANDOFF.md](HANDOFF.md) —— 交接文档：需求、架构、内容数据模型与维护方法、医学审核记录、已知限制
+- [docs/medical-review/](docs/medical-review/) —— 医学内容审核报告与修改记录
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) —— 人体图形改编自 body-highlighter（MIT）
