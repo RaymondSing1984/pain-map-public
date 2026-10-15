@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { useLang } from './i18n';
 import { UI } from './data/ui';
 import { LANGS, type L, type Lang, type RedFlag, type View } from './data/types';
@@ -20,6 +20,7 @@ import {
 import { BodyMap, type Selection, type Side } from './components/BodyMap';
 import { MuscleCard, muscleOf } from './components/Results';
 import { PromptPanel } from './components/PromptPanel';
+import { useOfflineReady } from './useOfflineReady';
 
 const MAX_REGIONS = 3;
 const AGREED_KEY = 'painmap.agreed';
@@ -39,24 +40,6 @@ function readAgreed(): boolean {
   } catch {
     return false;
   }
-}
-
-/**
- * Service Worker 安装成功（全部构建文件已预缓存）后为 true。
- * navigator.serviceWorker.ready 只在有激活的 worker 时 resolve，而安装阶段的 cache.addAll 失败会使安装失败，
- * 因此 ready 即表示离线资源已完整缓存。
- */
-function useOfflineReady(): boolean {
-  const [ready, setReady] = useState(false);
-  useEffect(() => {
-    if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return;
-    let alive = true;
-    navigator.serviceWorker.ready.then(() => alive && setReady(true)).catch(() => undefined);
-    return () => {
-      alive = false;
-    };
-  }, []);
-  return ready;
 }
 
 export default function App() {

@@ -1,8 +1,17 @@
 /// <reference lib="webworker" />
 // Service Worker 入口。由 vite.config.ts 中的 painMapServiceWorker 插件在构建时打包为 dist/sw.js，
 // 并注入 __PRECACHE__（本次构建的全部文件，相对路径）与 __VERSION__（由文件清单与全部文件内容计算的哈希）。
-// 开发环境不注册 Service Worker。
-import { cacheName, cachesToDelete, handleAsset, handleNavigation, precacheUrls } from './logic';
+// 开发环境不注册 Service Worker。核心逻辑见 ./logic.ts。
+import {
+  cacheName,
+  cachesToDelete,
+  handleAsset,
+  handleNavigation,
+  offlineStatus,
+  precacheUrls,
+  repairPrecache,
+} from './logic';
+import { OFFLINE_STATUS_REQUEST, type OfflineStatusRequest } from '../offlineStatus';
 
 declare const __PRECACHE__: string[];
 declare const __VERSION__: string;
@@ -11,13 +20,20 @@ declare const self: ServiceWorkerGlobalScope;
 const scope = self.registration.scope;
 const CURRENT = cacheName(scope, __VERSION__);
 const indexUrl = new URL('index.html', scope).href;
+const urls = precacheUrls(scope, __PRECACHE__);
+const fetchFn = (r: Request) => fetch(r);
+
+/** 补齐本版本缺失的预缓存文件（失败时保持缺失，下次导航或状态查询再试） */
+async function repair(): Promise<string[]> {
+  return repairPrecache(await caches.open(CURRENT), urls, fetchFn);
+}
 
 self.addEventListener('install', event => {
   event.waitUntil(
     (async () => {
       const cache = await caches.open(CURRENT);
       // 原子操作：任何文件失败都会让安装失败，浏览器会在下次访问时重试
-      await cache.addAll(precacheUrls(scope, __PRECACHE__).map(url => new Request(url, { cache: 'reload' })));
+      await cache.addAll(urls.map(url => new Request(url, { cache: 'reload' })));
       await self.skipWaiting();
     })()
   );
@@ -42,8 +58,29 @@ self.addEventListener('fetch', event => {
   event.respondWith(
     (async () => {
       const cache = await caches.open(CURRENT);
-      const deps = { fetch: (r: Request) => fetch(r), cache, indexUrl, waitUntil: (p: Promise<unknown>) => event.waitUntil(p) };
+      const deps = { fetch: fetchFn, cache, indexUrl, waitUntil: (p: Promise<unknown>) => event.waitUntil(p), repair };
       return request.mode === 'navigate' ? handleNavigation(request, deps) : handleAsset(request, deps);
+    })()
+  );
+});
+
+// 页面查询离线状态：先尝试补齐（在线时），再如实报告本版本缓存是否完整
+self.addEventListener('message', event => {
+  const data = event.data as OfflineStatusRequest | undefined;
+  if (!data || data.type !== OFFLINE_STATUS_REQUEST) return;
+  const port = event.ports[0];
+  if (!port) return;
+  event.waitUntil(
+    (async () => {
+      const status = await offlineStatus({
+        cache: await caches.open(CURRENT),
+        urls,
+        version: __VERSION__,
+        pageAssets: data.pageAssets,
+        online: self.navigator.onLine !== false,
+        fetch: fetchFn,
+      });
+      port.postMessage(status);
     })()
   );
 });
