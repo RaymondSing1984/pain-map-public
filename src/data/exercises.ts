@@ -543,6 +543,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['壁に向かって立ち、両手を壁につけ、片足を前、片足を後ろに置きます。', '後ろ脚のひざを伸ばし、かかとを床につけ、つま先は前に向けます。', 'ゆっくり体を前に傾け、後ろ脚のふくらはぎが伸びるのを感じます。'],
     },
     dose: STRETCH_DOSE,
+    caution: { zh: '跟腱靠近脚跟骨的附着点处疼痛者：向下压脚跟、增加脚踝上翘的拉伸可能加重该处不适，请先让康复治疗师或医生调整；拉伸时该处疼痛加重就停止。', en: 'If the pain is where the Achilles tendon attaches to the heel bone: stretches that press the heel down and increase ankle upward bend may aggravate it, so ask a physiotherapist or doctor to adjust them first; stop if the stretch makes that spot hurt more.', ja: 'アキレス腱がかかとの骨につく部分が痛む場合：かかとを床に押しつけて足首をより反らせるストレッチは悪化させることがあるため、先に理学療法士や医師に調整してもらってください。その部分の痛みが強まるなら中止します。' },
   },
   {
     id: 'calfStretchBent',
@@ -555,6 +556,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['ひざを伸ばしたストレッチと同じ姿勢をとります。', '後ろ脚のひざを曲げ、かかとは床につけたままにします。', '腰を落とし、ふくらはぎの下部〜アキレス腱付近が伸びるのを感じます。'],
     },
     dose: STRETCH_DOSE,
+    caution: { zh: '跟腱靠近脚跟骨的附着点处疼痛者：向下压脚跟、增加脚踝上翘的拉伸可能加重该处不适，请先让康复治疗师或医生调整；拉伸时该处疼痛加重就停止。', en: 'If the pain is where the Achilles tendon attaches to the heel bone: stretches that press the heel down and increase ankle upward bend may aggravate it, so ask a physiotherapist or doctor to adjust them first; stop if the stretch makes that spot hurt more.', ja: 'アキレス腱がかかとの骨につく部分が痛む場合：かかとを床に押しつけて足首をより反らせるストレッチは悪化させることがあるため、先に理学療法士や医師に調整してもらってください。その部分の痛みが強まるなら中止します。' },
   },
   {
     id: 'heelRaise',

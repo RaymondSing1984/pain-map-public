@@ -71,19 +71,19 @@ export const GUIDANCE: GuidanceGroup[] = [
     advice: {
       zh: [
         '网球肘、高尔夫球肘多数会自行好转，核心是调整用力方式 + 循序渐进的前臂力量训练，前臂加压护带可短期缓解。',
-        '激素注射短期可能止痛，但研究显示长期效果更差、复发更多，应谨慎考虑。',
+        '网球肘（肘外侧痛）：一项针对持续超过 6 周的网球肘的随机试验显示，激素注射短期可能止痛，但长期恢复更差、复发更多，应谨慎考虑；这一结论不能直接套用到高尔夫球肘、腕管综合征等其他问题。',
         '重复性工作中每隔一段时间做短暂休息和拉伸。',
         '拇指、食指、中指麻木且夜间加重，多为腕管综合征：夜间佩戴手腕中立位支具有帮助；持续麻木、手无力或拇指根部肌肉萎缩应就医。',
       ],
       en: [
         'Tennis and golfer\'s elbow usually get better on their own. The core treatment is changing how you load the arm plus gradual forearm strengthening; a forearm strap can help in the short term.',
-        'Steroid injections may ease pain briefly, but research shows worse long-term results and more recurrence, so consider them carefully.',
+        'Tennis elbow (outer elbow pain): in a randomised trial of tennis elbow lasting more than 6 weeks, steroid injections eased pain briefly but led to worse long-term recovery and more recurrence, so consider them carefully. This finding should not be assumed to apply to golfer’s elbow, carpal tunnel syndrome or other problems.',
         'Take short breaks and stretch regularly during repetitive work.',
         'Numbness in the thumb, index and middle fingers that is worse at night is usually carpal tunnel syndrome: a wrist splint at night helps. Constant numbness, hand weakness or wasting of the muscle at the base of the thumb needs a doctor.',
       ],
       ja: [
         'テニス肘やゴルフ肘の多くは自然に良くなります。中心となるのは腕の使い方の工夫と段階的な前腕の筋トレで、前腕バンドは短期的に役立ちます。',
-        'ステロイド注射は一時的に痛みを和らげることがありますが、長期的な結果が悪く再発が多いという研究があり、慎重に検討すべきです。',
+        'テニス肘（ひじの外側の痛み）：6週間以上続くテニス肘を対象としたランダム化試験では、ステロイド注射は一時的に痛みを和らげましたが、長期的な回復が悪く再発が多くなりました。慎重に検討してください。この結果をゴルフ肘や手根管症候群など他の問題にそのまま当てはめることはできません。',
         '繰り返しの作業中は、こまめに短い休憩とストレッチを入れます。',
         '親指・人差し指・中指のしびれが夜に悪化するのは手根管症候群が多く、夜間の手首装具が役立ちます。しびれが続く、手に力が入らない、親指の付け根の筋肉がやせてきた場合は受診してください。',
       ],
@@ -250,7 +250,7 @@ export const GUIDANCE: GuidanceGroup[] = [
     },
     sources: [
       'JOSPT Clinical Practice Guideline: Heel Pain – Plantar Fasciitis, revision (Koc et al., 2023)',
-      'JOSPT Clinical Practice Guideline: Achilles Pain, Stiffness, and Muscle Power Deficits – Midportion Achilles Tendinopathy, revision (Martin et al., 2018)',
+      'JOSPT Clinical Practice Guideline: Achilles Pain, Stiffness, and Muscle Power Deficits – Midportion Achilles Tendinopathy, revision 2024 (Chimenti et al., J Orthop Sports Phys Ther 2024;54(12):CPG1-CPG32, doi:10.2519/jospt.2024.0302; midportion only)',
       'JOSPT Clinical Practice Guideline: Ankle Stability and Movement Coordination Impairments – Lateral Ankle Ligament Sprains, revision (Martin et al., 2021)',
       'Ottawa Ankle Rules (Stiell IG et al., Ann Emerg Med 1992)',
     ],

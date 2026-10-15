@@ -175,9 +175,18 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'headInjury',
     level: 'emergency',
     text: {
-      zh: '头部受伤后头痛，伴呕吐、嗜睡、意识不清或抽搐；或正在服用抗凝药（如华法林、利伐沙班）的人头部受伤后出现任何头痛',
-      en: 'Headache after a head injury with vomiting, drowsiness, confusion or a seizure; or any headache after a head injury in someone taking blood thinners (such as warfarin or rivaroxaban)',
-      ja: '頭をぶつけた後の頭痛で、嘔吐・強い眠気・意識の混乱・けいれんを伴う、または抗凝固薬（ワルファリン、リバーロキサバンなど）を飲んでいる人が頭をぶつけた後の頭痛',
+      zh: '头部受伤后出现反复呕吐、嗜睡、意识不清、哪怕很短暂的意识丧失、抽搐，或头痛持续并加重',
+      en: 'After a head injury: repeated vomiting, drowsiness, confusion, any loss of consciousness (even brief), a seizure, or a headache that persists and gets worse',
+      ja: '頭をぶつけた後に、繰り返す嘔吐・強い眠気・意識の混乱・短時間でも意識を失った・けいれん、または続いて悪化する頭痛がある',
+    },
+  },
+  {
+    id: 'headInjuryBloodThinner',
+    level: 'emergency',
+    text: {
+      zh: '正在服用抗凝药或抗血小板药（如华法林、利伐沙班、氯吡格雷；仅小剂量阿司匹林一种者除外）的人头部受伤，即使没有头痛或其他不适，也应去急诊评估（是否做头部 CT 由医生决定）',
+      en: 'A head injury in someone taking a blood thinner or antiplatelet drug (such as warfarin, rivaroxaban or clopidogrel; aspirin alone is the exception) — go to the emergency department to be assessed even if there is no headache or other symptom (the doctor decides whether a head CT is needed)',
+      ja: '抗凝固薬または抗血小板薬（ワルファリン、リバーロキサバン、クロピドグレルなど。アスピリン単独は除く）を飲んでいる人が頭をぶつけた場合は、頭痛などの症状がなくても救急で診察を受ける（頭部CTが必要かどうかは医師が判断）',
     },
   },
   {
@@ -283,9 +292,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'scaphoid',
     level: 'urgent',
     text: {
-      zh: '摔倒手撑地后，拇指根部的手腕处（“鼻烟窝”）压痛或肿胀（可能是手舟骨骨折，即使能活动也需要拍片）',
-      en: 'After falling on an outstretched hand, tenderness or swelling at the base of the thumb on the wrist (possible scaphoid fracture — needs an X-ray even if you can move it)',
-      ja: '手をついて転んだ後、手首の親指の付け根（嗅ぎたばこ窩）の圧痛や腫れ（舟状骨骨折の可能性。動かせてもレントゲンが必要）',
+      zh: '摔倒手撑地后，拇指根部的手腕处（“鼻烟窝”）压痛或肿胀（可能是手舟骨骨折，即使能活动也需要及时评估和影像检查；第一次 X 线正常也不能完全排除，仍怀疑时应固定保护手腕，并按医生安排复查或做 MRI）',
+      en: 'After falling on an outstretched hand, tenderness or swelling at the base of the thumb on the wrist (possible scaphoid fracture — needs prompt assessment and imaging even if you can move it; a normal first X-ray does not fully rule it out, so if it is still suspected keep the wrist protected and splinted and follow your doctor’s plan for a repeat X-ray or MRI)',
+      ja: '手をついて転んだ後、手首の親指の付け根（嗅ぎたばこ窩）の圧痛や腫れ（舟状骨骨折の可能性。動かせても早めの診察と画像検査が必要です。最初のレントゲンが正常でも完全には否定できないため、疑いが残る間は手首を固定して守り、医師の指示で再撮影やMRIを受ける）',
     },
   },
   {
@@ -488,11 +497,11 @@ export const RED_FLAGS: RedFlag[] = [
   },
   {
     id: 'ankleInjury',
-    level: 'urgent',
+    level: 'sameDay',
     text: {
-      zh: '扭伤后无法走 4 步，或踝骨/足部骨头上有明显压痛（可能骨折，需拍片）',
-      en: 'After a twist you cannot take 4 steps, or the ankle or foot bones are tender to press (possible fracture — needs an X-ray)',
-      ja: 'ひねった後に4歩歩けない、またはくるぶしや足の骨を押すと強く痛む（骨折の可能性：レントゲンが必要）',
+      zh: '受伤后完全不能负重，或走不了 4 步（可能骨折，请当天就医评估；脚明显变形、听到骨头断裂声、麻木刺痛，或脚发白发青发冷请立即去急诊）。踝或足中段的特定骨点按压明显疼痛时，医生也可能安排拍片',
+      en: 'After an injury you cannot put any weight on the foot or cannot take 4 steps (possible fracture — see a doctor today; go to the emergency department now if the foot looks deformed, you heard a crack, it is numb or tingling, or it is pale, blue or cold). Marked tenderness over particular bony points of the ankle or midfoot may also lead to an X-ray',
+      ja: 'けがの後に全く体重をかけられない、または4歩歩けない（骨折の可能性。当日中に受診。足が明らかに変形している、骨が折れる音がした、しびれ・ピリピリ感がある、足が白い・青い・冷たい場合はすぐ救急へ）。くるぶしや足の中央部の特定の骨を押して強く痛むときも、レントゲンが必要になることがあります',
     },
   },
   {
@@ -508,18 +517,18 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'stressFracture',
     level: 'urgent',
     text: {
-      zh: '骨头上一个点的明显压痛，跑跳时加重，休息时也痛（可能是疲劳性骨折）',
-      en: 'Sharp tenderness on one spot of the bone that worsens with running or jumping and also hurts at rest (possible stress fracture)',
-      ja: '骨の一点を押すと強く痛み、走ったり跳んだりで悪化し、安静時も痛む（疲労骨折の可能性）',
+      zh: '骨头上一个点持续或反复的明显压痛，跑跳或负重时疼痛（可能是疲劳性骨折）。早期休息后疼痛可能缓解，不能因此排除；请先停止跑跳等冲击活动并尽快评估，无法正常负重或髋/腹股沟严重疼痛时应更快就医',
+      en: 'Persistent or recurring sharp tenderness on one spot of a bone, with pain on running, jumping or bearing weight (possible stress fracture). Early on the pain can ease with rest, so that does not rule it out — stop impact activity and get it checked soon; if you cannot walk normally or have severe hip or groin pain, get seen sooner',
+      ja: '骨の一点を押すと続けて、または繰り返し強く痛み、走る・跳ぶ・体重をかけると痛む（疲労骨折の可能性）。初期は安静で痛みが和らぐことがあり、それだけでは否定できません。ジャンプやランニングなどの衝撃を伴う活動をやめて早めに受診し、普通に歩けない、股関節・鼠径部の強い痛みがある場合はさらに急いでください',
     },
   },
   {
     id: 'diabeticFoot',
     level: 'sameDay',
     text: {
-      zh: '糖尿病患者足部疼痛并伴有伤口、发红、肿胀或发热（伴发烧或精神差时请去急诊）',
-      en: 'Foot pain in someone with diabetes, together with a wound, redness, swelling or warmth (go to the emergency department if there is also fever or you feel very unwell)',
-      ja: '糖尿病のある人の足の痛みで、傷・赤み・腫れ・熱感を伴う（発熱がある、ぐったりしている場合は救急へ）',
+      zh: '糖尿病患者足部新出现伤口、发红、肿胀、发热、颜色改变或变形，无论是否疼痛（神经病变可使严重足病不痛；怀疑 Charcot 足时请不要负重；伴发烧、精神差，或脚发黑、发冷时请去急诊）',
+      en: 'In someone with diabetes, a new foot wound, redness, swelling, warmth, colour change or deformity — whether or not it hurts (nerve damage can hide pain in a serious foot problem; if a Charcot foot is possible, keep weight off it; go to the emergency department if there is fever, you feel very unwell, or the foot turns black or cold)',
+      ja: '糖尿病のある人の足に、新しい傷・赤み・腫れ・熱感・色の変化・変形が出た場合は、痛みの有無にかかわらず（神経障害のため重い足の病気でも痛まないことがあります。シャルコー足の可能性があるときは体重をかけない。発熱、ぐったりしている、足が黒い・冷たい場合は救急へ）',
     },
   },
 ];

@@ -15,7 +15,7 @@ export const REGIONS: Region[] = [
       { muscle: 'suboccipitals', kind: 'referred' },
       { muscle: 'sternocleidomastoid', kind: 'referred' },
     ],
-    redFlags: ['thunderclap', 'neckArtery', 'acuteGlaucoma', 'feverStiffNeck', 'headInjury', 'gca', 'preeclampsia', 'progressiveHeadache', 'shinglesEye', 'cardiacExertion'],
+    redFlags: ['thunderclap', 'neckArtery', 'acuteGlaucoma', 'feverStiffNeck', 'headInjury', 'headInjuryBloodThinner', 'gca', 'preeclampsia', 'progressiveHeadache', 'shinglesEye', 'cardiacExertion'],
     notMuscle: {
       zh: '头面部疼痛也常见于偏头痛、鼻窦炎、牙齿问题、眼部问题，以及止痛药吃得过多（单一成分止痛药每月 15 天以上，或复方止痛药、含可待因的药、曲坦类每月 10 天以上，持续超过 3 个月）导致的“药物过度使用性头痛”。牙痛样疼痛请先看牙医。平常的高血压一般不会引起头痛，只有血压急剧、严重升高时才会（量到血压很高并伴头痛、视物模糊或胸痛时应立即就医）。',
       en: 'Head and face pain is also common with migraine, sinusitis, dental problems, eye problems, and "medication-overuse headache" from taking simple painkillers on 15 or more days a month, or combination painkillers, codeine-containing products or triptans on 10 or more days a month, for over 3 months. For toothache-like pain, see a dentist first. Everyday high blood pressure does not usually cause headaches — only a sudden, severe rise does (if your measured blood pressure is very high with headache, blurred vision or chest pain, seek care immediately).',
@@ -256,7 +256,7 @@ export const REGIONS: Region[] = [
       { muscle: 'upperTrapezius', kind: 'referred' },
       { muscle: 'sternocleidomastoid', kind: 'referred' },
     ],
-    redFlags: ['thunderclap', 'neckArtery', 'feverStiffNeck', 'headInjury', 'gca', 'preeclampsia', 'progressiveHeadache'],
+    redFlags: ['thunderclap', 'neckArtery', 'feverStiffNeck', 'headInjury', 'headInjuryBloodThinner', 'gca', 'preeclampsia', 'progressiveHeadache'],
     notMuscle: {
       zh: '后脑勺痛也可能来自颈椎关节（颈源性头痛）或枕神经痛（电击样刺痛）。不能凭“后脑勺痛”判断是高血压引起的；只有血压急剧、严重升高时才会导致头痛。',
       en: 'Pain at the back of the head may also come from the neck joints (cervicogenic headache) or occipital neuralgia (electric, stabbing pain). Pain at the back of the head does not mean high blood pressure — only a sudden, severe rise in blood pressure causes headache.',

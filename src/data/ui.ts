@@ -51,9 +51,9 @@ export const UI = {
   confirmChecked: { zh: '确认以上勾选', en: 'Confirm the ticked items', ja: 'チェックした項目を確定' },
   medSafetyTitle: { zh: '用药安全', en: 'Medicine safety', ja: '薬の安全' },
   medSafety: {
-    zh: '如考虑使用止痛药，请先咨询药师或医生。布洛芬等口服抗炎药不适合：有胃溃疡或胃出血史、肾病、心脏病或心衰、高血压控制不好、服后哮喘加重、怀孕（尤其 20 周后）、65 岁以上，或正在服用抗凝/抗血小板药（包括阿司匹林）者。对乙酰氨基酚不要超过说明书每日最大量，注意很多复方感冒药里也含这种成分。',
-    en: 'If you are thinking of taking painkillers, ask a pharmacist or doctor first. Anti-inflammatory tablets such as ibuprofen are not suitable if you have had a stomach ulcer or bleed, have kidney disease, heart disease or heart failure, poorly controlled blood pressure, asthma made worse by these drugs, are pregnant (especially after 20 weeks), are over 65, or take any blood thinner or antiplatelet (including aspirin). Never take more paracetamol than the daily maximum on the leaflet — many cold and flu remedies also contain it.',
-    ja: '痛み止めを使う場合は、まず薬剤師か医師に相談してください。イブプロフェンなどの飲み薬の消炎鎮痛薬は、胃潰瘍・胃出血の既往、腎臓病、心臓病・心不全、コントロール不良の高血圧、（服用で悪化する）ぜんそく、妊娠中（特に20週以降）、65歳以上、抗凝固薬・抗血小板薬（アスピリンを含む）を服用中の人には適しません。アセトアミノフェンは添付文書の1日最大量を超えないこと。多くの総合感冒薬にも含まれているので注意してください。',
+    zh: '如考虑使用止痛药，请先咨询药师或医生。布洛芬等口服抗炎药不要自行使用，请先让医生或药师评估：有胃溃疡或胃出血史、肾病、心脏病或心衰、高血压控制不好、服后哮喘加重、怀孕（尤其 20 周后）、正在服用抗凝/抗血小板药（包括阿司匹林）或其他会相互作用的药物者；65 岁以上风险更高，需要个体化评估，用药前务必先问医生或药师。不要自行停用医生已开的药。对乙酰氨基酚不要超过说明书每日最大量，注意很多复方感冒药里也含这种成分。',
+    en: 'If you are thinking of taking painkillers, ask a pharmacist or doctor first. Do not start anti-inflammatory tablets such as ibuprofen on your own — have a doctor or pharmacist check first — if you have had a stomach ulcer or bleed, have kidney disease, heart disease or heart failure, poorly controlled blood pressure, asthma made worse by these drugs, are pregnant (especially after 20 weeks), or take any blood thinner or antiplatelet (including aspirin) or another interacting medicine. The risk is higher over 65 and needs individual assessment, so ask a doctor or pharmacist before use. Do not stop a medicine your doctor prescribed on your own. Never take more paracetamol than the daily maximum on the leaflet — many cold and flu remedies also contain it.',
+    ja: '痛み止めを使う場合は、まず薬剤師か医師に相談してください。イブプロフェンなどの飲み薬の消炎鎮痛薬は、胃潰瘍・胃出血の既往、腎臓病、心臓病・心不全、コントロール不良の高血圧、（服用で悪化する）ぜんそく、妊娠中（特に20週以降）、抗凝固薬・抗血小板薬（アスピリンを含む）やほかの相互作用のある薬を服用中の人は、自己判断で使わず、まず医師か薬剤師に確認してください。65歳以上はリスクが高く、個別の評価が必要なので、使う前に必ず相談してください。医師から処方された薬を自己判断でやめないでください。アセトアミノフェンは添付文書の1日最大量を超えないこと。多くの総合感冒薬にも含まれているので注意してください。',
   },
   agree: { zh: '我已了解，开始使用', en: 'I understand — start', ja: '理解しました。はじめる' },
   // ---- 步骤 ----
