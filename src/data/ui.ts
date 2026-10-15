@@ -44,10 +44,11 @@ export const UI = {
     ja: '救急車が呼べない場合は、誰かに付き添ってもらい、救急外来のある最寄りの病院へできるだけ早く向かってください。胸痛・脳卒中の症状・失神があるときは自分で運転しないでください。',
   },
   flagsChanged: {
-    zh: '你更改了部位，出现了新的危险信号，请重新确认。',
-    en: 'You changed the areas and new warning signs have appeared — please check them again.',
-    ja: '部位を変更したため新しい危険なサインが表示されました。もう一度確認してください。',
+    zh: '你更改了部位，之前的危险信号自查需要重新确认：请逐条检查，然后点“确认以上勾选”或“以上都没有”。',
+    en: 'You changed the areas, so the warning sign check needs to be confirmed again: review each item, then tap "Confirm the ticked items" or "None of these apply".',
+    ja: '部位を変更したため、危険なサインのチェックをもう一度確認する必要があります。1つずつ確認し、「チェックした項目を確定」または「どれも当てはまらない」を押してください。',
   },
+  confirmChecked: { zh: '确认以上勾选', en: 'Confirm the ticked items', ja: 'チェックした項目を確定' },
   medSafetyTitle: { zh: '用药安全', en: 'Medicine safety', ja: '薬の安全' },
   medSafety: {
     zh: '如考虑使用止痛药，请先咨询药师或医生。布洛芬等口服抗炎药不适合：有胃溃疡或胃出血史、肾病、心脏病或心衰、高血压控制不好、服后哮喘加重、怀孕（尤其 20 周后）、65 岁以上，或正在服用抗凝/抗血小板药（包括阿司匹林）者。对乙酰氨基酚不要超过说明书每日最大量，注意很多复方感冒药里也含这种成分。',
@@ -248,6 +249,7 @@ export const UI = {
     ja: '健康情報の提供のみを目的としており、医学的助言ではありません。人体図は body-highlighter（MIT License）を改変して使用しています。',
   },
   colon: { zh: '：', en: ': ', ja: '：' },
+  offlineReady: { zh: '已保存离线版本，没有网络时也能打开', en: 'Saved for offline use — works without a connection', ja: 'オフライン用に保存済み。通信がなくても開けます' },
   language: { zh: '语言', en: 'Language', ja: '言語' },
   muscleOn: { zh: '肌肉位置示意', en: 'Where this muscle is', ja: '筋肉の位置' },
 };

@@ -6,13 +6,23 @@ import { REGION_MAP } from './data/regions';
 import { GLOBAL_RED_FLAGS, RED_FLAG_MAP } from './data/redFlags';
 import { GUIDANCE_MAP } from './data/guidance';
 import { buildPrompt } from './data/prompt';
+import {
+  UNANSWERED,
+  checkedIds,
+  confirmChecked,
+  confirmNone,
+  isConfirmed,
+  reconcile,
+  regionFlagsFor,
+  toggle,
+  type FlagAnswer,
+} from './flagState';
 import { BodyMap, type Selection, type Side } from './components/BodyMap';
 import { MuscleCard, muscleOf } from './components/Results';
 import { PromptPanel } from './components/PromptPanel';
 
 const MAX_REGIONS = 3;
 const AGREED_KEY = 'painmap.agreed';
-const LEVEL_ORDER = { emergency: 0, sameDay: 1, urgent: 2 } as const;
 const LEVEL_LABEL = { emergency: UI.levelEmergency, sameDay: UI.levelSameDay, urgent: UI.levelUrgent } as const;
 const LANG_NAMES: Record<Lang, string> = { zh: '中文', en: 'English', ja: '日本語' };
 
@@ -31,20 +41,37 @@ function readAgreed(): boolean {
   }
 }
 
+/**
+ * Service Worker 安装成功（全部构建文件已预缓存）后为 true。
+ * navigator.serviceWorker.ready 只在有激活的 worker 时 resolve，而安装阶段的 cache.addAll 失败会使安装失败，
+ * 因此 ready 即表示离线资源已完整缓存。
+ */
+function useOfflineReady(): boolean {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return;
+    let alive = true;
+    navigator.serviceWorker.ready.then(() => alive && setReady(true)).catch(() => undefined);
+    return () => {
+      alive = false;
+    };
+  }, []);
+  return ready;
+}
+
 export default function App() {
   const { t, tl, lang, setLang } = useLang();
   const [agreed, setAgreed] = useState(readAgreed);
   const [view, setView] = useState<View>('front');
   const [selection, setSelection] = useState<Selection>({});
   const [answers, setAnswers] = useState<Answers>({});
-  const [flags, setFlags] = useState<string[] | null>(null);
+  const [flagAnswer, setFlagAnswer] = useState<FlagAnswer>(UNANSWERED);
   const [showResults, setShowResults] = useState(false);
   const [notice, setNotice] = useState<L | null>(null);
   const [showGeneral, setShowGeneral] = useState(false);
-  /** 部位变化后出现了新的危险信号，需要用户重新确认 */
-  const [flagsStale, setFlagsStale] = useState(false);
   const resultsRef = useRef<HTMLDivElement>(null);
   const step2Ref = useRef<HTMLElement>(null);
+  const offlineReady = useOfflineReady();
 
   const regionIds = Object.keys(selection);
 
@@ -57,31 +84,41 @@ export default function App() {
     }
   };
 
-  const pick = (region: string, side: Side) => {
-    setNotice(null);
+  /** 修改所选部位，并同步调整危险信号作答状态（见 flagState.ts） */
+  const changeSelection = (next: Selection) => {
+    const before = Object.keys(selection);
+    const after = Object.keys(next);
+    setSelection(next);
     setShowResults(false);
+    if (before.join('|') === after.join('|')) return; // 只切换左右侧，不影响危险信号
+    // 部位变了，之前“已安排就医、仍想查看”的许可不再适用
+    setShowGeneral(false);
+    const reconciled = reconcile(flagAnswer, before, after);
+    setFlagAnswer(reconciled);
+    setNotice(reconciled.kind === 'recheck' ? UI.flagsChanged : null);
+  };
+
+  const pick = (region: string, side: Side) => {
     if (!selection[region] && Object.keys(selection).length >= MAX_REGIONS) {
       setNotice(UI.maxReached);
       return;
     }
-    setSelection(prev => {
-      const sides = prev[region];
-      if (!sides) return { ...prev, [region]: [side] };
+    if (notice === UI.maxReached) setNotice(null);
+    const sides = selection[region];
+    const next = { ...selection };
+    if (!sides) next[region] = [side];
+    else {
       const nextSides = sides.includes(side) ? sides.filter(s => s !== side) : [...sides, side];
-      const next = { ...prev };
       if (nextSides.length) next[region] = nextSides;
       else delete next[region];
-      return next;
-    });
+    }
+    changeSelection(next);
   };
 
   const removeRegion = (region: string) => {
-    setShowResults(false);
-    setSelection(prev => {
-      const next = { ...prev };
-      delete next[region];
-      return next;
-    });
+    const next = { ...selection };
+    delete next[region];
+    changeSelection(next);
   };
 
   const sideLabel = (sides: Side[]): string => {
@@ -97,60 +134,28 @@ export default function App() {
     return lang === 'en' ? `${label} (${s})` : `${label}（${s}）`;
   };
 
-  // 区域相关的危险信号（去重、保持顺序），排除已在全局列表中的
-  const regionFlagIds = useMemo(() => {
-    const seen = new Set<string>(GLOBAL_RED_FLAGS);
-    const out: string[] = [];
-    for (const id of regionIds) {
-      for (const f of REGION_MAP[id].redFlags) {
-        if (!seen.has(f)) {
-          seen.add(f);
-          out.push(f);
-        }
-      }
-    }
-    // 按紧急程度排序：立即急救 → 当天 → 尽快（稳定排序保持原有相对顺序）
-    return out.sort((a, b) => LEVEL_ORDER[RED_FLAG_MAP[a].level] - LEVEL_ORDER[RED_FLAG_MAP[b].level]);
-  }, [regionIds.join('|')]);
-
-  // 部位变化后：去掉已不可见的勾选项；若出现了作答时没见过的新区域信号，要求重新确认
-  const prevRegionFlags = useRef<string[]>(regionFlagIds);
-  useEffect(() => {
-    const before = new Set(prevRegionFlags.current);
-    prevRegionFlags.current = regionFlagIds;
-    const visible = new Set([...GLOBAL_RED_FLAGS, ...regionFlagIds]);
-    const hasNew = regionFlagIds.some(id => !before.has(id));
-    setFlags(prev => {
-      if (prev === null) return null;
-      const kept = prev.filter(id => visible.has(id));
-      if (hasNew) {
-        setFlagsStale(true);
-        setNotice(UI.flagsChanged);
-        return kept.length ? kept : null;
-      }
-      return kept;
-    });
-  }, [regionFlagIds]);
+  // 区域特有的危险信号（已按紧急程度排序）
+  const regionFlagIds = useMemo(() => regionFlagsFor(regionIds), [regionIds.join('|')]);
 
   const toggleFlag = (id: string) => {
     setShowResults(false);
-    setFlagsStale(false);
-    if (notice === UI.flagsChanged) setNotice(null);
     setShowGeneral(false);
-    setFlags(prev => {
-      const cur = prev ?? [];
-      return cur.includes(id) ? cur.filter(f => f !== id) : [...cur, id];
-    });
+    setFlagAnswer(a => toggle(a, id));
   };
   const noneApply = () => {
     setShowResults(false);
-    setFlagsStale(false);
+    setShowGeneral(false);
     if (notice === UI.flagsChanged) setNotice(null);
-    setFlags([]);
+    setFlagAnswer(confirmNone());
   };
-  const flagsAnswered = flags !== null && !flagsStale;
+  const confirmRecheck = () => {
+    if (notice === UI.flagsChanged) setNotice(null);
+    setFlagAnswer(a => confirmChecked(a));
+  };
+  const flagsAnswered = isConfirmed(flagAnswer);
+  const needsRecheck = flagAnswer.kind === 'recheck';
 
-  const checkedFlags: RedFlag[] = (flags ?? []).map(id => RED_FLAG_MAP[id]);
+  const checkedFlags: RedFlag[] = checkedIds(flagAnswer).map(id => RED_FLAG_MAP[id]);
   const hasEmergency = checkedFlags.some(f => f.level === 'emergency');
   const hasSameDay = checkedFlags.some(f => f.level === 'sameDay');
   const hasUrgent = checkedFlags.some(f => f.level === 'urgent');
@@ -171,14 +176,14 @@ export default function App() {
     severity: optionText(UI.severities, answers.severity),
     onset: optionText(UI.onsets, answers.onset),
     age: optionText(UI.ages, answers.age),
-    flags: flags === null ? null : checkedFlags.map(f => t(f.text)),
+    flags: flagAnswer.kind === 'unanswered' ? null : checkedFlags.map(f => t(f.text)),
     emergency: hasEmergency,
     muscles: muscleNames,
   });
 
   const seeResults = () => {
     if (!flagsAnswered) {
-      setNotice(flagsStale ? UI.flagsChanged : UI.mustAnswerFlags);
+      setNotice(needsRecheck ? UI.flagsChanged : UI.mustAnswerFlags);
       return;
     }
     setNotice(null);
@@ -189,8 +194,7 @@ export default function App() {
   const restart = () => {
     setSelection({});
     setAnswers({});
-    setFlags(null);
-    setFlagsStale(false);
+    setFlagAnswer(UNANSWERED);
     setShowGeneral(false);
     setShowResults(false);
     setNotice(null);
@@ -221,7 +225,7 @@ export default function App() {
 
   const renderFlag = (id: string) => {
     const f = RED_FLAG_MAP[id];
-    const on = flags?.includes(id) ?? false;
+    const on = checkedIds(flagAnswer).includes(id);
     return (
       <label key={id} className={`flag ${f.level} ${on ? 'on' : ''}`}>
         <input type="checkbox" checked={on} onChange={() => toggleFlag(id)} />
@@ -334,10 +338,15 @@ export default function App() {
                       )}
                       <h4 className="flag-group">{t(UI.generalFlags)}</h4>
                       {GLOBAL_RED_FLAGS.map(renderFlag)}
-                      <label className={`flag none ${flags !== null && flags.length === 0 && !flagsStale ? 'on' : ''}`}>
-                        <input type="checkbox" checked={flags !== null && flags.length === 0 && !flagsStale} onChange={noneApply} />
+                      <label className={`flag none ${flagAnswer.kind === 'none' ? 'on' : ''}`}>
+                        <input type="checkbox" checked={flagAnswer.kind === 'none'} onChange={noneApply} />
                         <span className="flag-text">{t(UI.noneApply)}</span>
                       </label>
+                      {needsRecheck && checkedIds(flagAnswer).length > 0 && (
+                        <button className="btn big" onClick={confirmRecheck}>
+                          {t(UI.confirmChecked)}
+                        </button>
+                      )}
                       <button className="btn primary big" onClick={seeResults}>
                         {t(UI.seeResults)}
                       </button>
@@ -482,7 +491,10 @@ export default function App() {
         )}
       </main>
 
-      <footer className="footer">{t(UI.footer)}</footer>
+      <footer className="footer">
+        {offlineReady && <p className="offline-ready">✓ {t(UI.offlineReady)}</p>}
+        {t(UI.footer)}
+      </footer>
     </div>
   );
 }

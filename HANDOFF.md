@@ -2,6 +2,8 @@
 
 > 版本 v0.3（已完成 2 轮医学审核）· 2026-10-15 · 面向接手开发者 / 内容维护者 / 医学审核者
 
+> 技术审查补充（2026-10-15）：Codex 技术审查发现的 5 项问题已全部修复并通过验收，修复回执见 [CLAUDE_FIX_HANDOFF.md](CLAUDE_FIX_HANDOFF.md) 第 8 节。
+
 ## 1. 项目是什么
 
 一个纯前端、可在手机上使用的网页：用户在 2D 人体肌肉图上点大概的疼痛位置 → 回答 4 个可跳过的简单问题 → 完成危险信号自查 → 看到：
@@ -41,7 +43,13 @@ npm run export:content   # 导出全部医疗内容到 docs/medical-review/conte
 - 构建产物是纯静态文件（`dist/`），`vite.config.ts` 中 `base: './'`，可直接放到 GitHub Pages、Cloudflare Pages、Netlify、对象存储（OSS/COS/S3）等任意静态托管。**无后端、无数据库、不收集任何用户数据。**
 - 中国大陆部署需注意：如使用境内服务器/域名需 ICP 备案；页面不依赖任何境外 CDN 或字体（全部本地打包），境内可正常访问。
 - **GitHub Pages**：已提供 `.github/workflows/deploy.yml`，推送到 `main` 后自动测试、构建、发布（首次需在仓库 Settings → Pages 把 Source 设为 GitHub Actions）。
-- **离线**：`public/sw.js` 在生产环境注册：页面网络优先、失败时用缓存，带哈希的静态资源缓存优先；访问过一次后即可离线打开。发布新版本时通常无需改动；如需强制清除旧缓存，修改 `sw.js` 中的 `CACHE` 名称。`public/manifest.webmanifest` 支持“添加到主屏幕”。
+- **离线**：Service Worker 由 `src/sw/sw.ts`（入口）与 `src/sw/logic.ts`（可测试的核心逻辑）组成，构建时由 `vite.config.ts` 中的 `pain-map-sw` 插件生成 `dist/sw.js`：
+  - **预缓存清单**在构建时自动生成（本次构建的全部 JS/CSS/HTML + `public/` 文件），版本号是全部文件内容的哈希；首次在线访问即完整缓存，无需第二次刷新。页脚出现“已保存离线版本”即表示缓存完成；缓存失败时不会显示，下次访问自动重试。
+  - **缓存命名**：`painmap|<部署 scope>|<版本>`，升级时只清理本实例旧版本，不影响同域其他应用或其他路径实例（早期测试用的 `painmap-v1` 因无法确认归属不做删除）。
+  - **页面请求**：网络优先，不写缓存；HTTP 错误或断网时回退到与资源同版本的预缓存页面；都没有时返回三语离线提示页。
+  - 发布新版本无需任何手工改动。开发环境不注册 Service Worker。
+  - 验收工具：`npm run build` 后运行 `node scripts/serve-subpath.mjs 5190`，把 `dist/` 同时挂载到 `/pain-map/` 和 `/other/`（响应 no-store；访问 `/__mode/500`、`/__mode/404` 模拟错误，`/__mode/ok` 恢复）。
+- `public/manifest.webmanifest` 支持“添加到主屏幕”。
 - 本地验证生产构建：`npm run build && npm run preview`。
 - 开发辅助页：`/gallery.html` 一次性展示所有简笔画和正/背面人体图，用于检查姿势绘制（不会打包进生产构建）。
 
@@ -60,6 +68,8 @@ npm run export:content   # 导出全部医疗内容到 docs/medical-review/conte
 ```
 src/
   App.tsx                 主流程：免责声明 → 选部位 → 问题 → 危险信号自查 → 结果
+  flagState.ts            危险信号作答状态机（未作答 / 以上都没有 / 有勾选 / 需重新确认），纯函数
+  sw/                     Service Worker（sw.ts 入口 + logic.ts 核心逻辑）
   i18n.tsx                语言检测/切换（localStorage 记忆），设置 <html lang> 以显示正确的中/日字形
   model/bodyModel.ts      人体多边形（区域 id ↔ 坐标）、左右侧判断
   components/
@@ -78,7 +88,9 @@ src/
     ui.ts                 界面文字、免责声明、分诊提示、练习须知
     prompt.ts             AI 提示词模板、推荐模型列表
   dev/gallery.tsx         开发用图集
-tests/data.test.ts        数据完整性测试
+tests/data.test.ts        数据完整性测试（三语校验见 tests/i18nCheck.ts，含负例测试）
+tests/flagState.test.ts   危险信号状态转换回归测试
+tests/swLogic.test.ts     离线缓存逻辑测试（真实 Response）
 docs/medical-review/      多模型医学审核报告（见第 6 节）
 ```
 
@@ -87,7 +99,7 @@ docs/medical-review/      多模型医学审核报告（见第 6 节）
 - **区域（Region）**：`id` 必须与 `bodyModel.ts` 中多边形的 `region` 一致；`muscles` 按常见程度排序，`kind: 'local' | 'referred'`；`redFlags` 引用 `redFlags.ts` 的 id；`group` 决定显示哪组指南共识；`notMuscle` 提示非肌肉原因。
 - **肌肉（Muscle）**：`showOn` 决定肌肉位置小图高亮哪些区域；`exercises` 引用练习 id。
 - **练习（Exercise）**：`pose` 引用简笔画 id（可多个练习共用一个姿势，如 `wristCurl`）。没有 `pose` 时不显示配图（例如“热敷”）。
-- **危险信号（RedFlag）**：`level` 为 `'emergency'`（立即急救）、`'sameDay'`（当天就医）或 `'urgent'`（尽快就医）。勾选任一 emergency 项后，结果页只显示急救警示，其余内容折叠。区域信号按紧急程度排序；更改部位后若出现新信号，需重新确认后才能查看结果。`GLOBAL_RED_FLAGS` 中的条目对所有部位显示。
+- **危险信号（RedFlag）**：`level` 为 `'emergency'`（立即急救）、`'sameDay'`（当天就医）或 `'urgent'`（尽快就医）。勾选任一 emergency 项后，结果页只显示急救警示，其余内容折叠。区域信号按紧急程度排序。更改部位后，若出现新信号或已勾选的信号因部位移除而消失，作答状态变为“需重新确认”，用户必须点“确认以上勾选”或“以上都没有”后才能查看结果；程序不会替用户把“有危险信号”改成“以上都没有”。部位变化也会收回“仍想查看一般信息”的展开许可。`GLOBAL_RED_FLAGS` 中的条目对所有部位显示。
 - **三语规则**：每个 `L` 对象必须有 zh/en/ja；每个 `LList` 三种语言条目数必须相同。`npm test` 会检查这些规则以及所有 id 引用是否存在。
 
 ### 新增一块肌肉的步骤

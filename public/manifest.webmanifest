@@ -6,5 +6,13 @@
   "display": "standalone",
   "background_color": "#f6f7f4",
   "theme_color": "#c4532f",
-  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "description": "Tap where it hurts to learn which muscles may be involved, warning signs and self-care. 点击疼痛位置，了解可能相关的肌肉、危险信号与自我康复。痛い場所をタップして、関係しそうな筋肉・危険なサイン・セルフケアを確認。"
 }

@@ -801,3 +801,9 @@ button {
 .step2 {
   scroll-margin-top: 64px;
 }
+
+.offline-ready {
+  color: var(--ok);
+  font-weight: 600;
+  margin: 0 0 6px;
+}

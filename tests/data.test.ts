@@ -1,7 +1,7 @@
 // 数据完整性测试：保证医疗内容三语齐全、引用不悬空、人体图与区域一一对应。
 // 新增/修改内容后运行 `npm test`。
 import { describe, expect, it } from 'vitest';
-import { LANGS, type L, type LList } from '../src/data/types';
+import { LANGS } from '../src/data/types';
 import { REGIONS, REGION_MAP } from '../src/data/regions';
 import { MUSCLES, MUSCLE_MAP } from '../src/data/muscles';
 import { EXERCISES, EXERCISE_MAP } from '../src/data/exercises';
@@ -10,38 +10,24 @@ import { GUIDANCE, GUIDANCE_MAP } from '../src/data/guidance';
 import { UI } from '../src/data/ui';
 import { BODY } from '../src/model/bodyModel';
 import { POSES } from '../src/components/pictograms';
-import { buildPrompt } from '../src/data/prompt';
+import { buildPrompt, MODELS } from '../src/data/prompt';
+import { validateI18n } from './i18nCheck';
 
-const isL = (x: unknown): x is L => !!x && typeof x === 'object' && LANGS.every(l => typeof (x as L)[l] === 'string');
-const isLList = (x: unknown): x is LList => !!x && typeof x === 'object' && LANGS.every(l => Array.isArray((x as LList)[l]));
-
-function checkL(x: L, where: string) {
-  for (const l of LANGS) expect(x[l]?.trim(), `${where}.${l} 为空`).toBeTruthy();
-}
-function checkLList(x: LList, where: string) {
-  const n = x.zh.length;
-  expect(n, `${where} 不能为空列表`).toBeGreaterThan(0);
-  for (const l of LANGS) {
-    expect(x[l].length, `${where}.${l} 条目数与中文不一致`).toBe(n);
-    x[l].forEach((s, i) => expect(s.trim(), `${where}.${l}[${i}] 为空`).toBeTruthy());
-  }
-}
-/** 递归检查对象中所有三语字段 */
-function walk(obj: unknown, where: string) {
-  if (isL(obj)) return checkL(obj, where);
-  if (isLList(obj)) return checkLList(obj, where);
-  if (obj && typeof obj === 'object') for (const [k, v] of Object.entries(obj)) walk(v, `${where}.${k}`);
+/** 递归检查三语字段；有问题时把全部错误列出来 */
+function expectI18n(value: unknown, where: string) {
+  expect(validateI18n(value, where)).toEqual([]);
 }
 
 const unique = (ids: string[]) => new Set(ids).size === ids.length;
 
 describe('三语完整性', () => {
-  it('regions', () => REGIONS.forEach(r => walk(r, `region:${r.id}`)));
-  it('muscles', () => MUSCLES.forEach(m => walk(m, `muscle:${m.id}`)));
-  it('exercises', () => EXERCISES.forEach(e => walk(e, `exercise:${e.id}`)));
-  it('red flags', () => RED_FLAGS.forEach(f => walk(f, `flag:${f.id}`)));
-  it('guidance', () => GUIDANCE.forEach(g => walk(g, `guidance:${g.id}`)));
-  it('ui', () => walk(UI, 'ui'));
+  it('regions', () => expectI18n(REGIONS, 'regions'));
+  it('muscles', () => expectI18n(MUSCLES, 'muscles'));
+  it('exercises', () => expectI18n(EXERCISES, 'exercises'));
+  it('red flags', () => expectI18n(RED_FLAGS, 'redFlags'));
+  it('guidance', () => expectI18n(GUIDANCE, 'guidance'));
+  it('ui', () => expectI18n(UI, 'ui'));
+  it('AI 模型说明', () => expectI18n(MODELS, 'models'));
 });
 
 describe('引用完整性', () => {

@@ -26,6 +26,16 @@
         "--strictPort"
       ],
       "port": 5189
+    },
+    {
+      "name": "offline-test",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/serve-subpath.mjs",
+        "5190"
+      ],
+      "port": 5190,
+      "url": "http://localhost:5190"
     }
   ]
 }
