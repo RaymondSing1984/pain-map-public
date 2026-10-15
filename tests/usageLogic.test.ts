@@ -1,4 +1,4 @@
-// 使用逻辑回归测试（对应 AUDIT_USAGE_LOGIC.md U-01~U-06）
+// 使用逻辑回归测试（对应 docs/audits/AUDIT_USAGE_LOGIC.md U-01~U-06）
 import { describe, expect, it } from 'vitest';
 import { mainRegion, reconcileAnswers, withMain, type Answers } from '../src/answerState';
 import { exerciseOverview } from '../src/exerciseOverview';

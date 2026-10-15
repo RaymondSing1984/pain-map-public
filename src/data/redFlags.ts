@@ -1,7 +1,7 @@
 // 危险信号（red flags）。
 // emergency = 立即拨打急救电话 / 去急诊；sameDay = 当天就医；urgent = 尽快（数天内）就医。
 // GLOBAL_RED_FLAGS 无论点哪个部位都会显示；区域特有的信号在 regions.ts 里按 id 引用。
-// v0.2：根据多模型审核（docs/medical-review/SUMMARY.md）补充与分级。
+// v0.2：根据多模型审核（docs/audits/medical-review/SUMMARY.md）补充与分级。
 import type { RedFlag } from './types';
 
 export const RED_FLAGS: RedFlag[] = [

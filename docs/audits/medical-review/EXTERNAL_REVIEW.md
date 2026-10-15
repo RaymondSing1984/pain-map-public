@@ -8,7 +8,7 @@
 npm run export:content
 ```
 
-生成 `docs/medical-review/content-export.md`，里面是全部医疗内容（危险信号、区域、肌肉、练习、指南、界面提示、AI 提示词示例），三语并列。**每次修改 `src/data/` 后都要重新生成。**
+生成 `docs/audits/medical-review/content-export.md`，里面是全部医疗内容（危险信号、区域、肌肉、练习、指南、界面提示、AI 提示词示例），三语并列。**每次修改 `src/data/` 后都要重新生成。**
 
 - 能上传文件的模型：直接上传这个文件。
 - 只能粘贴文本的模型：文件约 25 万字符，可按章节（`## 1.` ~ `## 7.`）分几次粘贴，每次都附上下面的提示词，并说明“这是第 N 部分”。
@@ -36,4 +36,4 @@ npm run export:content
 
 ## 3. 回收结果
 
-把各模型的回复保存为 `docs/medical-review/review-<模型名>-<日期>.md`，交给开发者（或 Claude）按 `SUMMARY.md` 的处理原则汇总修改，并在 `SUMMARY.md` 末尾追加一轮记录。
+把各模型的回复保存为 `docs/audits/medical-review/review-<模型名>-<日期>.md`，交给开发者（或 Claude）按 `SUMMARY.md` 的处理原则汇总修改，并在 `SUMMARY.md` 末尾追加一轮记录。

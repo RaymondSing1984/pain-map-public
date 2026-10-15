@@ -35,5 +35,5 @@ npm run export:content   # 导出全部医疗内容为一个 Markdown 文件，�
 ## 文档
 
 - [HANDOFF.md](HANDOFF.md) —— 交接文档：需求、架构、内容数据模型与维护方法、医学审核记录、已知限制
-- [docs/medical-review/](docs/medical-review/) —— 医学内容审核报告与修改记录
+- [docs/audits/medical-review/](docs/audits/medical-review/) —— 医学内容审核报告与修改记录
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) —— 人体图形改编自 body-highlighter（MIT）

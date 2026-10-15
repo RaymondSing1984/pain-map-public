@@ -2,7 +2,7 @@
  * 第三轮审查 R3-01 的回归检查（原为 Codex 编写的历史缺陷复现器，修复后按其要求改为回归断言）。
  * 从项目根目录运行：node node_modules/vite-node/vite-node.mjs scripts/review-round3-repro.ts
  * 退出 0 表示：缓存被清空后，一次在线导航即可在后台恢复首页缓存，随后断网仍能打开应用（缺陷已修复）。
- * 使用生产核心函数和真实 Request/Response；内存缓存不代表真实浏览器生命周期（浏览器验收见 AUDIT_ROUND3.md 回执）。
+ * 使用生产核心函数和真实 Request/Response；内存缓存不代表真实浏览器生命周期（浏览器验收见 docs/audits/AUDIT_ROUND3.md 回执）。
  * 完整的单元测试见 tests/offlineRepair.test.ts。
  */
 import assert from 'node:assert/strict';

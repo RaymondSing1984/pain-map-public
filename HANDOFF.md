@@ -2,9 +2,9 @@
 
 > 版本 v0.3（已完成 2 轮医学审核）· 2026-10-15 · 面向接手开发者 / 内容维护者 / 医学审核者
 
-> 技术审查补充（2026-10-15）：Codex 第 2 轮技术审查的 5 项问题已修复（回执原在 `CLAUDE_FIX_HANDOFF.md`，该文件已由 Codex 并入第 3 轮报告后删除，原文见 git 提交 `5246f0b`）；第 3 轮发现的 R3-01（离线提示误报、缓存丢失不能自愈）已修复，回执见 [AUDIT_ROUND3.md](AUDIT_ROUND3.md)。 第 4 轮的 R4-01（200 维护页被当作首页）、R4-02（查询期间 Worker 切换导致过期提示）已修复，回执见 [AUDIT_ROUND4.md](AUDIT_ROUND4.md)。 Codex 的使用逻辑审核（U-01~U-06）与医疗内容权威来源核查（12 项）已处理，回执分别见 [AUDIT_USAGE_LOGIC.md](AUDIT_USAGE_LOGIC.md) 与 [authority-audit](docs/medical-review/authority-audit-2026-10-15.md)。
+> 技术审查补充（2026-10-15）：Codex 第 2 轮技术审查的 5 项问题已修复（回执原在 `CLAUDE_FIX_HANDOFF.md`，该文件已由 Codex 并入第 3 轮报告后删除，原文见 git 提交 `5246f0b`）；第 3 轮发现的 R3-01（离线提示误报、缓存丢失不能自愈）已修复，回执见 [docs/audits/AUDIT_ROUND3.md](docs/audits/AUDIT_ROUND3.md)。 第 4 轮的 R4-01（200 维护页被当作首页）、R4-02（查询期间 Worker 切换导致过期提示）已修复，回执见 [docs/audits/AUDIT_ROUND4.md](docs/audits/AUDIT_ROUND4.md)。 Codex 的使用逻辑审核（U-01~U-06）与医疗内容权威来源核查（12 项）已处理，回执分别见 [docs/audits/AUDIT_USAGE_LOGIC.md](docs/audits/AUDIT_USAGE_LOGIC.md) 与 [authority-audit](docs/audits/medical-review/authority-audit-2026-10-15.md)。
 
-> 使用逻辑复审（2026-10-15，最新基线 `5e3c311`）：R5-01（练习总览直达路径绕过肌肉相关避免事项）修复通过代码与组件渲染复审；结合上一轮结论，U-01～U-06 在代码与自动检查范围内均已处理。124 项测试及生产构建通过。详见 [AUDIT_ROUND5.md](AUDIT_ROUND5.md) 文末 Codex 回执，原问题及实施记录见 [AUDIT_USAGE_LOGIC.md](AUDIT_USAGE_LOGIC.md)。未独立验收浏览器、真机或真人使用体验，也未重新核查医学来源。
+> 使用逻辑复审（2026-10-15，最新基线 `5e3c311`）：R5-01（练习总览直达路径绕过肌肉相关避免事项）修复通过代码与组件渲染复审；结合上一轮结论，U-01～U-06 在代码与自动检查范围内均已处理。124 项测试及生产构建通过。详见 [docs/audits/AUDIT_ROUND5.md](docs/audits/AUDIT_ROUND5.md) 文末 Codex 回执，原问题及实施记录见 [docs/audits/AUDIT_USAGE_LOGIC.md](docs/audits/AUDIT_USAGE_LOGIC.md)。未独立验收浏览器、真机或真人使用体验，也未重新核查医学来源。
 
 ## 1. 项目是什么
 
@@ -40,7 +40,7 @@ npm install
 npm run dev        # 开发：http://localhost:5173
 npm test           # 数据完整性测试（三语齐全、引用不悬空等）
 npm run build      # 类型检查 + 构建到 dist/
-npm run export:content   # 导出全部医疗内容到 docs/medical-review/content-export.md（可选工具，便于人工通读）
+npm run export:content   # 导出全部医疗内容到 docs/audits/medical-review/content-export.md（可选工具，便于人工通读）
 ```
 
 - 需要 Node 18+（开发时用的是 Node 24）。
@@ -109,7 +109,7 @@ tests/usageLogic.test.ts  使用逻辑回归（主要部位、症状归属、练
 tests/authorityAudit.test.ts 权威来源核查后的分级与关键措辞回归
 scripts/review-round4-repro.mjs R4-01/R4-02 回归检查（node scripts/review-round4-repro.mjs）
 scripts/review-round3-repro.ts  R3-01 回归检查（node node_modules/vite-node/vite-node.mjs scripts/review-round3-repro.ts）
-docs/medical-review/      多模型医学审核报告（见第 6 节）
+docs/audits/medical-review/      多模型医学审核报告（见第 6 节）
 ```
 
 ## 5. 内容数据模型与维护方法
@@ -140,17 +140,17 @@ docs/medical-review/      多模型医学审核报告（见第 6 节）
 
 ### 审核流程（本次执行情况见下方“审核记录”）
 1. 由 Claude Opus 5.5 编写全部医疗内容；
-2. **项目内审核只使用 Claude Opus**（产品方决定，2026-10-15 起）：按固定审核标准（安全 → 指南准确性 → 区域-肌肉映射 → 三语翻译 → 可读性）独立审核，报告存放在 `docs/medical-review/`；
-3. **当前医疗内容（v0.3）为定稿版本**：产品方决定暂不进行其他模型审核，以 Claude 编写并经 Opus 两轮审核的内容为准（2026-10-15）。如将来需要外部审核，可使用 `npm run export:content` 与 [EXTERNAL_REVIEW.md](docs/medical-review/EXTERNAL_REVIEW.md)；
-4. 汇总各报告，按“安全优先”原则修改，修改记录写入 `docs/medical-review/SUMMARY.md`；`npm test` 通过后提交。
+2. **项目内审核只使用 Claude Opus**（产品方决定，2026-10-15 起）：按固定审核标准（安全 → 指南准确性 → 区域-肌肉映射 → 三语翻译 → 可读性）独立审核，报告存放在 `docs/audits/medical-review/`；
+3. **当前医疗内容（v0.3）为定稿版本**：产品方决定暂不进行其他模型审核，以 Claude 编写并经 Opus 两轮审核的内容为准（2026-10-15）。如将来需要外部审核，可使用 `npm run export:content` 与 [EXTERNAL_REVIEW.md](docs/audits/medical-review/EXTERNAL_REVIEW.md)；
+4. 汇总各报告，按“安全优先”原则修改，修改记录写入 `docs/audits/medical-review/SUMMARY.md`；`npm test` 通过后提交。
 
 ### 审核记录
 
 | 轮次 | 审核模型 | 结果 |
 |---|---|---|
-| v0.1 → v0.2 | Claude Opus 5.5 / Sonnet 5.5 / Haiku 5.5（独立审核，同一提示） | 共发现严重 16、中等 38、轻微 42 项（含重复）；全部“严重”项已修复。逐条处理记录见 [SUMMARY.md](docs/medical-review/SUMMARY.md) |
+| v0.1 → v0.2 | Claude Opus 5.5 / Sonnet 5.5 / Haiku 5.5（独立审核，同一提示） | 共发现严重 16、中等 38、轻微 42 项（含重复）；全部“严重”项已修复。逐条处理记录见 [SUMMARY.md](docs/audits/medical-review/SUMMARY.md) |
 | — | Claude Fable 5.1 | 因账户无该模型用量额度未能完成，以 Haiku 替代 |
-| v0.2 → v0.3 | Claude Opus 5.5（第 2 轮，核对 v0.2 改动） | 严重 2、中等 11、轻微 11，全部采纳。见 [review-opus-r2.md](docs/medical-review/review-opus-r2.md) 与 SUMMARY.md 第四节 |
+| v0.2 → v0.3 | Claude Opus 5.5（第 2 轮，核对 v0.2 改动） | 严重 2、中等 11、轻微 11，全部采纳。见 [review-opus-r2.md](docs/audits/medical-review/review-opus-r2.md) 与 SUMMARY.md 第四节 |
 
 **重要**：以上审核者同属 Claude 模型家族、无法联网核对文献，独立性有限——这正是需要产品方用其他厂商模型交叉审核、并请真人医生审核的原因。SUMMARY.md 第三节列出了需要人工核实的事项。
 
@@ -175,7 +175,7 @@ docs/medical-review/      多模型医学审核报告（见第 6 节）
 
 ## 8. 联系与交接清单
 
-- [ ] 阅读本文档与 `docs/medical-review/SUMMARY.md`
+- [ ] 阅读本文档与 `docs/audits/medical-review/SUMMARY.md`
 - [ ] `npm install && npm test && npm run build` 通过
 - [ ] 在手机上实际走一遍：选部位 → 自查 → 结果 → 复制提示词
 - [ ] 确认部署目标（境内需备案）

@@ -1,5 +1,5 @@
 // 第四轮审查 R4-01 / R4-02 的回归检查。
-// 原为 Codex 编写的缺陷复现器（退出 0 = 复现成功）；修复后按 AUDIT_ROUND4.md 要求改为断言正确行为：
+// 原为 Codex 编写的缺陷复现器（退出 0 = 复现成功）；修复后按 docs/audits/AUDIT_ROUND4.md 要求改为断言正确行为：
 // 退出 0 表示两个问题均已修复。完整测试见 tests/offlineRepair.test.ts、tests/offlineMonitor.test.ts。
 // 运行：node scripts/review-round4-repro.mjs
 // 说明：与原脚本相同，使用 TypeScript 自带转译器加载当前生产模块；R4-01 使用真实 Request/Response、

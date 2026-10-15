@@ -1,5 +1,5 @@
 // 把全部医疗内容导出为一个可读的 Markdown 文件，供外部模型 / 人工审核使用。
-// 运行：npm run export:content  → docs/medical-review/content-export.md
+// 运行：npm run export:content  → docs/audits/medical-review/content-export.md
 import { writeFileSync } from 'node:fs';
 import { LANGS, type L, type LList } from '../src/data/types';
 import { REGIONS } from '../src/data/regions';
@@ -65,5 +65,5 @@ for (const lang of LANGS) {
   out.push(`### ${lang}`, '```', buildPrompt({ lang, areas: [REGIONS.find(r => r.id === 'lowerBack')!.label[lang]], flags: [], muscles: ['…'] }), '```', '');
 }
 
-writeFileSync('docs/medical-review/content-export.md', out.filter(s => s !== '').join('\n').replace(/\n(#+ )/g, '\n\n$1') + '\n');
-console.log('written docs/medical-review/content-export.md');
+writeFileSync('docs/audits/medical-review/content-export.md', out.filter(s => s !== '').join('\n').replace(/\n(#+ )/g, '\n\n$1') + '\n');
+console.log('written docs/audits/medical-review/content-export.md');

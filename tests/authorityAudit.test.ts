@@ -1,4 +1,4 @@
-// 医疗内容权威来源核查（docs/medical-review/authority-audit-2026-10-15.md）的回归测试：
+// 医疗内容权威来源核查（docs/audits/medical-review/authority-audit-2026-10-15.md）的回归测试：
 // 锁定已按权威来源修正的分级与关键措辞，防止日后误改回去。
 import { describe, expect, it } from 'vitest';
 import { RED_FLAG_MAP } from '../src/data/redFlags';

@@ -1,4 +1,4 @@
-// 离线提示监控器的事件顺序 / 竞态测试（对应 AUDIT_ROUND4.md R4-02）。
+// 离线提示监控器的事件顺序 / 竞态测试（对应 docs/audits/AUDIT_ROUND4.md R4-02）。
 // 用可控的 Promise 精确安排“查询发出 → Worker 切换 → 旧回复晚到”等顺序。
 import { describe, expect, it } from 'vitest';
 import { createOfflineMonitor, type MonitorEnv, type RegistrationLike, type WorkerLike } from '../src/offlineMonitor';
