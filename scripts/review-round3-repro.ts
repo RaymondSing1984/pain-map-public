@@ -6,11 +6,13 @@
  * 完整的单元测试见 tests/offlineRepair.test.ts。
  */
 import assert from 'node:assert/strict';
-import { handleNavigation, precacheUrls, repairPrecache, type CacheLike, type Deps } from '../src/sw/logic';
+import { handleNavigation, precacheManifest, repairPrecache, sha256Hex, type CacheLike, type Deps } from '../src/sw/logic';
 
 const scope = 'https://example.test/pain-map/';
 const indexUrl = new URL('index.html', scope).href;
-const urls = precacheUrls(scope, ['index.html']);
+const APP_HTML = '<html>ONLINE APP</html>';
+// 构建时清单：首页内容摘要（R4-01 之后补齐会校验摘要）
+const manifest = precacheManifest(scope, { 'index.html': await sha256Hex(APP_HTML) });
 const entries = new Map<string, Response>();
 const key = (r: RequestInfo | URL) => (typeof r === 'string' ? r : r instanceof URL ? r.href : r.url);
 const cache: CacheLike = {
@@ -24,7 +26,7 @@ const cache: CacheLike = {
 let online = false;
 const fetchFn = async () => {
   if (!online) throw new TypeError('Simulated network failure');
-  return new Response('<html>ONLINE APP</html>', { headers: { 'Content-Type': 'text/html' } });
+  return new Response(APP_HTML, { headers: { 'Content-Type': 'text/html' } });
 };
 const background: Promise<unknown>[] = [];
 const deps: Deps = {
@@ -32,7 +34,7 @@ const deps: Deps = {
   indexUrl,
   fetch: fetchFn,
   waitUntil: p => void background.push(p),
-  repair: () => repairPrecache(cache, urls, fetchFn),
+  repair: () => repairPrecache(cache, manifest, fetchFn),
 };
 
 await cache.put(indexUrl, new Response('<html>CACHED APP</html>'));

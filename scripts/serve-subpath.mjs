@@ -4,7 +4,8 @@
 //
 // - 把 dist/ 同时挂载到 /pain-map/ 与 /other/（模拟同一域名下的两个部署实例）；
 // - 所有响应带 Cache-Control: no-store，避免浏览器 HTTP 缓存掩盖 Service Worker 的问题；
-// - GET /__mode/500、/__mode/404 让之后的页面请求（HTML）返回对应错误码；/__mode/ok 恢复正常。
+// - GET /__mode/500、/__mode/404 让之后的页面请求（HTML）返回对应错误码；
+//   /__mode/maint 让页面请求返回 HTTP 200 的维护页；/__mode/ok 恢复正常。
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
@@ -31,7 +32,7 @@ createServer(async (req, res) => {
 
   if (url.pathname.startsWith('/__mode/')) {
     const m = url.pathname.slice('/__mode/'.length);
-    failMode = m === 'ok' ? 0 : Number(m) || 0;
+    failMode = m === 'ok' ? 0 : m === 'maint' ? 'maint' : Number(m) || 0;
     return send(200, `mode=${failMode || 'ok'}`);
   }
 
@@ -40,6 +41,7 @@ createServer(async (req, res) => {
   let rel = url.pathname.slice(mount.length) || 'index.html';
   if (rel.endsWith('/')) rel += 'index.html';
   const isPage = rel.endsWith('.html');
+  if (isPage && failMode === 'maint') return send(200, '<!doctype html><html><body>Temporarily unavailable</body></html>', types['.html']);
   if (isPage && failMode) return send(failMode, `<h1>Simulated ${failMode}</h1>`, types['.html']);
 
   const file = normalize(join(root, rel));

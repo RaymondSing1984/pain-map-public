@@ -2,7 +2,9 @@
 
 > 版本 v0.3（已完成 2 轮医学审核）· 2026-10-15 · 面向接手开发者 / 内容维护者 / 医学审核者
 
-> 技术审查补充（2026-10-15）：Codex 第 2 轮技术审查的 5 项问题已修复（回执原在 `CLAUDE_FIX_HANDOFF.md`，该文件已由 Codex 并入第 3 轮报告后删除，原文见 git 提交 `5246f0b`）；第 3 轮发现的 R3-01（离线提示误报、缓存丢失不能自愈）已修复，回执见 [AUDIT_ROUND3.md](AUDIT_ROUND3.md)。
+> 技术审查补充（2026-10-15）：Codex 第 2 轮技术审查的 5 项问题已修复（回执原在 `CLAUDE_FIX_HANDOFF.md`，该文件已由 Codex 并入第 3 轮报告后删除，原文见 git 提交 `5246f0b`）；第 3 轮发现的 R3-01（离线提示误报、缓存丢失不能自愈）已修复，回执见 [AUDIT_ROUND3.md](AUDIT_ROUND3.md)。 第 4 轮的 R4-01（200 维护页被当作首页）、R4-02（查询期间 Worker 切换导致过期提示）已修复，回执见 [AUDIT_ROUND4.md](AUDIT_ROUND4.md)。
+
+> 使用逻辑审核（2026-10-15）：另见 [AUDIT_USAGE_LOGIC.md](AUDIT_USAGE_LOGIC.md)。记录症状归属、换部位状态、急救提示时机、练习须知顺序等 6 项待处理问题；优先处理 U-03、U-04、U-05。该报告为代码与流程审查，不替代医学审核或真人验收。
 
 ## 1. 项目是什么
 
@@ -44,9 +46,10 @@ npm run export:content   # 导出全部医疗内容到 docs/medical-review/conte
 - 中国大陆部署需注意：如使用境内服务器/域名需 ICP 备案；页面不依赖任何境外 CDN 或字体（全部本地打包），境内可正常访问。
 - **GitHub Pages**：已提供 `.github/workflows/deploy.yml`，推送到 `main` 后自动测试、构建、发布（首次需在仓库 Settings → Pages 把 Source 设为 GitHub Actions）。
 - **离线**：Service Worker 由 `src/sw/sw.ts`（入口）与 `src/sw/logic.ts`（可测试的核心逻辑）组成，构建时由 `vite.config.ts` 中的 `pain-map-sw` 插件生成 `dist/sw.js`：
-  - **预缓存清单**在构建时自动生成（本次构建的全部 JS/CSS/HTML + `public/` 文件），版本号是全部文件内容的哈希；首次在线访问即完整缓存，无需第二次刷新；安装失败时下次访问自动重试。
-  - **自我修复**：预缓存在安装后可能被浏览器或用户清除，而 Worker 注册仍在、不会重新安装。每次在线导航以及页面查询状态时，Worker 会检查本版本清单并从网络补齐缺失文件；补回的 `index.html` 必须只引用本版本的资源（服务器已发布新版本时不补，等新 Worker 安装），避免新旧文件错配。
-  - **“已保存离线版本”提示的保证范围**：页面（`src/useOfflineReady.ts`）向当前激活的 Worker 发消息查询，只有 ①没有正在安装或等待中的新版本、②Worker 报告本版本文件全部在缓存中（报告前会先尝试补齐）、③当前页面的 JS/CSS 属于该版本，三者同时满足才显示。不满足时隐藏并按 3s/10s/30s/60s/5min 重试，联网、页面重新可见、Worker 更换时也会重新检查。它反映的是“查询那一刻”的状态；之后浏览器若再清除存储，提示会在下次检查时消失，但无法在清除发生的瞬间更新。
+  - **预缓存清单**在构建时自动生成（本次构建的全部 JS/CSS/HTML + `public/` 文件），并记录**每个文件内容的 SHA-256**；版本号是全部摘要的哈希。首次在线访问即完整缓存，无需第二次刷新。
+  - **内容校验**：安装、补齐、运行时缓存清单内文件时，下载内容必须与构建时摘要一致才会保存。HTTP 200 的维护页、空页面、服务器已发布的新版本文件、被代理改写的文件都会被拒绝。安装时全部文件校验通过才写入，任何一个失败则安装失败、下次访问重试。⚠️ 托管服务若会改写文件内容（例如自动压缩 HTML、注入脚本），校验将始终失败、离线功能不可用——需关闭这类改写（GitHub Pages、对象存储默认不会改写）。
+  - **自我修复**：预缓存在安装后可能被浏览器或用户清除，而 Worker 注册仍在、不会重新安装。每次在线导航以及页面查询状态时，Worker 检查清单中每个文件“存在且摘要一致”，不符合的从网络重新下载并校验；校验不通过则保持不完整、下次再试（服务器恢复正常后即可成功）。
+  - **“已保存离线版本”提示的保证范围**：页面（`src/useOfflineReady.ts` → `src/offlineMonitor.ts`）向当前激活的 Worker 发消息查询，只有 ①没有正在安装或等待中的新版本、②Worker 报告本版本文件全部存在且摘要一致（报告前会先尝试补齐）、③当前页面的 JS/CSS 属于该版本、④回复到达时该 Worker 仍是当前激活版本且查询期间没有发生更新或 Worker 更换，全部满足才显示。发生 `updatefound` / `controllerchange` 时立即隐藏并作废进行中的查询；查询期间收到的重查请求会在当前查询结束后执行。不满足时按 3s/10s/30s/60s/5min 重试，联网、页面重新可见时也会重新检查。它反映的是“查询那一刻”的状态；之后浏览器若再清除存储，提示会在下次检查时消失。
   - **缓存命名**：`painmap|<部署 scope>|<版本>`，升级时只清理本实例旧版本，不影响同域其他应用或其他路径实例（早期测试用的 `painmap-v1` 因无法确认归属不做删除）。
   - **页面请求**：网络优先，不写缓存；HTTP 错误或断网时回退到与资源同版本的预缓存页面；都没有时返回三语离线提示页。
   - 发布新版本无需任何手工改动。开发环境不注册 Service Worker。
@@ -73,7 +76,8 @@ src/
   flagState.ts            危险信号作答状态机（未作答 / 以上都没有 / 有勾选 / 需重新确认），纯函数
   sw/                     Service Worker（sw.ts 入口 + logic.ts 核心逻辑）
   offlineStatus.ts        离线提示的判断规则（纯函数）
-  useOfflineReady.ts      页面向 Worker 查询离线状态的 hook
+  useOfflineReady.ts      离线提示 hook（浏览器环境适配）
+  offlineMonitor.ts       离线提示监控器：查询失效、重查排队、过期回复丢弃（可测试）
   i18n.tsx                语言检测/切换（localStorage 记忆），设置 <html lang> 以显示正确的中/日字形
   model/bodyModel.ts      人体多边形（区域 id ↔ 坐标）、左右侧判断
   components/
@@ -95,7 +99,9 @@ src/
 tests/data.test.ts        数据完整性测试（三语校验见 tests/i18nCheck.ts，含负例测试）
 tests/flagState.test.ts   危险信号状态转换回归测试
 tests/swLogic.test.ts     离线缓存逻辑测试（真实 Response）
-tests/offlineRepair.test.ts  预缓存完整性、自我修复与离线提示判断
+tests/offlineRepair.test.ts  预缓存摘要校验、完整性、自我修复与离线提示判断
+tests/offlineMonitor.test.ts 离线提示事件顺序 / 竞态测试
+scripts/review-round4-repro.mjs R4-01/R4-02 回归检查（node scripts/review-round4-repro.mjs）
 scripts/review-round3-repro.ts  R3-01 回归检查（node node_modules/vite-node/vite-node.mjs scripts/review-round3-repro.ts）
 docs/medical-review/      多模型医学审核报告（见第 6 节）
 ```

@@ -1,39 +1,39 @@
 /// <reference lib="webworker" />
 // Service Worker 入口。由 vite.config.ts 中的 painMapServiceWorker 插件在构建时打包为 dist/sw.js，
-// 并注入 __PRECACHE__（本次构建的全部文件，相对路径）与 __VERSION__（由文件清单与全部文件内容计算的哈希）。
+// 并注入 __PRECACHE__（本次构建的全部文件：相对路径 → 内容 SHA-256）与 __VERSION__（全部摘要的哈希）。
 // 开发环境不注册 Service Worker。核心逻辑见 ./logic.ts。
 import {
   cacheName,
   cachesToDelete,
   handleAsset,
   handleNavigation,
+  installPrecache,
   offlineStatus,
-  precacheUrls,
+  precacheManifest,
   repairPrecache,
 } from './logic';
 import { OFFLINE_STATUS_REQUEST, type OfflineStatusRequest } from '../offlineStatus';
 
-declare const __PRECACHE__: string[];
+declare const __PRECACHE__: Record<string, string>;
 declare const __VERSION__: string;
 declare const self: ServiceWorkerGlobalScope;
 
 const scope = self.registration.scope;
 const CURRENT = cacheName(scope, __VERSION__);
 const indexUrl = new URL('index.html', scope).href;
-const urls = precacheUrls(scope, __PRECACHE__);
+const manifest = precacheManifest(scope, __PRECACHE__);
 const fetchFn = (r: Request) => fetch(r);
 
-/** 补齐本版本缺失的预缓存文件（失败时保持缺失，下次导航或状态查询再试） */
+/** 补齐缺失或内容不符的预缓存文件（失败时保持不完整，下次导航或状态查询再试） */
 async function repair(): Promise<string[]> {
-  return repairPrecache(await caches.open(CURRENT), urls, fetchFn);
+  return repairPrecache(await caches.open(CURRENT), manifest, fetchFn);
 }
 
 self.addEventListener('install', event => {
   event.waitUntil(
     (async () => {
-      const cache = await caches.open(CURRENT);
-      // 原子操作：任何文件失败都会让安装失败，浏览器会在下次访问时重试
-      await cache.addAll(urls.map(url => new Request(url, { cache: 'reload' })));
+      // 全部文件下载并通过摘要校验后才写入；任何失败都会让安装失败，浏览器会在下次访问时重试
+      await installPrecache(await caches.open(CURRENT), manifest, fetchFn);
       await self.skipWaiting();
     })()
   );
@@ -58,7 +58,7 @@ self.addEventListener('fetch', event => {
   event.respondWith(
     (async () => {
       const cache = await caches.open(CURRENT);
-      const deps = { fetch: fetchFn, cache, indexUrl, waitUntil: (p: Promise<unknown>) => event.waitUntil(p), repair };
+      const deps = { fetch: fetchFn, cache, indexUrl, waitUntil: (p: Promise<unknown>) => event.waitUntil(p), repair, manifest };
       return request.mode === 'navigate' ? handleNavigation(request, deps) : handleAsset(request, deps);
     })()
   );
@@ -74,7 +74,7 @@ self.addEventListener('message', event => {
     (async () => {
       const status = await offlineStatus({
         cache: await caches.open(CURRENT),
-        urls,
+        manifest,
         version: __VERSION__,
         pageAssets: data.pageAssets,
         online: self.navigator.onLine !== false,
