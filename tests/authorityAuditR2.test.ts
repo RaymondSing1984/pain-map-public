@@ -7,8 +7,39 @@ import { EXERCISE_MAP } from '../src/data/exercises';
 import { GUIDANCE_MAP } from '../src/data/guidance';
 import { UI } from '../src/data/ui';
 import { LANGS } from '../src/data/types';
+import { regionFlagsFor, visibleFlagsFor } from '../src/flagState';
 
 describe('第二轮核查', () => {
+  it('头伤安全筛查覆盖无头痛、只选择其他疼痛部位的用户，且不重复显示', () => {
+    for (const regionId of Object.keys(REGION_MAP)) {
+      const visible = visibleFlagsFor([regionId]);
+      expect(visible.has('headInjury'), regionId).toBe(true);
+      expect(visible.has('headInjuryBloodThinner'), regionId).toBe(true);
+      expect(regionFlagsFor([regionId]), regionId).not.toContain('headInjury');
+      expect(regionFlagsFor([regionId]), regionId).not.toContain('headInjuryBloodThinner');
+    }
+    expect(visibleFlagsFor([]).has('headInjuryBloodThinner')).toBe(true);
+  });
+
+  it('头伤提示不要求反复呕吐或头痛同时加重，并包含失忆', () => {
+    const t = RED_FLAG_MAP.headInjury.text;
+    expect(t.zh).toContain('即使只有一次');
+    expect(t.zh).toContain('记忆缺失');
+    expect(t.zh).not.toMatch(/反复呕吐|头痛持续并加重/);
+    expect(t.en).toContain('even once');
+    expect(t.en).toContain('memory loss');
+    expect(t.en).not.toMatch(/repeated vomiting|persists and gets worse/);
+    expect(t.ja).toContain('1回でも');
+    expect(t.ja).toContain('記憶がない');
+  });
+
+  it('通用用药说明明确氟喹诺酮肌腱症状的停药并联系医生例外', () => {
+    expect(UI.medSafety.zh).toContain('除下述情况外');
+    expect(UI.medSafety.zh).toContain('应停止服用该药、立即联系开药医生');
+    expect(UI.medSafety.en).toContain('stop that antibiotic, contact the prescriber immediately');
+    expect(UI.medSafety.ja).toContain('その薬を中止してすぐに処方医に連絡');
+  });
+
   it('1. 服用抗凝/抗血小板药者头伤单列，不以头痛为前提', () => {
     const f = RED_FLAG_MAP.headInjuryBloodThinner;
     expect(f.level).toBe('emergency');

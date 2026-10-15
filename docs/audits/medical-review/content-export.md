@@ -1,8 +1,8 @@
 # 疼痛地图 · 医疗内容导出（供审核）
-> 由 `npm run export:content` 自动生成，请勿手工编辑。源文件：`src/data/`。生成时间：2026-10-15
+> 由 `npm run export:content` 自动生成，请勿手工编辑。源文件：`src/data/`。生成时间：2026-10-16
 
 ## 1. 危险信号
-全局（每个部位都显示）：chestPain, strokeSigns, thunderclap, caudaEquina, rapidWeakness, majorTrauma, pe, acuteAbdomen, rhabdo, softTissueInfection, hotJoint, systemic, cancerHistory, nightPain, neuroDeficit, immune
+全局（每个部位都显示）：headInjury, headInjuryBloodThinner, chestPain, strokeSigns, thunderclap, caudaEquina, rapidWeakness, majorTrauma, pe, acuteAbdomen, rhabdo, softTissueInfection, hotJoint, systemic, cancerHistory, nightPain, neuroDeficit, immune
 
 ### chestPain · emergency
   - **zh**: 胸口压迫感、紧缩感或疼痛（可能很轻微或时好时坏），尤其伴有气短、出冷汗、恶心，或疼痛放射到手臂、下颌、背部；或胸部、上腹部（心窝）不适在休息时也不缓解。怀疑心脏问题时请立即呼叫急救，不要等症状持续一段时间再决定。女性、老年人和糖尿病患者也可能只表现为气短、异常疲乏、恶心或上腹不适
@@ -95,9 +95,14 @@
   - **ja**: 免疫力の低下（ステロイドの長期使用、化学療法、HIV、違法薬物の静脈注射）または骨粗しょう症があり、新しい痛みが出た
 
 ### headInjury · emergency
-  - **zh**: 头部受伤后头痛，伴呕吐、嗜睡、意识不清或抽搐；或正在服用抗凝药（如华法林、利伐沙班）的人头部受伤后出现任何头痛
-  - **en**: Headache after a head injury with vomiting, drowsiness, confusion or a seizure; or any headache after a head injury in someone taking blood thinners (such as warfarin or rivaroxaban)
-  - **ja**: 頭をぶつけた後の頭痛で、嘔吐・強い眠気・意識の混乱・けいれんを伴う、または抗凝固薬（ワルファリン、リバーロキサバンなど）を飲んでいる人が頭をぶつけた後の頭痛
+  - **zh**: 头部受伤后出现呕吐（即使只有一次）、嗜睡、意识不清、哪怕很短暂的意识丧失、受伤前后的记忆缺失、抽搐，或持续头痛（不必等到加重）。请去急诊评估；儿童呕吐的原因及是否需要头部 CT 由医生判断
+  - **en**: After a head injury: vomiting (even once), drowsiness, confusion, any loss of consciousness (even brief), memory loss for events before or after the injury, a seizure, or a persistent headache (do not wait for it to worsen). Go to the emergency department for assessment; a clinician should assess the cause of vomiting in children and decide whether a head CT is needed
+  - **ja**: 頭をぶつけた後に、嘔吐（1回でも）・強い眠気・意識の混乱・短時間でも意識を失った・けがの前後の記憶がない・けいれん、または続く頭痛がある（悪化を待たない）。救急で診察を受けてください。子どもの嘔吐の原因や頭部CTの必要性は医師が判断します
+
+### headInjuryBloodThinner · emergency
+  - **zh**: 正在服用抗凝药或抗血小板药（如华法林、利伐沙班、氯吡格雷；仅小剂量阿司匹林一种者除外）的人头部受伤，即使没有头痛或其他不适，也应去急诊评估（是否做头部 CT 由医生决定）
+  - **en**: A head injury in someone taking a blood thinner or antiplatelet drug (such as warfarin, rivaroxaban or clopidogrel; aspirin alone is the exception) — go to the emergency department to be assessed even if there is no headache or other symptom (the doctor decides whether a head CT is needed)
+  - **ja**: 抗凝固薬または抗血小板薬（ワルファリン、リバーロキサバン、クロピドグレルなど。アスピリン単独は除く）を飲んでいる人が頭をぶつけた場合は、頭痛などの症状がなくても救急で診察を受ける（頭部CTが必要かどうかは医師が判断）
 
 ### acuteGlaucoma · emergency
   - **zh**: 一侧眼睛剧痛、发红，同时视力突然模糊、看灯光有彩色光圈，伴恶心或呕吐（可能是急性青光眼）
@@ -155,9 +160,9 @@
   - **ja**: 肩の前やひじの前で突然「ブチッ」と激痛が走り、その後上腕にこぶやへこみ、あざが出た
 
 ### scaphoid · urgent
-  - **zh**: 摔倒手撑地后，拇指根部的手腕处（“鼻烟窝”）压痛或肿胀（可能是手舟骨骨折，即使能活动也需要拍片）
-  - **en**: After falling on an outstretched hand, tenderness or swelling at the base of the thumb on the wrist (possible scaphoid fracture — needs an X-ray even if you can move it)
-  - **ja**: 手をついて転んだ後、手首の親指の付け根（嗅ぎたばこ窩）の圧痛や腫れ（舟状骨骨折の可能性。動かせてもレントゲンが必要）
+  - **zh**: 摔倒手撑地后，拇指根部的手腕处（“鼻烟窝”）压痛或肿胀（可能是手舟骨骨折，即使能活动也需要及时评估和影像检查；第一次 X 线正常也不能完全排除，仍怀疑时应固定保护手腕，并按医生安排复查或做 MRI）
+  - **en**: After falling on an outstretched hand, tenderness or swelling at the base of the thumb on the wrist (possible scaphoid fracture — needs prompt assessment and imaging even if you can move it; a normal first X-ray does not fully rule it out, so if it is still suspected keep the wrist protected and splinted and follow your doctor’s plan for a repeat X-ray or MRI)
+  - **ja**: 手をついて転んだ後、手首の親指の付け根（嗅ぎたばこ窩）の圧痛や腫れ（舟状骨骨折の可能性。動かせても早めの診察と画像検査が必要です。最初のレントゲンが正常でも完全には否定できないため、疑いが残る間は手首を固定して守り、医師の指示で再撮影やMRIを受ける）
 
 ### handInfection · emergency
   - **zh**: 手指或手掌红肿、发热、剧痛，手指半弯着、一伸直就剧痛，或红肿迅速扩散、伴发热
@@ -269,10 +274,10 @@
   - **en**: After an injury the knee swells quickly, locks (cannot straighten), gives way, or you cannot bear weight on it (see a doctor the same day; if the knee is visibly deformed, or the lower leg turns cold, pale or numb, go to the emergency department now)
   - **ja**: けがの後、ひざがすぐに腫れた、引っかかって伸ばせない、ガクッと崩れる、体重をかけられない（当日中に受診。ひざが明らかに変形している、すねから下が冷たく白い・しびれる場合はすぐ救急へ）
 
-### ankleInjury · urgent
-  - **zh**: 扭伤后无法走 4 步，或踝骨/足部骨头上有明显压痛（可能骨折，需拍片）
-  - **en**: After a twist you cannot take 4 steps, or the ankle or foot bones are tender to press (possible fracture — needs an X-ray)
-  - **ja**: ひねった後に4歩歩けない、またはくるぶしや足の骨を押すと強く痛む（骨折の可能性：レントゲンが必要）
+### ankleInjury · sameDay
+  - **zh**: 受伤后完全不能负重，或走不了 4 步（可能骨折，请当天就医评估；脚明显变形、听到骨头断裂声、麻木刺痛，或脚发白发青发冷请立即去急诊）。踝或足中段的特定骨点按压明显疼痛时，医生也可能安排拍片
+  - **en**: After an injury you cannot put any weight on the foot or cannot take 4 steps (possible fracture — see a doctor today; go to the emergency department now if the foot looks deformed, you heard a crack, it is numb or tingling, or it is pale, blue or cold). Marked tenderness over particular bony points of the ankle or midfoot may also lead to an X-ray
+  - **ja**: けがの後に全く体重をかけられない、または4歩歩けない（骨折の可能性。当日中に受診。足が明らかに変形している、骨が折れる音がした、しびれ・ピリピリ感がある、足が白い・青い・冷たい場合はすぐ救急へ）。くるぶしや足の中央部の特定の骨を押して強く痛むときも、レントゲンが必要になることがあります
 
 ### achillesRupture · sameDay
   - **zh**: 脚跟后方突然“啪”一声或像被踢了一下，之后无法踮脚（可能是跟腱断裂，请当天就医，最迟不超过次日；期间尽量不负重）
@@ -280,21 +285,21 @@
   - **ja**: かかとの後ろで突然「バチッ」と音がした、または蹴られたような感覚があり、その後つま先立ちができない（アキレス腱断裂の可能性。今日中、遅くとも翌日には受診し、それまでできるだけ体重をかけない）
 
 ### stressFracture · urgent
-  - **zh**: 骨头上一个点的明显压痛，跑跳时加重，休息时也痛（可能是疲劳性骨折）
-  - **en**: Sharp tenderness on one spot of the bone that worsens with running or jumping and also hurts at rest (possible stress fracture)
-  - **ja**: 骨の一点を押すと強く痛み、走ったり跳んだりで悪化し、安静時も痛む（疲労骨折の可能性）
+  - **zh**: 骨头上一个点持续或反复的明显压痛，跑跳或负重时疼痛（可能是疲劳性骨折）。早期休息后疼痛可能缓解，不能因此排除；请先停止跑跳等冲击活动并尽快评估，无法正常负重或髋/腹股沟严重疼痛时应更快就医
+  - **en**: Persistent or recurring sharp tenderness on one spot of a bone, with pain on running, jumping or bearing weight (possible stress fracture). Early on the pain can ease with rest, so that does not rule it out — stop impact activity and get it checked soon; if you cannot walk normally or have severe hip or groin pain, get seen sooner
+  - **ja**: 骨の一点を押すと続けて、または繰り返し強く痛み、走る・跳ぶ・体重をかけると痛む（疲労骨折の可能性）。初期は安静で痛みが和らぐことがあり、それだけでは否定できません。ジャンプやランニングなどの衝撃を伴う活動をやめて早めに受診し、普通に歩けない、股関節・鼠径部の強い痛みがある場合はさらに急いでください
 
 ### diabeticFoot · sameDay
-  - **zh**: 糖尿病患者足部疼痛并伴有伤口、发红、肿胀或发热（伴发烧或精神差时请去急诊）
-  - **en**: Foot pain in someone with diabetes, together with a wound, redness, swelling or warmth (go to the emergency department if there is also fever or you feel very unwell)
-  - **ja**: 糖尿病のある人の足の痛みで、傷・赤み・腫れ・熱感を伴う（発熱がある、ぐったりしている場合は救急へ）
+  - **zh**: 糖尿病患者足部新出现伤口、发红、肿胀、发热、颜色改变或变形，无论是否疼痛（神经病变可使严重足病不痛；怀疑 Charcot 足时请不要负重；伴发烧、精神差，或脚发黑、发冷时请去急诊）
+  - **en**: In someone with diabetes, a new foot wound, redness, swelling, warmth, colour change or deformity — whether or not it hurts (nerve damage can hide pain in a serious foot problem; if a Charcot foot is possible, keep weight off it; go to the emergency department if there is fever, you feel very unwell, or the foot turns black or cold)
+  - **ja**: 糖尿病のある人の足に、新しい傷・赤み・腫れ・熱感・色の変化・変形が出た場合は、痛みの有無にかかわらず（神経障害のため重い足の病気でも痛まないことがあります。シャルコー足の可能性があるときは体重をかけない。発熱、ぐったりしている、足が黒い・冷たい場合は救急へ）
 
 ## 2. 体表区域
 
 ### headFront · 额头、太阳穴、面部 / Forehead, temples, face / 額・こめかみ・顔
 - 指南分组：headNeck
 - 候选肌肉：颞肌(local)、咬肌(local)、斜方肌上部(referred)、枕下肌群(referred)、胸锁乳突肌(referred)
-- 区域危险信号：thunderclap, neckArtery, acuteGlaucoma, feverStiffNeck, headInjury, gca, preeclampsia, progressiveHeadache, shinglesEye, cardiacExertion
+- 区域危险信号：thunderclap, neckArtery, acuteGlaucoma, feverStiffNeck, headInjury, headInjuryBloodThinner, gca, preeclampsia, progressiveHeadache, shinglesEye, cardiacExertion
 - 也可能不是肌肉
   - **zh**: 头面部疼痛也常见于偏头痛、鼻窦炎、牙齿问题、眼部问题，以及止痛药吃得过多（单一成分止痛药每月 15 天以上，或复方止痛药、含可待因的药、曲坦类每月 10 天以上，持续超过 3 个月）导致的“药物过度使用性头痛”。牙痛样疼痛请先看牙医。平常的高血压一般不会引起头痛，只有血压急剧、严重升高时才会（量到血压很高并伴头痛、视物模糊或胸痛时应立即就医）。
   - **en**: Head and face pain is also common with migraine, sinusitis, dental problems, eye problems, and "medication-overuse headache" from taking simple painkillers on 15 or more days a month, or combination painkillers, codeine-containing products or triptans on 10 or more days a month, for over 3 months. For toothache-like pain, see a dentist first. Everyday high blood pressure does not usually cause headaches — only a sudden, severe rise does (if your measured blood pressure is very high with headache, blurred vision or chest pain, seek care immediately).
@@ -429,7 +434,7 @@
 ### headBack · 后脑勺 / Back of the head / 後頭部
 - 指南分组：headNeck
 - 候选肌肉：枕下肌群(local)、斜方肌上部(referred)、胸锁乳突肌(referred)
-- 区域危险信号：thunderclap, neckArtery, feverStiffNeck, headInjury, gca, preeclampsia, progressiveHeadache
+- 区域危险信号：thunderclap, neckArtery, feverStiffNeck, headInjury, headInjuryBloodThinner, gca, preeclampsia, progressiveHeadache
 - 也可能不是肌肉
   - **zh**: 后脑勺痛也可能来自颈椎关节（颈源性头痛）或枕神经痛（电击样刺痛）。不能凭“后脑勺痛”判断是高血压引起的；只有血压急剧、严重升高时才会导致头痛。
   - **en**: Pain at the back of the head may also come from the neck joints (cervicogenic headache) or occipital neuralgia (electric, stabbing pain). Pain at the back of the head does not mean high blood pressure — only a sudden, severe rise in blood pressure causes headache.
@@ -2936,6 +2941,10 @@
   - **zh**: 每侧保持 20–30 秒，重复 2–3 次，每天 1–2 轮
   - **en**: Hold 20–30 seconds each side, repeat 2–3 times, 1–2 rounds a day
   - **ja**: 片側20〜30秒キープ、2〜3回、1日1〜2セット
+- 注意
+  - **zh**: 跟腱靠近脚跟骨的附着点处疼痛者：向下压脚跟、增加脚踝上翘的拉伸可能加重该处不适，请先让康复治疗师或医生调整；拉伸时该处疼痛加重就停止。
+  - **en**: If the pain is where the Achilles tendon attaches to the heel bone: stretches that press the heel down and increase ankle upward bend may aggravate it, so ask a physiotherapist or doctor to adjust them first; stop if the stretch makes that spot hurt more.
+  - **ja**: アキレス腱がかかとの骨につく部分が痛む場合：かかとを床に押しつけて足首をより反らせるストレッチは悪化させることがあるため、先に理学療法士や医師に調整してもらってください。その部分の痛みが強まるなら中止します。
 
 ### calfStretchBent · stretch · 小腿拉伸（屈膝，比目鱼肌） / Calf stretch, bent knee (soleus) / ふくらはぎのストレッチ・ひざを曲げて（ヒラメ筋）
 - 步骤
@@ -2955,6 +2964,10 @@
   - **zh**: 每侧保持 20–30 秒，重复 2–3 次，每天 1–2 轮
   - **en**: Hold 20–30 seconds each side, repeat 2–3 times, 1–2 rounds a day
   - **ja**: 片側20〜30秒キープ、2〜3回、1日1〜2セット
+- 注意
+  - **zh**: 跟腱靠近脚跟骨的附着点处疼痛者：向下压脚跟、增加脚踝上翘的拉伸可能加重该处不适，请先让康复治疗师或医生调整；拉伸时该处疼痛加重就停止。
+  - **en**: If the pain is where the Achilles tendon attaches to the heel bone: stretches that press the heel down and increase ankle upward bend may aggravate it, so ask a physiotherapist or doctor to adjust them first; stop if the stretch makes that spot hurt more.
+  - **ja**: アキレス腱がかかとの骨につく部分が痛む場合：かかとを床に押しつけて足首をより反らせるストレッチは悪化させることがあるため、先に理学療法士や医師に調整してもらってください。その部分の痛みが強まるなら中止します。
 
 ### heelRaise · strength · 提踵（小腿力量） / Heel raise (calf strengthening) / かかと上げ（ふくらはぎの筋トレ）
 - 步骤
@@ -3126,17 +3139,17 @@
 - 建议
   - **zh**:
     - 网球肘、高尔夫球肘多数会自行好转，核心是调整用力方式 + 循序渐进的前臂力量训练，前臂加压护带可短期缓解。
-    - 激素注射短期可能止痛，但研究显示长期效果更差、复发更多，应谨慎考虑。
+    - 网球肘（肘外侧痛）：一项针对持续超过 6 周的网球肘的随机试验显示，激素注射短期可能止痛，但长期恢复更差、复发更多，应谨慎考虑；这一结论不能直接套用到高尔夫球肘、腕管综合征等其他问题。
     - 重复性工作中每隔一段时间做短暂休息和拉伸。
     - 拇指、食指、中指麻木且夜间加重，多为腕管综合征：夜间佩戴手腕中立位支具有帮助；持续麻木、手无力或拇指根部肌肉萎缩应就医。
   - **en**:
     - Tennis and golfer's elbow usually get better on their own. The core treatment is changing how you load the arm plus gradual forearm strengthening; a forearm strap can help in the short term.
-    - Steroid injections may ease pain briefly, but research shows worse long-term results and more recurrence, so consider them carefully.
+    - Tennis elbow (outer elbow pain): in a randomised trial of tennis elbow lasting more than 6 weeks, steroid injections eased pain briefly but led to worse long-term recovery and more recurrence, so consider them carefully. This finding should not be assumed to apply to golfer’s elbow, carpal tunnel syndrome or other problems.
     - Take short breaks and stretch regularly during repetitive work.
     - Numbness in the thumb, index and middle fingers that is worse at night is usually carpal tunnel syndrome: a wrist splint at night helps. Constant numbness, hand weakness or wasting of the muscle at the base of the thumb needs a doctor.
   - **ja**:
     - テニス肘やゴルフ肘の多くは自然に良くなります。中心となるのは腕の使い方の工夫と段階的な前腕の筋トレで、前腕バンドは短期的に役立ちます。
-    - ステロイド注射は一時的に痛みを和らげることがありますが、長期的な結果が悪く再発が多いという研究があり、慎重に検討すべきです。
+    - テニス肘（ひじの外側の痛み）：6週間以上続くテニス肘を対象としたランダム化試験では、ステロイド注射は一時的に痛みを和らげましたが、長期的な回復が悪く再発が多くなりました。慎重に検討してください。この結果をゴルフ肘や手根管症候群など他の問題にそのまま当てはめることはできません。
     - 繰り返しの作業中は、こまめに短い休憩とストレッチを入れます。
     - 親指・人差し指・中指のしびれが夜に悪化するのは手根管症候群が多く、夜間の手首装具が役立ちます。しびれが続く、手に力が入らない、親指の付け根の筋肉がやせてきた場合は受診してください。
 - 出处：
@@ -3266,7 +3279,7 @@
     - ある程度歩くとふくらはぎが痛み、休むと治まる場合（特に喫煙者や糖尿病の人）は血流の問題の可能性があり受診してください。
 - 出处：
   - JOSPT Clinical Practice Guideline: Heel Pain – Plantar Fasciitis, revision (Koc et al., 2023)
-  - JOSPT Clinical Practice Guideline: Achilles Pain, Stiffness, and Muscle Power Deficits – Midportion Achilles Tendinopathy, revision (Martin et al., 2018)
+  - JOSPT Clinical Practice Guideline: Achilles Pain, Stiffness, and Muscle Power Deficits – Midportion Achilles Tendinopathy, revision 2024 (Chimenti et al., J Orthop Sports Phys Ther 2024;54(12):CPG1-CPG32, doi:10.2519/jospt.2024.0302; midportion only)
   - JOSPT Clinical Practice Guideline: Ankle Stability and Movement Coordination Impairments – Lateral Ankle Ligament Sprains, revision (Martin et al., 2021)
   - Ottawa Ankle Rules (Stiell IG et al., Ann Emerg Med 1992)
 

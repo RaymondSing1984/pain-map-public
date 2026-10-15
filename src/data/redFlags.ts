@@ -175,9 +175,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'headInjury',
     level: 'emergency',
     text: {
-      zh: '头部受伤后出现反复呕吐、嗜睡、意识不清、哪怕很短暂的意识丧失、抽搐，或头痛持续并加重',
-      en: 'After a head injury: repeated vomiting, drowsiness, confusion, any loss of consciousness (even brief), a seizure, or a headache that persists and gets worse',
-      ja: '頭をぶつけた後に、繰り返す嘔吐・強い眠気・意識の混乱・短時間でも意識を失った・けいれん、または続いて悪化する頭痛がある',
+      zh: '头部受伤后出现呕吐（即使只有一次）、嗜睡、意识不清、哪怕很短暂的意识丧失、受伤前后的记忆缺失、抽搐，或持续头痛（不必等到加重）。请去急诊评估；儿童呕吐的原因及是否需要头部 CT 由医生判断',
+      en: 'After a head injury: vomiting (even once), drowsiness, confusion, any loss of consciousness (even brief), memory loss for events before or after the injury, a seizure, or a persistent headache (do not wait for it to worsen). Go to the emergency department for assessment; a clinician should assess the cause of vomiting in children and decide whether a head CT is needed',
+      ja: '頭をぶつけた後に、嘔吐（1回でも）・強い眠気・意識の混乱・短時間でも意識を失った・けがの前後の記憶がない・けいれん、または続く頭痛がある（悪化を待たない）。救急で診察を受けてください。子どもの嘔吐の原因や頭部CTの必要性は医師が判断します',
     },
   },
   {
@@ -534,6 +534,9 @@ export const RED_FLAGS: RedFlag[] = [
 ];
 
 export const GLOBAL_RED_FLAGS = [
+  // 頭部が痛まない転倒・頭部外傷でも、選択部位にかかわらず確認する。
+  'headInjury',
+  'headInjuryBloodThinner',
   'chestPain',
   'strokeSigns',
   'thunderclap',
