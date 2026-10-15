@@ -16,11 +16,14 @@ export function ExerciseItem({
   open,
   onToggle,
   related,
+  relatedMuscles,
 }: {
   ex: Exercise;
   open: boolean;
   onToggle: (open: boolean) => void;
   related?: string;
+  /** 总览入口：相关肌肉（已按 id 去重），其“避免”事项随条目展示，不必先展开肌肉卡片（R5-01） */
+  relatedMuscles?: Muscle[];
 }) {
   const { t, tl } = useLang();
   return (
@@ -59,6 +62,24 @@ export function ExerciseItem({
               </strong>
               {t(ex.caution)}
             </p>
+          )}
+          {relatedMuscles && relatedMuscles.length > 0 && (
+            <div className="related-avoid">
+              <h5>{t(UI.relatedAvoidTitle)}</h5>
+              <p className="small muted">{t(UI.relatedAvoidNote)}</p>
+              {relatedMuscles.map(m => (
+                <div key={m.id}>
+                  <p className="small">
+                    <strong>{t(m.name)}</strong>
+                  </p>
+                  <ul className="avoid-list">
+                    {tl(m.avoid).map((a, i) => (
+                      <li key={i}>{a}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           )}
         </div>
       </div>
@@ -173,6 +194,7 @@ export function ExerciseOverview({
               open={openIds.has(item.exercise)}
               onToggle={o => setOpen(item.exercise, o)}
               related={related}
+              relatedMuscles={[...new Set(item.refs.map(r => r.muscle))].map(id => MUSCLE_MAP[id])}
             />
           );
         })}

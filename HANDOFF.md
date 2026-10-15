@@ -4,7 +4,7 @@
 
 > 技术审查补充（2026-10-15）：Codex 第 2 轮技术审查的 5 项问题已修复（回执原在 `CLAUDE_FIX_HANDOFF.md`，该文件已由 Codex 并入第 3 轮报告后删除，原文见 git 提交 `5246f0b`）；第 3 轮发现的 R3-01（离线提示误报、缓存丢失不能自愈）已修复，回执见 [AUDIT_ROUND3.md](AUDIT_ROUND3.md)。 第 4 轮的 R4-01（200 维护页被当作首页）、R4-02（查询期间 Worker 切换导致过期提示）已修复，回执见 [AUDIT_ROUND4.md](AUDIT_ROUND4.md)。 Codex 的使用逻辑审核（U-01~U-06）与医疗内容权威来源核查（12 项）已处理，回执分别见 [AUDIT_USAGE_LOGIC.md](AUDIT_USAGE_LOGIC.md) 与 [authority-audit](docs/medical-review/authority-audit-2026-10-15.md)。
 
-> 使用逻辑审核（2026-10-15）：另见 [AUDIT_USAGE_LOGIC.md](AUDIT_USAGE_LOGIC.md)。记录症状归属、换部位状态、急救提示时机、练习须知顺序等 6 项待处理问题；优先处理 U-03、U-04、U-05。该报告为代码与流程审查，不替代医学审核或真人验收。
+> 使用逻辑复审（2026-10-15，基线 `5fdf83d`）：U-01、U-02、U-03、U-04、U-06 在代码与自动检查范围内通过；U-05 部分完成，仍需处理 R5-01（练习总览直达路径绕过肌肉相关避免事项）。详见 [AUDIT_ROUND5.md](AUDIT_ROUND5.md)，原问题及 Claude 回执见 [AUDIT_USAGE_LOGIC.md](AUDIT_USAGE_LOGIC.md)。本轮未重新验收医学来源、浏览器或真机。
 
 ## 1. 项目是什么
 

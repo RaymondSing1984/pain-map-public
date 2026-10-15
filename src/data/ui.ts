@@ -213,6 +213,12 @@ export const UI = {
   },
   relatedTo: { zh: '相关', en: 'Related to', ja: '関連' },
   listSep: { zh: '；', en: '; ', ja: '、' },
+  relatedAvoidTitle: { zh: '相关肌肉的避免事项', en: 'Avoid notes for the related muscles', ja: '関連する筋肉の避けること' },
+  relatedAvoidNote: {
+    zh: '以下摘自上方对应肌肉卡片的“避免”部分，不是这个动作新增的禁忌；请按各自说明的适用情形判断。',
+    en: 'Copied from the "Avoid" section of each muscle card above. They are not new restrictions for this exercise; read each one in its own context.',
+    ja: '上の各筋肉カードの「避けること」からの抜粋です。この運動に新しく加わった禁忌ではありません。それぞれの内容に沿って判断してください。',
+  },
   tips: { zh: '日常建议', en: 'Everyday tips', ja: '日常のポイント' },
   avoid: { zh: '避免', en: 'Avoid', ja: '避けること' },
   dose: { zh: '频率', en: 'How much', ja: '回数・頻度' },
