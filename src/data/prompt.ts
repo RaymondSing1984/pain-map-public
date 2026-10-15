@@ -4,7 +4,7 @@ import type { Lang, LList } from './types';
 
 export interface PromptInput {
   lang: Lang;
-  /** 已格式化的部位描述，例如 “腰部（下背部）（左侧）” */
+  /** 已格式化的部位描述，例如 “腰部（左侧）”；第一个是主要部位，症状问题只针对它 */
   areas: string[];
   duration?: string;
   severity?: string;
@@ -24,10 +24,11 @@ const T = {
     ja: '慎重な健康情報アシスタントとして（あなたは私の主治医ではありません）答えてください。私は医学の知識がなく、今はすぐに医師にかかることが難しい状況です。痛みの考えられる原因を一緒に考え、主要な診療ガイドラインに基づいた安全なセルフケアの助言をください。ただし、受診が難しいからといって受診の助言の基準は下げないでください。救急や当日受診が必要な可能性があれば、最初の一文ではっきり伝え、受診の代わりになるセルフケアは示さないでください。',
   },
   situation: { zh: '【我的情况】', en: '[My situation]', ja: '【私の状況】' },
-  areas: { zh: '疼痛部位', en: 'Where it hurts', ja: '痛む場所' },
-  duration: { zh: '持续时间', en: 'How long', ja: '期間' },
-  severity: { zh: '疼痛程度', en: 'Severity', ja: '痛みの強さ' },
-  onset: { zh: '起因', en: 'How it started', ja: 'きっかけ' },
+  areas: { zh: '主要疼痛部位', en: 'Main painful area', ja: '主に痛む場所' },
+  otherAreas: { zh: '其他疼痛部位（情况可能不同，详见补充说明）', en: 'Other painful areas (may differ — see additional details)', ja: 'ほかに痛む場所（状況が異なる場合あり。補足を参照）' },
+  duration: { zh: '主要部位疼了多久', en: 'Main area — how long', ja: '主な部位の期間' },
+  severity: { zh: '主要部位疼痛程度', en: 'Main area — severity', ja: '主な部位の痛みの強さ' },
+  onset: { zh: '主要部位的起因', en: 'Main area — how it started', ja: '主な部位のきっかけ' },
   age: { zh: '年龄段', en: 'Age group', ja: '年齢層' },
   unknown: { zh: '未填写', en: 'not given', ja: '未回答' },
   flagsNone: { zh: '危险信号自查：网页列出的危险信号都没有', en: 'Warning-sign check: none of the listed warning signs apply', ja: '危険なサインのチェック：表示された危険なサインはどれも当てはまらない' },
@@ -41,6 +42,7 @@ const T = {
 
 const EXTRA_FIELDS: LList = {
   zh: [
+    '其他部位各自的情况（疼了多久、怎么开始的，如果和主要部位不同请分别写）：',
     '具体年龄：',
     '性别：',
     '疼痛的感觉（酸痛 / 刺痛 / 烧灼 / 沿某处放射 / 麻木）：',
@@ -53,6 +55,7 @@ const EXTRA_FIELDS: LList = {
     '已经尝试过的方法及效果：',
   ],
   en: [
+    'Other areas, each described separately (how long, how it started — if different from the main area):',
     'Exact age:',
     'Sex:',
     'What the pain feels like (aching / sharp / burning / shooting along somewhere / numb):',
@@ -65,6 +68,7 @@ const EXTRA_FIELDS: LList = {
     'What I have already tried and how it worked:',
   ],
   ja: [
+    'ほかの部位それぞれの状況（期間・きっかけが主な部位と違う場合は部位ごとに）：',
     '年齢：',
     '性別：',
     '痛みの感じ（だるい／刺すような／焼けるような／どこかへ走る／しびれ）：',
@@ -120,7 +124,8 @@ export function buildPrompt(p: PromptInput): string {
   const list = (xs: string[]) => xs.join(l === 'en' ? '; ' : '；');
   const lines: string[] = [];
   lines.push(T.intro[l], '', T.situation[l]);
-  lines.push(`- ${T.areas[l]}${sep}${list(p.areas)}`);
+  lines.push(`- ${T.areas[l]}${sep}${p.areas[0] ?? T.unknown[l]}`);
+  if (p.areas.length > 1) lines.push(`- ${T.otherAreas[l]}${sep}${list(p.areas.slice(1))}`);
   lines.push(`- ${T.duration[l]}${sep}${p.duration ?? T.unknown[l]}`);
   lines.push(`- ${T.severity[l]}${sep}${p.severity ?? T.unknown[l]}`);
   lines.push(`- ${T.onset[l]}${sep}${p.onset ?? T.unknown[l]}`);

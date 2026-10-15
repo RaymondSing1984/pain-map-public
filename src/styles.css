@@ -807,3 +807,55 @@ button {
   font-weight: 600;
   margin: 0 0 6px;
 }
+
+/* —— 主要部位（U-02） —— */
+.selected-list li + li {
+  margin-top: 6px;
+}
+.selected-list li:not(.main) {
+  background: var(--surface-2);
+}
+.row-actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.badge.main-badge {
+  background: var(--accent);
+  color: var(--accent-text);
+  margin-right: 4px;
+}
+.questions-for {
+  background: var(--accent-soft);
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin-bottom: 12px;
+}
+
+/* —— 自查区域内的急救提示（U-04） —— */
+.alert.inline {
+  margin: 12px 0;
+  scroll-margin: 80px;
+}
+
+/* —— 练习名称链接与总览（U-06） —— */
+.exercise-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+a.chip {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text);
+}
+.exercise-overview .exercise {
+  scroll-margin-top: 72px;
+}
+.related {
+  margin-bottom: 6px;
+}
+.results-note {
+  border-left-color: var(--accent);
+}

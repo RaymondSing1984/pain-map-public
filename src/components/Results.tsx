@@ -4,13 +4,27 @@ import { UI } from '../data/ui';
 import { MUSCLE_MAP } from '../data/muscles';
 import { EXERCISE_MAP } from '../data/exercises';
 import type { Exercise, Muscle, RegionMuscle } from '../data/types';
+import type { OverviewItem } from '../exerciseOverview';
 import { BodyMap, viewsOf } from './BodyMap';
 import { Pictogram } from './Pictogram';
 
-export function ExerciseItem({ ex }: { ex: Exercise }) {
+/** 练习总览中某个练习条目的 DOM id（肌肉卡片里的练习名称链接到这里） */
+export const exerciseAnchor = (id: string) => `exercise-${id}`;
+
+export function ExerciseItem({
+  ex,
+  open,
+  onToggle,
+  related,
+}: {
+  ex: Exercise;
+  open: boolean;
+  onToggle: (open: boolean) => void;
+  related?: string;
+}) {
   const { t, tl } = useLang();
   return (
-    <details className="exercise">
+    <details className="exercise" id={exerciseAnchor(ex.id)} open={open} onToggle={e => onToggle((e.currentTarget as HTMLDetailsElement).open)}>
       <summary>
         <span className={`kind kind-${ex.kind}`}>{t(UI.kinds[ex.kind])}</span>
         <span className="exercise-name">{t(ex.name)}</span>
@@ -18,18 +32,31 @@ export function ExerciseItem({ ex }: { ex: Exercise }) {
       <div className="exercise-body">
         {ex.pose && <Pictogram pose={ex.pose} label={t(ex.name)} />}
         <div>
+          {related && (
+            <p className="related small muted">
+              {t(UI.relatedTo)}
+              {t(UI.colon)}
+              {related}
+            </p>
+          )}
           <ol className="steps">
             {tl(ex.steps).map((s, i) => (
               <li key={i}>{s}</li>
             ))}
           </ol>
           <p className="dose">
-            <strong>{t(UI.dose)}{t(UI.colon)}</strong>
+            <strong>
+              {t(UI.dose)}
+              {t(UI.colon)}
+            </strong>
             {t(ex.dose)}
           </p>
           {ex.caution && (
             <p className="caution">
-              <strong>{t(UI.caution)}{t(UI.colon)}</strong>
+              <strong>
+                {t(UI.caution)}
+                {t(UI.colon)}
+              </strong>
               {t(ex.caution)}
             </p>
           )}
@@ -39,7 +66,11 @@ export function ExerciseItem({ ex }: { ex: Exercise }) {
   );
 }
 
-export function MuscleCard({ rm, muscle }: { rm: RegionMuscle; muscle: Muscle }) {
+/**
+ * 肌肉卡片。展开后的顺序：常见诱因 → 简单自查 → 避免 → 日常建议 → 相关练习（只列名称，
+ * 点击跳到下方“练习总览”中的完整说明，避免同一动作在多张卡片里重复出现，U-05 / U-06）。
+ */
+export function MuscleCard({ rm, muscle, onOpenExercise }: { rm: RegionMuscle; muscle: Muscle; onOpenExercise: (id: string) => void }) {
   const { t, tl } = useLang();
   const [open, setOpen] = useState(false);
   const views = viewsOf(muscle.showOn);
@@ -80,30 +111,77 @@ export function MuscleCard({ rm, muscle }: { rm: RegionMuscle; muscle: Muscle })
               <p>{t(muscle.check)}</p>
             </>
           )}
-          <h5>{t(UI.exercises)}</h5>
-          <div className="exercise-list">
-            {muscle.exercises.map(id => (
-              <ExerciseItem key={id} ex={EXERCISE_MAP[id]} />
-            ))}
-          </div>
-          <h5>{t(UI.tips)}</h5>
-          <ul>
-            {tl(muscle.tips).map((c, i) => (
-              <li key={i}>{c}</li>
-            ))}
-          </ul>
           <h5>{t(UI.avoid)}</h5>
           <ul className="avoid-list">
             {tl(muscle.avoid).map((c, i) => (
               <li key={i}>{c}</li>
             ))}
           </ul>
+          <h5>{t(UI.tips)}</h5>
+          <ul>
+            {tl(muscle.tips).map((c, i) => (
+              <li key={i}>{c}</li>
+            ))}
+          </ul>
+          <h5>{t(UI.exercises)}</h5>
+          <p className="small muted">{t(UI.exercisesInOverview)}</p>
+          <div className="exercise-chips">
+            {muscle.exercises.map(id => (
+              <a
+                key={id}
+                className="chip"
+                href={`#${exerciseAnchor(id)}`}
+                onClick={e => {
+                  e.preventDefault();
+                  onOpenExercise(id);
+                }}
+              >
+                {t(EXERCISE_MAP[id].name)}
+              </a>
+            ))}
+          </div>
         </div>
       )}
     </article>
   );
 }
 
+/** 去重后的练习总览（U-06） */
+export function ExerciseOverview({
+  items,
+  openIds,
+  setOpen,
+  areaText,
+}: {
+  items: OverviewItem[];
+  openIds: Set<string>;
+  setOpen: (id: string, open: boolean) => void;
+  areaText: (region: string) => string;
+}) {
+  const { t } = useLang();
+  return (
+    <section className="card exercise-overview" id="exercise-overview">
+      <h3>{t(UI.overviewTitle)}</h3>
+      <p className="muted">{t(UI.overviewIntro)}</p>
+      <div className="exercise-list">
+        {items.map(item => {
+          const related = item.refs.map(r => `${areaText(r.region)} · ${t(MUSCLE_MAP[r.muscle].name)}`).join(t(UI.listSep));
+          return (
+            <ExerciseItem
+              key={item.exercise}
+              ex={EXERCISE_MAP[item.exercise]}
+              open={openIds.has(item.exercise)}
+              onToggle={o => setOpen(item.exercise, o)}
+              related={related}
+            />
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
 export function muscleOf(id: string): Muscle {
   return MUSCLE_MAP[id];
 }
+

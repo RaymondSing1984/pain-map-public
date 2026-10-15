@@ -289,9 +289,9 @@ export const MUSCLES: Muscle[] = [
     },
     exercises: ['bicepsStretch', 'pendulum', 'wallSlide', 'heat'],
     tips: {
-      zh: ['提物时贴近身体', '训练量每周增加不超过约 10%'],
-      en: ['Carry things close to your body', 'Increase training by no more than about 10% a week'],
-      ja: ['物は体の近くで持つ', 'トレーニング量の増加は1週間に約10%まで'],
+      zh: ['提物时贴近身体', '训练量根据疼痛和次日反应逐步增加（“每周增加约 10%”只是经验参考，不能保证预防损伤）'],
+      en: ['Carry things close to your body', 'Increase training gradually based on pain and how you feel the next day ("about 10% a week" is only a rule of thumb and does not guarantee you will avoid injury)'],
+      ja: ['物は体の近くで持つ', 'トレーニング量は痛みや翌日の反応を見ながら少しずつ増やす（「1週間に約10%」は経験的な目安にすぎず、けがを防げる保証はありません）'],
     },
     avoid: {
       zh: ['疼痛时突然发力提重物'],
@@ -754,9 +754,9 @@ export const MUSCLES: Muscle[] = [
     },
     exercises: ['calfStretchBent', 'heelRaise', 'walking'],
     tips: {
-      zh: ['跟腱病：坚持约 12 周的渐进式提踵训练是证据最充分的方法', '运动量每周增加不超过约 10%'],
-      en: ['For Achilles tendinopathy, about 12 weeks of progressive heel-raise training has the best evidence', 'Increase exercise by no more than about 10% a week'],
-      ja: ['アキレス腱症には、約12週間の段階的なかかと上げトレーニングが最も根拠のある方法', '運動量の増加は1週間に約10%まで'],
+      zh: ['跟腱病：坚持约 12 周的渐进式提踵训练是证据最充分的方法', '运动量根据疼痛和次日反应逐步增加（“每周约 10%”只是经验参考，不能保证预防损伤）'],
+      en: ['For Achilles tendinopathy, about 12 weeks of progressive heel-raise training has the best evidence', 'Increase exercise gradually based on pain and how you feel the next day ("about 10% a week" is only a rule of thumb, not a guarantee against injury)'],
+      ja: ['アキレス腱症には、約12週間の段階的なかかと上げトレーニングが最も根拠のある方法', '運動量は痛みや翌日の反応を見ながら少しずつ増やす（「1週間に約10%」は経験的な目安で、けがを防げる保証はありません）'],
     },
     avoid: {
       zh: ['突然大幅增加跑量', '跟腱疼痛期赤脚或穿平底无支撑的鞋长时间走路'],
@@ -778,9 +778,9 @@ export const MUSCLES: Muscle[] = [
     },
     exercises: ['toeRaise', 'calfStretchBent', 'walking'],
     tips: {
-      zh: ['先减少跑量 1–2 周，再每周增加约 10%', '可用游泳、骑车维持体能'],
-      en: ['Reduce running for 1–2 weeks, then increase by about 10% a week', 'Keep fit with swimming or cycling meanwhile'],
-      ja: ['1〜2週間走行距離を減らし、その後1週間に約10%ずつ増やす', 'その間は水泳や自転車で体力を維持'],
+      zh: ['先减少跑量 1–2 周，再根据疼痛和次日反应逐步恢复（“每周约 10%”只是经验参考）', '可用游泳、骑车维持体能'],
+      en: ['Reduce running for 1–2 weeks, then build back up gradually based on pain and how you feel the next day ("about 10% a week" is only a rule of thumb)', 'Keep fit with swimming or cycling meanwhile'],
+      ja: ['1〜2週間走行距離を減らし、その後は痛みや翌日の反応を見ながら少しずつ戻す（「1週間に約10%」は経験的な目安）', 'その間は水泳や自転車で体力を維持'],
     },
     avoid: {
       zh: ['忍痛继续跑步'],

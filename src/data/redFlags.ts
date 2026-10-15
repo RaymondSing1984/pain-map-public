@@ -10,9 +10,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'chestPain',
     level: 'emergency',
     text: {
-      zh: '胸口压迫感、紧缩感或剧痛，尤其伴有气短、出冷汗、恶心，或疼痛放射到手臂、下颌、背部；或胸部、上腹部（心窝）不适在休息时持续超过约 10–15 分钟。女性、老年人和糖尿病患者也可能只表现为气短、异常疲乏、恶心或上腹不适',
-      en: 'Chest pressure, tightness or severe chest pain, especially with shortness of breath, cold sweat, nausea, or pain spreading to the arm, jaw or back; or chest or upper-belly discomfort lasting more than about 10–15 minutes at rest. Women, older people and people with diabetes may have only breathlessness, unusual tiredness, nausea or upper-belly discomfort',
-      ja: '胸の圧迫感・締めつけ感・激しい痛み（特に息切れ、冷や汗、吐き気を伴う、または腕・あご・背中に広がる場合）、または安静にしていても胸やみぞおちの不快感が約10〜15分以上続く。女性・高齢者・糖尿病の人は、息切れ、異常なだるさ、吐き気、みぞおちの不快感だけのこともあります',
+      zh: '胸口压迫感、紧缩感或疼痛（可能很轻微或时好时坏），尤其伴有气短、出冷汗、恶心，或疼痛放射到手臂、下颌、背部；或胸部、上腹部（心窝）不适在休息时也不缓解。怀疑心脏问题时请立即呼叫急救，不要等症状持续一段时间再决定。女性、老年人和糖尿病患者也可能只表现为气短、异常疲乏、恶心或上腹不适',
+      en: 'Chest pressure, tightness or pain (it may be mild or come and go), especially with shortness of breath, cold sweat, nausea, or pain spreading to the arm, jaw or back; or chest or upper-belly discomfort that does not settle with rest. If you suspect a heart problem, call your emergency number right away — do not wait to see whether it lasts. Women, older people and people with diabetes may have only breathlessness, unusual tiredness, nausea or upper-belly discomfort',
+      ja: '胸の圧迫感・締めつけ感・痛み（軽い、または出たり消えたりすることもある）、特に息切れ、冷や汗、吐き気を伴う、または腕・あご・背中に広がる場合。または安静にしても治まらない胸やみぞおちの不快感。心臓の病気が疑われるときは、しばらく様子を見ずにすぐ救急車を呼んでください。女性・高齢者・糖尿病の人は、息切れ、異常なだるさ、吐き気、みぞおちの不快感だけのこともあります',
     },
   },
   {
@@ -91,9 +91,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'rhabdo',
     level: 'emergency',
     text: {
-      zh: '剧烈或不习惯的运动、挤压伤或高温后，肌肉剧痛、肿胀、明显无力，并出现浓茶色或可乐色尿、尿量减少',
-      en: 'Severe muscle pain, swelling or marked weakness after hard or unaccustomed exercise, a crush injury or heat exposure, with tea- or cola-coloured urine or passing little urine',
-      ja: '激しい・慣れない運動、重い物に挟まれる・下敷きになるけが、暑さの後に、筋肉の激痛・腫れ・強い脱力があり、紅茶やコーラのような色の尿や尿量の減少を伴う',
+      zh: '剧烈或不习惯的运动、高温环境或挤压伤之后，出现远超预期的严重肌肉痛或肿胀、明显无力，或浓茶色/可乐色尿、尿量减少——出现其中任何一项都要尽快就医（没有深色尿也不能排除）',
+      en: 'After hard or unaccustomed exercise, heat exposure or a crush injury: severe muscle pain or swelling far beyond what you would expect, marked weakness, or tea- or cola-coloured urine or passing little urine — any one of these needs prompt medical care (normal-coloured urine does not rule it out)',
+      ja: '激しい・慣れない運動、暑い環境、重い物に挟まれる・下敷きになるけがの後に、予想をはるかに超える強い筋肉痛や腫れ、明らかな脱力、紅茶やコーラのような色の尿・尿量の減少のいずれかがある（どれか1つでも早急に受診。尿の色が普通でも否定できません）',
     },
   },
   {
@@ -131,6 +131,15 @@ export const RED_FLAGS: RedFlag[] = [
       zh: '有癌症病史，且出现新的、持续的疼痛',
       en: 'A history of cancer, with new pain that does not go away',
       ja: 'がんの既往があり、新しい痛みが続いている',
+    },
+  },
+  {
+    id: 'spinalMets',
+    level: 'sameDay',
+    text: {
+      zh: '现在或过去患过癌症，并出现新的或越来越重的背痛、颈痛，持续剧痛，或夜间背痛影响睡眠（需当天联系医生；如同时走路困难、手脚无力或麻木、排尿排便异常，请立即急诊）',
+      en: 'Current or past cancer with new or worsening back or neck pain, severe constant pain, or back pain at night that disturbs sleep (contact a doctor the same day; if you also have trouble walking, weakness or numbness in the arms or legs, or bladder or bowel problems, go to the emergency department now)',
+      ja: '現在または過去にがんがあり、新たな・だんだん悪化する背中や首の痛み、続く激痛、眠りを妨げる夜間の背中の痛みがある（当日中に医師に連絡。歩きにくい、手足の脱力やしびれ、排尿・排便の異常を伴う場合はすぐ救急へ）',
     },
   },
   {
@@ -245,11 +254,20 @@ export const RED_FLAGS: RedFlag[] = [
   },
   {
     id: 'shoulderInjury',
+    level: 'emergency',
+    text: {
+      zh: '摔倒或受伤后肩部外形明显异常（凹陷、突起），或肩膀完全不能活动（可能是脱位或骨折）：用另一只手或布带托住患肢，不要自行复位，立即去急诊',
+      en: 'After a fall or injury the shoulder looks deformed (a dip or bump), or you cannot move it at all (possible dislocation or fracture): support the arm with your other hand or a sling, do not try to put it back yourself, and go to the emergency department now',
+      ja: '転倒やけがの後、肩の形が明らかにおかしい（へこみ・出っぱり）、またはまったく動かせない（脱臼や骨折の可能性）：反対の手や三角巾で腕を支え、自分で戻そうとせず、すぐ救急外来へ',
+    },
+  },
+  {
+    id: 'shoulderWeakAfterInjury',
     level: 'urgent',
     text: {
-      zh: '摔倒或受伤后手臂完全抬不起来，或肩部外形明显异常',
-      en: 'After a fall or injury, you cannot lift the arm at all, or the shoulder looks deformed',
-      ja: '転倒やけがの後、腕がまったく上がらない、または肩の形が明らかにおかしい',
+      zh: '受伤后肩部外形正常、能活动，但明显无力、抬臂困难（可能是肩袖撕裂，请在几天内就医评估）',
+      en: 'After an injury the shoulder looks normal and can move, but is clearly weak or hard to lift (possible rotator cuff tear — see a doctor within a few days)',
+      ja: 'けがの後、肩の形は正常で動かせるが、明らかに力が入らない・腕を上げにくい（腱板断裂の可能性。数日以内に受診）',
     },
   },
   {
@@ -461,11 +479,11 @@ export const RED_FLAGS: RedFlag[] = [
   },
   {
     id: 'kneeInjury',
-    level: 'urgent',
+    level: 'sameDay',
     text: {
-      zh: '受伤后膝盖迅速肿起、卡住（伸不直）、打软腿，或无法负重行走',
-      en: 'After an injury the knee swells quickly, locks (cannot straighten), gives way, or you cannot bear weight on it',
-      ja: 'けがの後、ひざがすぐに腫れた、引っかかって伸ばせない、ガクッと崩れる、体重をかけられない',
+      zh: '受伤后膝盖迅速肿起、卡住（伸不直）、打软腿，或无法负重行走（需当天就医；膝盖明显变形，或小腿变冷、发白、麻木时请立即急诊）',
+      en: 'After an injury the knee swells quickly, locks (cannot straighten), gives way, or you cannot bear weight on it (see a doctor the same day; if the knee is visibly deformed, or the lower leg turns cold, pale or numb, go to the emergency department now)',
+      ja: 'けがの後、ひざがすぐに腫れた、引っかかって伸ばせない、ガクッと崩れる、体重をかけられない（当日中に受診。ひざが明らかに変形している、すねから下が冷たく白い・しびれる場合はすぐ救急へ）',
     },
   },
   {

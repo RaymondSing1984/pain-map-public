@@ -157,3 +157,9 @@
 | R2-24 | 翻译细节：ja「痛む場所そのもの」「重い物に挟まれる・下敷きになるけが」「手術が必要なことがあります」；en "sudden increase in running"；zh 冷敷“没有证据表明能促进愈合” |
 
 危险信号总数 49 → 55（全局 16 条）。
+
+---
+
+## 五、第 3 轮（v0.3 → v0.4）· Codex 医疗内容权威来源核查
+
+报告：[authority-audit-2026-10-15.md](authority-audit-2026-10-15.md)（Codex 按 NHS、NICE、CDC/NIOSH、MHRA、AHA、BMJ、ICHD-3、AAOS 等来源核查，12 项）。12 项全部采纳，逐项处理见该报告末尾“Claude 处理回执”；回归测试 `tests/authorityAudit.test.ts`。危险信号 55 → 57 条。

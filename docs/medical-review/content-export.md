@@ -5,9 +5,9 @@
 全局（每个部位都显示）：chestPain, strokeSigns, thunderclap, caudaEquina, rapidWeakness, majorTrauma, pe, acuteAbdomen, rhabdo, softTissueInfection, hotJoint, systemic, cancerHistory, nightPain, neuroDeficit, immune
 
 ### chestPain · emergency
-  - **zh**: 胸口压迫感、紧缩感或剧痛，尤其伴有气短、出冷汗、恶心，或疼痛放射到手臂、下颌、背部；或胸部、上腹部（心窝）不适在休息时持续超过约 10–15 分钟。女性、老年人和糖尿病患者也可能只表现为气短、异常疲乏、恶心或上腹不适
-  - **en**: Chest pressure, tightness or severe chest pain, especially with shortness of breath, cold sweat, nausea, or pain spreading to the arm, jaw or back; or chest or upper-belly discomfort lasting more than about 10–15 minutes at rest. Women, older people and people with diabetes may have only breathlessness, unusual tiredness, nausea or upper-belly discomfort
-  - **ja**: 胸の圧迫感・締めつけ感・激しい痛み（特に息切れ、冷や汗、吐き気を伴う、または腕・あご・背中に広がる場合）、または安静にしていても胸やみぞおちの不快感が約10〜15分以上続く。女性・高齢者・糖尿病の人は、息切れ、異常なだるさ、吐き気、みぞおちの不快感だけのこともあります
+  - **zh**: 胸口压迫感、紧缩感或疼痛（可能很轻微或时好时坏），尤其伴有气短、出冷汗、恶心，或疼痛放射到手臂、下颌、背部；或胸部、上腹部（心窝）不适在休息时也不缓解。怀疑心脏问题时请立即呼叫急救，不要等症状持续一段时间再决定。女性、老年人和糖尿病患者也可能只表现为气短、异常疲乏、恶心或上腹不适
+  - **en**: Chest pressure, tightness or pain (it may be mild or come and go), especially with shortness of breath, cold sweat, nausea, or pain spreading to the arm, jaw or back; or chest or upper-belly discomfort that does not settle with rest. If you suspect a heart problem, call your emergency number right away — do not wait to see whether it lasts. Women, older people and people with diabetes may have only breathlessness, unusual tiredness, nausea or upper-belly discomfort
+  - **ja**: 胸の圧迫感・締めつけ感・痛み（軽い、または出たり消えたりすることもある）、特に息切れ、冷や汗、吐き気を伴う、または腕・あご・背中に広がる場合。または安静にしても治まらない胸やみぞおちの不快感。心臓の病気が疑われるときは、しばらく様子を見ずにすぐ救急車を呼んでください。女性・高齢者・糖尿病の人は、息切れ、異常なだるさ、吐き気、みぞおちの不快感だけのこともあります
 
 ### strokeSigns · emergency
   - **zh**: 突然出现一侧脸部、手臂或腿无力或麻木，口角歪斜，说话含糊，一只眼或双眼突然看不见，意识混乱；或突然严重眩晕、站立行走不稳、看东西重影
@@ -50,9 +50,9 @@
   - **ja**: お腹が板のように硬くなる激しい腹痛、吐血、黒色便・血便、失神。またはお腹の張りと繰り返す嘔吐があり、おならや便が出ない腹痛
 
 ### rhabdo · emergency
-  - **zh**: 剧烈或不习惯的运动、挤压伤或高温后，肌肉剧痛、肿胀、明显无力，并出现浓茶色或可乐色尿、尿量减少
-  - **en**: Severe muscle pain, swelling or marked weakness after hard or unaccustomed exercise, a crush injury or heat exposure, with tea- or cola-coloured urine or passing little urine
-  - **ja**: 激しい・慣れない運動、重い物に挟まれる・下敷きになるけが、暑さの後に、筋肉の激痛・腫れ・強い脱力があり、紅茶やコーラのような色の尿や尿量の減少を伴う
+  - **zh**: 剧烈或不习惯的运动、高温环境或挤压伤之后，出现远超预期的严重肌肉痛或肿胀、明显无力，或浓茶色/可乐色尿、尿量减少——出现其中任何一项都要尽快就医（没有深色尿也不能排除）
+  - **en**: After hard or unaccustomed exercise, heat exposure or a crush injury: severe muscle pain or swelling far beyond what you would expect, marked weakness, or tea- or cola-coloured urine or passing little urine — any one of these needs prompt medical care (normal-coloured urine does not rule it out)
+  - **ja**: 激しい・慣れない運動、暑い環境、重い物に挟まれる・下敷きになるけがの後に、予想をはるかに超える強い筋肉痛や腫れ、明らかな脱力、紅茶やコーラのような色の尿・尿量の減少のいずれかがある（どれか1つでも早急に受診。尿の色が普通でも否定できません）
 
 ### softTissueInfection · emergency
   - **zh**: 皮肤红肿迅速扩散（数小时内明显变大），疼痛剧烈且远超外表看起来的程度，或伴发热、皮肤发紫发黑、起水疱、精神很差（可能是严重的软组织感染）
@@ -73,6 +73,11 @@
   - **zh**: 有癌症病史，且出现新的、持续的疼痛
   - **en**: A history of cancer, with new pain that does not go away
   - **ja**: がんの既往があり、新しい痛みが続いている
+
+### spinalMets · sameDay
+  - **zh**: 现在或过去患过癌症，并出现新的或越来越重的背痛、颈痛，持续剧痛，或夜间背痛影响睡眠（需当天联系医生；如同时走路困难、手脚无力或麻木、排尿排便异常，请立即急诊）
+  - **en**: Current or past cancer with new or worsening back or neck pain, severe constant pain, or back pain at night that disturbs sleep (contact a doctor the same day; if you also have trouble walking, weakness or numbness in the arms or legs, or bladder or bowel problems, go to the emergency department now)
+  - **ja**: 現在または過去にがんがあり、新たな・だんだん悪化する背中や首の痛み、続く激痛、眠りを妨げる夜間の背中の痛みがある（当日中に医師に連絡。歩きにくい、手足の脱力やしびれ、排尿・排便の異常を伴う場合はすぐ救急へ）
 
 ### nightPain · urgent
   - **zh**: 休息或夜间也持续疼痛，换任何姿势都不缓解，并且越来越重
@@ -134,10 +139,15 @@
   - **en**: Sudden, severe tearing or knife-like pain in the chest, back or abdomen, possibly moving to the back or loin, or with fainting — especially if over 50, with high blood pressure, a known aortic aneurysm, or a family history of aortic disease
   - **ja**: 胸・背中・お腹の突然の引き裂かれるような、または刃物で刺されるような激痛（背中や腰へ移動する、失神を伴うことも）。特に50歳以上、高血圧、大動脈瘤があると言われている、大動脈の病気の家族歴がある人
 
-### shoulderInjury · urgent
-  - **zh**: 摔倒或受伤后手臂完全抬不起来，或肩部外形明显异常
-  - **en**: After a fall or injury, you cannot lift the arm at all, or the shoulder looks deformed
-  - **ja**: 転倒やけがの後、腕がまったく上がらない、または肩の形が明らかにおかしい
+### shoulderInjury · emergency
+  - **zh**: 摔倒或受伤后肩部外形明显异常（凹陷、突起），或肩膀完全不能活动（可能是脱位或骨折）：用另一只手或布带托住患肢，不要自行复位，立即去急诊
+  - **en**: After a fall or injury the shoulder looks deformed (a dip or bump), or you cannot move it at all (possible dislocation or fracture): support the arm with your other hand or a sling, do not try to put it back yourself, and go to the emergency department now
+  - **ja**: 転倒やけがの後、肩の形が明らかにおかしい（へこみ・出っぱり）、またはまったく動かせない（脱臼や骨折の可能性）：反対の手や三角巾で腕を支え、自分で戻そうとせず、すぐ救急外来へ
+
+### shoulderWeakAfterInjury · urgent
+  - **zh**: 受伤后肩部外形正常、能活动，但明显无力、抬臂困难（可能是肩袖撕裂，请在几天内就医评估）
+  - **en**: After an injury the shoulder looks normal and can move, but is clearly weak or hard to lift (possible rotator cuff tear — see a doctor within a few days)
+  - **ja**: けがの後、肩の形は正常で動かせるが、明らかに力が入らない・腕を上げにくい（腱板断裂の可能性。数日以内に受診）
 
 ### bicepsRupture · urgent
   - **zh**: 肩前或肘前突然“啪”一声剧痛，随后上臂出现鼓包或凹陷、淤青
@@ -254,10 +264,10 @@
   - **en**: An arm or leg that suddenly becomes cold, pale and numb, with severe pain
   - **ja**: 腕や脚が突然冷たく青白くなり、しびれと激痛を伴う
 
-### kneeInjury · urgent
-  - **zh**: 受伤后膝盖迅速肿起、卡住（伸不直）、打软腿，或无法负重行走
-  - **en**: After an injury the knee swells quickly, locks (cannot straighten), gives way, or you cannot bear weight on it
-  - **ja**: けがの後、ひざがすぐに腫れた、引っかかって伸ばせない、ガクッと崩れる、体重をかけられない
+### kneeInjury · sameDay
+  - **zh**: 受伤后膝盖迅速肿起、卡住（伸不直）、打软腿，或无法负重行走（需当天就医；膝盖明显变形，或小腿变冷、发白、麻木时请立即急诊）
+  - **en**: After an injury the knee swells quickly, locks (cannot straighten), gives way, or you cannot bear weight on it (see a doctor the same day; if the knee is visibly deformed, or the lower leg turns cold, pale or numb, go to the emergency department now)
+  - **ja**: けがの後、ひざがすぐに腫れた、引っかかって伸ばせない、ガクッと崩れる、体重をかけられない（当日中に受診。ひざが明らかに変形している、すねから下が冷たく白い・しびれる場合はすぐ救急へ）
 
 ### ankleInjury · urgent
   - **zh**: 扭伤后无法走 4 步，或踝骨/足部骨头上有明显压痛（可能骨折，需拍片）
@@ -286,9 +296,9 @@
 - 候选肌肉：颞肌(local)、咬肌(local)、斜方肌上部(referred)、枕下肌群(referred)、胸锁乳突肌(referred)
 - 区域危险信号：thunderclap, neckArtery, acuteGlaucoma, feverStiffNeck, headInjury, gca, preeclampsia, progressiveHeadache, shinglesEye, cardiacExertion
 - 也可能不是肌肉
-  - **zh**: 头面部疼痛也常见于偏头痛、鼻窦炎、牙齿问题、眼部问题、高血压，以及止痛药吃得过多（单一成分止痛药每月 15 天以上，或复方止痛药、含可待因的药、曲坦类每月 10 天以上，持续超过 3 个月）导致的“药物过度使用性头痛”。牙痛样疼痛请先看牙医。
-  - **en**: Head and face pain is also common with migraine, sinusitis, dental problems, eye problems, high blood pressure, and "medication-overuse headache" from taking simple painkillers on 15 or more days a month, or combination painkillers, codeine-containing products or triptans on 10 or more days a month, for over 3 months. For toothache-like pain, see a dentist first.
-  - **ja**: 頭や顔の痛みは、片頭痛、副鼻腔炎、歯の問題、目の問題、高血圧、そして痛み止めの飲みすぎ（単一成分の痛み止めを月15日以上、または配合剤・コデイン入りの薬・トリプタン系を月10日以上、3か月を超えて使用）による「薬剤の使用過多による頭痛（薬物乱用頭痛）」でもよく起こります。歯痛のような痛みはまず歯科へ。
+  - **zh**: 头面部疼痛也常见于偏头痛、鼻窦炎、牙齿问题、眼部问题，以及止痛药吃得过多（单一成分止痛药每月 15 天以上，或复方止痛药、含可待因的药、曲坦类每月 10 天以上，持续超过 3 个月）导致的“药物过度使用性头痛”。牙痛样疼痛请先看牙医。平常的高血压一般不会引起头痛，只有血压急剧、严重升高时才会（量到血压很高并伴头痛、视物模糊或胸痛时应立即就医）。
+  - **en**: Head and face pain is also common with migraine, sinusitis, dental problems, eye problems, and "medication-overuse headache" from taking simple painkillers on 15 or more days a month, or combination painkillers, codeine-containing products or triptans on 10 or more days a month, for over 3 months. For toothache-like pain, see a dentist first. Everyday high blood pressure does not usually cause headaches — only a sudden, severe rise does (if your measured blood pressure is very high with headache, blurred vision or chest pain, seek care immediately).
+  - **ja**: 頭や顔の痛みは、片頭痛、副鼻腔炎、歯の問題、目の問題、そして痛み止めの飲みすぎ（単一成分の痛み止めを月15日以上、または配合剤・コデイン入りの薬・トリプタン系を月10日以上、3か月を超えて使用）による「薬剤の使用過多による頭痛（薬物乱用頭痛）」でもよく起こります。歯痛のような痛みはまず歯科へ。普段の高血圧で頭痛が起こることは通常なく、血圧が急激・極端に上がったときに限られます（測った血圧がとても高く、頭痛・目のかすみ・胸痛などを伴う場合はすぐ受診）。
 
 ### neckFront · 颈部前侧与两侧 / Front and sides of the neck / 首の前・横
 - 指南分组：headNeck
@@ -311,7 +321,7 @@
 ### shoulderFront · 肩部前方 / Front of the shoulder / 肩の前
 - 指南分组：shoulderArm
 - 候选肌肉：肩袖肌群（冈上肌、冈下肌、小圆肌、肩胛下肌）(local)、三角肌(local)、肱二头肌(local)、胸小肌(local)、斜角肌(referred)
-- 区域危险信号：cardiacExertion, aorta, shoulderInjury, bicepsRupture, pregnancy
+- 区域危险信号：cardiacExertion, aorta, shoulderInjury, shoulderWeakAfterInjury, bicepsRupture, pregnancy
 - 也可能不是肌肉
   - **zh**: 如果肩膀在各个方向（尤其向外旋转）都越来越僵硬，可能是“冻结肩”（肩周炎），常见于 40–60 岁和糖尿病患者，需要就医。50 岁以上双肩（或双髋）同时疼痛、早上僵硬超过 45 分钟，可能是风湿性多肌痛，需要就医验血。肩痛（左右均可能）若与活动用力相关，要警惕心脏问题。
   - **en**: If the shoulder is getting stiffer in every direction (especially turning the arm outwards), it may be "frozen shoulder", common at ages 40–60 and in people with diabetes — see a doctor. Pain in both shoulders (or both hips) after age 50 with morning stiffness over 45 minutes may be polymyalgia rheumatica — see a doctor for blood tests. Shoulder pain (either side) linked to exertion can be a heart warning sign.
@@ -320,7 +330,7 @@
 ### upperArmFront · 上臂 / Upper arm / 上腕
 - 指南分组：shoulderArm
 - 候选肌肉：肱二头肌(local)、三角肌(local)、肩袖肌群（冈上肌、冈下肌、小圆肌、肩胛下肌）(referred)、斜角肌(referred)
-- 区域危险信号：cardiacExertion, bicepsRupture, coldLimb
+- 区域危险信号：cardiacExertion, shoulderInjury, bicepsRupture, coldLimb, shoulderWeakAfterInjury
 - 也可能不是肌肉
   - **zh**: 手臂痛伴麻木、刺痛并向手指放射，常来自颈椎神经受压，而不是手臂肌肉本身。
   - **en**: Arm pain with numbness or tingling running into the fingers often comes from a pinched nerve in the neck rather than the arm muscles themselves.
@@ -421,14 +431,14 @@
 - 候选肌肉：枕下肌群(local)、斜方肌上部(referred)、胸锁乳突肌(referred)
 - 区域危险信号：thunderclap, neckArtery, feverStiffNeck, headInjury, gca, preeclampsia, progressiveHeadache
 - 也可能不是肌肉
-  - **zh**: 后脑勺痛也可能来自颈椎关节（颈源性头痛）、枕神经痛（电击样刺痛）或高血压。
-  - **en**: Pain at the back of the head may also come from the neck joints (cervicogenic headache), occipital neuralgia (electric, stabbing pain) or high blood pressure.
-  - **ja**: 後頭部の痛みは、首の関節（頸原性頭痛）、後頭神経痛（電気が走るような刺す痛み）、高血圧から来ることもあります。
+  - **zh**: 后脑勺痛也可能来自颈椎关节（颈源性头痛）或枕神经痛（电击样刺痛）。不能凭“后脑勺痛”判断是高血压引起的；只有血压急剧、严重升高时才会导致头痛。
+  - **en**: Pain at the back of the head may also come from the neck joints (cervicogenic headache) or occipital neuralgia (electric, stabbing pain). Pain at the back of the head does not mean high blood pressure — only a sudden, severe rise in blood pressure causes headache.
+  - **ja**: 後頭部の痛みは、首の関節（頸原性頭痛）や後頭神経痛（電気が走るような刺す痛み）から来ることもあります。後頭部が痛いからといって高血圧が原因とは判断できません。頭痛の原因になるのは血圧が急激・極端に上がったときだけです。
 
 ### neckBack · 颈后与肩膀顶部 / Back of the neck and top of the shoulders / 首の後ろ・肩の上
 - 指南分组：headNeck
 - 候选肌肉：斜方肌上部(local)、肩胛提肌(local)、斜角肌(referred)、菱形肌与斜方肌中下部(referred)
-- 区域危险信号：neckTrauma, neckArtery, feverStiffNeck, cardiacExertion, spinalInfection
+- 区域危险信号：neckTrauma, neckArtery, feverStiffNeck, cardiacExertion, spinalInfection, spinalMets
 - 也可能不是肌肉
   - **zh**: 颈痛也常与颈椎关节、椎间盘有关。若疼痛沿手臂放射到手指、伴麻木或无力，可能是颈神经根受压，需要就医评估。
   - **en**: Neck pain is also often related to the neck joints and discs. If pain shoots down the arm into the fingers with numbness or weakness, a nerve root in the neck may be compressed and should be assessed by a doctor.
@@ -437,7 +447,7 @@
 ### shoulderBack · 肩部后方 / Back of the shoulder / 肩の後ろ
 - 指南分组：shoulderArm
 - 候选肌肉：肩袖肌群（冈上肌、冈下肌、小圆肌、肩胛下肌）(local)、三角肌(local)、肱三头肌(local)、背阔肌(local)
-- 区域危险信号：shoulderInjury, cardiacExertion
+- 区域危险信号：shoulderInjury, shoulderWeakAfterInjury, cardiacExertion
 - 也可能不是肌肉
   - **zh**: 肩后疼痛也可能来自颈椎神经根（伴手臂麻木刺痛时）、冻结肩或肩关节本身；50 岁以上双肩同时疼痛、晨僵超过 45 分钟可能是风湿性多肌痛；与活动用力相关的肩背痛要警惕心脏问题。
   - **en**: Pain at the back of the shoulder can also come from a nerve root in the neck (if there is arm numbness or tingling), a frozen shoulder or the joint itself. Pain in both shoulders after age 50 with morning stiffness over 45 minutes may be polymyalgia rheumatica. Shoulder or upper-back pain linked to exertion can be a heart warning sign.
@@ -446,7 +456,7 @@
 ### shoulderBlade · 肩胛骨区域与上背部 / Shoulder blade area and upper back / 肩甲骨まわり・背中の上部
 - 指南分组：back
 - 候选肌肉：菱形肌与斜方肌中下部(local)、肩胛提肌(local)、肩袖肌群（冈上肌、冈下肌、小圆肌、肩胛下肌）(local)、背阔肌(local)、斜角肌(referred)
-- 区域危险信号：cardiacExertion, aorta, gallbladder, shingles, fragility, spinalInfection
+- 区域危险信号：cardiacExertion, aorta, gallbladder, shingles, fragility, spinalInfection, spinalMets
 - 也可能不是肌肉
   - **zh**: 肩胛骨区域的疼痛常是颈椎的牵涉痛；也可能来自心脏、肺、胆囊（右侧）或带状疱疹。65 岁以上、长期服用激素或绝经后女性，轻微用力或咳嗽后突然背痛，可能是椎体压缩骨折。
   - **en**: Pain around the shoulder blade is often referred from the neck; it can also come from the heart, lungs, gallbladder (right side) or shingles. Sudden back pain after a minor strain or cough in someone over 65, on long-term steroids or after menopause may be a vertebral compression fracture.
@@ -455,7 +465,7 @@
 ### upperArmBack · 上臂后侧 / Back of the upper arm / 上腕の後ろ
 - 指南分组：shoulderArm
 - 候选肌肉：肱三头肌(local)、肩袖肌群（冈上肌、冈下肌、小圆肌、肩胛下肌）(referred)、三角肌(local)、斜角肌(referred)
-- 区域危险信号：shoulderInjury, cardiacExertion, coldLimb
+- 区域危险信号：shoulderInjury, shoulderWeakAfterInjury, cardiacExertion, coldLimb
 - 也可能不是肌肉
   - **zh**: 上臂后侧痛伴麻木刺痛、沿手臂向下放射，可能来自颈神经根。
   - **en**: Back-of-arm pain with numbness or tingling running down the arm may come from a nerve root in the neck.
@@ -473,7 +483,7 @@
 ### lowerBack · 腰部 / Lower back / 腰
 - 指南分组：back
 - 候选肌肉：竖脊肌（含多裂肌）(local)、腰方肌(local)、臀中肌和臀小肌(referred)、髂腰肌(referred)
-- 区域危险信号：aorta, kidney, fragility, shingles, pregnancy, spinalInfection
+- 区域危险信号：aorta, kidney, fragility, shingles, pregnancy, spinalInfection, spinalMets
 - 也可能不是肌肉
   - **zh**: 多数腰痛属于非特异性腰痛，无法也无需确定是哪一块组织。疼痛放射到膝盖以下并伴麻木，是坐骨神经痛（多来自腰椎）；45 岁以下、晨僵超过 30 分钟、活动后反而减轻的长期腰痛，可能是炎症性腰背痛（如强直性脊柱炎），应就医。
   - **en**: Most low back pain is non-specific — the exact tissue cannot (and need not) be identified. Pain spreading below the knee with numbness is sciatica (usually from the lower spine). Long-lasting back pain starting before 45, with morning stiffness over 30 minutes that improves with exercise, may be inflammatory back pain (such as ankylosing spondylitis) and should be seen by a doctor.
@@ -482,7 +492,7 @@
 ### buttock · 臀部 / Buttock / お尻
 - 指南分组：hipThigh
 - 候选肌肉：臀中肌和臀小肌(local)、臀大肌(local)、梨状肌(local)、腰方肌(referred)
-- 区域危险信号：hipFracture, hipFractureWalk, spinalInfection
+- 区域危险信号：hipFracture, hipFractureWalk, spinalInfection, spinalMets
 - 也可能不是肌肉
   - **zh**: 臀部痛也常来自腰椎（坐骨神经痛）、骶髂关节、髋关节或尾骨。
   - **en**: Buttock pain also often comes from the lower spine (sciatica), the sacroiliac joint, the hip joint or the tailbone.
@@ -529,9 +539,9 @@
 - 候选肌肉：比目鱼肌（与跟腱相关）(local)、腓肠肌(local)
 - 区域危险信号：achillesRupture
 - 也可能不是肌肉
-  - **zh**: 跟腱疼痛主要是肌腱问题（跟腱病），不是肌肉本身。部分抗生素（氟喹诺酮类，如左氧氟沙星、环丙沙星）可能导致跟腱损伤，用药期间出现跟腱痛应告知医生。
-  - **en**: Achilles pain is mainly a tendon problem (Achilles tendinopathy), not the muscle itself. Some antibiotics (fluoroquinolones such as levofloxacin and ciprofloxacin) can damage the Achilles tendon — tell a doctor if Achilles pain starts while taking them.
-  - **ja**: アキレス腱の痛みは主に腱の問題（アキレス腱症）で、筋肉そのものではありません。一部の抗菌薬（レボフロキサシン、シプロフロキサシンなどのニューキノロン系）はアキレス腱を傷めることがあり、服用中にアキレス腱が痛み始めたら医師に伝えてください。
+  - **zh**: 跟腱疼痛主要是肌腱问题（跟腱病），不是肌肉本身。部分抗生素（氟喹诺酮类，如左氧氟沙星、环丙沙星、莫西沙星）可能导致肌腱损伤甚至断裂：服用这类药物期间出现肌腱疼痛或肿胀，应停止服用该药，立即联系开药的医生，让患处休息、避免运动，由医生决定后续抗感染治疗（这条只针对氟喹诺酮类，不要自行停用其他抗生素）。
+  - **en**: Achilles pain is mainly a tendon problem (Achilles tendinopathy), not the muscle itself. Some antibiotics (fluoroquinolones such as levofloxacin, ciprofloxacin and moxifloxacin) can damage or even rupture tendons: if tendon pain or swelling starts while taking one, stop that medicine, contact the prescriber straight away, rest the area and avoid exercise, and let the doctor decide how to continue treating the infection (this applies only to fluoroquinolones — do not stop other antibiotics on your own).
+  - **ja**: アキレス腱の痛みは主に腱の問題（アキレス腱症）で、筋肉そのものではありません。一部の抗菌薬（レボフロキサシン、シプロフロキサシン、モキシフロキサシンなどのニューキノロン系）は腱を傷めたり断裂させたりすることがあります。服用中に腱の痛みや腫れが出たら、その薬の服用を中止し、すぐに処方した医師に連絡し、患部を休ませて運動を避け、感染症の治療をどう続けるかは医師に判断してもらってください（ニューキノロン系に限った話で、ほかの抗菌薬を自己判断でやめないでください）。
 
 ### heel · 脚跟与足底 / Heel and sole / かかと・足裏
 - 指南分组：legFoot
@@ -1040,13 +1050,13 @@
 - 日常建议
   - **zh**:
     - 提物时贴近身体
-    - 训练量每周增加不超过约 10%
+    - 训练量根据疼痛和次日反应逐步增加（“每周增加约 10%”只是经验参考，不能保证预防损伤）
   - **en**:
     - Carry things close to your body
-    - Increase training by no more than about 10% a week
+    - Increase training gradually based on pain and how you feel the next day ("about 10% a week" is only a rule of thumb and does not guarantee you will avoid injury)
   - **ja**:
     - 物は体の近くで持つ
-    - トレーニング量の増加は1週間に約10%まで
+    - トレーニング量は痛みや翌日の反応を見ながら少しずつ増やす（「1週間に約10%」は経験的な目安にすぎず、けがを防げる保証はありません）
 - 避免
   - **zh**:
     - 疼痛时突然发力提重物
@@ -1824,13 +1834,13 @@
 - 日常建议
   - **zh**:
     - 跟腱病：坚持约 12 周的渐进式提踵训练是证据最充分的方法
-    - 运动量每周增加不超过约 10%
+    - 运动量根据疼痛和次日反应逐步增加（“每周约 10%”只是经验参考，不能保证预防损伤）
   - **en**:
     - For Achilles tendinopathy, about 12 weeks of progressive heel-raise training has the best evidence
-    - Increase exercise by no more than about 10% a week
+    - Increase exercise gradually based on pain and how you feel the next day ("about 10% a week" is only a rule of thumb, not a guarantee against injury)
   - **ja**:
     - アキレス腱症には、約12週間の段階的なかかと上げトレーニングが最も根拠のある方法
-    - 運動量の増加は1週間に約10%まで
+    - 運動量は痛みや翌日の反応を見ながら少しずつ増やす（「1週間に約10%」は経験的な目安で、けがを防げる保証はありません）
 - 避免
   - **zh**:
     - 突然大幅增加跑量
@@ -1867,13 +1877,13 @@
 - 推荐练习：toeRaise, calfStretchBent, walking
 - 日常建议
   - **zh**:
-    - 先减少跑量 1–2 周，再每周增加约 10%
+    - 先减少跑量 1–2 周，再根据疼痛和次日反应逐步恢复（“每周约 10%”只是经验参考）
     - 可用游泳、骑车维持体能
   - **en**:
-    - Reduce running for 1–2 weeks, then increase by about 10% a week
+    - Reduce running for 1–2 weeks, then build back up gradually based on pain and how you feel the next day ("about 10% a week" is only a rule of thumb)
     - Keep fit with swimming or cycling meanwhile
   - **ja**:
-    - 1〜2週間走行距離を減らし、その後1週間に約10%ずつ増やす
+    - 1〜2週間走行距離を減らし、その後は痛みや翌日の反応を見ながら少しずつ戻す（「1週間に約10%」は経験的な目安）
     - その間は水泳や自転車で体力を維持
 - 避免
   - **zh**:
@@ -3087,7 +3097,7 @@
 - 出处：
   - JOSPT Clinical Practice Guideline: Neck Pain (Blanpied et al., 2017)
   - NICE CKS: Neck pain – non-specific
-  - NICE CG150: Headaches in over 12s (updated 2021)
+  - NICE CG150: Headaches in over 12s (NICE catalogue lists a 2025 update — full text to be re-checked) https://www.nice.org.uk/guidance/cg150
   - EFNS guideline on the treatment of tension-type headache (2010)
 
 ### shoulderArm · 肩臂疼痛：公认处理原则
@@ -3133,7 +3143,7 @@
   - JOSPT Clinical Practice Guideline: Lateral Elbow Pain (Lucado et al., 2022)
   - NICE CKS: Tennis elbow
   - Coombes BK et al. JAMA 2013 (corticosteroid injection for lateral epicondylalgia)
-  - AAOS Clinical Practice Guideline: Management of Carpal Tunnel Syndrome (2016; check for later revisions)
+  - AAOS Clinical Practice Guideline: Management of Carpal Tunnel Syndrome (2024, replaces 2016) https://www.aaos.org/aaos-home/newsroom/press-releases/carpal-tunnel-syndrome-aaos-updates-clinical-practice-guideline/
 
 ### chestAbdomen · 胸腹部疼痛：先排除内脏问题
 - 建议
@@ -3162,25 +3172,25 @@
     - 大多数腰背痛属于非特异性疼痛，并不严重，多数急性发作在数周内明显好转。
     - 尽量保持日常活动和工作，避免卧床；疼痛不等于损伤。
     - 热敷可在短期内缓解；规律运动（散步、拉伸、力量训练、瑜伽、普拉提等，选自己能坚持的）是长期改善的关键。
-    - 如考虑用药，请先咨询药师或医生（口服抗炎药的禁忌见页面下方“用药安全”）。英国 NICE 不推荐单用对乙酰氨基酚治疗腰痛（效果很小）。它的副作用相对较少，如因禁忌不能用抗炎药，可请药师判断是否适合，务必不超过说明书的每日最大量。
+    - 如考虑用药，请先咨询药师或医生（口服抗炎药的禁忌见页面下方“用药安全”）。英国 NICE 不推荐单用对乙酰氨基酚治疗腰痛（效果很小）；不能使用抗炎药时，应由医生决定替代方案。
     - 压力、焦虑、害怕活动会让疼痛持续更久，适度放松和逐步恢复活动很重要。
     - 疼痛放射到膝盖以下伴麻木无力，或自我处理 4–6 周仍无改善，应就医。
   - **en**:
     - Most back pain is non-specific and not serious; most acute episodes improve a lot within a few weeks.
     - Keep up your normal activities and work as much as possible, and avoid bed rest. Hurt does not equal harm.
     - Heat can help in the short term. Regular exercise — walking, stretching, strengthening, yoga, Pilates, whatever you can keep doing — is the key to long-term improvement.
-    - If you are thinking of taking medicine, ask a pharmacist or doctor first (see "Medicine safety" below for who should not take anti-inflammatory tablets). The UK NICE guideline does not recommend paracetamol alone for low back pain (the benefit is very small). It has relatively few side effects, so if you cannot take NSAIDs, ask a pharmacist whether it suits you — never exceed the maximum daily dose on the leaflet.
+    - If you are thinking of taking medicine, ask a pharmacist or doctor first (see "Medicine safety" below for who should not take anti-inflammatory tablets). The UK NICE guideline does not recommend paracetamol alone for low back pain (the benefit is very small); if you cannot take anti-inflammatories, a doctor should decide on an alternative.
     - Stress, worry and fear of moving can make pain last longer — relaxing and gradually returning to activity matter.
     - See a doctor if pain spreads below the knee with numbness or weakness, or if there is no improvement after 4–6 weeks of self-care.
   - **ja**:
     - 腰や背中の痛みの多くは非特異的で深刻なものではなく、急な痛みの多くは数週間で大きく改善します。
     - できるだけ普段の活動や仕事を続け、寝たままでいるのは避けましょう。痛み＝損傷ではありません。
     - 温めると短期的に楽になります。長期的な改善のカギは規則的な運動（ウォーキング、ストレッチ、筋トレ、ヨガ、ピラティスなど続けられるもの）です。
-    - 薬を使う場合は、まず薬剤師か医師に相談を（飲み薬の消炎鎮痛薬が適さない人はページ下の「薬の安全」を参照）。英国NICEは腰痛にアセトアミノフェン単独の使用を推奨していません（効果はごくわずか）。副作用は比較的少ないため、NSAIDsが使えない場合は薬剤師に適しているか相談し、添付文書の1日最大量は必ず守ってください。
+    - 薬を使う場合は、まず薬剤師か医師に相談を（飲み薬の消炎鎮痛薬が適さない人はページ下の「薬の安全」を参照）。英国NICEは腰痛にアセトアミノフェン単独の使用を推奨していません（効果はごくわずか）。消炎鎮痛薬が使えない場合の代わりの薬は医師に決めてもらってください。
     - ストレス、不安、動くことへの恐怖は痛みを長引かせます。リラックスし、少しずつ活動を戻すことが大切です。
     - ひざより下まで広がる痛みにしびれや脱力を伴う場合、またはセルフケアを4〜6週間続けても改善しない場合は受診してください。
 - 出处：
-  - NICE NG59: Low back pain and sciatica in over 16s (2016, updated 2020)
+  - NICE NG59: Low back pain and sciatica in over 16s (2016, updated 2020) https://www.nice.org.uk/guidance/ng59
   - ACP Clinical Practice Guideline: Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain (2017)
   - WHO guideline for non-surgical management of chronic primary low back pain in adults (2023)
   - Lancet Low Back Pain Series (2018)
@@ -3189,26 +3199,26 @@
 - 建议
   - **zh**:
     - 多数髋臀部、大腿肌肉疼痛通过调整活动量 + 循序渐进的力量训练（臀肌、内收肌、大腿肌）改善。
-    - 髋外侧疼痛（臀肌腱病）：不跷腿、侧睡时两膝夹枕头；研究显示激素注射短期缓解较快，但 1 年时“健康教育 + 运动”的效果更好。
+    - 髋外侧疼痛（臀肌腱病）：不跷腿、侧睡时两膝夹枕头。一项随机试验（LEAP）中，“健康教育 + 运动”在 8 周时的疼痛和整体改善都优于激素注射；52 周时整体改善仍更好，但疼痛程度与注射组无明显差别。
     - 运动中的腹股沟痛：内收肌力量训练有较好证据。
     - 50 岁以上走路时腹股沟痛、晨僵，可能是髋关节骨关节炎：运动和控制体重是核心治疗。
     - 大腿肌肉拉伤：头几天轻活动，之后逐步加载，不要过早用力拉伸。
   - **en**:
     - Most hip, buttock and thigh muscle pain improves with adjusting activity levels plus gradual strengthening (glutes, adductors, thigh muscles).
-    - Outer hip pain (gluteal tendinopathy): avoid crossing your legs and put a pillow between your knees when lying on your side. Research shows a steroid injection gives quicker short-term relief, but education plus exercise does better at one year.
+    - Outer hip pain (gluteal tendinopathy): avoid crossing your legs and put a pillow between your knees when lying on your side. In a randomised trial (LEAP), education plus exercise gave better pain and global improvement than a steroid injection at 8 weeks; at 52 weeks global improvement was still better, but pain intensity was not clearly different between the groups.
     - Groin pain in sport: adductor strengthening has good evidence.
     - Groin pain on walking with morning stiffness after age 50 may be hip osteoarthritis: exercise and weight control are the core treatments.
     - Thigh muscle strain: keep gently active for the first few days, then load it gradually; do not stretch hard too early.
   - **ja**:
     - 股関節・お尻・太ももの筋肉の痛みの多くは、活動量の調整と段階的な筋トレ（お尻、内転筋、太もも）で改善します。
-    - 股関節の外側の痛み（殿筋腱障害）：脚を組まない、横向きに寝るときは両ひざの間にクッション。ステロイド注射は短期的には早く効きますが、1年後には教育＋運動の方が良いという研究があります。
+    - 股関節の外側の痛み（殿筋腱障害）：脚を組まない、横向きに寝るときは両ひざの間にクッション。ランダム化試験（LEAP）では、教育＋運動は8週時点で痛みと全体的な改善の両方でステロイド注射より良く、52週時点でも全体的な改善は上回りましたが、痛みの強さには明らかな差はありませんでした。
     - スポーツでの足の付け根の痛み：内転筋の筋トレに根拠があります。
     - 50歳以上で歩くと足の付け根が痛み朝こわばる場合は変形性股関節症の可能性があり、運動と体重管理が治療の中心です。
     - 太ももの肉離れ：最初の数日は軽い活動にとどめ、その後少しずつ負荷をかけます。早い時期に強くストレッチしないこと。
 - 出处：
   - Doha agreement meeting on terminology and definitions in groin pain in athletes (BJSM 2015) — terminology
   - Hölmich P et al. Effectiveness of active physical training as treatment for long-standing adductor-related groin pain in athletes. Lancet 1999
-  - Mellor R et al. Education plus exercise versus corticosteroid injection for gluteal tendinopathy (LEAP trial), BMJ 2018
+  - Mellor R et al. Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy (LEAP trial), BMJ 2018;361:k1662 https://www.bmj.com/content/361/bmj.k1662
   - NICE NG226: Osteoarthritis in over 16s (2022)
 
 ### knee · 膝痛：公认处理原则
@@ -3322,15 +3332,16 @@
   - **ja**: 50歳以上で新たに始まった原因不明の痛みは、他の病気を除外するため受診がより重要です。
 
 ### musclesNote
-  - **zh**: 大致按常见程度排序（仅供参考）。“牵涉痛”表示这块肌肉不在疼痛处，但可能把痛感投射到这里。肌肉牵涉痛的图谱来自临床经验总结，科学证据有限，仅供参考。
-  - **en**: Listed roughly from most to least common (a guide only). "Referred" means the muscle is not at the painful spot but may send pain there. Referred-pain maps come from clinical experience and the scientific evidence is limited — use them as a guide only.
-  - **ja**: おおよそよくある順に並べています（目安です）。「関連痛」は、その筋肉は痛む場所にはないものの、そこに痛みを感じさせることがあるという意味です。関連痛の地図は臨床経験に基づくもので科学的根拠は限られているため、参考程度にしてください。
+  - **zh**: 这些是该部位可能涉及的解剖结构，排列顺序不代表发生概率，也不是诊断。“牵涉痛”表示这块肌肉不在疼痛处，但可能把痛感投射到这里；牵涉痛图谱来自临床经验总结，科学证据有限，仅供参考。
+  - **en**: These are anatomical structures that may be involved in this area. The order does not reflect how likely each one is, and this is not a diagnosis. "Referred" means the muscle is not at the painful spot but may send pain there; referred-pain maps come from clinical experience and the scientific evidence is limited — use them as a guide only.
+  - **ja**: この部位に関係する可能性のある解剖学的な構造です。並び順は起こりやすさを表すものではなく、診断でもありません。「関連痛」は、その筋肉は痛む場所にはないものの、そこに痛みを感じさせることがあるという意味です。関連痛の地図は臨床経験に基づくもので科学的根拠は限られているため、参考程度にしてください。
 
 ### exerciseRules
   - **zh**:
     - 拉伸只需感到轻微牵拉，不应疼痛；动作缓慢，不要弹振。
     - 力量练习时疼痛不超过 3/10（0 为不痛，10 为最痛），并且第二天不比之前更痛。
     - 出现麻木、刺痛、头晕、剧痛或疼痛持续加重，立即停止。
+    - 以上的疼痛上限（3/10）、组数和下面的恢复时间都是通用参考，不能保证安全或疗效；以自己的身体反应为准，出现上面的停止信号就停。
     - 大多数肌肉问题需要坚持 2–6 周才明显改善；肌腱问题（如肩袖、跟腱）常需 6–12 周，足底筋膜、网球肘等可能需要数月。
     - 怀孕（20 周后避免长时间平躺练习，可改为侧卧或垫高上身）、骨质疏松或已知骨折、近期手术、严重心肺疾病，以及容易摔倒的老年人，开始练习前请先咨询医生或物理治疗师。练习时不要憋气。
     - 自我处理 4–6 周没有改善，或任何时候出现危险信号，请就医。
@@ -3338,6 +3349,7 @@
     - Stretches should give a mild pull, not pain. Move slowly — no bouncing.
     - During strength exercises keep pain at or below 3/10 (0 = none, 10 = worst), and it should not be worse the next day.
     - Stop at once if you get numbness, tingling, dizziness, sharp pain or pain that keeps building.
+    - The pain limit (3/10), the numbers of sets and the recovery times below are general guides, not guarantees of safety or results — go by how your body responds and stop at the warning signs above.
     - Most muscle problems need 2–6 weeks of regular practice to clearly improve. Tendon problems (such as the rotator cuff or Achilles) often take 6–12 weeks, and some (plantar fascia, tennis elbow) can take months.
     - If you are pregnant (after 20 weeks avoid lying flat for long — lie on your side or prop yourself up), have osteoporosis or a known fracture, recent surgery, serious heart or lung disease, or are an older person at risk of falls, check with a doctor or physiotherapist before starting. Do not hold your breath while exercising.
     - See a doctor if there is no improvement after 4–6 weeks, or at any time a warning sign appears.
@@ -3345,6 +3357,7 @@
     - ストレッチは軽く伸びる感じまでで、痛みが出ないように。ゆっくり動き、反動をつけないこと。
     - 筋トレ中の痛みは10段階で3以下（0＝痛みなし、10＝最悪）に保ち、翌日に悪化しないこと。
     - しびれ、ピリピリ感、めまい、鋭い痛み、だんだん強くなる痛みが出たらすぐ中止。
+    - 上の痛みの上限（10段階で3）、セット数、下の回復までの期間は一般的な目安で、安全性や効果を保証するものではありません。自分の体の反応を基準にし、上の中止サインが出たらやめてください。
     - 筋肉の問題の多くは2〜6週間続けるとはっきり改善します。腱の問題（肩の腱板、アキレス腱など）は6〜12週間かかることが多く、足底腱膜やテニス肘などは数か月かかることもあります。
     - 妊娠中（20週以降は長く仰向けにならず、横向きか上体を起こして行う）、骨粗しょう症や骨折の診断がある、手術後まもない、重い心肺疾患がある、転倒しやすい高齢者は、始める前に医師か理学療法士に相談してください。運動中は息を止めないこと。
     - 4〜6週間たっても改善しない場合、または危険なサインが出た場合はいつでも受診してください。
@@ -3361,15 +3374,16 @@
 请你作为一个谨慎的健康信息助手（你不是我的医生）回答。我没有医学背景，暂时不方便看医生，希望你帮我分析疼痛的可能原因，并给出安全、以主流临床指南为依据的自我处理建议。但请不要因为我看医生不方便而降低就医建议的标准：只要有需要急诊或当天就医的可能，请在第一句话就明确告诉我，并且不要提供替代就医的居家方案。
 
 【我的情况】
-- 疼痛部位：腰部
-- 持续时间：未填写
-- 疼痛程度：未填写
-- 起因：未填写
+- 主要疼痛部位：腰部
+- 主要部位疼了多久：未填写
+- 主要部位疼痛程度：未填写
+- 主要部位的起因：未填写
 - 年龄段：未填写
 - 危险信号自查：网页列出的危险信号都没有
 - 一个疼痛地图网页提示可能相关的肌肉（仅供参考，不一定正确）：…
 
 【补充说明（请自己填写，不知道的可以删掉）】
+- 其他部位各自的情况（疼了多久、怎么开始的，如果和主要部位不同请分别写）：
 - 具体年龄：
 - 性别：
 - 疼痛的感觉（酸痛 / 刺痛 / 烧灼 / 沿某处放射 / 麻木）：
@@ -3398,15 +3412,16 @@
 Please answer as a careful health-information assistant (you are not my doctor). I have no medical background and it is hard for me to see a doctor at the moment. Please help me understand the possible causes of my pain and give safe self-care advice based on mainstream clinical guidelines. But do not lower your standard for recommending medical care because access is hard for me: if anything suggests I need emergency or same-day care, tell me clearly in your first sentence and do not offer home care as a substitute.
 
 [My situation]
-- Where it hurts: Lower back
-- How long: not given
-- Severity: not given
-- How it started: not given
+- Main painful area: Lower back
+- Main area — how long: not given
+- Main area — severity: not given
+- Main area — how it started: not given
 - Age group: not given
 - Warning-sign check: none of the listed warning signs apply
 - A pain-map website suggested these muscles may be involved (for reference only; may be wrong): …
 
 [Additional details (fill in yourself; delete what you do not know)]
+- Other areas, each described separately (how long, how it started — if different from the main area):
 - Exact age:
 - Sex:
 - What the pain feels like (aching / sharp / burning / shooting along somewhere / numb):
@@ -3435,15 +3450,16 @@ Please answer as a careful health-information assistant (you are not my doctor).
 慎重な健康情報アシスタントとして（あなたは私の主治医ではありません）答えてください。私は医学の知識がなく、今はすぐに医師にかかることが難しい状況です。痛みの考えられる原因を一緒に考え、主要な診療ガイドラインに基づいた安全なセルフケアの助言をください。ただし、受診が難しいからといって受診の助言の基準は下げないでください。救急や当日受診が必要な可能性があれば、最初の一文ではっきり伝え、受診の代わりになるセルフケアは示さないでください。
 
 【私の状況】
-- 痛む場所：腰
-- 期間：未回答
-- 痛みの強さ：未回答
-- きっかけ：未回答
+- 主に痛む場所：腰
+- 主な部位の期間：未回答
+- 主な部位の痛みの強さ：未回答
+- 主な部位のきっかけ：未回答
 - 年齢層：未回答
 - 危険なサインのチェック：表示された危険なサインはどれも当てはまらない
 - 痛みマップのサイトが示した関係しそうな筋肉（参考のみ・正しいとは限らない）：…
 
 【補足（自分で記入してください。わからない項目は削除してOK）】
+- ほかの部位それぞれの状況（期間・きっかけが主な部位と違う場合は部位ごとに）：
 - 年齢：
 - 性別：
 - 痛みの感じ（だるい／刺すような／焼けるような／どこかへ走る／しびれ）：

@@ -17,9 +17,9 @@ export const REGIONS: Region[] = [
     ],
     redFlags: ['thunderclap', 'neckArtery', 'acuteGlaucoma', 'feverStiffNeck', 'headInjury', 'gca', 'preeclampsia', 'progressiveHeadache', 'shinglesEye', 'cardiacExertion'],
     notMuscle: {
-      zh: '头面部疼痛也常见于偏头痛、鼻窦炎、牙齿问题、眼部问题、高血压，以及止痛药吃得过多（单一成分止痛药每月 15 天以上，或复方止痛药、含可待因的药、曲坦类每月 10 天以上，持续超过 3 个月）导致的“药物过度使用性头痛”。牙痛样疼痛请先看牙医。',
-      en: 'Head and face pain is also common with migraine, sinusitis, dental problems, eye problems, high blood pressure, and "medication-overuse headache" from taking simple painkillers on 15 or more days a month, or combination painkillers, codeine-containing products or triptans on 10 or more days a month, for over 3 months. For toothache-like pain, see a dentist first.',
-      ja: '頭や顔の痛みは、片頭痛、副鼻腔炎、歯の問題、目の問題、高血圧、そして痛み止めの飲みすぎ（単一成分の痛み止めを月15日以上、または配合剤・コデイン入りの薬・トリプタン系を月10日以上、3か月を超えて使用）による「薬剤の使用過多による頭痛（薬物乱用頭痛）」でもよく起こります。歯痛のような痛みはまず歯科へ。',
+      zh: '头面部疼痛也常见于偏头痛、鼻窦炎、牙齿问题、眼部问题，以及止痛药吃得过多（单一成分止痛药每月 15 天以上，或复方止痛药、含可待因的药、曲坦类每月 10 天以上，持续超过 3 个月）导致的“药物过度使用性头痛”。牙痛样疼痛请先看牙医。平常的高血压一般不会引起头痛，只有血压急剧、严重升高时才会（量到血压很高并伴头痛、视物模糊或胸痛时应立即就医）。',
+      en: 'Head and face pain is also common with migraine, sinusitis, dental problems, eye problems, and "medication-overuse headache" from taking simple painkillers on 15 or more days a month, or combination painkillers, codeine-containing products or triptans on 10 or more days a month, for over 3 months. For toothache-like pain, see a dentist first. Everyday high blood pressure does not usually cause headaches — only a sudden, severe rise does (if your measured blood pressure is very high with headache, blurred vision or chest pain, seek care immediately).',
+      ja: '頭や顔の痛みは、片頭痛、副鼻腔炎、歯の問題、目の問題、そして痛み止めの飲みすぎ（単一成分の痛み止めを月15日以上、または配合剤・コデイン入りの薬・トリプタン系を月10日以上、3か月を超えて使用）による「薬剤の使用過多による頭痛（薬物乱用頭痛）」でもよく起こります。歯痛のような痛みはまず歯科へ。普段の高血圧で頭痛が起こることは通常なく、血圧が急激・極端に上がったときに限られます（測った血圧がとても高く、頭痛・目のかすみ・胸痛などを伴う場合はすぐ受診）。',
     },
   },
   {
@@ -65,7 +65,7 @@ export const REGIONS: Region[] = [
       { muscle: 'pectoralisMinor', kind: 'local' },
       { muscle: 'scalenes', kind: 'referred' },
     ],
-    redFlags: ['cardiacExertion', 'aorta', 'shoulderInjury', 'bicepsRupture', 'pregnancy'],
+    redFlags: ['cardiacExertion', 'aorta', 'shoulderInjury', 'shoulderWeakAfterInjury', 'bicepsRupture', 'pregnancy'],
     notMuscle: {
       zh: '如果肩膀在各个方向（尤其向外旋转）都越来越僵硬，可能是“冻结肩”（肩周炎），常见于 40–60 岁和糖尿病患者，需要就医。50 岁以上双肩（或双髋）同时疼痛、早上僵硬超过 45 分钟，可能是风湿性多肌痛，需要就医验血。肩痛（左右均可能）若与活动用力相关，要警惕心脏问题。',
       en: 'If the shoulder is getting stiffer in every direction (especially turning the arm outwards), it may be "frozen shoulder", common at ages 40–60 and in people with diabetes — see a doctor. Pain in both shoulders (or both hips) after age 50 with morning stiffness over 45 minutes may be polymyalgia rheumatica — see a doctor for blood tests. Shoulder pain (either side) linked to exertion can be a heart warning sign.',
@@ -82,7 +82,7 @@ export const REGIONS: Region[] = [
       { muscle: 'rotatorCuff', kind: 'referred' },
       { muscle: 'scalenes', kind: 'referred' },
     ],
-    redFlags: ['cardiacExertion', 'bicepsRupture', 'coldLimb'],
+    redFlags: ['cardiacExertion', 'shoulderInjury', 'bicepsRupture', 'coldLimb', 'shoulderWeakAfterInjury'],
     notMuscle: {
       zh: '手臂痛伴麻木、刺痛并向手指放射，常来自颈椎神经受压，而不是手臂肌肉本身。',
       en: 'Arm pain with numbness or tingling running into the fingers often comes from a pinched nerve in the neck rather than the arm muscles themselves.',
@@ -258,9 +258,9 @@ export const REGIONS: Region[] = [
     ],
     redFlags: ['thunderclap', 'neckArtery', 'feverStiffNeck', 'headInjury', 'gca', 'preeclampsia', 'progressiveHeadache'],
     notMuscle: {
-      zh: '后脑勺痛也可能来自颈椎关节（颈源性头痛）、枕神经痛（电击样刺痛）或高血压。',
-      en: 'Pain at the back of the head may also come from the neck joints (cervicogenic headache), occipital neuralgia (electric, stabbing pain) or high blood pressure.',
-      ja: '後頭部の痛みは、首の関節（頸原性頭痛）、後頭神経痛（電気が走るような刺す痛み）、高血圧から来ることもあります。',
+      zh: '后脑勺痛也可能来自颈椎关节（颈源性头痛）或枕神经痛（电击样刺痛）。不能凭“后脑勺痛”判断是高血压引起的；只有血压急剧、严重升高时才会导致头痛。',
+      en: 'Pain at the back of the head may also come from the neck joints (cervicogenic headache) or occipital neuralgia (electric, stabbing pain). Pain at the back of the head does not mean high blood pressure — only a sudden, severe rise in blood pressure causes headache.',
+      ja: '後頭部の痛みは、首の関節（頸原性頭痛）や後頭神経痛（電気が走るような刺す痛み）から来ることもあります。後頭部が痛いからといって高血圧が原因とは判断できません。頭痛の原因になるのは血圧が急激・極端に上がったときだけです。',
     },
   },
   {
@@ -273,7 +273,7 @@ export const REGIONS: Region[] = [
       { muscle: 'scalenes', kind: 'referred' },
       { muscle: 'rhomboidsMidTrap', kind: 'referred' },
     ],
-    redFlags: ['neckTrauma', 'neckArtery', 'feverStiffNeck', 'cardiacExertion', 'spinalInfection'],
+    redFlags: ['neckTrauma', 'neckArtery', 'feverStiffNeck', 'cardiacExertion', 'spinalInfection', 'spinalMets'],
     notMuscle: {
       zh: '颈痛也常与颈椎关节、椎间盘有关。若疼痛沿手臂放射到手指、伴麻木或无力，可能是颈神经根受压，需要就医评估。',
       en: 'Neck pain is also often related to the neck joints and discs. If pain shoots down the arm into the fingers with numbness or weakness, a nerve root in the neck may be compressed and should be assessed by a doctor.',
@@ -290,7 +290,7 @@ export const REGIONS: Region[] = [
       { muscle: 'tricepsBrachii', kind: 'local' },
       { muscle: 'latissimusDorsi', kind: 'local' },
     ],
-    redFlags: ['shoulderInjury', 'cardiacExertion'],
+    redFlags: ['shoulderInjury', 'shoulderWeakAfterInjury', 'cardiacExertion'],
     notMuscle: {
       zh: '肩后疼痛也可能来自颈椎神经根（伴手臂麻木刺痛时）、冻结肩或肩关节本身；50 岁以上双肩同时疼痛、晨僵超过 45 分钟可能是风湿性多肌痛；与活动用力相关的肩背痛要警惕心脏问题。',
       en: 'Pain at the back of the shoulder can also come from a nerve root in the neck (if there is arm numbness or tingling), a frozen shoulder or the joint itself. Pain in both shoulders after age 50 with morning stiffness over 45 minutes may be polymyalgia rheumatica. Shoulder or upper-back pain linked to exertion can be a heart warning sign.',
@@ -308,7 +308,7 @@ export const REGIONS: Region[] = [
       { muscle: 'latissimusDorsi', kind: 'local' },
       { muscle: 'scalenes', kind: 'referred' },
     ],
-    redFlags: ['cardiacExertion', 'aorta', 'gallbladder', 'shingles', 'fragility', 'spinalInfection'],
+    redFlags: ['cardiacExertion', 'aorta', 'gallbladder', 'shingles', 'fragility', 'spinalInfection', 'spinalMets'],
     notMuscle: {
       zh: '肩胛骨区域的疼痛常是颈椎的牵涉痛；也可能来自心脏、肺、胆囊（右侧）或带状疱疹。65 岁以上、长期服用激素或绝经后女性，轻微用力或咳嗽后突然背痛，可能是椎体压缩骨折。',
       en: 'Pain around the shoulder blade is often referred from the neck; it can also come from the heart, lungs, gallbladder (right side) or shingles. Sudden back pain after a minor strain or cough in someone over 65, on long-term steroids or after menopause may be a vertebral compression fracture.',
@@ -325,7 +325,7 @@ export const REGIONS: Region[] = [
       { muscle: 'deltoid', kind: 'local' },
       { muscle: 'scalenes', kind: 'referred' },
     ],
-    redFlags: ['shoulderInjury', 'cardiacExertion', 'coldLimb'],
+    redFlags: ['shoulderInjury', 'shoulderWeakAfterInjury', 'cardiacExertion', 'coldLimb'],
     notMuscle: {
       zh: '上臂后侧痛伴麻木刺痛、沿手臂向下放射，可能来自颈神经根。',
       en: 'Back-of-arm pain with numbness or tingling running down the arm may come from a nerve root in the neck.',
@@ -357,7 +357,7 @@ export const REGIONS: Region[] = [
       { muscle: 'gluteusMediusMinimus', kind: 'referred' },
       { muscle: 'iliopsoas', kind: 'referred' },
     ],
-    redFlags: ['aorta', 'kidney', 'fragility', 'shingles', 'pregnancy', 'spinalInfection'],
+    redFlags: ['aorta', 'kidney', 'fragility', 'shingles', 'pregnancy', 'spinalInfection', 'spinalMets'],
     notMuscle: {
       zh: '多数腰痛属于非特异性腰痛，无法也无需确定是哪一块组织。疼痛放射到膝盖以下并伴麻木，是坐骨神经痛（多来自腰椎）；45 岁以下、晨僵超过 30 分钟、活动后反而减轻的长期腰痛，可能是炎症性腰背痛（如强直性脊柱炎），应就医。',
       en: 'Most low back pain is non-specific — the exact tissue cannot (and need not) be identified. Pain spreading below the knee with numbness is sciatica (usually from the lower spine). Long-lasting back pain starting before 45, with morning stiffness over 30 minutes that improves with exercise, may be inflammatory back pain (such as ankylosing spondylitis) and should be seen by a doctor.',
@@ -374,7 +374,7 @@ export const REGIONS: Region[] = [
       { muscle: 'piriformis', kind: 'local' },
       { muscle: 'quadratusLumborum', kind: 'referred' },
     ],
-    redFlags: ['hipFracture', 'hipFractureWalk', 'spinalInfection'],
+    redFlags: ['hipFracture', 'hipFractureWalk', 'spinalInfection', 'spinalMets'],
     notMuscle: {
       zh: '臀部痛也常来自腰椎（坐骨神经痛）、骶髂关节、髋关节或尾骨。',
       en: 'Buttock pain also often comes from the lower spine (sciatica), the sacroiliac joint, the hip joint or the tailbone.',
@@ -452,9 +452,9 @@ export const REGIONS: Region[] = [
     ],
     redFlags: ['achillesRupture'],
     notMuscle: {
-      zh: '跟腱疼痛主要是肌腱问题（跟腱病），不是肌肉本身。部分抗生素（氟喹诺酮类，如左氧氟沙星、环丙沙星）可能导致跟腱损伤，用药期间出现跟腱痛应告知医生。',
-      en: 'Achilles pain is mainly a tendon problem (Achilles tendinopathy), not the muscle itself. Some antibiotics (fluoroquinolones such as levofloxacin and ciprofloxacin) can damage the Achilles tendon — tell a doctor if Achilles pain starts while taking them.',
-      ja: 'アキレス腱の痛みは主に腱の問題（アキレス腱症）で、筋肉そのものではありません。一部の抗菌薬（レボフロキサシン、シプロフロキサシンなどのニューキノロン系）はアキレス腱を傷めることがあり、服用中にアキレス腱が痛み始めたら医師に伝えてください。',
+      zh: '跟腱疼痛主要是肌腱问题（跟腱病），不是肌肉本身。部分抗生素（氟喹诺酮类，如左氧氟沙星、环丙沙星、莫西沙星）可能导致肌腱损伤甚至断裂：服用这类药物期间出现肌腱疼痛或肿胀，应停止服用该药，立即联系开药的医生，让患处休息、避免运动，由医生决定后续抗感染治疗（这条只针对氟喹诺酮类，不要自行停用其他抗生素）。',
+      en: 'Achilles pain is mainly a tendon problem (Achilles tendinopathy), not the muscle itself. Some antibiotics (fluoroquinolones such as levofloxacin, ciprofloxacin and moxifloxacin) can damage or even rupture tendons: if tendon pain or swelling starts while taking one, stop that medicine, contact the prescriber straight away, rest the area and avoid exercise, and let the doctor decide how to continue treating the infection (this applies only to fluoroquinolones — do not stop other antibiotics on your own).',
+      ja: 'アキレス腱の痛みは主に腱の問題（アキレス腱症）で、筋肉そのものではありません。一部の抗菌薬（レボフロキサシン、シプロフロキサシン、モキシフロキサシンなどのニューキノロン系）は腱を傷めたり断裂させたりすることがあります。服用中に腱の痛みや腫れが出たら、その薬の服用を中止し、すぐに処方した医師に連絡し、患部を休ませて運動を避け、感染症の治療をどう続けるかは医師に判断してもらってください（ニューキノロン系に限った話で、ほかの抗菌薬を自己判断でやめないでください）。',
     },
   },
   {

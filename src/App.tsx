@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useLang } from './i18n';
 import { UI } from './data/ui';
 import { LANGS, type L, type Lang, type RedFlag, type View } from './data/types';
@@ -18,7 +18,9 @@ import {
   type FlagAnswer,
 } from './flagState';
 import { BodyMap, type Selection, type Side } from './components/BodyMap';
-import { MuscleCard, muscleOf } from './components/Results';
+import { ExerciseOverview, MuscleCard, exerciseAnchor, muscleOf } from './components/Results';
+import { mainRegion, reconcileAnswers, withMain, type Answers } from './answerState';
+import { exerciseOverview } from './exerciseOverview';
 import { PromptPanel } from './components/PromptPanel';
 import { useOfflineReady } from './useOfflineReady';
 
@@ -26,13 +28,6 @@ const MAX_REGIONS = 3;
 const AGREED_KEY = 'painmap.agreed';
 const LEVEL_LABEL = { emergency: UI.levelEmergency, sameDay: UI.levelSameDay, urgent: UI.levelUrgent } as const;
 const LANG_NAMES: Record<Lang, string> = { zh: '中文', en: 'English', ja: '日本語' };
-
-interface Answers {
-  duration?: number;
-  severity?: number;
-  onset?: number;
-  age?: number;
-}
 
 function readAgreed(): boolean {
   try {
@@ -52,6 +47,11 @@ export default function App() {
   const [showResults, setShowResults] = useState(false);
   const [notice, setNotice] = useState<L | null>(null);
   const [showGeneral, setShowGeneral] = useState(false);
+  /** 主要部位改变、旧症状回答已被清空（U-03） */
+  const [answersCleared, setAnswersCleared] = useState(false);
+  /** 练习总览中展开的练习 */
+  const [openExercises, setOpenExercises] = useState<Set<string>>(new Set());
+  const emergencyBoxRef = useRef<HTMLElement>(null);
   const resultsRef = useRef<HTMLDivElement>(null);
   const step2Ref = useRef<HTMLElement>(null);
   const offlineReady = useOfflineReady();
@@ -73,6 +73,14 @@ export default function App() {
     const after = Object.keys(next);
     setSelection(next);
     setShowResults(false);
+    // 症状回答只属于主要部位：主要部位换了就清空（保留年龄），只切换左右侧或增删其他部位时保留
+    const prevMain = mainRegion(before);
+    const nextMain = mainRegion(after);
+    if (prevMain !== nextMain) {
+      const { answers: kept, cleared } = reconcileAnswers(answers, prevMain, nextMain);
+      setAnswers(kept);
+      setAnswersCleared(cleared && nextMain !== null);
+    }
     if (before.join('|') === after.join('|')) return; // 只切换左右侧，不影响危险信号
     // 部位变了，之前“已安排就医、仍想查看”的许可不再适用
     setShowGeneral(false);
@@ -97,6 +105,8 @@ export default function App() {
     }
     changeSelection(next);
   };
+
+  const makeMain = (region: string) => changeSelection(withMain(selection, region));
 
   const removeRegion = (region: string) => {
     const next = { ...selection };
@@ -145,6 +155,30 @@ export default function App() {
   // 勾选“立即急救”项后，自我处理内容默认折叠，需用户确认已安排就医才展开
   const gated = hasEmergency && !showGeneral;
 
+  // U-04：一旦勾选急救项，立即在自查区域显示完整行动提示，并滚动到它（只在从无到有时滚动一次）
+  const prevEmergency = useRef(false);
+  useEffect(() => {
+    if (hasEmergency && !prevEmergency.current) {
+      requestAnimationFrame(() => emergencyBoxRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' }));
+    }
+    prevEmergency.current = hasEmergency;
+  }, [hasEmergency]);
+
+  // U-06：所选部位相关练习去重总览
+  const overview = useMemo(() => exerciseOverview(regionIds), [regionIds.join('|')]);
+  const setExerciseOpen = (id: string, open: boolean) =>
+    setOpenExercises(prev => {
+      if (prev.has(id) === open) return prev;
+      const next = new Set(prev);
+      if (open) next.add(id);
+      else next.delete(id);
+      return next;
+    });
+  const openExercise = (id: string) => {
+    setExerciseOpen(id, true);
+    requestAnimationFrame(() => document.getElementById(exerciseAnchor(id))?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  };
+
   const guidanceIds = Array.from(new Set(regionIds.map(id => REGION_MAP[id].group)));
   const muscleNames = Array.from(
     new Set(regionIds.flatMap(id => REGION_MAP[id].muscles.map(m => t(muscleOf(m.muscle).name))))
@@ -179,6 +213,8 @@ export default function App() {
     setAnswers({});
     setFlagAnswer(UNANSWERED);
     setShowGeneral(false);
+    setAnswersCleared(false);
+    setOpenExercises(new Set());
     setShowResults(false);
     setNotice(null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -196,6 +232,7 @@ export default function App() {
             aria-pressed={answers[k] === i}
             onClick={() => {
               setShowResults(false);
+              setAnswersCleared(false);
               setAnswers(a => ({ ...a, [k]: a[k] === i ? undefined : i }));
             }}
           >
@@ -287,12 +324,21 @@ export default function App() {
                     <p className="muted">{t(UI.noneSelected)}</p>
                   ) : (
                     <ul className="selected-list">
-                      {regionIds.map(id => (
-                        <li key={id}>
-                          <span>{areaText(id)}</span>
-                          <button className="link-btn" onClick={() => removeRegion(id)} aria-label={`${t(UI.remove)} ${areaText(id)}`}>
-                            {t(UI.remove)}
-                          </button>
+                      {regionIds.map((id, i) => (
+                        <li key={id} className={i === 0 ? 'main' : undefined}>
+                          <span>
+                            {i === 0 && <span className="badge main-badge">{t(UI.mainBadge)}</span>} {areaText(id)}
+                          </span>
+                          <span className="row-actions">
+                            {i > 0 && (
+                              <button className="link-btn" onClick={() => makeMain(id)} aria-label={`${t(UI.setMain)} ${areaText(id)}`}>
+                                {t(UI.setMain)}
+                              </button>
+                            )}
+                            <button className="link-btn" onClick={() => removeRegion(id)} aria-label={`${t(UI.remove)} ${areaText(id)}`}>
+                              {t(UI.remove)}
+                            </button>
+                          </span>
                         </li>
                       ))}
                     </ul>
@@ -304,6 +350,16 @@ export default function App() {
                   <>
                     <section className="card step2" ref={step2Ref}>
                       <h3>{t(UI.step2)}</h3>
+                      <p className="muted small">{t(UI.step2Hint)}</p>
+                      <p className="questions-for">
+                        {t(UI.questionsFor)}
+                        <strong>{areaText(regionIds[0])}</strong>
+                      </p>
+                      {answersCleared && (
+                        <p className="notice" role="status">
+                          {t(UI.answersCleared)}
+                        </p>
+                      )}
                       {renderQuestion('duration', UI.qDuration, UI.durations)}
                       {renderQuestion('severity', UI.qSeverity, UI.severities)}
                       {renderQuestion('onset', UI.qOnset, UI.onsets)}
@@ -325,6 +381,14 @@ export default function App() {
                         <input type="checkbox" checked={flagAnswer.kind === 'none'} onChange={noneApply} />
                         <span className="flag-text">{t(UI.noneApply)}</span>
                       </label>
+                      {hasEmergency && (
+                        <section className="alert emergency inline" role="alert" ref={emergencyBoxRef}>
+                          <h3>{t(UI.alertEmergencyTitle)}</h3>
+                          <p>{t(UI.alertEmergency)}</p>
+                          <p className="emergency-numbers">{t(UI.emergencyNumbersAlert)}</p>
+                          <p>{t(UI.noAmbulance)}</p>
+                        </section>
+                      )}
                       {needsRecheck && checkedIds(flagAnswer).length > 0 && (
                         <button className="btn big" onClick={confirmRecheck}>
                           {t(UI.confirmChecked)}
@@ -388,11 +452,21 @@ export default function App() {
                 )}
                 {!gated && (
                 <>
+                <p className="note results-note">{t(UI.resultsNote)}</p>
                 {answers.severity === 2 && <p className="note">{t(UI.severeNote)}</p>}
                 {answers.onset === 2 && <p className="note">{t(UI.injuryNote)}</p>}
                 {answers.duration === 3 && <p className="note">{t(UI.chronicNote)}</p>}
                 {answers.age === 0 && <p className="note">{t(UI.childNote)}</p>}
                 {(answers.age === 2 || answers.age === 3) && <p className="note">{t(UI.olderNote)}</p>}
+
+                <section className="card rules">
+                  <h3>{t(UI.exerciseRulesTitle)}</h3>
+                  <ul>
+                    {tl(UI.exerciseRules).map((a, i) => (
+                      <li key={i}>{a}</li>
+                    ))}
+                  </ul>
+                </section>
 
                 {regionIds.map(id => {
                   const r = REGION_MAP[id];
@@ -412,13 +486,15 @@ export default function App() {
                       <p className="muted small">{t(UI.musclesNote)}</p>
                       <div className="muscle-list">
                         {r.muscles.map(rm => (
-                          <MuscleCard key={rm.muscle} rm={rm} muscle={muscleOf(rm.muscle)} />
+                          <MuscleCard key={rm.muscle} rm={rm} muscle={muscleOf(rm.muscle)} onOpenExercise={openExercise} />
                         ))}
                       </div>
                       {!organFirst && notMuscle}
                     </section>
                   );
                 })}
+
+                <ExerciseOverview items={overview} openIds={openExercises} setOpen={setExerciseOpen} areaText={areaText} />
 
                 {guidanceIds.map(g => {
                   const gd = GUIDANCE_MAP[g];
@@ -441,15 +517,6 @@ export default function App() {
                     </section>
                   );
                 })}
-
-                <section className="card rules">
-                  <h3>{t(UI.exerciseRulesTitle)}</h3>
-                  <ul>
-                    {tl(UI.exerciseRules).map((a, i) => (
-                      <li key={i}>{a}</li>
-                    ))}
-                  </ul>
-                </section>
 
                 <section className="card med-safety">
                   <h3>{t(UI.medSafetyTitle)}</h3>

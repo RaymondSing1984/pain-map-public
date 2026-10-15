@@ -76,7 +76,21 @@ export const UI = {
   right: { zh: '右侧', en: 'right', ja: '右' },
   bothSides: { zh: '两侧', en: 'both sides', ja: '両側' },
   center: { zh: '中间', en: 'middle', ja: '中央' },
-  step2: { zh: '2. 简单回答几个问题（可跳过）', en: '2. A few quick questions (optional)', ja: '2. かんたんな質問（省略可）' },
+  step2: { zh: '2. 关于主要部位的几个问题（可跳过）', en: '2. A few questions about your main area (optional)', ja: '2. 主な部位についてのかんたんな質問（省略可）' },
+  step2Hint: {
+    zh: '持续时间、疼痛程度和起因只针对下面标出的主要部位。如果几个部位情况不同，请以最想解决的部位为主要部位；其他部位的情况可以在 AI 提示词的“补充说明”里写明。年龄对所有部位通用。',
+    en: 'How long, how bad and how it started apply only to the main area shown below. If your areas differ, make the one you most want help with the main area; you can describe the others in the "Additional details" part of the AI prompt. Age applies to all areas.',
+    ja: '期間・痛みの強さ・きっかけは、下に示した「主な部位」についてだけ答えてください。部位によって状況が違う場合は、いちばん解決したい部位を主な部位にし、ほかの部位はAIプロンプトの「補足」に書いてください。年齢はすべての部位に共通です。',
+  },
+  questionsFor: { zh: '针对主要部位：', en: 'About your main area: ', ja: '主な部位について：' },
+  mainBadge: { zh: '主要', en: 'Main', ja: '主' },
+  setMain: { zh: '设为主要', en: 'Make main', ja: '主にする' },
+  answersCleared: {
+    zh: '主要部位已改变，之前针对原主要部位的“持续时间、疼痛程度、起因”已清空，请重新回答（年龄保留）。',
+    en: 'Your main area changed, so the earlier answers about how long, how bad and how it started have been cleared — please answer again (age is kept).',
+    ja: '主な部位が変わったため、前の部位についての「期間・痛みの強さ・きっかけ」の回答を消去しました。もう一度答えてください（年齢はそのまま）。',
+  },
+
   qDuration: { zh: '疼了多久？', en: 'How long has it hurt?', ja: '痛みはどのくらい続いていますか？' },
   durations: {
     zh: ['不到 2 周', '2–6 周', '6 周–3 个月', '超过 3 个月'],
@@ -121,6 +135,12 @@ export const UI = {
   },
   // ---- 结果 ----
   results: { zh: '结果', en: 'Results', ja: '結果' },
+  resultsNote: {
+    zh: '你的回答只用于：危险信号提醒、就医提示和下方的 AI 提示词。下面的肌肉、练习和建议是按所选部位列出的通用健康资料，没有根据你的回答做个体化筛选或排序，也不是为你定制的康复方案。',
+    en: 'Your answers are used only for warning-sign alerts, the advice on when to see a doctor, and the AI prompt below. The muscles, exercises and advice below are general health information listed by the areas you chose — they have not been filtered or ranked for you and are not a personal rehab plan.',
+    ja: 'あなたの回答は、危険なサインの警告、受診の目安、下のAIプロンプトにだけ使われます。以下の筋肉・運動・助言は選んだ部位ごとにまとめた一般的な健康情報で、回答に合わせて選んだり並べ替えたりしたものではなく、あなた専用のリハビリ計画でもありません。',
+  },
+
   alertEmergencyTitle: { zh: '请立即寻求急救', en: 'Get emergency help now', ja: 'すぐに救急を受診してください' },
   alertEmergency: {
     zh: '你勾选的症状可能提示需要紧急处理的疾病。请立即拨打急救电话或去最近的急诊，不要等待，也不要先做任何自我练习。',
@@ -172,9 +192,9 @@ export const UI = {
   },
   possibleMuscles: { zh: '可能相关的肌肉', en: 'Muscles that may be involved', ja: '関係している可能性がある筋肉' },
   musclesNote: {
-    zh: '大致按常见程度排序（仅供参考）。“牵涉痛”表示这块肌肉不在疼痛处，但可能把痛感投射到这里。肌肉牵涉痛的图谱来自临床经验总结，科学证据有限，仅供参考。',
-    en: 'Listed roughly from most to least common (a guide only). "Referred" means the muscle is not at the painful spot but may send pain there. Referred-pain maps come from clinical experience and the scientific evidence is limited — use them as a guide only.',
-    ja: 'おおよそよくある順に並べています（目安です）。「関連痛」は、その筋肉は痛む場所にはないものの、そこに痛みを感じさせることがあるという意味です。関連痛の地図は臨床経験に基づくもので科学的根拠は限られているため、参考程度にしてください。',
+    zh: '这些是该部位可能涉及的解剖结构，排列顺序不代表发生概率，也不是诊断。“牵涉痛”表示这块肌肉不在疼痛处，但可能把痛感投射到这里；牵涉痛图谱来自临床经验总结，科学证据有限，仅供参考。',
+    en: 'These are anatomical structures that may be involved in this area. The order does not reflect how likely each one is, and this is not a diagnosis. "Referred" means the muscle is not at the painful spot but may send pain there; referred-pain maps come from clinical experience and the scientific evidence is limited — use them as a guide only.',
+    ja: 'この部位に関係する可能性のある解剖学的な構造です。並び順は起こりやすさを表すものではなく、診断でもありません。「関連痛」は、その筋肉は痛む場所にはないものの、そこに痛みを感じさせることがあるという意味です。関連痛の地図は臨床経験に基づくもので科学的根拠は限られているため、参考程度にしてください。',
   },
   kindLocal: { zh: '就在痛处', en: 'At the spot', ja: '痛む場所そのもの' },
   kindReferred: { zh: '牵涉痛', en: 'Referred', ja: '関連痛' },
@@ -183,7 +203,16 @@ export const UI = {
   painPattern: { zh: '疼痛特点', en: 'Typical pain', ja: '痛みの特徴' },
   causes: { zh: '常见诱因', en: 'Common causes', ja: 'よくある原因' },
   selfCheck: { zh: '简单自查', en: 'Simple self-check', ja: 'かんたんセルフチェック' },
-  exercises: { zh: '推荐练习', en: 'Recommended exercises', ja: 'おすすめの運動' },
+  exercises: { zh: '相关练习', en: 'Related exercises', ja: '関連する運動' },
+  exercisesInOverview: { zh: '点击名称查看下方“练习总览”中的完整步骤。开始前请先读“练习前必读”。', en: 'Tap a name to see the full steps in the "Exercise overview" below. Read "Before you exercise" first.', ja: '名前をタップすると、下の「運動の一覧」で手順を確認できます。始める前に「運動の前に必ず読む」をお読みください。' },
+  overviewTitle: { zh: '练习总览', en: 'Exercise overview', ja: '運動の一覧' },
+  overviewIntro: {
+    zh: '所选部位相关肌肉的常用练习汇总，同一动作只列一次。这些是通用资料，不需要全部完成，也不是为你定制的训练计划；同一动作即使与多块肌肉相关，也按它自己的频率做一次即可，不要累加。选择不会加重疼痛的动作，并遵守上方“练习前必读”。',
+    en: 'Common exercises for the muscles linked to your areas, each listed once. This is general information — you do not need to do them all, and it is not a personal training plan. If an exercise relates to several muscles, still do it once at its own dose; do not add them up. Choose exercises that do not make the pain worse and follow "Before you exercise" above.',
+    ja: '選んだ部位に関係する筋肉の代表的な運動を、同じ運動は1回だけにまとめています。一般的な情報で、全部行う必要はなく、あなた専用のトレーニング計画でもありません。複数の筋肉に関係する運動でも、それぞれの回数・頻度で1回分だけ行い、合計しないでください。痛みが悪化しない運動を選び、上の「運動の前に必ず読む」を守ってください。',
+  },
+  relatedTo: { zh: '相关', en: 'Related to', ja: '関連' },
+  listSep: { zh: '；', en: '; ', ja: '、' },
   tips: { zh: '日常建议', en: 'Everyday tips', ja: '日常のポイント' },
   avoid: { zh: '避免', en: 'Avoid', ja: '避けること' },
   dose: { zh: '频率', en: 'How much', ja: '回数・頻度' },
@@ -197,12 +226,13 @@ export const UI = {
     release: { zh: '放松', en: 'Release', ja: 'ほぐし' },
     general: { zh: '日常', en: 'Everyday', ja: '日常' },
   } as Record<string, L>,
-  exerciseRulesTitle: { zh: '练习须知', en: 'Exercise rules', ja: '運動の注意点' },
+  exerciseRulesTitle: { zh: '练习前必读', en: 'Before you exercise', ja: '運動の前に必ず読む' },
   exerciseRules: {
     zh: [
       '拉伸只需感到轻微牵拉，不应疼痛；动作缓慢，不要弹振。',
       '力量练习时疼痛不超过 3/10（0 为不痛，10 为最痛），并且第二天不比之前更痛。',
       '出现麻木、刺痛、头晕、剧痛或疼痛持续加重，立即停止。',
+      '以上的疼痛上限（3/10）、组数和下面的恢复时间都是通用参考，不能保证安全或疗效；以自己的身体反应为准，出现上面的停止信号就停。',
       '大多数肌肉问题需要坚持 2–6 周才明显改善；肌腱问题（如肩袖、跟腱）常需 6–12 周，足底筋膜、网球肘等可能需要数月。',
       '怀孕（20 周后避免长时间平躺练习，可改为侧卧或垫高上身）、骨质疏松或已知骨折、近期手术、严重心肺疾病，以及容易摔倒的老年人，开始练习前请先咨询医生或物理治疗师。练习时不要憋气。',
       '自我处理 4–6 周没有改善，或任何时候出现危险信号，请就医。',
@@ -211,6 +241,7 @@ export const UI = {
       'Stretches should give a mild pull, not pain. Move slowly — no bouncing.',
       'During strength exercises keep pain at or below 3/10 (0 = none, 10 = worst), and it should not be worse the next day.',
       'Stop at once if you get numbness, tingling, dizziness, sharp pain or pain that keeps building.',
+      'The pain limit (3/10), the numbers of sets and the recovery times below are general guides, not guarantees of safety or results — go by how your body responds and stop at the warning signs above.',
       'Most muscle problems need 2–6 weeks of regular practice to clearly improve. Tendon problems (such as the rotator cuff or Achilles) often take 6–12 weeks, and some (plantar fascia, tennis elbow) can take months.',
       'If you are pregnant (after 20 weeks avoid lying flat for long — lie on your side or prop yourself up), have osteoporosis or a known fracture, recent surgery, serious heart or lung disease, or are an older person at risk of falls, check with a doctor or physiotherapist before starting. Do not hold your breath while exercising.',
       'See a doctor if there is no improvement after 4–6 weeks, or at any time a warning sign appears.',
@@ -219,6 +250,7 @@ export const UI = {
       'ストレッチは軽く伸びる感じまでで、痛みが出ないように。ゆっくり動き、反動をつけないこと。',
       '筋トレ中の痛みは10段階で3以下（0＝痛みなし、10＝最悪）に保ち、翌日に悪化しないこと。',
       'しびれ、ピリピリ感、めまい、鋭い痛み、だんだん強くなる痛みが出たらすぐ中止。',
+      '上の痛みの上限（10段階で3）、セット数、下の回復までの期間は一般的な目安で、安全性や効果を保証するものではありません。自分の体の反応を基準にし、上の中止サインが出たらやめてください。',
       '筋肉の問題の多くは2〜6週間続けるとはっきり改善します。腱の問題（肩の腱板、アキレス腱など）は6〜12週間かかることが多く、足底腱膜やテニス肘などは数か月かかることもあります。',
       '妊娠中（20週以降は長く仰向けにならず、横向きか上体を起こして行う）、骨粗しょう症や骨折の診断がある、手術後まもない、重い心肺疾患がある、転倒しやすい高齢者は、始める前に医師か理学療法士に相談してください。運動中は息を止めないこと。',
       '4〜6週間たっても改善しない場合、または危険なサインが出た場合はいつでも受診してください。',
