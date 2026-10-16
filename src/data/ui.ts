@@ -148,6 +148,11 @@ export const UI = {
     ja: 'チェックした症状は、緊急の治療が必要な病気を示している可能性があります。すぐに救急車を呼ぶか最寄りの救急外来へ行ってください。様子を見たり、先にセルフケアを試したりしないでください。',
   },
   showGeneralInfo: { zh: '我已经安排就医，仍想查看一般信息', en: 'I have arranged medical care and still want to see the general information', ja: '受診の手配をしたうえで、一般的な情報を見る' },
+  gatedActionNote: {
+    zh: '你勾选的情况需要尽快由医生评估。以下是一般资料，不是为你定制的方案：在就医评估前，请先遵守上方所勾选条目里的行动限制（例如“尽量不负重”），不要自行开始下列练习。',
+    en: 'What you ticked needs to be assessed by a doctor soon. The information below is general, not a plan for you: until you have been assessed, follow the action limits in the items you ticked above (for example "keep weight off it") and do not start the exercises below on your own.',
+    ja: 'チェックした状況は早めに医師の診察が必要です。以下は一般的な情報であり、あなた専用の計画ではありません。診察を受けるまでは、上でチェックした項目の行動の制限（例：「できるだけ体重をかけない」）を守り、下の運動を自己判断で始めないでください。',
+  },
   alertSameDayTitle: { zh: '请今天就医', en: 'Please see a doctor today', ja: '今日中に受診してください' },
   alertSameDay: {
     zh: '你勾选的情况需要在今天内由医生当面评估。在就医前，不要做会加重疼痛的练习。如果你勾选的条目中括号里写的“请去急诊”的情况也符合，请按急诊处理。',

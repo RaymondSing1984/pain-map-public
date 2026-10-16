@@ -140,3 +140,23 @@ export function sideOf(view: View, x: number): 'left' | 'right' | 'center' {
   if (view === 'front') return imageLeft ? 'right' : 'left';
   return imageLeft ? 'left' : 'right';
 }
+
+/**
+ * 单个多边形的侧别：只有真正跨过中线的图形（如后脑）才算居中；
+ * 位于一侧的图形（即使离中线很近，如大腿内后侧）按质心判断左右，
+ * 否则成对部位的左图形会被误当作居中，导致侧别缺失（F-02）。
+ */
+export function sideOfShape(view: View, points: string): 'left' | 'right' | 'center' {
+  const n = points.trim().split(/\s+/).map(Number);
+  let min = Infinity;
+  let max = -Infinity;
+  for (let i = 0; i < n.length; i += 2) {
+    min = Math.min(min, n[i]);
+    max = Math.max(max, n[i]);
+  }
+  if (min < 50 && max > 50) return 'center';
+  const x = centroid(points)[0];
+  const imageLeft = x < 50;
+  if (view === 'front') return imageLeft ? 'right' : 'left';
+  return imageLeft ? 'left' : 'right';
+}

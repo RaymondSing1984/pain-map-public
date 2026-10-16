@@ -1,5 +1,5 @@
 import { useMemo, useRef, type MouseEvent, type KeyboardEvent } from 'react';
-import { BODY, VIEWBOX, centroid, sideOf, type Shape } from '../model/bodyModel';
+import { BODY, VIEWBOX, sideOfShape, type Shape } from '../model/bodyModel';
 import { REGION_MAP } from '../data/regions';
 import type { View } from '../data/types';
 import { useLang } from '../i18n';
@@ -44,8 +44,7 @@ export function BodyMap({ view, selection, onPick, highlight, className, label }
   const geo = useMemo(
     () =>
       shapes.map(s => {
-        const c = centroid(s.points);
-        return { shape: s, pts: parsePoints(s.points), side: sideOf(view, c[0]) as Side };
+        return { shape: s, pts: parsePoints(s.points), side: sideOfShape(view, s.points) as Side };
       }),
     [shapes, view]
   );

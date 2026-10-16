@@ -10,7 +10,8 @@ import {
   UNANSWERED,
   checkedIds,
   confirmChecked,
-  confirmNone,
+  toggleNone,
+  gatesGeneralInfo,
   isConfirmed,
   reconcile,
   regionFlagsFor,
@@ -139,7 +140,7 @@ export default function App() {
     setShowResults(false);
     setShowGeneral(false);
     if (notice === UI.flagsChanged) setNotice(null);
-    setFlagAnswer(confirmNone());
+    setFlagAnswer(toggleNone);
   };
   const confirmRecheck = () => {
     if (notice === UI.flagsChanged) setNotice(null);
@@ -153,7 +154,9 @@ export default function App() {
   const hasSameDay = checkedFlags.some(f => f.level === 'sameDay');
   const hasUrgent = checkedFlags.some(f => f.level === 'urgent');
   // 勾选“立即急救”项后，自我处理内容默认折叠，需用户确认已安排就医才展开
-  const gated = hasEmergency && !showGeneral;
+  // 勾选“当天就医”项同样默认折叠（F-01）：否则患者可能越过就医提醒，直接照散步等练习步骤执行，
+  // 与所选条目里的行动限制（如“尽量不负重”）冲突
+  const gated = gatesGeneralInfo(checkedIds(flagAnswer)) && !showGeneral;
 
   // U-04：一旦勾选急救项，立即在自查区域显示完整行动提示，并滚动到它（只在从无到有时滚动一次）
   const prevEmergency = useRef(false);
@@ -452,6 +455,7 @@ export default function App() {
                 )}
                 {!gated && (
                 <>
+                {(hasEmergency || hasSameDay) && <p className="note results-note">{t(UI.gatedActionNote)}</p>}
                 <p className="note results-note">{t(UI.resultsNote)}</p>
                 {answers.severity === 2 && <p className="note">{t(UI.severeNote)}</p>}
                 {answers.onset === 2 && <p className="note">{t(UI.injuryNote)}</p>}

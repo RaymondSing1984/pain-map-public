@@ -95,3 +95,13 @@ export function confirmChecked(answer: FlagAnswer): FlagAnswer {
 export function confirmNone(): FlagAnswer {
   return { kind: 'none' };
 }
+
+/** 勾选了“立即急救”或“当天就医”项时，自我处理资料默认折叠（F-01） */
+export function gatesGeneralInfo(ids: string[]): boolean {
+  return ids.some(id => RED_FLAG_MAP[id].level === 'emergency' || RED_FLAG_MAP[id].level === 'sameDay');
+}
+
+/** “以上都没有”复选框：再次点击撤回确认，回到未作答（F-03） */
+export function toggleNone(answer: FlagAnswer): FlagAnswer {
+  return answer.kind === 'none' ? UNANSWERED : confirmNone();
+}
