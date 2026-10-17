@@ -1,44 +1,48 @@
-# 疼痛地图 · Pain Map · 痛みマップ
+# Pain Map · 疼痛地图 · 痛みマップ
 
-在人体肌肉图上点击大致的疼痛位置，了解可能相关的肌肉、需要立即就医的危险信号，以及以临床指南为依据的自我康复方法（文字 + 简笔画配图）。支持中文 / English / 日本語，适配手机，可离线使用。
+Tap an approximate pain location on a 2D body map to see which muscles may be involved, the red-flag symptoms that need prompt medical attention, and self-care exercises based on clinical guidelines (text plus simple illustrations). Available in 中文 / English / 日本語, mobile-friendly, works offline.
 
-> ⚠️ 本工具为健康科普，不能诊断疾病，也不能代替医生面诊。
+> ⚠️ This is health information only. It cannot diagnose disease and does not replace an in-person medical consultation.
 
-## 功能
+中文说明见 [README.zh-CN.md](README.zh-CN.md)。
 
-- **点选部位**：正面 / 背面 2D 人体图，29 个体表区域，点空白处自动吸附最近区域，最多选 3 处并区分左右。
-- **危险信号自查**：55 条，分“立即急救 / 当天就医 / 尽快就医”三级；勾选急救项后只显示急救指引。
-- **结果**：34 块候选肌肉（区分局部痛 / 牵涉痛）、48 个康复练习、“也可能不是肌肉”的提示、按部位的指南共识、用药安全提示。
-- **AI 提示词**：根据用户选择生成一段提示词，复制到 DeepSeek、通义千问、Kimi、豆包、Claude、ChatGPT、Gemini 等工具继续咨询。
-- **隐私**：纯静态前端，无后端、无统计、不上传任何数据。
+## Features
 
-## 开发
+- **Pick a body area**: front and back 2D body maps with 29 surface regions. Tapping empty space snaps to the nearest region. Up to 3 areas can be selected, with left/right distinguished.
+- **Red-flag check**: 55 items in three levels: immediate emergency, same-day medical care, and prompt medical care. Ticking an emergency item shows only emergency guidance.
+- **Results**: 34 candidate muscles (local pain vs. referred pain), 48 rehabilitation exercises, a note that the problem may not be muscular, guideline consensus per body area, and medication safety notes.
+- **AI prompt**: generates a prompt from the user's selections to paste into tools such as DeepSeek, Qwen, Kimi, Doubao, Claude, ChatGPT, or Gemini.
+- **Privacy**: a purely static front end. No backend, no analytics, and no data is uploaded.
+
+## Development
 
 ```bash
 npm install
-npm run dev              # 开发服务器
-npm test                 # 数据完整性测试（三语齐全、引用不悬空）
-npm run build            # 类型检查 + 生产构建 → dist/
-npm run preview          # 本地预览生产构建（含离线缓存）
-npm run export:content   # 导出全部医疗内容为一个 Markdown 文件，便于通读
+npm run dev              # development server
+npm test                 # data integrity tests (all three languages present, no dangling references)
+npm run build            # type check + production build → dist/
+npm run preview          # preview the production build locally (includes offline cache)
+npm run export:content   # export all medical content to one Markdown file (content-export.md) for review
 ```
 
-开发时访问 `/gallery.html` 可查看全部简笔画与人体图。
+Open `/gallery.html` during development to view all pictograms and body maps.
 
-## 部署
+## Deployment
 
-`dist/` 是纯静态文件，可放到任意静态托管（GitHub Pages、Cloudflare Pages、Netlify、OSS/COS 等）。
+`dist/` contains only static files and can be hosted anywhere static files are served (GitHub Pages, Cloudflare Pages, Netlify, OSS/COS, etc.).
 
-- **GitHub Pages**：仓库已包含 `.github/workflows/deploy.yml`，推送到 `main` 后自动测试、构建、发布（首次需在 Settings → Pages 把 Source 设为 GitHub Actions）。
-- **中国大陆**：使用境内服务器 / 域名需 ICP 备案；页面不依赖任何境外 CDN 或字体。
+- **GitHub Pages**: `.github/workflows/deploy.yml` tests, builds, and publishes on every push to `main`. On first use, set Settings → Pages → Source to “GitHub Actions”.
+- **Mainland China**: hosting on a domestic server or domain requires an ICP filing. The page does not depend on any overseas CDN or font.
 
-## 文档
+## Documentation
 
-- [HANDOFF.md](HANDOFF.md) —— 交接文档：需求、架构、内容数据模型与维护方法、已知限制
-- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) —— 第三方组件与许可证（人体图形改编自 body-highlighter，MIT）
+- [HANDOFF.md](HANDOFF.md): handover notes covering requirements, architecture, the content data model, maintenance, and known limitations
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): third-party components and licenses (the body diagram is adapted from body-highlighter, MIT)
 
-## 版权与许可
+## Copyright and License
 
-© 2026 Raymond. All rights reserved. 
+Copyright (c) 2026 Raymond.
 
-本仓库的源代码、界面文字、医疗内容编写与图形（简笔画、改编的人体图形除外，其许可见上）均为版权所有者保留所有权利的作品。未经许可，不得复制、修改、再发布或用于商业用途。第三方组件按各自许可证使用，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+This project is released under the [MIT License](LICENSE). Third-party components are used under their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The MIT License provides the software “as is”, without warranty. The health disclaimer above still applies to the content.
