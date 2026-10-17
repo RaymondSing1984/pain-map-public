@@ -44,9 +44,9 @@ export const UI = {
     ja: '救急車が呼べない場合は、誰かに付き添ってもらい、救急外来のある最寄りの病院へできるだけ早く向かってください。胸痛・脳卒中の症状・失神があるときは自分で運転しないでください。',
   },
   flagsChanged: {
-    zh: '你更改了部位，之前的危险信号自查需要重新确认：请逐条检查，然后点“确认以上勾选”或“以上都没有”。',
-    en: 'You changed the areas, so the warning sign check needs to be confirmed again: review each item, then tap "Confirm the ticked items" or "None of these apply".',
-    ja: '部位を変更したため、危険なサインのチェックをもう一度確認する必要があります。1つずつ確認し、「チェックした項目を確定」または「どれも当てはまらない」を押してください。',
+    zh: '你更改了部位，之前的危险信号自查需要重新确认：请逐条检查；有符合的就勾选后点“确认以上勾选”，都不符合就点“以上都没有”。',
+    en: 'You changed the areas, so the warning sign check needs to be confirmed again: review each item. If any apply, tick them and tap "Confirm the ticked items"; if none apply, tap "None of these apply".',
+    ja: '部位を変更したため、危険なサインのチェックをもう一度確認する必要があります。1つずつ確認し、当てはまるものがあればチェックして「チェックした項目を確定」を、どれも当てはまらなければ「どれも当てはまらない」を押してください。',
   },
   confirmChecked: { zh: '确认以上勾选', en: 'Confirm the ticked items', ja: 'チェックした項目を確定' },
   medSafetyTitle: { zh: '用药安全', en: 'Medicine safety', ja: '薬の安全' },
@@ -152,6 +152,16 @@ export const UI = {
     zh: '你勾选的情况需要尽快由医生评估。以下是一般资料，不是为你定制的方案：在就医评估前，请先遵守上方所勾选条目里的行动限制（例如“尽量不负重”），不要自行开始下列练习。',
     en: 'What you ticked needs to be assessed by a doctor soon. The information below is general, not a plan for you: until you have been assessed, follow the action limits in the items you ticked above (for example "keep weight off it") and do not start the exercises below on your own.',
     ja: 'チェックした状況は早めに医師の診察が必要です。以下は一般的な情報であり、あなた専用の計画ではありません。診察を受けるまでは、上でチェックした項目の行動の制限（例：「できるだけ体重をかけない」）を守り、下の運動を自己判断で始めないでください。',
+  },
+  gatedActionNoteEmergency: {
+    zh: '你勾选的情况属于需要立即急救的危险信号。以下是一般资料，绝不能因此推迟急诊：请先拨打急救电话或去急诊，就医评估前遵守所勾选条目里的行动限制，不要自行开始下列练习。',
+    en: 'What you ticked is a warning sign that needs emergency care now. The information below is general and must never delay emergency care: call the emergency number or go to the emergency department first, follow the action limits in the items you ticked, and do not start the exercises below on your own.',
+    ja: 'チェックした内容は今すぐ救急が必要な危険なサインです。以下は一般的な情報であり、救急受診を遅らせる理由にはなりません。まず救急車を呼ぶか救急外来へ行き、チェックした項目の行動の制限を守り、下の運動を自己判断で始めないでください。',
+  },
+  alertSameDayInline: {
+    zh: '已勾选需要当天就医的情况。就医前请遵守所勾选条目中的行动限制（例如不要负重、不要按摩患处），不要等到明天。',
+    en: 'You ticked a situation that needs a doctor today. Until then, follow the action limits in the items you ticked (for example keep weight off it, do not massage the area) and do not wait until tomorrow.',
+    ja: '当日中の受診が必要な状況にチェックしました。受診するまでは、チェックした項目の行動の制限（例：体重をかけない、患部をもまない）を守り、翌日まで待たないでください。',
   },
   alertSameDayTitle: { zh: '请今天就医', en: 'Please see a doctor today', ja: '今日中に受診してください' },
   alertSameDay: {

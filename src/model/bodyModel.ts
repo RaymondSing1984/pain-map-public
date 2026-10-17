@@ -131,18 +131,7 @@ export function centroid(points: string): [number, number] {
 }
 
 /**
- * 正面图是“面对面”视角：画面左侧 = 用户身体右侧；背面图则画面左侧 = 身体左侧。
- * 靠近中线（|x-50|<4）视为居中。
- */
-export function sideOf(view: View, x: number): 'left' | 'right' | 'center' {
-  if (Math.abs(x - 50) < 4) return 'center';
-  const imageLeft = x < 50;
-  if (view === 'front') return imageLeft ? 'right' : 'left';
-  return imageLeft ? 'left' : 'right';
-}
-
-/**
- * 单个多边形的侧别：只有真正跨过中线的图形（如后脑）才算居中；
+ * 单个多边形的侧别（正面图是“面对面”视角：画面左侧 = 用户身体右侧；背面图则画面左侧 = 身体左侧）：只有真正跨过中线的图形（如后脑）才算居中；
  * 位于一侧的图形（即使离中线很近，如大腿内后侧）按质心判断左右，
  * 否则成对部位的左图形会被误当作居中，导致侧别缺失（F-02）。
  */

@@ -14,6 +14,8 @@ export interface PromptInput {
   flags: string[] | null;
   /** 勾选项中是否含“立即急救”级别 */
   emergency?: boolean;
+  /** 勾选项中是否含“当天就医”级别 */
+  sameDay?: boolean;
   muscles: string[];
 }
 
@@ -34,6 +36,7 @@ const T = {
   flagsNone: { zh: '危险信号自查：网页列出的危险信号都没有', en: 'Warning-sign check: none of the listed warning signs apply', ja: '危険なサインのチェック：表示された危険なサインはどれも当てはまらない' },
   flagsSome: { zh: '危险信号自查：我勾选了以下几项', en: 'Warning-sign check: I ticked the following', ja: '危険なサインのチェック：次の項目にチェックした' },
   flagsEmergency: { zh: '注意：我勾选了需要立即急救的危险信号', en: 'Note: I ticked a warning sign that needs emergency care', ja: '注意：今すぐ救急が必要な危険なサインにチェックした' },
+  flagsSameDay: { zh: '注意：我勾选了需要当天就医的危险信号，请优先判断是否需要当天面诊，对活动或锻炼建议保持谨慎', en: 'Note: I ticked a warning sign that needs a doctor the same day; please first judge whether I need to be seen today and be cautious about activity or exercise advice', ja: '注意：当日中の受診が必要な危険なサインにチェックした。まず今日診察が必要かを判断し、運動や活動のアドバイスは慎重に' },
   flagsSkipped: { zh: '危险信号自查：未完成', en: 'Warning-sign check: not completed', ja: '危険なサインのチェック：未完了' },
   muscles: { zh: '一个疼痛地图网页提示可能相关的肌肉（仅供参考，不一定正确）', en: 'A pain-map website suggested these muscles may be involved (for reference only; may be wrong)', ja: '痛みマップのサイトが示した関係しそうな筋肉（参考のみ・正しいとは限らない）' },
   extra: { zh: '【补充说明（请自己填写，不知道的可以删掉）】', en: '[Additional details (fill in yourself; delete what you do not know)]', ja: '【補足（自分で記入してください。わからない項目は削除してOK）】' },
@@ -131,6 +134,7 @@ export function buildPrompt(p: PromptInput): string {
   lines.push(`- ${T.onset[l]}${sep}${p.onset ?? T.unknown[l]}`);
   lines.push(`- ${T.age[l]}${sep}${p.age ?? T.unknown[l]}`);
   if (p.emergency) lines.push(`- ${T.flagsEmergency[l]}`);
+  else if (p.sameDay) lines.push(`- ${T.flagsSameDay[l]}`);
   if (p.flags === null) lines.push(`- ${T.flagsSkipped[l]}`);
   else if (p.flags.length === 0) lines.push(`- ${T.flagsNone[l]}`);
   else {

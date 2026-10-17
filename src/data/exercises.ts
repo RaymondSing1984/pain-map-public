@@ -340,7 +340,7 @@ export const EXERCISES: Exercise[] = [
       ja: ['仰向けになり両ひざを立てます。', '片ひざを両手で抱え、胸の方へゆっくり引き寄せ、腰やお尻が伸びるのを感じます。', 'キープしたら反対側も。楽にできれば両ひざを一緒に抱えます。'],
     },
     dose: STRETCH_DOSE,
-    caution: { zh: '已知骨质疏松者避免用力弯腰；如果做完后沿腿向下的放射痛加重，请停止。髋关节置换术后须遵医嘱。', en: 'If you have osteoporosis, avoid forceful forward bending; stop if pain down the leg gets worse afterwards. After a hip replacement, follow your surgeon\'s advice.', ja: '骨粗しょう症がある人は強く背中を丸めないこと。脚に走る痛みが強くなったら中止。人工股関節の手術後は医師の指示に従うこと。' },
+    caution: { zh: '腰椎间盘突出，或弯腰、久坐会加重腿部放射痛者，先请医生或康复治疗师确认是否适合屈曲类动作；已知骨质疏松者避免用力弯腰；如果做完后沿腿向下的放射痛加重，请停止。髋关节置换术后须遵医嘱。', en: 'If you have a disc problem in the low back, or bending forward or sitting for long makes leg pain worse, ask a doctor or physiotherapist whether bending exercises suit you first. If you have osteoporosis, avoid forceful forward bending; stop if pain down the leg gets worse afterwards. After a hip replacement, follow your surgeon\'s advice.', ja: '腰椎椎間板ヘルニアがある、または前かがみや長く座ると脚の痛みが強くなる場合は、背中を丸める運動が適しているか先に医師や理学療法士に確認してください。骨粗しょう症がある人は強く背中を丸めないこと。脚に走る痛みが強くなったら中止。人工股関節の手術後は医師の指示に従うこと。' },
   },
   {
     id: 'pelvicTilt',

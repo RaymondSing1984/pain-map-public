@@ -46,9 +46,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'caudaEquina',
     level: 'emergency',
     text: {
-      zh: '新出现的排尿困难、尿失禁或大便失禁；会阴、肛门周围或大腿内侧麻木（如擦拭时感觉变钝）；双腿同时出现放射痛或无力；或新出现的性功能障碍',
-      en: 'New difficulty passing urine or loss of bladder or bowel control; numbness around the genitals, anus or inner thighs (e.g. it feels different when wiping); pain or weakness in both legs; or new sexual dysfunction',
-      ja: '新たに出現した排尿困難・尿失禁・便失禁、陰部・肛門周囲・太もも内側のしびれ（拭いたときの感覚が鈍いなど）、両脚の痛みや脱力、または新たな性機能障害',
+      zh: '新出现的排尿困难、尿失禁或大便失禁；会阴、肛门周围或大腿内侧麻木（如擦拭时感觉变钝）；双腿放射痛或无力，或单腿放射痛、无力并同时有以上任何一种表现；或新出现的性功能障碍',
+      en: 'New difficulty passing urine or loss of bladder or bowel control; numbness around the genitals, anus or inner thighs (e.g. it feels different when wiping); pain or weakness in both legs, or in one leg together with any of the above; or new sexual dysfunction',
+      ja: '新たに出現した排尿困難・尿失禁・便失禁、陰部・肛門周囲・太もも内側のしびれ（拭いたときの感覚が鈍いなど）、両脚の痛みや脱力、または片脚の痛みや脱力に上記のいずれかを伴う、または新たな性機能障害',
     },
   },
   {
@@ -211,9 +211,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'gca',
     level: 'sameDay',
     text: {
-      zh: '50 岁以上新出现的头痛，伴头皮或太阳穴触痛、咀嚼时下颌疼痛或视力变化（需当天就医；突然看不见请立即急诊）',
-      en: 'New headache after age 50 with a tender scalp or temple, jaw pain when chewing, or vision changes (see a doctor the same day; sudden loss of vision needs emergency care now)',
-      ja: '50歳以上で新たに始まった頭痛に、頭皮やこめかみの圧痛、噛むときのあごの痛み、視力の変化を伴う（当日中に受診。急に見えなくなった場合はすぐ救急へ）',
+      zh: '50 岁以上新出现的头痛，伴头皮或太阳穴触痛、咀嚼时下颌疼痛或视力变化（需当天就医；出现任何视力变化——哪怕只是一过性发黑、模糊或重影——也不要等到明天，请今天立即去急诊或眼科急诊；突然看不见请立即急诊）',
+      en: 'New headache after age 50 with a tender scalp or temple, jaw pain when chewing, or vision changes (see a doctor the same day; with any vision change — even a brief blackout, blurring or double vision — do not wait until tomorrow, go to the emergency department or an eye emergency service today; sudden loss of vision needs emergency care now)',
+      ja: '50歳以上で新たに始まった頭痛に、頭皮やこめかみの圧痛、噛むときのあごの痛み、視力の変化を伴う（当日中に受診。視力の変化があれば、一時的な視界の暗転・かすみ・二重に見えるだけでも翌日まで待たず、今日中に救急または眼科救急へ。急に見えなくなった場合はすぐ救急へ）',
     },
   },
   {
@@ -283,9 +283,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'bicepsRupture',
     level: 'urgent',
     text: {
-      zh: '肩前或肘前突然“啪”一声剧痛，随后上臂出现鼓包或凹陷、淤青',
-      en: 'A sudden "pop" with sharp pain at the front of the shoulder or elbow, followed by a bulge or dent in the upper arm and bruising',
-      ja: '肩の前やひじの前で突然「ブチッ」と激痛が走り、その後上腕にこぶやへこみ、あざが出た',
+      zh: '肩前或肘前突然“啪”一声剧痛，随后上臂出现鼓包或凹陷、淤青（肘前断裂宜尽早由骨科评估，拖延数周可能增加手术修复难度）',
+      en: 'A sudden "pop" with sharp pain at the front of the shoulder or elbow, followed by a bulge or dent in the upper arm and bruising (a tear at the front of the elbow should be seen by an orthopaedic doctor early — waiting weeks can make surgical repair harder)',
+      ja: '肩の前やひじの前で突然「ブチッ」と激痛が走り、その後上腕にこぶやへこみ、あざが出た（ひじの前の断裂は早めに整形外科を受診。数週間遅れると手術での修復が難しくなることがあります）',
     },
   },
   {
@@ -499,9 +499,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'ankleInjury',
     level: 'sameDay',
     text: {
-      zh: '受伤后完全不能负重，或走不了 4 步（可能骨折，请当天就医评估；脚明显变形、听到骨头断裂声、麻木刺痛，或脚发白发青发冷请立即去急诊）。踝或足中段的特定骨点按压明显疼痛时，医生也可能安排拍片',
-      en: 'After an injury you cannot put any weight on the foot or cannot take 4 steps (possible fracture — see a doctor today; go to the emergency department now if the foot looks deformed, you heard a crack, it is numb or tingling, or it is pale, blue or cold). Marked tenderness over particular bony points of the ankle or midfoot may also lead to an X-ray',
-      ja: 'けがの後に全く体重をかけられない、または4歩歩けない（骨折の可能性。当日中に受診。足が明らかに変形している、骨が折れる音がした、しびれ・ピリピリ感がある、足が白い・青い・冷たい場合はすぐ救急へ）。くるぶしや足の中央部の特定の骨を押して強く痛むときも、レントゲンが必要になることがあります',
+      zh: '受伤后完全不能负重，或走不了 4 步（可能骨折，请当天就医评估；脚明显变形、听到骨头断裂声、麻木刺痛，或脚发白发青发冷请立即去急诊）。踝部疼痛时内、外踝后缘或尖端有骨压痛，或足中段疼痛时足舟骨、第五跖骨底有骨压痛，同样是需要拍片排查骨折的指征',
+      en: 'After an injury you cannot put any weight on the foot or cannot take 4 steps (possible fracture — see a doctor today; go to the emergency department now if the foot looks deformed, you heard a crack, it is numb or tingling, or it is pale, blue or cold). Ankle pain with bone tenderness at the back edge or tip of either ankle bone, or midfoot pain with bone tenderness at the navicular or the base of the fifth metatarsal, is also a reason for an X-ray to check for a fracture',
+      ja: 'けがの後に全く体重をかけられない、または4歩歩けない（骨折の可能性。当日中に受診。足が明らかに変形している、骨が折れる音がした、しびれ・ピリピリ感がある、足が白い・青い・冷たい場合はすぐ救急へ）。足首の痛みで内・外くるぶしの後ろのふちや先端に骨の圧痛がある場合、または足の中央部の痛みで舟状骨や第5中足骨底に骨の圧痛がある場合も、骨折を調べるレントゲンが必要な目安です',
     },
   },
   {
@@ -526,9 +526,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'diabeticFoot',
     level: 'sameDay',
     text: {
-      zh: '糖尿病患者足部新出现伤口、发红、肿胀、发热、颜色改变或变形，无论是否疼痛（神经病变可使严重足病不痛；怀疑 Charcot 足时请不要负重；伴发烧、精神差，或脚发黑、发冷时请去急诊）',
-      en: 'In someone with diabetes, a new foot wound, redness, swelling, warmth, colour change or deformity — whether or not it hurts (nerve damage can hide pain in a serious foot problem; if a Charcot foot is possible, keep weight off it; go to the emergency department if there is fever, you feel very unwell, or the foot turns black or cold)',
-      ja: '糖尿病のある人の足に、新しい傷・赤み・腫れ・熱感・色の変化・変形が出た場合は、痛みの有無にかかわらず（神経障害のため重い足の病気でも痛まないことがあります。シャルコー足の可能性があるときは体重をかけない。発熱、ぐったりしている、足が黒い・冷たい場合は救急へ）',
+      zh: '糖尿病患者足部新出现伤口、发红、肿胀、发热、颜色改变或变形，无论是否疼痛（神经病变可使严重足病不痛；足部红肿发热或变形时，可能是糖尿病引起的足部骨关节破坏（夏科氏足），请不要负重；伴发烧、精神差，或脚发黑、发冷时请去急诊）',
+      en: 'In someone with diabetes, a new foot wound, redness, swelling, warmth, colour change or deformity — whether or not it hurts (nerve damage can hide pain in a serious foot problem; if the foot is red, hot, swollen or misshapen it could be diabetic bone and joint breakdown (Charcot foot), so keep weight off it; go to the emergency department if there is fever, you feel very unwell, or the foot turns black or cold)',
+      ja: '糖尿病のある人の足に、新しい傷・赤み・腫れ・熱感・色の変化・変形が出た場合は、痛みの有無にかかわらず（神経障害のため重い足の病気でも痛まないことがあります。足が赤く腫れて熱をもつ、または変形しているときは、糖尿病による足の骨・関節の破壊（シャルコー足）の可能性があるため体重をかけない。発熱、ぐったりしている、足が黒い・冷たい場合は救急へ）',
     },
   },
 ];

@@ -198,6 +198,7 @@ export default function App() {
     age: optionText(UI.ages, answers.age),
     flags: flagAnswer.kind === 'unanswered' ? null : checkedFlags.map(f => t(f.text)),
     emergency: hasEmergency,
+    sameDay: hasSameDay,
     muscles: muscleNames,
   });
 
@@ -392,6 +393,11 @@ export default function App() {
                           <p>{t(UI.noAmbulance)}</p>
                         </section>
                       )}
+                      {!hasEmergency && hasSameDay && (
+                        <section className="alert sameDay inline" role="alert">
+                          <p>{t(UI.alertSameDayInline)}</p>
+                        </section>
+                      )}
                       {needsRecheck && checkedIds(flagAnswer).length > 0 && (
                         <button className="btn big" onClick={confirmRecheck}>
                           {t(UI.confirmChecked)}
@@ -455,7 +461,7 @@ export default function App() {
                 )}
                 {!gated && (
                 <>
-                {(hasEmergency || hasSameDay) && <p className="note results-note">{t(UI.gatedActionNote)}</p>}
+                {(hasEmergency || hasSameDay) && <p className="note results-note">{t(hasEmergency ? UI.gatedActionNoteEmergency : UI.gatedActionNote)}</p>}
                 <p className="note results-note">{t(UI.resultsNote)}</p>
                 {answers.severity === 2 && <p className="note">{t(UI.severeNote)}</p>}
                 {answers.onset === 2 && <p className="note">{t(UI.injuryNote)}</p>}
