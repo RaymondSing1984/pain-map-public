@@ -32,7 +32,6 @@ npm run export:content   # 导出全部医疗内容为一个 Markdown 文件，�
 `dist/` 是纯静态文件，可放到任意静态托管（GitHub Pages、Cloudflare Pages、Netlify、OSS/COS 等）。
 
 - **GitHub Pages**：仓库已包含 `.github/workflows/deploy.yml`，推送到 `main` 后自动测试、构建、发布（首次需在 Settings → Pages 把 Source 设为 GitHub Actions）。
-- **中国大陆**：使用境内服务器 / 域名需 ICP 备案；页面不依赖任何境外 CDN 或字体。
 
 ## 文档
 

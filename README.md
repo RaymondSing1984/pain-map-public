@@ -32,7 +32,6 @@ Open `/gallery.html` during development to view all pictograms and body maps.
 `dist/` contains only static files and can be hosted anywhere static files are served (GitHub Pages, Cloudflare Pages, Netlify, OSS/COS, etc.).
 
 - **GitHub Pages**: `.github/workflows/deploy.yml` tests, builds, and publishes on every push to `main`. On first use, set Settings → Pages → Source to “GitHub Actions”.
-- **Mainland China**: hosting on a domestic server or domain requires an ICP filing. The page does not depend on any overseas CDN or font.
 
 ## Documentation
 
