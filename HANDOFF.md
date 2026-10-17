@@ -1,12 +1,8 @@
 # 疼痛地图（Pain Map）交接文档
 
-> 医疗数据与来源可访问性交接（2026-10-17）：全面核查全站医疗数据，并在数据与交互层面为 8 大身体部位指南共识及用药安全模块配置官方权威原文链接（JOSPT, NICE, AAOS, BMJ, Lancet, AHA, WHO, FDA, MHRA, NHS inform）。新增 `SourceItem` 链接组件支持网页端一键点击直接打开原文，更新 `export:content` 导出可点击 Markdown 链接。新增 `tests/sourcesAudit.test.ts`。Claude 复核时经 Crossref/PubMed 逐条核对，修正 10 条错误链接（含 2 条指向其他 JOSPT 指南、4 个错误 PMID），159 项测试及生产构建通过。入口：[Claude 复核回执](docs/audits/medical-review/claude-sources-review-2026-10-17.md)、[交接任务书](docs/audits/medical-review/CLAUDE_TASK_MEDICAL_SOURCES_2026-10-17.md)。
-
-> 版本 v0.3（已完成 2 轮医学审核）· 2026-10-15 · 面向接手开发者 / 内容维护者 / 医学审核者
-
-> 技术审查补充（2026-10-15）：Codex 第 2 轮技术审查的 5 项问题已修复（回执原在 `CLAUDE_FIX_HANDOFF.md`，该文件已由 Codex 并入第 3 轮报告后删除，原文见 git 提交 `5246f0b`）；第 3 轮发现的 R3-01（离线提示误报、缓存丢失不能自愈）已修复，回执见 [docs/audits/AUDIT_ROUND3.md](docs/audits/AUDIT_ROUND3.md)。 第 4 轮的 R4-01（200 维护页被当作首页）、R4-02（查询期间 Worker 切换导致过期提示）已修复，回执见 [docs/audits/AUDIT_ROUND4.md](docs/audits/AUDIT_ROUND4.md)。 Codex 的使用逻辑审核（U-01~U-06）与医疗内容权威来源核查（12 项）已处理，回执分别见 [docs/audits/AUDIT_USAGE_LOGIC.md](docs/audits/AUDIT_USAGE_LOGIC.md) 与 [authority-audit](docs/audits/medical-review/authority-audit-2026-10-15.md)。
-
-> 使用逻辑复审（2026-10-15，最新基线 `5e3c311`）：R5-01（练习总览直达路径绕过肌肉相关避免事项）修复通过代码与组件渲染复审；结合上一轮结论，U-01～U-06 在代码与自动检查范围内均已处理。124 项测试及生产构建通过。详见 [docs/audits/AUDIT_ROUND5.md](docs/audits/AUDIT_ROUND5.md) 文末 Codex 回执，原问题及实施记录见 [docs/audits/AUDIT_USAGE_LOGIC.md](docs/audits/AUDIT_USAGE_LOGIC.md)。未独立验收浏览器、真机或真人使用体验，也未重新核查医学来源。
+> 版本 v1.0（首个正式版）· 面向接手开发者 / 内容维护者。项目背景与使用说明见 [README.md](README.md)。
+>
+> 已知未覆盖：未经真机或真人使用体验验收；医学内容未经执业医师审阅（见第 6、7 节）。
 
 ## 1. 项目是什么
 
@@ -42,7 +38,7 @@ npm install
 npm run dev        # 开发：http://localhost:5173
 npm test           # 数据完整性测试（三语齐全、引用不悬空等）
 npm run build      # 类型检查 + 构建到 dist/
-npm run export:content   # 导出全部医疗内容到 docs/audits/medical-review/content-export.md（可选工具，便于人工通读）
+npm run export:content   # 导出全部医疗内容到 content-export.md（可选工具，便于人工通读）
 ```
 
 - 需要 Node 18+（开发时用的是 Node 24）。
@@ -109,9 +105,6 @@ tests/offlineRepair.test.ts  预缓存摘要校验、完整性、自我修复与
 tests/offlineMonitor.test.ts 离线提示事件顺序 / 竞态测试
 tests/usageLogic.test.ts  使用逻辑回归（主要部位、症状归属、练习去重、说明文字）
 tests/authorityAudit.test.ts 权威来源核查后的分级与关键措辞回归
-scripts/review-round4-repro.mjs R4-01/R4-02 回归检查（node scripts/review-round4-repro.mjs）
-scripts/review-round3-repro.ts  R3-01 回归检查（node node_modules/vite-node/vite-node.mjs scripts/review-round3-repro.ts）
-docs/audits/medical-review/      多模型医学审核报告（见第 6 节）
 ```
 
 ## 5. 内容数据模型与维护方法
@@ -126,7 +119,7 @@ docs/audits/medical-review/      多模型医学审核报告（见第 6 节）
 1. 在 `muscles.ts` 添加条目（三语）；
 2. 在相关 `regions.ts` 区域的 `muscles` 中引用；
 3. 如需新练习，在 `exercises.ts` 添加，并在 `pictograms.ts` 添加姿势（用 `/gallery.html` 检查）；
-4. `npm test` 通过后，**必须重新走一遍医学审核**（第 6 节流程）。
+4. `npm test` 通过后，**必须重新走一遍医学内容复核**（第 6 节）。
 
 ### 新增一个体表区域
 在 `bodyModel.ts` 添加多边形（viewBox `-4 -2 108 232`，正面图画面左侧 = 用户右侧），再在 `regions.ts` 添加同 id 区域。
@@ -140,29 +133,13 @@ docs/audits/medical-review/      多模型医学审核报告（见第 6 节）
 - 对胸痛、腹痛、侧腹痛、腹股沟痛、小腿肿痛等“高风险部位”，先强调排除内脏 / 血管问题。
 - 药物只给原则性提示（咨询药师、常见禁忌），不给剂量。
 
-### 审核流程（本次执行情况见下方“审核记录”）
-1. 由 Claude Opus 5.5 编写全部医疗内容；
-2. **项目内审核只使用 Claude Opus**（产品方决定，2026-10-15 起）：按固定审核标准（安全 → 指南准确性 → 区域-肌肉映射 → 三语翻译 → 可读性）独立审核，报告存放在 `docs/audits/medical-review/`；
-3. **当前医疗内容（v0.3）为定稿版本**：产品方决定暂不进行其他模型审核，以 Claude 编写并经 Opus 两轮审核的内容为准（2026-10-15）。如将来需要外部审核，可使用 `npm run export:content` 与 [EXTERNAL_REVIEW.md](docs/audits/medical-review/EXTERNAL_REVIEW.md)；
-4. 汇总各报告，按“安全优先”原则修改，修改记录写入 `docs/audits/medical-review/SUMMARY.md`；`npm test` 通过后提交。
-
-### 审核记录
-
-| 轮次 | 审核模型 | 结果 |
-|---|---|---|
-| v0.1 → v0.2 | Claude Opus 5.5 / Sonnet 5.5 / Haiku 5.5（独立审核，同一提示） | 共发现严重 16、中等 38、轻微 42 项（含重复）；全部“严重”项已修复。逐条处理记录见 [SUMMARY.md](docs/audits/medical-review/SUMMARY.md) |
-| — | Claude Fable 5.1 | 因账户无该模型用量额度未能完成，以 Haiku 替代 |
-| v0.2 → v0.3 | Claude Opus 5.5（第 2 轮，核对 v0.2 改动） | 严重 2、中等 11、轻微 11，全部采纳。见 [review-opus-r2.md](docs/audits/medical-review/review-opus-r2.md) 与 SUMMARY.md 第四节 |
-
-**重要**：以上审核者同属 Claude 模型家族、无法联网核对文献，独立性有限——这正是需要产品方用其他厂商模型交叉审核、并请真人医生审核的原因。SUMMARY.md 第三节列出了需要人工核实的事项。
+### 内容来源与复核状态（v1.0）
+1. 医疗内容由 Claude 模型编写，并经多轮 AI 模型复核与权威指南来源核对（审核过程记录已在 v1.0 发布前从仓库移除，保留于 git 历史中）；
+2. **未经执业医师或物理治疗师审阅**，独立性有限，这是 v1.0 的已知限制（见第 7 节第 1 条）；
+3. 修改 `src/data/` 后：运行 `npm test`，并请人工或其他审核者复核改动部分；可用 `npm run export:content` 导出全文（生成至 `content-export.md`，已加入 `.gitignore`）通读。
 
 第 1 轮使用了 Opus / Sonnet / Haiku 三个 Claude 模型；从第 2 轮起项目内只使用 Opus。
 
-### 修改医疗内容后的再审流程
-1. 修改 `src/data/` 后运行 `npm test`；
-2. 让 Claude Opus 按同一审核标准独立审核**改动部分**；
-3. （可选）`npm run export:content` 导出全文供人工通读；
-4. 在 SUMMARY.md 末尾追加一轮记录（采纳/不采纳及理由）。
 
 ## 7. 已知限制与后续建议（按优先级）
 
@@ -177,7 +154,7 @@ docs/audits/medical-review/      多模型医学审核报告（见第 6 节）
 
 ## 8. 联系与交接清单
 
-- [ ] 阅读本文档与 `docs/audits/medical-review/SUMMARY.md`
+- [ ] 阅读本文档
 - [ ] `npm install && npm test && npm run build` 通过
 - [ ] 在手机上实际走一遍：选部位 → 自查 → 结果 → 复制提示词
 - [ ] 确认部署目标（境内需备案）

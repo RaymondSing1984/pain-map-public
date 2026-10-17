@@ -2,3 +2,6 @@ node_modules
 dist
 *.log
 .DS_Store
+
+# 本地导出的医疗内容通读稿（npm run export:content 生成）
+content-export.md

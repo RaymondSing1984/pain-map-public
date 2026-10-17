@@ -34,6 +34,11 @@ npm run export:content   # 导出全部医疗内容为一个 Markdown 文件，�
 
 ## 文档
 
-- [HANDOFF.md](HANDOFF.md) —— 交接文档：需求、架构、内容数据模型与维护方法、医学审核记录、已知限制
-- [docs/audits/medical-review/](docs/audits/medical-review/) —— 医学内容审核报告与修改记录
-- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) —— 人体图形改编自 body-highlighter（MIT）
+- [HANDOFF.md](HANDOFF.md) —— 交接文档：需求、架构、内容数据模型与维护方法、已知限制
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) —— 第三方组件与许可证（人体图形改编自 body-highlighter，MIT）
+
+## 版权与许可
+
+© 2026 Raymond. All rights reserved. 
+
+本仓库的源代码、界面文字、医疗内容编写与图形（简笔画、改编的人体图形除外，其许可见上）均为版权所有者保留所有权利的作品。未经许可，不得复制、修改、再发布或用于商业用途。第三方组件按各自许可证使用，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

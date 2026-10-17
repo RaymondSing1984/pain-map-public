@@ -1,4 +1,4 @@
-// 独立审核（docs/audits/INDEPENDENT_AUDIT_2026-10-16.md）采纳项的回归测试
+// 独立审核采纳项的回归测试
 import { describe, expect, it } from 'vitest';
 import { RED_FLAG_MAP } from '../src/data/redFlags';
 import { EXERCISE_MAP } from '../src/data/exercises';

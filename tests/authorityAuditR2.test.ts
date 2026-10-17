@@ -1,4 +1,4 @@
-// 医疗数据第二轮权威核查（docs/audits/medical-review/authority-audit-2026-10-15-r2.md）的回归测试：
+// 医疗数据第二轮权威核查的回归测试：
 // 锁定已修正的分级与关键措辞。
 import { describe, expect, it } from 'vitest';
 import { RED_FLAG_MAP } from '../src/data/redFlags';

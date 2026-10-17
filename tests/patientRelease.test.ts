@@ -1,4 +1,4 @@
-// 初版发布前患者使用验收（docs/audits/PATIENT_RELEASE_TEST_2026-10-16.md）F-01 ~ F-03 回归测试
+// 初版发布前患者使用验收回归测试（F-01 ~ F-03）
 import { describe, expect, it } from 'vitest';
 import { BODY, sideOfShape } from '../src/model/bodyModel';
 import type { View } from '../src/data/types';

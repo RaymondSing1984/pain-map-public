@@ -1,4 +1,4 @@
-// 预缓存完整性、摘要校验与自我修复（对应 docs/audits/AUDIT_ROUND3.md R3-01、docs/audits/AUDIT_ROUND4.md R4-01）
+// 预缓存完整性、摘要校验与自我修复
 // 使用 Node 内置真实 Request / Response 与 WebCrypto；缓存为内存实现。真实浏览器生命周期另见浏览器验收记录。
 import { describe, expect, it } from 'vitest';
 import {

@@ -612,6 +612,8 @@ export default function App() {
       <footer className="footer">
         {offlineReady && <p className="offline-ready">✓ {t(UI.offlineReady)}</p>}
         {t(UI.footer)}
+        <br />
+        {t(UI.copyright)}
       </footer>
     </div>
   );

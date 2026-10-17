@@ -321,6 +321,11 @@ export const UI = {
     en: 'Health information only — not medical advice. Body diagram adapted from body-highlighter (MIT License).',
     ja: '健康情報の提供のみを目的としており、医学的助言ではありません。人体図は body-highlighter（MIT License）を改変して使用しています。',
   },
+  copyright: {
+    zh: '© 2026 Raymond · 版权所有，保留所有权利',
+    en: '© 2026 Raymond · All rights reserved',
+    ja: '© 2026 Raymond · 著作権所有・無断転載を禁じます',
+  },
   colon: { zh: '：', en: ': ', ja: '：' },
   offlineReady: { zh: '已保存离线版本，没有网络时也能打开', en: 'Saved for offline use — works without a connection', ja: 'オフライン用に保存済み。通信がなくても開けます' },
   language: { zh: '语言', en: 'Language', ja: '言語' },
