@@ -30,10 +30,10 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
     },
     sources: [
-      'JOSPT Clinical Practice Guideline: Neck Pain (Blanpied et al., 2017)',
-      'NICE CKS: Neck pain – non-specific',
+      'JOSPT Clinical Practice Guideline: Neck Pain (Blanpied et al., 2017) https://www.jospt.org/doi/10.2519/jospt.2017.0302',
+      'NICE CKS: Neck pain – non-specific https://cks.nice.org.uk/topics/neck-pain-non-specific/',
       'NICE CG150: Headaches in over 12s (NICE catalogue lists a 2025 update — full text to be re-checked) https://www.nice.org.uk/guidance/cg150',
-      'EFNS guideline on the treatment of tension-type headache (2010)',
+      'EFNS guideline on the treatment of tension-type headache (Bendtsen et al., 2010) https://pubmed.ncbi.nlm.nih.gov/20482606/',
     ],
   },
   {
@@ -60,9 +60,9 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
     },
     sources: [
-      'NICE CKS: Shoulder pain',
-      'BESS/BOA Patient Care Pathway: Subacromial shoulder pain (Kulkarni R et al., Shoulder & Elbow 2015)',
-      'Lewis J. Rotator cuff related shoulder pain: assessment, management and uncertainties. Man Ther 2016',
+      'NICE CKS: Shoulder pain https://cks.nice.org.uk/topics/shoulder-pain/',
+      'BESS/BOA Patient Care Pathway: Subacromial shoulder pain (Kulkarni R et al., Shoulder & Elbow 2015) https://journals.sagepub.com/doi/10.1177/1758573215576456',
+      'Lewis J. Rotator cuff related shoulder pain: assessment, management and uncertainties. Man Ther 2016 https://pubmed.ncbi.nlm.nih.gov/27083390/',
     ],
   },
   {
@@ -89,9 +89,9 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
     },
     sources: [
-      'JOSPT Clinical Practice Guideline: Lateral Elbow Pain (Lucado et al., 2022)',
-      'NICE CKS: Tennis elbow',
-      'Coombes BK et al. JAMA 2013 (corticosteroid injection for lateral epicondylalgia)',
+      'JOSPT Clinical Practice Guideline: Lateral Elbow Pain (Lucado et al., 2022) https://www.jospt.org/doi/10.2519/jospt.2022.0302',
+      'NICE CKS: Tennis elbow https://cks.nice.org.uk/topics/tennis-elbow/',
+      'Coombes BK et al. JAMA 2013 (corticosteroid injection for lateral epicondylalgia) https://doi.org/10.1001/jama.2013.129',
       'AAOS Clinical Practice Guideline: Management of Carpal Tunnel Syndrome (2024, replaces 2016) https://www.aaos.org/aaos-home/newsroom/press-releases/carpal-tunnel-syndrome-aaos-updates-clinical-practice-guideline/',
     ],
   },
@@ -119,8 +119,8 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
     },
     sources: [
-      '2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain',
-      'NICE CKS: Chest pain',
+      '2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain https://www.ahajournals.org/doi/10.1161/CIR.0000000000001029',
+      'NICE CKS: Chest pain https://cks.nice.org.uk/topics/chest-pain/',
     ],
   },
   {
@@ -154,9 +154,9 @@ export const GUIDANCE: GuidanceGroup[] = [
     },
     sources: [
       'NICE NG59: Low back pain and sciatica in over 16s (2016, updated 2020) https://www.nice.org.uk/guidance/ng59',
-      'ACP Clinical Practice Guideline: Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain (2017)',
-      'WHO guideline for non-surgical management of chronic primary low back pain in adults (2023)',
-      'Lancet Low Back Pain Series (2018)',
+      'ACP Clinical Practice Guideline: Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain (2017) https://www.acpjournals.org/doi/10.7326/M16-2367',
+      'WHO guideline for non-surgical management of chronic primary low back pain in adults (2023) https://www.who.int/publications/i/item/9789240081789',
+      'Lancet Low Back Pain Series (2018), paper 2: Foster NE et al. Prevention and treatment of low back pain. Lancet 2018;391:2368-83 https://doi.org/10.1016/S0140-6736(18)30489-6',
     ],
   },
   {
@@ -186,10 +186,10 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
     },
     sources: [
-      'Doha agreement meeting on terminology and definitions in groin pain in athletes (BJSM 2015) — terminology',
-      'Hölmich P et al. Effectiveness of active physical training as treatment for long-standing adductor-related groin pain in athletes. Lancet 1999',
+      'Doha agreement meeting on terminology and definitions in groin pain in athletes (BJSM 2015) — terminology https://bjsm.bmj.com/content/49/12/768',
+      'Hölmich P et al. Effectiveness of active physical training as treatment for long-standing adductor-related groin pain in athletes. Lancet 1999 https://pubmed.ncbi.nlm.nih.gov/9989713/',
       'Mellor R et al. Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy (LEAP trial), BMJ 2018;361:k1662 https://www.bmj.com/content/361/bmj.k1662',
-      'NICE NG226: Osteoarthritis in over 16s (2022)',
+      'NICE NG226: Osteoarthritis in over 16s (2022) https://www.nice.org.uk/guidance/ng226',
     ],
   },
   {
@@ -216,10 +216,10 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
     },
     sources: [
-      'JOSPT Clinical Practice Guideline: Patellofemoral Pain (Willy et al., 2019)',
-      '2016 Patellofemoral pain consensus statement (Crossley et al., BJSM)',
-      'NICE NG226: Osteoarthritis in over 16s (2022)',
-      'Dubois B, Esculier JF. Soft-tissue injuries simply need PEACE and LOVE. BJSM 2020',
+      'JOSPT Clinical Practice Guideline: Patellofemoral Pain (Willy et al., 2019) https://www.jospt.org/doi/10.2519/jospt.2019.0302',
+      '2016 Patellofemoral pain consensus statement, part 2: recommended physical interventions (Crossley et al., BJSM 2016;50:844-52) https://doi.org/10.1136/bjsports-2016-096268',
+      'NICE NG226: Osteoarthritis in over 16s (2022) https://www.nice.org.uk/guidance/ng226',
+      'Dubois B, Esculier JF. Soft-tissue injuries simply need PEACE and LOVE. BJSM 2020 https://bjsm.bmj.com/content/54/2/72',
     ],
   },
   {
@@ -249,12 +249,20 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
     },
     sources: [
-      'JOSPT Clinical Practice Guideline: Heel Pain – Plantar Fasciitis, revision (Koc et al., 2023)',
-      'JOSPT Clinical Practice Guideline: Achilles Pain, Stiffness, and Muscle Power Deficits – Midportion Achilles Tendinopathy, revision 2024 (Chimenti et al., J Orthop Sports Phys Ther 2024;54(12):CPG1-CPG32, doi:10.2519/jospt.2024.0302; midportion only)',
-      'JOSPT Clinical Practice Guideline: Ankle Stability and Movement Coordination Impairments – Lateral Ankle Ligament Sprains, revision (Martin et al., 2021)',
-      'Ottawa Ankle Rules (Stiell IG et al., Ann Emerg Med 1992)',
+      'JOSPT Clinical Practice Guideline: Heel Pain – Plantar Fasciitis, revision (Koc et al., 2023) https://www.jospt.org/doi/10.2519/jospt.2023.0303',
+      'JOSPT Clinical Practice Guideline: Achilles Pain, Stiffness, and Muscle Power Deficits – Midportion Achilles Tendinopathy, revision 2024 (Chimenti et al., J Orthop Sports Phys Ther 2024;54(12):CPG1-CPG32, doi:10.2519/jospt.2024.0302; midportion only) https://www.jospt.org/doi/10.2519/jospt.2024.0302',
+      'JOSPT Clinical Practice Guideline: Ankle Stability and Movement Coordination Impairments – Lateral Ankle Ligament Sprains, revision (Martin et al., 2021) https://www.jospt.org/doi/10.2519/jospt.2021.0302',
+      'Ottawa Ankle Rules (Stiell IG et al., Ann Emerg Med 1992) https://pubmed.ncbi.nlm.nih.gov/1554175/',
     ],
   },
 ];
 
 export const GUIDANCE_MAP = Object.fromEntries(GUIDANCE.map(g => [g.id, g])) as Record<string, GuidanceGroup>;
+
+/** 用药安全权威官方警示与指南来源（FDA、MHRA、NHS），供审核与用户查阅原文 */
+export const MED_SAFETY_SOURCES: string[] = [
+  'FDA Drug Safety Communication: FDA strengthens warning that non-aspirin nonsteroidal anti-inflammatory drugs (NSAIDs) can cause heart attacks or strokes https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-strengthens-warning-non-aspirin-nonsteroidal-anti-inflammatory',
+  'FDA Drug Safety Communication: FDA updates warnings for oral and injectable fluoroquinolone antibiotics due to disabling and potentially permanent side effects https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics',
+  'MHRA Drug Safety Update: Fluoroquinolone antibiotics: must now only be prescribed when other commonly recommended antibiotics are inappropriate (2024) https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate',
+  'NHS inform: Non-steroidal anti-inflammatory drugs (NSAIDs) safety, precautions and interactions https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/',
+];

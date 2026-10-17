@@ -4,7 +4,8 @@ import { UI } from './data/ui';
 import { LANGS, type L, type Lang, type RedFlag, type View } from './data/types';
 import { REGION_MAP } from './data/regions';
 import { GLOBAL_RED_FLAGS, RED_FLAG_MAP } from './data/redFlags';
-import { GUIDANCE_MAP } from './data/guidance';
+import { GUIDANCE_MAP, MED_SAFETY_SOURCES } from './data/guidance';
+import { SourceItem } from './components/SourceItem';
 import { buildPrompt } from './data/prompt';
 import {
   UNANSWERED,
@@ -520,7 +521,7 @@ export default function App() {
                         <summary>{t(UI.guidanceSources)}</summary>
                         <ul>
                           {gd.sources.map(s => (
-                            <li key={s}>{s}</li>
+                            <SourceItem key={s} source={s} openLabel={t(UI.sourceOpenLabel)} />
                           ))}
                         </ul>
                       </details>
@@ -531,6 +532,14 @@ export default function App() {
                 <section className="card med-safety">
                   <h3>{t(UI.medSafetyTitle)}</h3>
                   <p>{t(UI.medSafety)}</p>
+                  <details className="sources">
+                    <summary>{t(UI.guidanceSources)}</summary>
+                    <ul>
+                      {MED_SAFETY_SOURCES.map(s => (
+                        <SourceItem key={s} source={s} openLabel={t(UI.sourceOpenLabel)} />
+                      ))}
+                    </ul>
+                  </details>
                 </section>
 
                 <PromptPanel prompt={prompt} />

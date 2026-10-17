@@ -6,7 +6,7 @@ import { REGIONS } from '../src/data/regions';
 import { MUSCLE_MAP, MUSCLES } from '../src/data/muscles';
 import { EXERCISES } from '../src/data/exercises';
 import { GLOBAL_RED_FLAGS, RED_FLAGS } from '../src/data/redFlags';
-import { GUIDANCE } from '../src/data/guidance';
+import { GUIDANCE, MED_SAFETY_SOURCES } from '../src/data/guidance';
 import { UI } from '../src/data/ui';
 import { buildPrompt } from '../src/data/prompt';
 
@@ -49,9 +49,19 @@ for (const e of EXERCISES) {
 }
 
 out.push('## 5. 指南共识', '');
+const formatSourceMd = (s: string) => {
+  const match = s.match(/https?:\/\/[^\s]+/);
+  if (!match) return s;
+  const url = match[0];
+  let title = s.replace(url, '').trim().replace(/[\s—–-]+$/, '').trim();
+  if (!title) title = url;
+  return `[${title}](${url})`;
+};
+
 for (const g of GUIDANCE) {
-  out.push(`### ${g.id} · ${g.title.zh}`, fieldList('建议', g.advice), `- 出处：\n${g.sources.map(s => `  - ${s}`).join('\n')}`, '');
+  out.push(`### ${g.id} · ${g.title.zh}`, fieldList('建议', g.advice), `- 出处（可直接打开原文）：\n${g.sources.map(s => `  - ${formatSourceMd(s)}`).join('\n')}`, '');
 }
+out.push('### 用药安全 · 依据来源', MED_SAFETY_SOURCES.map(s => `- ${formatSourceMd(s)}`).join('\n'), '');
 
 out.push('## 6. 界面中的医疗相关文字', '');
 const uiKeys = ['disclaimer', 'alertEmergency', 'alertSameDay', 'alertUrgent', 'cannotReachDoctor', 'severeNote', 'injuryNote', 'chronicNote', 'childNote', 'olderNote', 'musclesNote', 'exerciseRules', 'modelsNote'] as const;

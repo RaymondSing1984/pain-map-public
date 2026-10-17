@@ -278,6 +278,7 @@ export const UI = {
     ],
   } as LList,
   guidanceSources: { zh: '依据', en: 'Based on', ja: '出典' },
+  sourceOpenLabel: { zh: '在新标签页打开原文', en: 'Open the original in a new tab', ja: '新しいタブで原文を開く' },
   // ---- AI 提示词 ----
   aiTitle: { zh: '让 AI 进一步分析（可选）', en: 'Ask an AI for a deeper look (optional)', ja: 'AIにさらに詳しく相談する（任意）' },
   aiIntro: {

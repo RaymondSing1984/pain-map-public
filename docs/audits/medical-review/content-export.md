@@ -1,5 +1,5 @@
 # 疼痛地图 · 医疗内容导出（供审核）
-> 由 `npm run export:content` 自动生成，请勿手工编辑。源文件：`src/data/`。生成时间：2026-10-16
+> 由 `npm run export:content` 自动生成，请勿手工编辑。源文件：`src/data/`。生成时间：2026-10-17
 
 ## 1. 危险信号
 全局（每个部位都显示）：headInjury, headInjuryBloodThinner, chestPain, strokeSigns, thunderclap, caudaEquina, rapidWeakness, majorTrauma, pe, acuteAbdomen, rhabdo, softTissueInfection, hotJoint, systemic, cancerHistory, nightPain, neuroDeficit, immune
@@ -25,9 +25,9 @@
   - **ja**: 発熱と首のこわばり（頭を前に曲げにくい）を伴う頭痛・首の痛み、または押しても消えない発疹
 
 ### caudaEquina · emergency
-  - **zh**: 新出现的排尿困难、尿失禁或大便失禁；会阴、肛门周围或大腿内侧麻木（如擦拭时感觉变钝）；双腿同时出现放射痛或无力；或新出现的性功能障碍
-  - **en**: New difficulty passing urine or loss of bladder or bowel control; numbness around the genitals, anus or inner thighs (e.g. it feels different when wiping); pain or weakness in both legs; or new sexual dysfunction
-  - **ja**: 新たに出現した排尿困難・尿失禁・便失禁、陰部・肛門周囲・太もも内側のしびれ（拭いたときの感覚が鈍いなど）、両脚の痛みや脱力、または新たな性機能障害
+  - **zh**: 新出现的排尿困难、尿失禁或大便失禁；会阴、肛门周围或大腿内侧麻木（如擦拭时感觉变钝）；双腿放射痛或无力，或单腿放射痛、无力并同时有以上任何一种表现；或新出现的性功能障碍
+  - **en**: New difficulty passing urine or loss of bladder or bowel control; numbness around the genitals, anus or inner thighs (e.g. it feels different when wiping); pain or weakness in both legs, or in one leg together with any of the above; or new sexual dysfunction
+  - **ja**: 新たに出現した排尿困難・尿失禁・便失禁、陰部・肛門周囲・太もも内側のしびれ（拭いたときの感覚が鈍いなど）、両脚の痛みや脱力、または片脚の痛みや脱力に上記のいずれかを伴う、または新たな性機能障害
 
 ### rapidWeakness · emergency
   - **zh**: 手臂或腿的无力在数小时到几天内迅速加重，或双腿无力、走路越来越困难、无法站立（有癌症病史者尤其要警惕）
@@ -115,9 +115,9 @@
   - **ja**: 数週間でだんだん悪化する頭痛で、朝や横になると悪化し嘔吐を伴う、せきやいきみで悪化する、または性格・行動の変化を伴う（当日中に受診。けいれん、意識の変化、片側の手足の脱力があればすぐ救急へ）
 
 ### gca · sameDay
-  - **zh**: 50 岁以上新出现的头痛，伴头皮或太阳穴触痛、咀嚼时下颌疼痛或视力变化（需当天就医；突然看不见请立即急诊）
-  - **en**: New headache after age 50 with a tender scalp or temple, jaw pain when chewing, or vision changes (see a doctor the same day; sudden loss of vision needs emergency care now)
-  - **ja**: 50歳以上で新たに始まった頭痛に、頭皮やこめかみの圧痛、噛むときのあごの痛み、視力の変化を伴う（当日中に受診。急に見えなくなった場合はすぐ救急へ）
+  - **zh**: 50 岁以上新出现的头痛，伴头皮或太阳穴触痛、咀嚼时下颌疼痛或视力变化（需当天就医；出现任何视力变化——哪怕只是一过性发黑、模糊或重影——也不要等到明天，请今天立即去急诊或眼科急诊；突然看不见请立即急诊）
+  - **en**: New headache after age 50 with a tender scalp or temple, jaw pain when chewing, or vision changes (see a doctor the same day; with any vision change — even a brief blackout, blurring or double vision — do not wait until tomorrow, go to the emergency department or an eye emergency service today; sudden loss of vision needs emergency care now)
+  - **ja**: 50歳以上で新たに始まった頭痛に、頭皮やこめかみの圧痛、噛むときのあごの痛み、視力の変化を伴う（当日中に受診。視力の変化があれば、一時的な視界の暗転・かすみ・二重に見えるだけでも翌日まで待たず、今日中に救急または眼科救急へ。急に見えなくなった場合はすぐ救急へ）
 
 ### neckTrauma · emergency
   - **zh**: 摔倒或事故后颈痛，同时手臂麻木无力，或年龄 65 岁以上，或头部受到了较大撞击
@@ -155,9 +155,9 @@
   - **ja**: けがの後、肩の形は正常で動かせるが、明らかに力が入らない・腕を上げにくい（腱板断裂の可能性。数日以内に受診）
 
 ### bicepsRupture · urgent
-  - **zh**: 肩前或肘前突然“啪”一声剧痛，随后上臂出现鼓包或凹陷、淤青
-  - **en**: A sudden "pop" with sharp pain at the front of the shoulder or elbow, followed by a bulge or dent in the upper arm and bruising
-  - **ja**: 肩の前やひじの前で突然「ブチッ」と激痛が走り、その後上腕にこぶやへこみ、あざが出た
+  - **zh**: 肩前或肘前突然“啪”一声剧痛，随后上臂出现鼓包或凹陷、淤青（肘前断裂宜尽早由骨科评估，拖延数周可能增加手术修复难度）
+  - **en**: A sudden "pop" with sharp pain at the front of the shoulder or elbow, followed by a bulge or dent in the upper arm and bruising (a tear at the front of the elbow should be seen by an orthopaedic doctor early — waiting weeks can make surgical repair harder)
+  - **ja**: 肩の前やひじの前で突然「ブチッ」と激痛が走り、その後上腕にこぶやへこみ、あざが出た（ひじの前の断裂は早めに整形外科を受診。数週間遅れると手術での修復が難しくなることがあります）
 
 ### scaphoid · urgent
   - **zh**: 摔倒手撑地后，拇指根部的手腕处（“鼻烟窝”）压痛或肿胀（可能是手舟骨骨折，即使能活动也需要及时评估和影像检查；第一次 X 线正常也不能完全排除，仍怀疑时应固定保护手腕，并按医生安排复查或做 MRI）
@@ -275,9 +275,9 @@
   - **ja**: けがの後、ひざがすぐに腫れた、引っかかって伸ばせない、ガクッと崩れる、体重をかけられない（当日中に受診。ひざが明らかに変形している、すねから下が冷たく白い・しびれる場合はすぐ救急へ）
 
 ### ankleInjury · sameDay
-  - **zh**: 受伤后完全不能负重，或走不了 4 步（可能骨折，请当天就医评估；脚明显变形、听到骨头断裂声、麻木刺痛，或脚发白发青发冷请立即去急诊）。踝或足中段的特定骨点按压明显疼痛时，医生也可能安排拍片
-  - **en**: After an injury you cannot put any weight on the foot or cannot take 4 steps (possible fracture — see a doctor today; go to the emergency department now if the foot looks deformed, you heard a crack, it is numb or tingling, or it is pale, blue or cold). Marked tenderness over particular bony points of the ankle or midfoot may also lead to an X-ray
-  - **ja**: けがの後に全く体重をかけられない、または4歩歩けない（骨折の可能性。当日中に受診。足が明らかに変形している、骨が折れる音がした、しびれ・ピリピリ感がある、足が白い・青い・冷たい場合はすぐ救急へ）。くるぶしや足の中央部の特定の骨を押して強く痛むときも、レントゲンが必要になることがあります
+  - **zh**: 受伤后完全不能负重，或走不了 4 步（可能骨折，请当天就医评估；脚明显变形、听到骨头断裂声、麻木刺痛，或脚发白发青发冷请立即去急诊）。踝部疼痛时内、外踝后缘或尖端有骨压痛，或足中段疼痛时足舟骨、第五跖骨底有骨压痛，同样是需要拍片排查骨折的指征
+  - **en**: After an injury you cannot put any weight on the foot or cannot take 4 steps (possible fracture — see a doctor today; go to the emergency department now if the foot looks deformed, you heard a crack, it is numb or tingling, or it is pale, blue or cold). Ankle pain with bone tenderness at the back edge or tip of either ankle bone, or midfoot pain with bone tenderness at the navicular or the base of the fifth metatarsal, is also a reason for an X-ray to check for a fracture
+  - **ja**: けがの後に全く体重をかけられない、または4歩歩けない（骨折の可能性。当日中に受診。足が明らかに変形している、骨が折れる音がした、しびれ・ピリピリ感がある、足が白い・青い・冷たい場合はすぐ救急へ）。足首の痛みで内・外くるぶしの後ろのふちや先端に骨の圧痛がある場合、または足の中央部の痛みで舟状骨や第5中足骨底に骨の圧痛がある場合も、骨折を調べるレントゲンが必要な目安です
 
 ### achillesRupture · sameDay
   - **zh**: 脚跟后方突然“啪”一声或像被踢了一下，之后无法踮脚（可能是跟腱断裂，请当天就医，最迟不超过次日；期间尽量不负重）
@@ -290,9 +290,9 @@
   - **ja**: 骨の一点を押すと続けて、または繰り返し強く痛み、走る・跳ぶ・体重をかけると痛む（疲労骨折の可能性）。初期は安静で痛みが和らぐことがあり、それだけでは否定できません。ジャンプやランニングなどの衝撃を伴う活動をやめて早めに受診し、普通に歩けない、股関節・鼠径部の強い痛みがある場合はさらに急いでください
 
 ### diabeticFoot · sameDay
-  - **zh**: 糖尿病患者足部新出现伤口、发红、肿胀、发热、颜色改变或变形，无论是否疼痛（神经病变可使严重足病不痛；怀疑 Charcot 足时请不要负重；伴发烧、精神差，或脚发黑、发冷时请去急诊）
-  - **en**: In someone with diabetes, a new foot wound, redness, swelling, warmth, colour change or deformity — whether or not it hurts (nerve damage can hide pain in a serious foot problem; if a Charcot foot is possible, keep weight off it; go to the emergency department if there is fever, you feel very unwell, or the foot turns black or cold)
-  - **ja**: 糖尿病のある人の足に、新しい傷・赤み・腫れ・熱感・色の変化・変形が出た場合は、痛みの有無にかかわらず（神経障害のため重い足の病気でも痛まないことがあります。シャルコー足の可能性があるときは体重をかけない。発熱、ぐったりしている、足が黒い・冷たい場合は救急へ）
+  - **zh**: 糖尿病患者足部新出现伤口、发红、肿胀、发热、颜色改变或变形，无论是否疼痛（神经病变可使严重足病不痛；足部红肿发热或变形时，可能是糖尿病引起的足部骨关节破坏（夏科氏足），请不要负重；伴发烧、精神差，或脚发黑、发冷时请去急诊）
+  - **en**: In someone with diabetes, a new foot wound, redness, swelling, warmth, colour change or deformity — whether or not it hurts (nerve damage can hide pain in a serious foot problem; if the foot is red, hot, swollen or misshapen it could be diabetic bone and joint breakdown (Charcot foot), so keep weight off it; go to the emergency department if there is fever, you feel very unwell, or the foot turns black or cold)
+  - **ja**: 糖尿病のある人の足に、新しい傷・赤み・腫れ・熱感・色の変化・変形が出た場合は、痛みの有無にかかわらず（神経障害のため重い足の病気でも痛まないことがあります。足が赤く腫れて熱をもつ、または変形しているときは、糖尿病による足の骨・関節の破壊（シャルコー足）の可能性があるため体重をかけない。発熱、ぐったりしている、足が黒い・冷たい場合は救急へ）
 
 ## 2. 体表区域
 
@@ -2588,9 +2588,9 @@
   - **en**: Hold 20–30 seconds each side, repeat 2–3 times, 1–2 rounds a day
   - **ja**: 片側20〜30秒キープ、2〜3回、1日1〜2セット
 - 注意
-  - **zh**: 已知骨质疏松者避免用力弯腰；如果做完后沿腿向下的放射痛加重，请停止。髋关节置换术后须遵医嘱。
-  - **en**: If you have osteoporosis, avoid forceful forward bending; stop if pain down the leg gets worse afterwards. After a hip replacement, follow your surgeon's advice.
-  - **ja**: 骨粗しょう症がある人は強く背中を丸めないこと。脚に走る痛みが強くなったら中止。人工股関節の手術後は医師の指示に従うこと。
+  - **zh**: 腰椎间盘突出，或弯腰、久坐会加重腿部放射痛者，先请医生或康复治疗师确认是否适合屈曲类动作；已知骨质疏松者避免用力弯腰；如果做完后沿腿向下的放射痛加重，请停止。髋关节置换术后须遵医嘱。
+  - **en**: If you have a disc problem in the low back, or bending forward or sitting for long makes leg pain worse, ask a doctor or physiotherapist whether bending exercises suit you first. If you have osteoporosis, avoid forceful forward bending; stop if pain down the leg gets worse afterwards. After a hip replacement, follow your surgeon's advice.
+  - **ja**: 腰椎椎間板ヘルニアがある、または前かがみや長く座ると脚の痛みが強くなる場合は、背中を丸める運動が適しているか先に医師や理学療法士に確認してください。骨粗しょう症がある人は強く背中を丸めないこと。脚に走る痛みが強くなったら中止。人工股関節の手術後は医師の指示に従うこと。
 
 ### pelvicTilt · strength · 骨盆后倾（腹部轻度激活） / Pelvic tilt (gentle core activation) / 骨盤後傾運動（お腹の軽いトレーニング）
 - 步骤
@@ -3107,11 +3107,11 @@
     - 規則正しい睡眠、下を向く時間を減らすこと、リラックスやストレス管理も緊張型頭痛には大切です。
     - 痛み止めは添付文書や薬剤師の指示に従って短期間使います。単一成分の痛み止め（イブプロフェン、アセトアミノフェンなど）を月15日以上、または配合剤・コデイン入りの薬・トリプタン系の片頭痛薬を月10日以上、3か月を超えて使うと、かえって頭痛が悪化することがあります（薬剤の使用過多による頭痛＝薬物乱用頭痛）。
     - セルフケアを4〜6週間続けても改善しない、または頭痛の起こり方や性質が変わった場合は受診してください。
-- 出处：
-  - JOSPT Clinical Practice Guideline: Neck Pain (Blanpied et al., 2017)
-  - NICE CKS: Neck pain – non-specific
-  - NICE CG150: Headaches in over 12s (NICE catalogue lists a 2025 update — full text to be re-checked) https://www.nice.org.uk/guidance/cg150
-  - EFNS guideline on the treatment of tension-type headache (2010)
+- 出处（可直接打开原文）：
+  - [JOSPT Clinical Practice Guideline: Neck Pain (Blanpied et al., 2017)](https://www.jospt.org/doi/10.2519/jospt.2017.0302)
+  - [NICE CKS: Neck pain – non-specific](https://cks.nice.org.uk/topics/neck-pain-non-specific/)
+  - [NICE CG150: Headaches in over 12s (NICE catalogue lists a 2025 update — full text to be re-checked)](https://www.nice.org.uk/guidance/cg150)
+  - [EFNS guideline on the treatment of tension-type headache (Bendtsen et al., 2010)](https://pubmed.ncbi.nlm.nih.gov/20482606/)
 
 ### shoulderArm · 肩臂疼痛：公认处理原则
 - 建议
@@ -3130,10 +3130,10 @@
     - 腕を長期間まったく動かさないのは避け、頭上の動作はしばらく減らす・工夫するなどして、耐えられる範囲で動かし続けます。
     - 運動中の軽い痛み（10段階で3以下）は、翌日に悪化しなければ通常は問題ありません。
     - 肩があらゆる方向にだんだん固くなる、または6週間たっても改善しない場合は、医師や理学療法士に相談してください。
-- 出处：
-  - NICE CKS: Shoulder pain
-  - BESS/BOA Patient Care Pathway: Subacromial shoulder pain (Kulkarni R et al., Shoulder & Elbow 2015)
-  - Lewis J. Rotator cuff related shoulder pain: assessment, management and uncertainties. Man Ther 2016
+- 出处（可直接打开原文）：
+  - [NICE CKS: Shoulder pain](https://cks.nice.org.uk/topics/shoulder-pain/)
+  - [BESS/BOA Patient Care Pathway: Subacromial shoulder pain (Kulkarni R et al., Shoulder & Elbow 2015)](https://journals.sagepub.com/doi/10.1177/1758573215576456)
+  - [Lewis J. Rotator cuff related shoulder pain: assessment, management and uncertainties. Man Ther 2016](https://pubmed.ncbi.nlm.nih.gov/27083390/)
 
 ### elbowHand · 肘、腕、手疼痛：公认处理原则
 - 建议
@@ -3152,11 +3152,11 @@
     - テニス肘（ひじの外側の痛み）：6週間以上続くテニス肘を対象としたランダム化試験では、ステロイド注射は一時的に痛みを和らげましたが、長期的な回復が悪く再発が多くなりました。慎重に検討してください。この結果をゴルフ肘や手根管症候群など他の問題にそのまま当てはめることはできません。
     - 繰り返しの作業中は、こまめに短い休憩とストレッチを入れます。
     - 親指・人差し指・中指のしびれが夜に悪化するのは手根管症候群が多く、夜間の手首装具が役立ちます。しびれが続く、手に力が入らない、親指の付け根の筋肉がやせてきた場合は受診してください。
-- 出处：
-  - JOSPT Clinical Practice Guideline: Lateral Elbow Pain (Lucado et al., 2022)
-  - NICE CKS: Tennis elbow
-  - Coombes BK et al. JAMA 2013 (corticosteroid injection for lateral epicondylalgia)
-  - AAOS Clinical Practice Guideline: Management of Carpal Tunnel Syndrome (2024, replaces 2016) https://www.aaos.org/aaos-home/newsroom/press-releases/carpal-tunnel-syndrome-aaos-updates-clinical-practice-guideline/
+- 出处（可直接打开原文）：
+  - [JOSPT Clinical Practice Guideline: Lateral Elbow Pain (Lucado et al., 2022)](https://www.jospt.org/doi/10.2519/jospt.2022.0302)
+  - [NICE CKS: Tennis elbow](https://cks.nice.org.uk/topics/tennis-elbow/)
+  - [Coombes BK et al. JAMA 2013 (corticosteroid injection for lateral epicondylalgia)](https://doi.org/10.1001/jama.2013.129)
+  - [AAOS Clinical Practice Guideline: Management of Carpal Tunnel Syndrome (2024, replaces 2016)](https://www.aaos.org/aaos-home/newsroom/press-releases/carpal-tunnel-syndrome-aaos-updates-clinical-practice-guideline/)
 
 ### chestAbdomen · 胸腹部疼痛：先排除内脏问题
 - 建议
@@ -3175,9 +3175,9 @@
     - 運動、せき、けががきっかけであることが明らかで、押したり動かしたりで痛みが再現でき、危険なサインが一つもない場合にのみ筋肉の原因を考えます。
     - 筋肉を傷めた場合：痛みを誘発する活動を1〜2週間休み、軽い活動は続け、必要なら温め、その後少しずつトレーニングに戻ります。
     - 1〜2週間たっても良くならない、または悪化している場合は受診してください。
-- 出处：
-  - 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain
-  - NICE CKS: Chest pain
+- 出处（可直接打开原文）：
+  - [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001029)
+  - [NICE CKS: Chest pain](https://cks.nice.org.uk/topics/chest-pain/)
 
 ### back · 腰背痛：公认处理原则
 - 建议
@@ -3202,11 +3202,11 @@
     - 薬を使う場合は、まず薬剤師か医師に相談を（飲み薬の消炎鎮痛薬が適さない人はページ下の「薬の安全」を参照）。英国NICEは腰痛にアセトアミノフェン単独の使用を推奨していません（効果はごくわずか）。消炎鎮痛薬が使えない場合の代わりの薬は医師に決めてもらってください。
     - ストレス、不安、動くことへの恐怖は痛みを長引かせます。リラックスし、少しずつ活動を戻すことが大切です。
     - ひざより下まで広がる痛みにしびれや脱力を伴う場合、またはセルフケアを4〜6週間続けても改善しない場合は受診してください。
-- 出处：
-  - NICE NG59: Low back pain and sciatica in over 16s (2016, updated 2020) https://www.nice.org.uk/guidance/ng59
-  - ACP Clinical Practice Guideline: Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain (2017)
-  - WHO guideline for non-surgical management of chronic primary low back pain in adults (2023)
-  - Lancet Low Back Pain Series (2018)
+- 出处（可直接打开原文）：
+  - [NICE NG59: Low back pain and sciatica in over 16s (2016, updated 2020)](https://www.nice.org.uk/guidance/ng59)
+  - [ACP Clinical Practice Guideline: Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain (2017)](https://www.acpjournals.org/doi/10.7326/M16-2367)
+  - [WHO guideline for non-surgical management of chronic primary low back pain in adults (2023)](https://www.who.int/publications/i/item/9789240081789)
+  - [Lancet Low Back Pain Series (2018), paper 2: Foster NE et al. Prevention and treatment of low back pain. Lancet 2018;391:2368-83](https://doi.org/10.1016/S0140-6736(18)30489-6)
 
 ### hipThigh · 髋部与大腿疼痛：公认处理原则
 - 建议
@@ -3228,11 +3228,11 @@
     - スポーツでの足の付け根の痛み：内転筋の筋トレに根拠があります。
     - 50歳以上で歩くと足の付け根が痛み朝こわばる場合は変形性股関節症の可能性があり、運動と体重管理が治療の中心です。
     - 太ももの肉離れ：最初の数日は軽い活動にとどめ、その後少しずつ負荷をかけます。早い時期に強くストレッチしないこと。
-- 出处：
-  - Doha agreement meeting on terminology and definitions in groin pain in athletes (BJSM 2015) — terminology
-  - Hölmich P et al. Effectiveness of active physical training as treatment for long-standing adductor-related groin pain in athletes. Lancet 1999
-  - Mellor R et al. Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy (LEAP trial), BMJ 2018;361:k1662 https://www.bmj.com/content/361/bmj.k1662
-  - NICE NG226: Osteoarthritis in over 16s (2022)
+- 出处（可直接打开原文）：
+  - [Doha agreement meeting on terminology and definitions in groin pain in athletes (BJSM 2015) — terminology](https://bjsm.bmj.com/content/49/12/768)
+  - [Hölmich P et al. Effectiveness of active physical training as treatment for long-standing adductor-related groin pain in athletes. Lancet 1999](https://pubmed.ncbi.nlm.nih.gov/9989713/)
+  - [Mellor R et al. Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy (LEAP trial), BMJ 2018;361:k1662](https://www.bmj.com/content/361/bmj.k1662)
+  - [NICE NG226: Osteoarthritis in over 16s (2022)](https://www.nice.org.uk/guidance/ng226)
 
 ### knee · 膝痛：公认处理原则
 - 建议
@@ -3251,11 +3251,11 @@
     - 45歳以上で動くとひざが痛み、朝のこわばりが30分以内なら多くは変形性膝関節症です。運動と体重管理が治療の中心で、適度な活動でひざが「すり減る」ことはありません。薬が必要な場合は、全身の副作用が少ない塗り薬・貼り薬の消炎鎮痛薬を薬剤師に相談してください。
     - 軟部組織を痛めた最初の1〜3日：保護し、脚を高くし、必要なら軽く圧迫します。その後少しずつ体重をかけ活動を戻します。
     - けがの後すぐ腫れた、引っかかる、膝くずれがある、体重をかけられない場合は受診してください。
-- 出处：
-  - JOSPT Clinical Practice Guideline: Patellofemoral Pain (Willy et al., 2019)
-  - 2016 Patellofemoral pain consensus statement (Crossley et al., BJSM)
-  - NICE NG226: Osteoarthritis in over 16s (2022)
-  - Dubois B, Esculier JF. Soft-tissue injuries simply need PEACE and LOVE. BJSM 2020
+- 出处（可直接打开原文）：
+  - [JOSPT Clinical Practice Guideline: Patellofemoral Pain (Willy et al., 2019)](https://www.jospt.org/doi/10.2519/jospt.2019.0302)
+  - [2016 Patellofemoral pain consensus statement, part 2: recommended physical interventions (Crossley et al., BJSM 2016;50:844-52)](https://doi.org/10.1136/bjsports-2016-096268)
+  - [NICE NG226: Osteoarthritis in over 16s (2022)](https://www.nice.org.uk/guidance/ng226)
+  - [Dubois B, Esculier JF. Soft-tissue injuries simply need PEACE and LOVE. BJSM 2020](https://bjsm.bmj.com/content/54/2/72)
 
 ### legFoot · 小腿与足部疼痛：公认处理原则
 - 建议
@@ -3277,11 +3277,17 @@
     - 足首の捻挫：無理のない範囲で早めに体重をかけて歩き、長期のギプス固定ではなくサポーターなどの機能的な支えを使い、再発予防にバランス練習をします。
     - ランニングによるすねの痛み：まず量を減らし、少しずつ戻します。骨の一点を押すと痛むのが続く場合は疲労骨折を除外する必要があります。
     - ある程度歩くとふくらはぎが痛み、休むと治まる場合（特に喫煙者や糖尿病の人）は血流の問題の可能性があり受診してください。
-- 出处：
-  - JOSPT Clinical Practice Guideline: Heel Pain – Plantar Fasciitis, revision (Koc et al., 2023)
-  - JOSPT Clinical Practice Guideline: Achilles Pain, Stiffness, and Muscle Power Deficits – Midportion Achilles Tendinopathy, revision 2024 (Chimenti et al., J Orthop Sports Phys Ther 2024;54(12):CPG1-CPG32, doi:10.2519/jospt.2024.0302; midportion only)
-  - JOSPT Clinical Practice Guideline: Ankle Stability and Movement Coordination Impairments – Lateral Ankle Ligament Sprains, revision (Martin et al., 2021)
-  - Ottawa Ankle Rules (Stiell IG et al., Ann Emerg Med 1992)
+- 出处（可直接打开原文）：
+  - [JOSPT Clinical Practice Guideline: Heel Pain – Plantar Fasciitis, revision (Koc et al., 2023)](https://www.jospt.org/doi/10.2519/jospt.2023.0303)
+  - [JOSPT Clinical Practice Guideline: Achilles Pain, Stiffness, and Muscle Power Deficits – Midportion Achilles Tendinopathy, revision 2024 (Chimenti et al., J Orthop Sports Phys Ther 2024;54(12):CPG1-CPG32, doi:10.2519/jospt.2024.0302; midportion only)](https://www.jospt.org/doi/10.2519/jospt.2024.0302)
+  - [JOSPT Clinical Practice Guideline: Ankle Stability and Movement Coordination Impairments – Lateral Ankle Ligament Sprains, revision (Martin et al., 2021)](https://www.jospt.org/doi/10.2519/jospt.2021.0302)
+  - [Ottawa Ankle Rules (Stiell IG et al., Ann Emerg Med 1992)](https://pubmed.ncbi.nlm.nih.gov/1554175/)
+
+### 用药安全 · 依据来源
+- [FDA Drug Safety Communication: FDA strengthens warning that non-aspirin nonsteroidal anti-inflammatory drugs (NSAIDs) can cause heart attacks or strokes](https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-strengthens-warning-non-aspirin-nonsteroidal-anti-inflammatory)
+- [FDA Drug Safety Communication: FDA updates warnings for oral and injectable fluoroquinolone antibiotics due to disabling and potentially permanent side effects](https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics)
+- [MHRA Drug Safety Update: Fluoroquinolone antibiotics: must now only be prescribed when other commonly recommended antibiotics are inappropriate (2024)](https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate)
+- [NHS inform: Non-steroidal anti-inflammatory drugs (NSAIDs) safety, precautions and interactions](https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/)
 
 ## 6. 界面中的医疗相关文字
 

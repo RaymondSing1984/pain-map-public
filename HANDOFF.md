@@ -1,6 +1,6 @@
 # 疼痛地图（Pain Map）交接文档
 
-> 医疗数据最新交接（2026-10-16）：由 Codex 负责修改、用户自行操作 Claude 复审。本次补齐头伤分诊条件，将普通头伤与抗栓用药头伤纳入全局筛查，并明确氟喹诺酮肌腱不良反应的停药例外。136 项测试及生产构建通过；尚待 Claude 独立审核，不代表医疗内容全部通过。入口：[本次修改与审核请求](docs/audits/medical-review/codex-medical-fixes-review-request.md)。
+> 医疗数据与来源可访问性交接（2026-10-17）：全面核查全站医疗数据，并在数据与交互层面为 8 大身体部位指南共识及用药安全模块配置官方权威原文链接（JOSPT, NICE, AAOS, BMJ, Lancet, AHA, WHO, FDA, MHRA, NHS inform）。新增 `SourceItem` 链接组件支持网页端一键点击直接打开原文，更新 `export:content` 导出可点击 Markdown 链接。新增 `tests/sourcesAudit.test.ts`。Claude 复核时经 Crossref/PubMed 逐条核对，修正 10 条错误链接（含 2 条指向其他 JOSPT 指南、4 个错误 PMID），159 项测试及生产构建通过。入口：[Claude 复核回执](docs/audits/medical-review/claude-sources-review-2026-10-17.md)、[交接任务书](docs/audits/medical-review/CLAUDE_TASK_MEDICAL_SOURCES_2026-10-17.md)。
 
 > 版本 v0.3（已完成 2 轮医学审核）· 2026-10-15 · 面向接手开发者 / 内容维护者 / 医学审核者
 
