@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import { useLang } from './i18n';
 import { UI } from './data/ui';
 import { LANGS, type L, type Lang, type RedFlag, type View } from './data/types';
@@ -11,14 +11,18 @@ import {
   UNANSWERED,
   checkedIds,
   confirmChecked,
-  toggleNone,
+  confirmNone,
   gatesGeneralInfo,
+  groupedFlagsFor,
   isConfirmed,
+  newlyVisibleFlags,
   reconcile,
-  regionFlagsFor,
   toggle,
+  visibleFlagsFor,
   type FlagAnswer,
 } from './flagState';
+import { FLAG_SHORT } from './data/flagGroups';
+import { FlagCheck } from './components/FlagCheck';
 import { BodyMap, type Selection, type Side } from './components/BodyMap';
 import { ExerciseOverview, MuscleCard, exerciseAnchor, muscleOf } from './components/Results';
 import { mainRegion, reconcileAnswers, withMain, type Answers } from './answerState';
@@ -30,6 +34,8 @@ const MAX_REGIONS = 3;
 const AGREED_KEY = 'painmap.agreed';
 const LEVEL_LABEL = { emergency: UI.levelEmergency, sameDay: UI.levelSameDay, urgent: UI.levelUrgent } as const;
 const LANG_NAMES: Record<Lang, string> = { zh: '中文', en: 'English', ja: '日本語' };
+// 开场页只列全身通用的“立即急救”项（短标题，可展开完整描述）
+const introEmergency = GLOBAL_RED_FLAGS.map(id => RED_FLAG_MAP[id]).filter(f => f.level === 'emergency');
 
 function readAgreed(): boolean {
   try {
@@ -53,7 +59,12 @@ export default function App() {
   const [answersCleared, setAnswersCleared] = useState(false);
   /** 练习总览中展开的练习 */
   const [openExercises, setOpenExercises] = useState<Set<string>>(new Set());
+  /** 危险信号自查弹窗是否打开 */
+  const [flagDialog, setFlagDialog] = useState(false);
+  /** 部位变化后新出现、尚待确认的危险信号（弹窗中标记“新增”） */
+  const [newFlagIds, setNewFlagIds] = useState<Set<string>>(new Set());
   const emergencyBoxRef = useRef<HTMLElement>(null);
+  const dialogAlertRef = useRef<HTMLElement>(null);
   const resultsRef = useRef<HTMLDivElement>(null);
   const step2Ref = useRef<HTMLElement>(null);
   const offlineReady = useOfflineReady();
@@ -69,8 +80,11 @@ export default function App() {
     }
   };
 
-  /** 修改所选部位，并同步调整危险信号作答状态（见 flagState.ts） */
-  const changeSelection = (next: Selection) => {
+  /**
+   * 修改所选部位，并同步调整危险信号作答状态（见 flagState.ts）。
+   * fromMap：在人体图上点选新部位且自查尚未完成时，弹出危险信号自查。
+   */
+  const changeSelection = (next: Selection, fromMap = false) => {
     const before = Object.keys(selection);
     const after = Object.keys(next);
     setSelection(next);
@@ -89,6 +103,14 @@ export default function App() {
     const reconciled = reconcile(flagAnswer, before, after);
     setFlagAnswer(reconciled);
     setNotice(reconciled.kind === 'recheck' ? UI.flagsChanged : null);
+    if (flagAnswer.kind !== 'unanswered') {
+      const added = newlyVisibleFlags(before, after);
+      const visible = visibleFlagsFor(after);
+      setNewFlagIds(prev => new Set([...prev, ...added].filter(id => visible.has(id))));
+    }
+    const addedRegion = after.some(id => !before.includes(id));
+    if (fromMap && addedRegion && !isConfirmed(reconciled)) setFlagDialog(true);
+    if (after.length === 0) setFlagDialog(false);
   };
 
   const pick = (region: string, side: Side) => {
@@ -105,7 +127,7 @@ export default function App() {
       if (nextSides.length) next[region] = nextSides;
       else delete next[region];
     }
-    changeSelection(next);
+    changeSelection(next, true);
   };
 
   const makeMain = (region: string) => changeSelection(withMain(selection, region));
@@ -129,8 +151,8 @@ export default function App() {
     return lang === 'en' ? `${label} (${s})` : `${label}（${s}）`;
   };
 
-  // 区域特有的危险信号（已按紧急程度排序）
-  const regionFlagIds = useMemo(() => regionFlagsFor(regionIds), [regionIds.join('|')]);
+  // 当前可见的危险信号，按分类分组（与所选部位相关的分类在前）
+  const flagGroups = useMemo(() => groupedFlagsFor(regionIds), [regionIds.join('|')]);
 
   const toggleFlag = (id: string) => {
     setShowResults(false);
@@ -140,12 +162,16 @@ export default function App() {
   const noneApply = () => {
     setShowResults(false);
     setShowGeneral(false);
-    if (notice === UI.flagsChanged) setNotice(null);
-    setFlagAnswer(toggleNone);
+    if (notice === UI.flagsChanged || notice === UI.mustAnswerFlags) setNotice(null);
+    setFlagAnswer(confirmNone());
+    setNewFlagIds(new Set());
+    setFlagDialog(false);
   };
   const confirmRecheck = () => {
-    if (notice === UI.flagsChanged) setNotice(null);
+    if (notice === UI.flagsChanged || notice === UI.mustAnswerFlags) setNotice(null);
     setFlagAnswer(a => confirmChecked(a));
+    setNewFlagIds(new Set());
+    setFlagDialog(false);
   };
   const flagsAnswered = isConfirmed(flagAnswer);
   const needsRecheck = flagAnswer.kind === 'recheck';
@@ -163,7 +189,9 @@ export default function App() {
   const prevEmergency = useRef(false);
   useEffect(() => {
     if (hasEmergency && !prevEmergency.current) {
-      requestAnimationFrame(() => emergencyBoxRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' }));
+      requestAnimationFrame(() =>
+        (dialogAlertRef.current ?? emergencyBoxRef.current)?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+      );
     }
     prevEmergency.current = hasEmergency;
   }, [hasEmergency]);
@@ -206,6 +234,7 @@ export default function App() {
   const seeResults = () => {
     if (!flagsAnswered) {
       setNotice(needsRecheck ? UI.flagsChanged : UI.mustAnswerFlags);
+      setFlagDialog(true);
       return;
     }
     setNotice(null);
@@ -218,6 +247,8 @@ export default function App() {
     setAnswers({});
     setFlagAnswer(UNANSWERED);
     setShowGeneral(false);
+    setFlagDialog(false);
+    setNewFlagIds(new Set());
     setAnswersCleared(false);
     setOpenExercises(new Set());
     setShowResults(false);
@@ -248,17 +279,20 @@ export default function App() {
     </fieldset>
   );
 
-  const renderFlag = (id: string) => {
-    const f = RED_FLAG_MAP[id];
-    const on = checkedIds(flagAnswer).includes(id);
-    return (
-      <label key={id} className={`flag ${f.level} ${on ? 'on' : ''}`}>
-        <input type="checkbox" checked={on} onChange={() => toggleFlag(id)} />
-        <span className="flag-level">{t(LEVEL_LABEL[f.level])}</span>
-        <span className="flag-text">{t(f.text)}</span>
-      </label>
-    );
-  };
+  // 勾选急救 / 当天就医项后立即显示的行动提示（自查卡片与弹窗中都会显示）
+  const renderFlagAlert = (ref: RefObject<HTMLElement>) =>
+    hasEmergency ? (
+      <section className="alert emergency inline" role="alert" ref={ref}>
+        <h3>{t(UI.alertEmergencyTitle)}</h3>
+        <p>{t(UI.alertEmergency)}</p>
+        <p className="emergency-numbers">{t(UI.emergencyNumbersAlert)}</p>
+        <p>{t(UI.noAmbulance)}</p>
+      </section>
+    ) : hasSameDay ? (
+      <section className="alert sameDay inline" role="alert">
+        <p>{t(UI.alertSameDayInline)}</p>
+      </section>
+    ) : null;
 
   return (
     <div className="app">
@@ -286,12 +320,18 @@ export default function App() {
               <p key={i}>{p}</p>
             ))}
             <ul className="emergency-list">
-              {GLOBAL_RED_FLAGS.map(id => RED_FLAG_MAP[id])
-                .filter(f => f.level === 'emergency')
-                .map(f => (
+              {introEmergency.map(f => (
+                <li key={f.id}>{t(FLAG_SHORT[f.id])}</li>
+              ))}
+            </ul>
+            <details className="emergency-more">
+              <summary>{t(UI.emergencyListMore)}</summary>
+              <ul>
+                {introEmergency.map(f => (
                   <li key={f.id}>{t(f.text)}</li>
                 ))}
-            </ul>
+              </ul>
+            </details>
             <p className="emergency-numbers">{t(UI.emergencyNumbers)}</p>
             <button className="btn primary big" onClick={agree}>
               {t(UI.agree)}
@@ -373,37 +413,29 @@ export default function App() {
 
                     <section className="card">
                       <h3>{t(UI.step3)}</h3>
-                      <p className="muted">{t(UI.step3Hint)}</p>
-                      {regionFlagIds.length > 0 && (
+                      {flagAnswer.kind === 'unanswered' && <p className="muted">{t(UI.flagStatusUnanswered)}</p>}
+                      {flagAnswer.kind === 'none' && <p className="flag-status ok">{t(UI.flagStatusNone)}</p>}
+                      {checkedFlags.length > 0 && (
                         <>
-                          <h4 className="flag-group">{t(UI.regionFlags)}</h4>
-                          {regionFlagIds.map(renderFlag)}
+                          <p className="flag-status">{t(UI.flagStatusSome)}</p>
+                          <ul className="checked-flags short">
+                            {checkedFlags.map(f => (
+                              <li key={f.id} className={f.level}>
+                                <span className="flag-level">{t(LEVEL_LABEL[f.level])}</span> {t(FLAG_SHORT[f.id])}
+                              </li>
+                            ))}
+                          </ul>
                         </>
                       )}
-                      <h4 className="flag-group">{t(UI.generalFlags)}</h4>
-                      {GLOBAL_RED_FLAGS.map(renderFlag)}
-                      <label className={`flag none ${flagAnswer.kind === 'none' ? 'on' : ''}`}>
-                        <input type="checkbox" checked={flagAnswer.kind === 'none'} onChange={noneApply} />
-                        <span className="flag-text">{t(UI.noneApply)}</span>
-                      </label>
-                      {hasEmergency && (
-                        <section className="alert emergency inline" role="alert" ref={emergencyBoxRef}>
-                          <h3>{t(UI.alertEmergencyTitle)}</h3>
-                          <p>{t(UI.alertEmergency)}</p>
-                          <p className="emergency-numbers">{t(UI.emergencyNumbersAlert)}</p>
-                          <p>{t(UI.noAmbulance)}</p>
-                        </section>
+                      {needsRecheck && (
+                        <p className="notice" role="status">
+                          {t(UI.flagsChanged)}
+                        </p>
                       )}
-                      {!hasEmergency && hasSameDay && (
-                        <section className="alert sameDay inline" role="alert">
-                          <p>{t(UI.alertSameDayInline)}</p>
-                        </section>
-                      )}
-                      {needsRecheck && checkedIds(flagAnswer).length > 0 && (
-                        <button className="btn big" onClick={confirmRecheck}>
-                          {t(UI.confirmChecked)}
-                        </button>
-                      )}
+                      {renderFlagAlert(emergencyBoxRef)}
+                      <button className={`btn big ${flagsAnswered ? '' : 'attention'}`} onClick={() => setFlagDialog(true)}>
+                        {t(flagAnswer.kind === 'unanswered' ? UI.flagStart : needsRecheck ? UI.flagRecheck : UI.flagReview)}
+                      </button>
                       <button className="btn primary big" onClick={seeResults}>
                         {t(UI.seeResults)}
                       </button>
@@ -559,6 +591,23 @@ export default function App() {
           </>
         )}
       </main>
+
+      {agreed && regionIds.length > 0 && (
+        <FlagCheck
+          open={flagDialog}
+          areas={regionIds.map(areaText).join(lang === 'en' ? ', ' : '、')}
+          groups={flagGroups}
+          checked={checkedIds(flagAnswer)}
+          newIds={newFlagIds}
+          isNone={flagAnswer.kind === 'none'}
+          needsRecheck={needsRecheck}
+          onToggle={toggleFlag}
+          onNone={noneApply}
+          onConfirm={confirmRecheck}
+          onClose={() => setFlagDialog(false)}
+          alert={flagDialog ? renderFlagAlert(dialogAlertRef) : null}
+        />
+      )}
 
       <footer className="footer">
         {offlineReady && <p className="offline-ready">✓ {t(UI.offlineReady)}</p>}

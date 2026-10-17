@@ -10,6 +10,7 @@
 // 安全原则：程序永远不会替用户把“有危险信号”变成“以上都没有”。
 import { GLOBAL_RED_FLAGS, RED_FLAG_MAP } from './data/redFlags';
 import { REGION_MAP } from './data/regions';
+import { FLAG_GROUPS, type FlagGroup } from './data/flagGroups';
 import type { RedFlagLevel } from './data/types';
 
 export type FlagAnswer =
@@ -40,6 +41,36 @@ export function regionFlagsFor(regionIds: string[]): string[] {
 /** 当前界面上可见的全部危险信号 */
 export function visibleFlagsFor(regionIds: string[]): Set<string> {
   return new Set([...GLOBAL_RED_FLAGS, ...regionFlagsFor(regionIds)]);
+}
+
+export interface FlagGroupView {
+  group: FlagGroup;
+  /** 本组中当前可见的信号（与所选部位相关的在前，各自按紧急程度排序） */
+  items: { id: string; regional: boolean }[];
+}
+
+/**
+ * 把当前可见的危险信号按分类分组，供界面浏览。
+ * 含部位相关信号的分类排在前面；不含可见信号的分类不返回。
+ */
+export function groupedFlagsFor(regionIds: string[]): FlagGroupView[] {
+  const regional = new Set(regionFlagsFor(regionIds));
+  const visible = visibleFlagsFor(regionIds);
+  const byLevel = (a: string, b: string) => LEVEL_ORDER[RED_FLAG_MAP[a].level] - LEVEL_ORDER[RED_FLAG_MAP[b].level];
+  const views = FLAG_GROUPS.map(group => {
+    const ids = group.flags.filter(id => visible.has(id));
+    const reg = ids.filter(id => regional.has(id)).sort(byLevel);
+    const glob = ids.filter(id => !regional.has(id)).sort(byLevel);
+    return { group, items: [...reg.map(id => ({ id, regional: true })), ...glob.map(id => ({ id, regional: false }))] };
+  }).filter(v => v.items.length > 0);
+  const rank = (v: FlagGroupView) => (v.items.some(i => i.regional) ? 0 : 1);
+  return views.sort((a, b) => rank(a) - rank(b));
+}
+
+/** 部位变化后新出现（作答时没见过）的危险信号 */
+export function newlyVisibleFlags(prevRegionIds: string[], nextRegionIds: string[]): string[] {
+  const before = visibleFlagsFor(prevRegionIds);
+  return [...visibleFlagsFor(nextRegionIds)].filter(id => !before.has(id));
 }
 
 /** 当前勾选的危险信号 id（recheck 状态下也返回保留的项，用于界面显示与警示） */
