@@ -490,7 +490,7 @@ export const EXERCISES: Exercise[] = [
       en: ['Sit on the floor with the soles of your feet together and heels drawn in.', 'Sit tall and let your knees drop out to the sides.', 'Press gently on the inner thighs with your elbows for a little more stretch.'],
       ja: ['床に座り、両足の裏を合わせてかかとを体に引き寄せます。', '背すじを伸ばし、ひざを自然に外へ下ろします。', 'ひじで太ももの内側を軽く押すとより伸びます。'],
     },
-    dose: STRETCH_DOSE,
+    dose: { zh: '双腿同时，保持 20–30 秒，重复 2–3 次，每天 1–2 轮', en: 'Both legs at once: hold 20–30 seconds, repeat 2–3 times, 1–2 rounds a day', ja: '両脚同時に20〜30秒キープ、2〜3回、1日1〜2セット' },
     caution: { zh: '急性拉伤、髋关节内有卡住感或有疝气时不要做；只在无痛范围内轻柔进行。', en: 'Skip it with an acute groin strain, a catching feeling in the hip, or a hernia; keep it gentle and pain-free.', ja: '急性の肉離れ、股関節の引っかかり感、ヘルニアがあるときは行わず、痛みのない範囲でやさしく行ってください。' },
   },
   {

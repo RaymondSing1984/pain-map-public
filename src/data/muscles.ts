@@ -423,7 +423,7 @@ export const MUSCLES: Muscle[] = [
   },
   {
     id: 'erectorSpinae',
-    name: { zh: '竖脊肌（含多裂肌）', en: 'Erector spinae (including multifidus)', ja: '脊柱起立筋（多裂筋を含む）' },
+    name: { zh: '腰背伸肌群（竖脊肌、多裂肌）', en: 'Low back extensors (erector spinae, multifidus)', ja: '腰背部の伸筋群（脊柱起立筋・多裂筋）' },
     latin: 'Erector spinae, multifidus',
     showOn: ['lowerBack'],
     where: { zh: '沿脊柱两侧纵向走行的长条肌肉。', en: 'Long muscles running up and down either side of the spine.', ja: '背骨の両側を縦に走る長い筋肉。' },
