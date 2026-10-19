@@ -1,6 +1,6 @@
 // 危险信号分类与短标题：每条信号恰好属于一个分类、有三语短标题；分组视图不遗漏、不重复可见信号。
 import { describe, expect, it } from 'vitest';
-import { RED_FLAGS, RED_FLAG_MAP } from '../src/data/redFlags';
+import { GLOBAL_RED_FLAGS, RED_FLAGS, RED_FLAG_MAP } from '../src/data/redFlags';
 import { REGIONS } from '../src/data/regions';
 import { FLAG_GROUPS, FLAG_SHORT } from '../src/data/flagGroups';
 import { groupedFlagsFor, newlyVisibleFlags, visibleFlagsFor } from '../src/flagState';
@@ -31,17 +31,30 @@ describe('危险信号分类', () => {
   it('每个部位组合的分组视图恰好覆盖全部可见信号', () => {
     const combos = [[], ...REGIONS.map(r => [r.id]), ['kneeFront', 'shin', 'abdomen']];
     for (const ids of combos) {
-      const shown = groupedFlagsFor(ids).flatMap(g => g.items.map(i => i.id));
+      const { regional, general } = groupedFlagsFor(ids);
+      const shown = [...regional, ...general].flatMap(g => g.items);
       expect(new Set(shown).size, ids.join('+')).toBe(shown.length);
       expect(new Set(shown), ids.join('+')).toEqual(visibleFlagsFor(ids));
+      // 部位相关部分只含部位特有项，全身通用部分只含全局项
+      regional.flatMap(g => g.items).forEach(id => expect(GLOBAL_RED_FLAGS, id).not.toContain(id));
+      general.flatMap(g => g.items).forEach(id => expect(GLOBAL_RED_FLAGS, id).toContain(id));
     }
   });
 
-  it('含部位相关信号的分类排在前面', () => {
-    const groups = groupedFlagsFor(['kneeFront']);
-    const firstGlobalOnly = groups.findIndex(g => !g.items.some(i => i.regional));
-    expect(groups.slice(firstGlobalOnly).every(g => !g.items.some(i => i.regional))).toBe(true);
-    expect(groups[0].items[0].regional).toBe(true);
+  it('点腹部时先问腹部相关的问题，而不是头痛', () => {
+    const { regional, general } = groupedFlagsFor(['abdomen']);
+    expect(regional[0].group.id).toBe('abdomen');
+    expect(regional[0].items).toContain('appendicitis');
+    // 全身通用部分也把腹部类（剧烈腹痛）排在头痛、神经类之前
+    expect(general[0].group.id).toBe('abdomen');
+    expect(general[0].items).toContain('acuteAbdomen');
+    const ids = (gs: typeof regional) => gs.map(g => g.group.id);
+    expect(ids(general).indexOf('neuro')).toBeGreaterThan(ids(general).indexOf('abdomen'));
+  });
+
+  it('点头部时头痛、神经类排在最前', () => {
+    const { regional } = groupedFlagsFor(['headFront']);
+    expect(regional[0].group.id).toBe('neuro');
   });
 
   it('新增部位时只把新出现的信号标为新增', () => {

@@ -1064,9 +1064,14 @@ a.chip {
   border-radius: 6px;
   white-space: nowrap;
 }
-.tag.regional {
-  background: var(--accent-soft);
-  color: var(--accent);
+.flag-section {
+  margin: 18px 0 2px;
+  padding-bottom: 6px;
+  font-size: 1rem;
+  border-bottom: 2px solid var(--accent);
+}
+.flag-section-hint {
+  margin: 6px 0 0;
 }
 .tag.new {
   background: var(--urgent-soft);

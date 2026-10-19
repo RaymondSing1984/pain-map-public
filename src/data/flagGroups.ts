@@ -331,9 +331,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '妊娠中・妊娠の可能性があるときの腹痛・性器出血、肩先の痛みとめまい・失神、または胎動の明らかな減少',
   },
   preeclampsia: {
-    zh: '孕 20 周后或产后剧烈头痛、视物模糊、上腹痛，或脸和手突然肿胀',
-    en: 'From 20 weeks of pregnancy or after birth: severe headache, blurred vision, upper belly pain, or sudden swelling of face and hands',
-    ja: '妊娠20週以降・産後の激しい頭痛、かすみ目、みぞおちの痛み、顔や手の急なむくみ',
+    zh: '孕 20 周后或产后出现上腹痛、剧烈头痛、视物模糊，或脸和手突然肿胀',
+    en: 'From 20 weeks of pregnancy or after birth: upper belly pain, severe headache, blurred vision, or sudden swelling of face and hands',
+    ja: '妊娠20週以降・産後のみぞおちの痛み、激しい頭痛、かすみ目、顔や手の急なむくみ',
   },
   // 儿童与青少年
   childFeverLimp: {

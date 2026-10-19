@@ -45,26 +45,38 @@ export function visibleFlagsFor(regionIds: string[]): Set<string> {
 
 export interface FlagGroupView {
   group: FlagGroup;
-  /** 本组中当前可见的信号（与所选部位相关的在前，各自按紧急程度排序） */
-  items: { id: string; regional: boolean }[];
+  /** 本组中当前可见的信号，按紧急程度排序 */
+  items: string[];
+}
+
+export interface GroupedFlags {
+  /** 与所选部位相关的信号，按分类分组；相关项越多的分类越靠前 */
+  regional: FlagGroupView[];
+  /** 全身通用信号（任何部位疼痛都要排除）；与上面同类的分类排在前面 */
+  general: FlagGroupView[];
 }
 
 /**
- * 把当前可见的危险信号按分类分组，供界面浏览。
- * 含部位相关信号的分类排在前面；不含可见信号的分类不返回。
+ * 把当前可见的危险信号分成“部位相关”和“全身通用”两部分，各自按分类分组，供界面浏览。
+ * 这样点腹部时先看到腹部相关的问题，而不是固定顺序里排在前面的头痛、胸痛等全身项。
  */
-export function groupedFlagsFor(regionIds: string[]): FlagGroupView[] {
-  const regional = new Set(regionFlagsFor(regionIds));
-  const visible = visibleFlagsFor(regionIds);
+export function groupedFlagsFor(regionIds: string[]): GroupedFlags {
+  const regionalIds = regionFlagsFor(regionIds);
+  const regionalSet = new Set(regionalIds);
   const byLevel = (a: string, b: string) => LEVEL_ORDER[RED_FLAG_MAP[a].level] - LEVEL_ORDER[RED_FLAG_MAP[b].level];
-  const views = FLAG_GROUPS.map(group => {
-    const ids = group.flags.filter(id => visible.has(id));
-    const reg = ids.filter(id => regional.has(id)).sort(byLevel);
-    const glob = ids.filter(id => !regional.has(id)).sort(byLevel);
-    return { group, items: [...reg.map(id => ({ id, regional: true })), ...glob.map(id => ({ id, regional: false }))] };
-  }).filter(v => v.items.length > 0);
-  const rank = (v: FlagGroupView) => (v.items.some(i => i.regional) ? 0 : 1);
-  return views.sort((a, b) => rank(a) - rank(b));
+  const build = (pool: string[]) =>
+    FLAG_GROUPS.map(group => ({ group, items: group.flags.filter(id => pool.includes(id)).sort(byLevel) })).filter(v => v.items.length > 0);
+
+  const regional = build(regionalIds);
+  // 稳定排序：相关项多的分类在前，数量相同时保持 FLAG_GROUPS 的默认顺序
+  regional.sort((a, b) => b.items.length - a.items.length);
+
+  const general = build(GLOBAL_RED_FLAGS.filter(id => !regionalSet.has(id)));
+  const rank = new Map(regional.map((v, i) => [v.group.id, i]));
+  const r = (v: FlagGroupView) => rank.get(v.group.id) ?? regional.length;
+  general.sort((a, b) => r(a) - r(b));
+
+  return { regional, general };
 }
 
 /** 部位变化后新出现（作答时没见过）的危险信号 */

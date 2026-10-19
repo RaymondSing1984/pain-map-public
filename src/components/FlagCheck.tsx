@@ -6,14 +6,14 @@ import { useLang } from '../i18n';
 import { UI } from '../data/ui';
 import { RED_FLAG_MAP } from '../data/redFlags';
 import { FLAG_SHORT } from '../data/flagGroups';
-import type { FlagGroupView } from '../flagState';
+import type { FlagGroupView, GroupedFlags } from '../flagState';
 
 const LEVEL_LABEL = { emergency: UI.levelEmergency, sameDay: UI.levelSameDay, urgent: UI.levelUrgent } as const;
 
 interface Props {
   open: boolean;
   areas: string;
-  groups: FlagGroupView[];
+  groups: GroupedFlags;
   checked: string[];
   newIds: Set<string>;
   isNone: boolean;
@@ -51,6 +51,56 @@ export function FlagCheck({ open, areas, groups, checked, newIds, isNone, needsR
 
   const hasChecked = checked.length > 0;
 
+  const renderGroup = ({ group, items }: FlagGroupView, section: 'r' | 'g') => {
+    const key = `${section}-${group.id}`;
+    const nChecked = items.filter(id => checked.includes(id)).length;
+    const hasNew = items.some(id => newIds.has(id));
+    // 有勾选项的分类不允许折叠，避免遗漏已选内容
+    const isFolded = folded.has(key) && nChecked === 0;
+    const hasEmergency = items.some(id => RED_FLAG_MAP[id].level === 'emergency');
+    return (
+      <section key={key} className="flag-cat">
+        <button type="button" className="flag-cat-head" aria-expanded={!isFolded} onClick={() => setFolded(f => flip(f, key))}>
+          <span className="flag-cat-title">{t(group.title)}</span>
+          <span className="flag-cat-meta">
+            {hasNew && <span className="tag new">{t(UI.flagNewTag)}</span>}
+            {hasEmergency && <span className="dot emergency" aria-hidden />}
+            {nChecked > 0 ? (
+              <span className="tag checked">{t(UI.flagGroupChecked).replace('{n}', String(nChecked))}</span>
+            ) : (
+              <span>{t(UI.flagGroupCount).replace('{n}', String(items.length))}</span>
+            )}
+            <span className="chev" aria-hidden>
+              {isFolded ? '▸' : '▾'}
+            </span>
+          </span>
+        </button>
+        {!isFolded &&
+          items.map(id => {
+            const f = RED_FLAG_MAP[id];
+            const on = checked.includes(id);
+            const showDetail = details.has(id);
+            return (
+              <div key={id} className={`flag compact ${f.level} ${on ? 'on' : ''}`}>
+                <input id={`flag-${id}`} type="checkbox" checked={on} onChange={() => onToggle(id)} />
+                <label htmlFor={`flag-${id}`} className="flag-main">
+                  <span className="flag-tags">
+                    <span className="flag-level">{t(LEVEL_LABEL[f.level])}</span>
+                    {newIds.has(id) && <span className="tag new">{t(UI.flagNewTag)}</span>}
+                  </span>
+                  <span className="flag-text">{t(FLAG_SHORT[id])}</span>
+                </label>
+                <button type="button" className="link-btn detail-btn" aria-expanded={showDetail} onClick={() => setDetails(d => flip(d, id))}>
+                  {t(UI.flagDetails)} {showDetail ? '▴' : '▾'}
+                </button>
+                {showDetail && <p className="flag-detail">{t(f.text)}</p>}
+              </div>
+            );
+          })}
+      </section>
+    );
+  };
+
   return (
     <dialog
       ref={ref}
@@ -79,65 +129,15 @@ export function FlagCheck({ open, areas, groups, checked, newIds, isNone, needsR
           </p>
         )}
 
-        {groups.map(({ group, items }) => {
-          const nChecked = items.filter(i => checked.includes(i.id)).length;
-          const hasNew = items.some(i => newIds.has(i.id));
-          // 有勾选项的分类不允许折叠，避免遗漏已选内容
-          const isFolded = folded.has(group.id) && nChecked === 0;
-          const levels = new Set(items.map(i => RED_FLAG_MAP[i.id].level));
-          return (
-            <section key={group.id} className="flag-cat">
-              <button
-                type="button"
-                className="flag-cat-head"
-                aria-expanded={!isFolded}
-                onClick={() => setFolded(f => flip(f, group.id))}
-              >
-                <span className="flag-cat-title">{t(group.title)}</span>
-                <span className="flag-cat-meta">
-                  {hasNew && <span className="tag new">{t(UI.flagNewTag)}</span>}
-                  {levels.has('emergency') && <span className="dot emergency" aria-hidden />}
-                  {nChecked > 0 ? (
-                    <span className="tag checked">{t(UI.flagGroupChecked).replace('{n}', String(nChecked))}</span>
-                  ) : (
-                    <span>{t(UI.flagGroupCount).replace('{n}', String(items.length))}</span>
-                  )}
-                  <span className="chev" aria-hidden>
-                    {isFolded ? '▸' : '▾'}
-                  </span>
-                </span>
-              </button>
-              {!isFolded &&
-                items.map(({ id, regional }) => {
-                  const f = RED_FLAG_MAP[id];
-                  const on = checked.includes(id);
-                  const showDetail = details.has(id);
-                  return (
-                    <div key={id} className={`flag compact ${f.level} ${on ? 'on' : ''}`}>
-                      <input id={`flag-${id}`} type="checkbox" checked={on} onChange={() => onToggle(id)} />
-                      <label htmlFor={`flag-${id}`} className="flag-main">
-                        <span className="flag-tags">
-                          <span className="flag-level">{t(LEVEL_LABEL[f.level])}</span>
-                          {regional && <span className="tag regional">{t(UI.flagRegionalTag)}</span>}
-                          {newIds.has(id) && <span className="tag new">{t(UI.flagNewTag)}</span>}
-                        </span>
-                        <span className="flag-text">{t(FLAG_SHORT[id])}</span>
-                      </label>
-                      <button
-                        type="button"
-                        className="link-btn detail-btn"
-                        aria-expanded={showDetail}
-                        onClick={() => setDetails(d => flip(d, id))}
-                      >
-                        {t(UI.flagDetails)} {showDetail ? '▴' : '▾'}
-                      </button>
-                      {showDetail && <p className="flag-detail">{t(f.text)}</p>}
-                    </div>
-                  );
-                })}
-            </section>
-          );
-        })}
+        {groups.regional.length > 0 && (
+          <>
+            <h3 className="flag-section">{t(UI.flagSectionRegional)}</h3>
+            {groups.regional.map(v => renderGroup(v, 'r'))}
+          </>
+        )}
+        <h3 className="flag-section">{t(UI.flagSectionGeneral)}</h3>
+        <p className="muted small flag-section-hint">{t(UI.flagSectionGeneralHint)}</p>
+        {groups.general.map(v => renderGroup(v, 'g'))}
         {alert}
       </div>
       <footer className="flag-check-foot">
