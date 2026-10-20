@@ -91,7 +91,7 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
   pe: [
     { support: 'direct', source: 'nhs-pe', locator: 'Symptoms of a pulmonary embolism', quote: 'difficulty breathing that comes on suddenly' },
     { support: 'direct', source: 'nhs-pe', locator: 'Symptoms of a pulmonary embolism', quote: 'chest pain that\'s worse when you breathe in' },
-    { support: 'direct', source: 'nhs-pe', locator: 'Symptoms of a pulmonary embolism', quote: 'You may also have pain, redness and swelling in one of your legs (usually the calf).' },
+    { support: 'direct', source: 'nhs-pe', locator: 'Symptoms of a pulmonary embolism', quote: 'You may also have pain and swelling in your leg (usually the calf) or arm.' },
     { support: 'partial', source: 'nhs-pe', locator: 'Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if', quote: 'you\'re coughing up blood',
       note: n('NHS 把单纯咳血列为“紧急就诊/111”，严重呼吸困难或胸痛才是 999；本条将其一并列为急救。', 'NHS puts coughing up blood alone under urgent GP/111 and severe breathlessness or chest pain under 999; this item treats all of them as an emergency.', 'NHSは喀血だけなら緊急受診・111、強い息苦しさや胸痛は999としています。この項目はすべて救急としています。') },
   ],

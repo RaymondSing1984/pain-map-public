@@ -122,6 +122,14 @@ export function MuscleCard({ rm, muscle, onOpenExercise }: { rm: RegionMuscle; m
   const { t, tl } = useLang();
   const [open, setOpen] = useState(false);
   const views = viewsOf(muscle.showOn);
+  const ev = useEvidence()?.MUSCLE_EVIDENCE[muscle.id];
+  const panel = useEvidencePanel();
+  const prefix = `ev-muscle-${muscle.id}`;
+  // 按页面显示顺序连续编号：位置、疼痛、诱因、自查、避免、建议
+  const groups = ev ? [ev.where, ev.pain, ...ev.causes, ev.check ?? [], ...ev.avoid, ...ev.tips] : [];
+  const { cites, marks } = numberCitations(groups);
+  const at = { where: 0, pain: 1, causes: 2, check: 2 + muscle.causes.zh.length, avoid: 3 + muscle.causes.zh.length, tips: 3 + muscle.causes.zh.length + muscle.avoid.zh.length };
+  const cite = (k: number) => ev && marks[k]?.length > 0 && <CiteMarks nums={marks[k]} prefix={prefix} onJump={id => { setOpen(true); panel.jump(id); }} />;
   return (
     <article className="muscle-card">
       <header className="muscle-head">
@@ -138,9 +146,9 @@ export function MuscleCard({ rm, muscle, onOpenExercise }: { rm: RegionMuscle; m
       </header>
       <dl className="muscle-facts">
         <dt>{t(UI.where)}</dt>
-        <dd>{t(muscle.where)}</dd>
+        <dd>{t(muscle.where)}{cite(at.where)}</dd>
         <dt>{t(UI.painPattern)}</dt>
-        <dd>{t(muscle.pain)}</dd>
+        <dd>{t(muscle.pain)}{cite(at.pain)}</dd>
       </dl>
       <button className="link-btn" aria-expanded={open} onClick={() => setOpen(o => !o)}>
         {t(open ? UI.showLess : UI.showMore)}
@@ -150,25 +158,25 @@ export function MuscleCard({ rm, muscle, onOpenExercise }: { rm: RegionMuscle; m
           <h5>{t(UI.causes)}</h5>
           <ul>
             {tl(muscle.causes).map((c, i) => (
-              <li key={i}>{c}</li>
+              <li key={i}>{c}{cite(at.causes + i)}</li>
             ))}
           </ul>
           {muscle.check && (
             <>
               <h5>{t(UI.selfCheck)}</h5>
-              <p>{t(muscle.check)}</p>
+              <p>{t(muscle.check)}{cite(at.check)}</p>
             </>
           )}
           <h5>{t(UI.avoid)}</h5>
           <ul className="avoid-list">
             {tl(muscle.avoid).map((c, i) => (
-              <li key={i}>{c}</li>
+              <li key={i}>{c}{cite(at.avoid + i)}</li>
             ))}
           </ul>
           <h5>{t(UI.tips)}</h5>
           <ul>
             {tl(muscle.tips).map((c, i) => (
-              <li key={i}>{c}</li>
+              <li key={i}>{c}{cite(at.tips + i)}</li>
             ))}
           </ul>
           <h5>{t(UI.exercises)}</h5>
@@ -190,6 +198,7 @@ export function MuscleCard({ rm, muscle, onOpenExercise }: { rm: RegionMuscle; m
           </div>
         </div>
       )}
+      {ev && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
     </article>
   );
 }

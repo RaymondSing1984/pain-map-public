@@ -145,6 +145,17 @@ export interface ExerciseEvidence {
   caution?: Citation[];
 }
 
+/** 肌肉卡片逐项出处：单段文字一组；列表字段与原列表逐条对应（外层下标 = 第几条） */
+export interface MuscleEvidence {
+  where: Citation[];
+  pain: Citation[];
+  causes: Citation[][];
+  /** 仅当肌肉有 check 字段时存在 */
+  check?: Citation[];
+  tips: Citation[][];
+  avoid: Citation[][];
+}
+
 export interface GuidanceGroup {
   id: GuidanceGroupId;
   title: L;

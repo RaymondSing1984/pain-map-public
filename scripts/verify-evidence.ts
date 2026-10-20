@@ -7,6 +7,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE, SOURCE_MAP } from '../src/data/evidence';
 import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
 import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
+import { MUSCLE_EVIDENCE, flattenMuscleEvidence } from '../src/data/muscleEvidence';
 import type { Citation, WebSource } from '../src/data/types';
 import { citationUrl } from '../src/evidenceLink';
 
@@ -108,6 +109,8 @@ async function main() {
   for (const [id, ev] of Object.entries(EXERCISE_EVIDENCE))
     for (const part of ['movement', 'dose', 'caution'] as const)
       (ev[part] ?? []).forEach((c, j) => jobs.push(check(`exercise/${id}/${part}/${j + 1}`, c)));
+  for (const [id, ev] of Object.entries(MUSCLE_EVIDENCE))
+    for (const [where, c] of flattenMuscleEvidence(id, ev)) jobs.push(check(where, c));
   const rows = await Promise.all(jobs);
   const count = (r: Row['result']) => rows.filter(x => x.result === r).length;
   const summary = { checkedAt: new Date().toISOString(), total: rows.length, ok: count('ok'), fail: count('fail'), skipped: count('skipped') };

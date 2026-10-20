@@ -1,10 +1,10 @@
 {
   "summary": {
-    "checkedAt": "2026-10-20T08:52:31.340Z",
-    "total": 593,
-    "ok": 528,
+    "checkedAt": "2026-10-20T16:27:15.510Z",
+    "total": 927,
+    "ok": 777,
     "fail": 0,
-    "skipped": 65
+    "skipped": 150
   },
   "rows": [
     {
@@ -258,8 +258,8 @@
       "where": "guidance/chestAbdomen/1.1",
       "source": "acsm-getp-12",
       "support": "partial",
-      "result": "skipped",
-      "detail": "书籍：需对照本地电子文本人工核对"
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
     },
     {
       "where": "guidance/chestAbdomen/1.2",
@@ -1003,7 +1003,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/pulmonary-embolism/#:~:text=You%20may%20also%20have%20pain%2C%20redness,legs%20%28usually%20the%20calf%29."
+      "link": "https://www.nhs.uk/conditions/pulmonary-embolism/#:~:text=You%20may%20also%20have%20pain%20and,the%20calf%29%20or%20arm."
     },
     {
       "where": "redFlag/pe/4",
@@ -4597,6 +4597,2527 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.nhs.uk/live-well/exercise/balance-exercises/#:~:text=Consider%20doing%20the%20exercises%20near%20a,you%20lose%20your%20balance."
+    },
+    {
+      "where": "muscle/upperTrapezius/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/upperTrapezius/where/2",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/upperTrapezius/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/upperTrapezius/pain/2",
+      "source": "nhs-tth",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=pain%20on%20both%20sides%20of%20your%20head%2C%20face%20or%20neck"
+    },
+    {
+      "where": "muscle/upperTrapezius/causes1/1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=bad%20posture%20%E2%80%93%20for%20example%2C%20when,for%20a%20long%20time"
+    },
+    {
+      "where": "muscle/upperTrapezius/causes2/1",
+      "source": "hse-dse-posture",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/good-posture.htm#:~:text=Relax%20your%20shoulders"
+    },
+    {
+      "where": "muscle/upperTrapezius/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/upperTrapezius/check/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/upperTrapezius/tips1/1",
+      "source": "hse-dse-posture",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/good-posture.htm#:~:text=Top%20of%20screen%20level%20with%20eyes%2C%20about%20an%20arm"
+    },
+    {
+      "where": "muscle/upperTrapezius/tips1/2",
+      "source": "hse-dse-posture",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/good-posture.htm#:~:text=Keyboard%20just%20below%20elbow%20height"
+    },
+    {
+      "where": "muscle/upperTrapezius/tips2/1",
+      "source": "hse-dse-breaks",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/work-routine.htm#:~:text=Take%20short%20breaks%20often%2C%20rather%20than%20longer%20ones%20less%20often."
+    },
+    {
+      "where": "muscle/upperTrapezius/tips2/2",
+      "source": "hse-dse-breaks",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/work-routine.htm#:~:text=Breaks%20or%20changes%20of%20activity%20should,workstations%20and%20move%20around"
+    },
+    {
+      "where": "muscle/upperTrapezius/tips3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/upperTrapezius/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/levatorScapulae/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/levatorScapulae/where/2",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/levatorScapulae/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/levatorScapulae/pain/2",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=the%20neck%20becoming%20locked%20in%20an%20awkward%20position%20while%20sleeping"
+    },
+    {
+      "where": "muscle/levatorScapulae/causes1/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=the%20neck%20becoming%20locked%20in%20an%20awkward%20position%20while%20sleeping"
+    },
+    {
+      "where": "muscle/levatorScapulae/causes2/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=do%20not%20keep%20your%20neck%20in,for%20a%20long%20time"
+    },
+    {
+      "where": "muscle/levatorScapulae/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/levatorScapulae/check/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/levatorScapulae/tips1/1",
+      "source": "hse-dse-posture",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/good-posture.htm#:~:text=Computer%20and%20screen%20directly%20in%20front,desk%20or%20other%20surface"
+    },
+    {
+      "where": "muscle/levatorScapulae/tips2/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=when%20sleeping%2C%20make%20sure%20your%20head,rest%20of%20your%20body"
+    },
+    {
+      "where": "muscle/levatorScapulae/avoid1/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=do%20not%20sleep%20on%20your%20front"
+    },
+    {
+      "where": "muscle/sternocleidomastoid/where/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/sternocleidomastoid/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/sternocleidomastoid/causes1/1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=bad%20posture%20%E2%80%93%20for%20example%2C%20when,for%20a%20long%20time"
+    },
+    {
+      "where": "muscle/sternocleidomastoid/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/sternocleidomastoid/causes3/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=an%20injury%20%E2%80%93%20for%20example%2C%20whiplash%20from%20a%20traffic%20accident%20or%20fall"
+    },
+    {
+      "where": "muscle/sternocleidomastoid/tips1/1",
+      "source": "hse-dse-posture",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/good-posture.htm#:~:text=Top%20of%20screen%20level%20with%20eyes%2C%20about%20an%20arm"
+    },
+    {
+      "where": "muscle/sternocleidomastoid/tips2/1",
+      "source": "nhs-cough",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/symptoms/cough/#:~:text=had%20a%20cough%20for%20more%20than%203%20weeks"
+    },
+    {
+      "where": "muscle/sternocleidomastoid/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/scalenes/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/scalenes/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/scalenes/pain/2",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=you%20have%20other%20symptoms%2C%20like%20pins,be%20something%20more%20serious"
+    },
+    {
+      "where": "muscle/scalenes/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/scalenes/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/scalenes/causes3/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=an%20injury%20%E2%80%93%20for%20example%2C%20whiplash%20from%20a%20traffic%20accident%20or%20fall"
+    },
+    {
+      "where": "muscle/scalenes/causes3/2",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=the%20neck%20becoming%20locked%20in%20an%20awkward%20position%20while%20sleeping"
+    },
+    {
+      "where": "muscle/scalenes/tips1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/scalenes/tips2/1",
+      "source": "hse-handling",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=lift%20or%20handle%20more%20than%20you%20can%20easily%20manage"
+    },
+    {
+      "where": "muscle/scalenes/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/suboccipitals/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/suboccipitals/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/suboccipitals/causes1/1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=bad%20posture%20%E2%80%93%20for%20example%2C%20when,for%20a%20long%20time"
+    },
+    {
+      "where": "muscle/suboccipitals/causes2/1",
+      "source": "nhs-headaches",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/headaches/#:~:text=eyesight%20problems"
+    },
+    {
+      "where": "muscle/suboccipitals/causes3/1",
+      "source": "nhs-teeth-grinding",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/teeth-grinding/#:~:text=stress%20and%20anxiety%20%E2%80%93%20this%20is,cause%20of%20teeth%20grinding"
+    },
+    {
+      "where": "muscle/suboccipitals/causes3/2",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=sleep%20problems"
+    },
+    {
+      "where": "muscle/suboccipitals/tips1/1",
+      "source": "nhs-headaches",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/headaches/#:~:text=do%20not%20strain%20your%20eyes%20for,looking%20at%20a%20screen"
+    },
+    {
+      "where": "muscle/suboccipitals/tips2/1",
+      "source": "hse-dse-posture",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/good-posture.htm#:~:text=Top%20of%20screen%20level%20with%20eyes%2C%20about%20an%20arm"
+    },
+    {
+      "where": "muscle/suboccipitals/avoid1/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=do%20not%20keep%20your%20neck%20in,for%20a%20long%20time"
+    },
+    {
+      "where": "muscle/temporalis/where/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/temporalis/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/temporalis/pain/2",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=a%20headache%20around%20your%20temples"
+    },
+    {
+      "where": "muscle/temporalis/causes1/1",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=teeth%20grinding"
+    },
+    {
+      "where": "muscle/temporalis/causes2/1",
+      "source": "nhs-teeth-grinding",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/teeth-grinding/#:~:text=stress%20and%20anxiety%20%E2%80%93%20this%20is,cause%20of%20teeth%20grinding"
+    },
+    {
+      "where": "muscle/temporalis/causes3/1",
+      "source": "nhs-teeth-grinding",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/teeth-grinding/#:~:text=do%20not%20chew%20gum%20or%20eat,tooth%20or%20jaw%20pain"
+    },
+    {
+      "where": "muscle/temporalis/tips1/1",
+      "source": "nhs-teeth-grinding",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/teeth-grinding/#:~:text=A%20dentist%20may%20recommend%20a%20mouth%20guard%20or%20mouth%20splint."
+    },
+    {
+      "where": "muscle/temporalis/tips2/1",
+      "source": "nhs-teeth-grinding",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/teeth-grinding/#:~:text=you%20grind%20your%20teeth%20and%20have%20tooth%20damage%20or%20sensitive%20teeth"
+    },
+    {
+      "where": "muscle/temporalis/avoid1/1",
+      "source": "nhs-teeth-grinding",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/teeth-grinding/#:~:text=do%20not%20chew%20gum%20or%20eat,tooth%20or%20jaw%20pain"
+    },
+    {
+      "where": "muscle/masseter/where/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/masseter/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/masseter/pain/2",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=pain%20around%20your%20jaw%2C%20ear%20and%20temple"
+    },
+    {
+      "where": "muscle/masseter/pain/3",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=clicking%2C%20popping%20or%20grinding%20noises%20when%20you%20move%20your%20jaw"
+    },
+    {
+      "where": "muscle/masseter/causes1/1",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=teeth%20grinding"
+    },
+    {
+      "where": "muscle/masseter/causes2/1",
+      "source": "nhs-teeth-grinding",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/teeth-grinding/#:~:text=stress%20and%20anxiety%20%E2%80%93%20this%20is,cause%20of%20teeth%20grinding"
+    },
+    {
+      "where": "muscle/masseter/causes3/1",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=do%20not%20chew%20gum%20or%20pen%20tops"
+    },
+    {
+      "where": "muscle/masseter/tips1/1",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=eat%20soft%20food%2C%20like%20pasta%2C%20omelettes%20and%20soup"
+    },
+    {
+      "where": "muscle/masseter/tips2/1",
+      "source": "nhs-tmd",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=do%20not%20yawn%20too%20wide"
+    },
+    {
+      "where": "muscle/masseter/avoid1/1",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=do%20not%20chew%20gum%20or%20pen%20tops"
+    },
+    {
+      "where": "muscle/masseter/avoid1/2",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=do%20not%20bite%20your%20nails"
+    },
+    {
+      "where": "muscle/pectoralisMajor/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/pectoralisMajor/pain/1",
+      "source": "nhs-chest",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=Starts%20after%20chest%20injury%20or%20chest,when%20resting%20the%20muscle"
+    },
+    {
+      "where": "muscle/pectoralisMajor/pain/2",
+      "source": "acsm-getp-12",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/pectoralisMajor/pain/3",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/pectoralisMajor/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/pectoralisMajor/causes2/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Not%20warming%20up%20before%20exercising%2C%20tired,sport%20are%20common%20causes."
+    },
+    {
+      "where": "muscle/pectoralisMajor/causes3/1",
+      "source": "nhs-chest",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=Starts%20after%20chest%20injury%20or%20chest,when%20resting%20the%20muscle"
+    },
+    {
+      "where": "muscle/pectoralisMajor/check/1",
+      "source": "nhs-chest",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=Starts%20after%20chest%20injury%20or%20chest,when%20resting%20the%20muscle"
+    },
+    {
+      "where": "muscle/pectoralisMajor/check/2",
+      "source": "acsm-getp-12",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/pectoralisMajor/tips1/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Avoid%20strenuous%20exercise%20such%20as%20running,8%20weeks%2C%20as%20there"
+    },
+    {
+      "where": "muscle/pectoralisMajor/tips2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/pectoralisMajor/avoid1/1",
+      "source": "nhs-chest",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=you%20have%20chest%20pain%20and%20you,or%20short%20of%20breath"
+    },
+    {
+      "where": "muscle/pectoralisMinor/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/pectoralisMinor/pain/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/pectoralisMinor/causes1/1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=bad%20posture%20%E2%80%93%20for%20example%2C%20when,for%20a%20long%20time"
+    },
+    {
+      "where": "muscle/pectoralisMinor/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/pectoralisMinor/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/pectoralisMinor/tips1/1",
+      "source": "aaos-impingement",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/#:~:text=They%20will%20also%20work%20on%20your,injuries%20to%20your%20shoulder."
+    },
+    {
+      "where": "muscle/pectoralisMinor/avoid1/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=do%20not%20keep%20your%20neck%20in,for%20a%20long%20time"
+    },
+    {
+      "where": "muscle/deltoid/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/deltoid/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/deltoid/pain/2",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/deltoid/causes1/1",
+      "source": "aaos-impingement",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/#:~:text=People%20who%20do%20repetitive%20lifting%20or,are%20also%20at%20risk."
+    },
+    {
+      "where": "muscle/deltoid/causes2/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Not%20warming%20up%20before%20exercising%2C%20tired,sport%20are%20common%20causes."
+    },
+    {
+      "where": "muscle/deltoid/causes3/1",
+      "source": "aaos-soft-tissue",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprains-strains-and-other-soft-tissue-injuries/#:~:text=Contusions%20occur%20when%20a%20direct%20blow,part%20of%20the%20body"
+    },
+    {
+      "where": "muscle/deltoid/tips1/1",
+      "source": "nhs-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=do%20not%20do%20things%20that%20seem%20to%20make%20it%20worse"
+    },
+    {
+      "where": "muscle/deltoid/tips1/2",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Avoid%20strenuous%20exercise%20such%20as%20running,8%20weeks%2C%20as%20there"
+    },
+    {
+      "where": "muscle/deltoid/avoid1/1",
+      "source": "nhs-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=do%20not%20do%20things%20that%20seem%20to%20make%20it%20worse"
+    },
+    {
+      "where": "muscle/rotatorCuff/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rotatorCuff/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rotatorCuff/pain/2",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rotatorCuff/pain/3",
+      "source": "aaos-impingement",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/#:~:text=Severe%20pain%20at%20night%2C%20which%20may%20affect%20your%20ability%20to%20sleep"
+    },
+    {
+      "where": "muscle/rotatorCuff/pain/4",
+      "source": "aaos-impingement",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/#:~:text=The%20rotator%20cuff%20tendons%20and%20muscles%2C,a%20frequent%20cause%20of"
+    },
+    {
+      "where": "muscle/rotatorCuff/causes1/1",
+      "source": "aaos-impingement",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/#:~:text=People%20who%20do%20repetitive%20lifting%20or,are%20also%20at%20risk."
+    },
+    {
+      "where": "muscle/rotatorCuff/causes1/2",
+      "source": "aaos-impingement",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/#:~:text=Young%20athletes%20who%20use%20their%20arms,are%20particularly%20at%20risk."
+    },
+    {
+      "where": "muscle/rotatorCuff/causes2/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Not%20warming%20up%20before%20exercising%2C%20tired,sport%20are%20common%20causes."
+    },
+    {
+      "where": "muscle/rotatorCuff/causes3/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rotatorCuff/check/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rotatorCuff/tips1/1",
+      "source": "lewis-2016",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/27083390/#:~:text=a%20graduated%20and%20well%2Dconstructed%20exercise%20approach,that%20derived%20from%20surgery"
+    },
+    {
+      "where": "muscle/rotatorCuff/tips2/1",
+      "source": "nhs-shoulder",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=rest%20your%20arm%20on%20a%20cushion%20in%20your%20lap"
+    },
+    {
+      "where": "muscle/rotatorCuff/tips3/1",
+      "source": "nhs-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=stay%20active%20and%20gently%20move%20your%20shoulder"
+    },
+    {
+      "where": "muscle/rotatorCuff/tips3/2",
+      "source": "nhs-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=do%20not%20do%20things%20that%20seem%20to%20make%20it%20worse"
+    },
+    {
+      "where": "muscle/rotatorCuff/avoid1/1",
+      "source": "nhs-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=do%20not%20completely%20stop%20using%20your%20shoulder"
+    },
+    {
+      "where": "muscle/rotatorCuff/avoid2/1",
+      "source": "aaos-impingement",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/#:~:text=People%20who%20do%20repetitive%20lifting%20or,are%20also%20at%20risk."
+    },
+    {
+      "where": "muscle/bicepsBrachii/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/bicepsBrachii/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/bicepsBrachii/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/bicepsBrachii/causes2/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Not%20warming%20up%20before%20exercising%2C%20tired,sport%20are%20common%20causes."
+    },
+    {
+      "where": "muscle/bicepsBrachii/causes3/1",
+      "source": "aaos-impingement",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/#:~:text=People%20who%20do%20repetitive%20lifting%20or,are%20also%20at%20risk."
+    },
+    {
+      "where": "muscle/bicepsBrachii/tips1/1",
+      "source": "hse-handling",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=Keep%20the%20load%20close%20to%20your,as%20possible%20while%20lifting."
+    },
+    {
+      "where": "muscle/bicepsBrachii/tips2/1",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=Do%20not%20be%20tempted%20to%20increase,your%20running%20too%20quickly."
+    },
+    {
+      "where": "muscle/bicepsBrachii/tips2/2",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/bicepsBrachii/avoid1/1",
+      "source": "hse-handling",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=lift%20or%20handle%20more%20than%20you%20can%20easily%20manage"
+    },
+    {
+      "where": "muscle/tricepsBrachii/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/tricepsBrachii/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/tricepsBrachii/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tricepsBrachii/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tricepsBrachii/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tricepsBrachii/tips1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tricepsBrachii/avoid1/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Not%20warming%20up%20before%20exercising%2C%20tired,sport%20are%20common%20causes."
+    },
+    {
+      "where": "muscle/wristExtensors/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/wristExtensors/pain/1",
+      "source": "nhs-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=The%20main%20symptom%20of%20tennis%20elbow,outside%20of%20your%20elbow."
+    },
+    {
+      "where": "muscle/wristExtensors/pain/2",
+      "source": "aaos-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/#:~:text=The%20symptoms%20are%20often%20worsened%20with,wrench%2C%20or%20shaking%20hands."
+    },
+    {
+      "where": "muscle/wristExtensors/pain/3",
+      "source": "nhs-tennis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=between%2035%20and%2054%20years%20of%20age"
+    },
+    {
+      "where": "muscle/wristExtensors/pain/4",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/wristExtensors/causes1/1",
+      "source": "nhs-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=computer%20work%2C%20such%20as%20typing%20or%20using%20a%20mouse"
+    },
+    {
+      "where": "muscle/wristExtensors/causes1/2",
+      "source": "aaos-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/#:~:text=Painters%2C%20plumbers%2C%20and%20carpenters%20are%20particularly%20prone%20to%20developing%20tennis%20elbow."
+    },
+    {
+      "where": "muscle/wristExtensors/causes2/1",
+      "source": "nhs-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=leisure%20activities%2C%20such%20as%20tennis%20or%20playing%20a%20musical%20instrument"
+    },
+    {
+      "where": "muscle/wristExtensors/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/wristExtensors/check/1",
+      "source": "aaos-tennis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/#:~:text=your%20doctor%20may%20ask%20you%20to,if%20this%20causes%20pain"
+    },
+    {
+      "where": "muscle/wristExtensors/tips1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/wristExtensors/tips2/1",
+      "source": "nhs-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=try%20wearing%20a%20forearm%20strap%20or%20a%20wrist%20or%20elbow%20brace"
+    },
+    {
+      "where": "muscle/wristExtensors/tips3/1",
+      "source": "nhs-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=It%20usually%20goes%20away%20with%20rest,last%20over%20a%20year."
+    },
+    {
+      "where": "muscle/wristExtensors/tips3/2",
+      "source": "aaos-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/#:~:text=Specific%20exercises%20are%20helpful%20for%20strengthening%20the%20muscles%20of%20the%20forearm."
+    },
+    {
+      "where": "muscle/wristExtensors/avoid1/1",
+      "source": "nhs-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=avoid%20or%20reduce%20activities%20that%20make%20your%20symptoms%20worse"
+    },
+    {
+      "where": "muscle/wristExtensors/avoid2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/wristFlexors/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/wristFlexors/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/wristFlexors/pain/2",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/wristFlexors/causes1/1",
+      "source": "nhs-cts",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/#:~:text=frequently%20bend%20your%20wrist%20or%20grip%20hard"
+    },
+    {
+      "where": "muscle/wristFlexors/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/wristFlexors/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/wristFlexors/tips1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/wristFlexors/tips2/1",
+      "source": "hse-handling",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=Keep%20the%20load%20close%20to%20your,as%20possible%20while%20lifting."
+    },
+    {
+      "where": "muscle/wristFlexors/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/pain/2",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/causes1/1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=bad%20posture%20%E2%80%93%20for%20example%2C%20when,for%20a%20long%20time"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/tips1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/tips2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/avoid1/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=do%20not%20keep%20your%20neck%20in,for%20a%20long%20time"
+    },
+    {
+      "where": "muscle/rhomboidsMidTrap/avoid1/2",
+      "source": "hse-dse-breaks",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/work-routine.htm#:~:text=Breaks%20or%20changes%20of%20activity%20should,workstations%20and%20move%20around"
+    },
+    {
+      "where": "muscle/latissimusDorsi/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/latissimusDorsi/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/latissimusDorsi/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/latissimusDorsi/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/latissimusDorsi/tips1/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Not%20warming%20up%20before%20exercising%2C%20tired,sport%20are%20common%20causes."
+    },
+    {
+      "where": "muscle/latissimusDorsi/avoid1/1",
+      "source": "hse-handling",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=lift%20or%20handle%20more%20than%20you%20can%20easily%20manage"
+    },
+    {
+      "where": "muscle/erectorSpinae/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/erectorSpinae/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/erectorSpinae/pain/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=It%20usually%20improves%20within%20a%20few,or%20keep%20coming%20back."
+    },
+    {
+      "where": "muscle/erectorSpinae/pain/3",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=A%20common%20cause%20of%20back%20pain,like%20a%20pulled%20muscle"
+    },
+    {
+      "where": "muscle/erectorSpinae/causes1/1",
+      "source": "hse-handling",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=Avoid%20twisting%20your%20back%20or%20leaning,your%20back%20is%20bent."
+    },
+    {
+      "where": "muscle/erectorSpinae/causes2/1",
+      "source": "aaos-low-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=This%20is%20often%20brought%20about%20by,is%20not%20used%20to"
+    },
+    {
+      "where": "muscle/erectorSpinae/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/erectorSpinae/tips1/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=stay%20active%20and%20try%20to%20continue%20with%20your%20daily%20activities"
+    },
+    {
+      "where": "muscle/erectorSpinae/tips1/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=do%20not%20stay%20in%20bed%20for%20long%20periods%20of%20time"
+    },
+    {
+      "where": "muscle/erectorSpinae/tips2/1",
+      "source": "nice-ng59",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_1:~:text=encouragement%20to%20continue%20with%20normal%20activities"
+    },
+    {
+      "where": "muscle/erectorSpinae/tips3/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=check%20with%20a%20pharmacist%20or%20GP"
+    },
+    {
+      "where": "muscle/erectorSpinae/avoid1/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=do%20not%20stay%20in%20bed%20for%20long%20periods%20of%20time"
+    },
+    {
+      "where": "muscle/erectorSpinae/avoid1/2",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/erectorSpinae/avoid2/1",
+      "source": "hse-handling",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=Avoid%20twisting%20your%20back%20or%20leaning,your%20back%20is%20bent."
+    },
+    {
+      "where": "muscle/quadratusLumborum/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/quadratusLumborum/pain/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/quadratusLumborum/causes1/1",
+      "source": "hse-handling",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=Avoid%20twisting%20your%20back%20or%20leaning,your%20back%20is%20bent."
+    },
+    {
+      "where": "muscle/quadratusLumborum/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/quadratusLumborum/causes3/1",
+      "source": "hse-handling",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=Keep%20the%20load%20close%20to%20your,as%20possible%20while%20lifting."
+    },
+    {
+      "where": "muscle/quadratusLumborum/tips1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/quadratusLumborum/tips2/1",
+      "source": "hse-handling",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=Keep%20the%20load%20close%20to%20your,as%20possible%20while%20lifting."
+    },
+    {
+      "where": "muscle/quadratusLumborum/avoid1/1",
+      "source": "hse-handling",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=Keep%20the%20load%20close%20to%20your,as%20possible%20while%20lifting."
+    },
+    {
+      "where": "muscle/rectusAbdominis/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rectusAbdominis/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/rectusAbdominis/pain/2",
+      "source": "nhs-stomach",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stomach-ache/#:~:text=Do%20not%20self%2Ddiagnose."
+    },
+    {
+      "where": "muscle/rectusAbdominis/causes1/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Not%20warming%20up%20before%20exercising%2C%20tired,sport%20are%20common%20causes."
+    },
+    {
+      "where": "muscle/rectusAbdominis/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/rectusAbdominis/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/rectusAbdominis/check/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/rectusAbdominis/tips1/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Avoid%20strenuous%20exercise%20such%20as%20running,8%20weeks%2C%20as%20there"
+    },
+    {
+      "where": "muscle/rectusAbdominis/tips2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/rectusAbdominis/avoid1/1",
+      "source": "nhs-stomach",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stomach-ache/#:~:text=it%20does%20not%20go%20away%20or%20keeps%20coming%20back"
+    },
+    {
+      "where": "muscle/obliques/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/obliques/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/obliques/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/obliques/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/obliques/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/obliques/tips1/1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=Not%20warming%20up%20before%20exercising%2C%20tired,sport%20are%20common%20causes."
+    },
+    {
+      "where": "muscle/obliques/avoid1/1",
+      "source": "hse-handling",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm#:~:text=Avoid%20twisting%20your%20back%20or%20leaning,your%20back%20is%20bent."
+    },
+    {
+      "where": "muscle/iliopsoas/where/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/iliopsoas/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/iliopsoas/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/iliopsoas/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/iliopsoas/check/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/iliopsoas/tips1/1",
+      "source": "hse-dse-breaks",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/work-routine.htm#:~:text=Breaks%20or%20changes%20of%20activity%20should,workstations%20and%20move%20around"
+    },
+    {
+      "where": "muscle/iliopsoas/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMaximus/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/gluteusMaximus/pain/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMaximus/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMaximus/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMaximus/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMaximus/tips1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMaximus/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/pain/1",
+      "source": "aaos-hip-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/#:~:text=The%20main%20symptom%20of%20trochanteric%20bursitis,point%20of%20the%20hip."
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/pain/2",
+      "source": "aaos-hip-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/#:~:text=Typically%2C%20the%20pain%20is%20worse%20at,on%20the%20affected%20hip"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/pain/3",
+      "source": "aaos-hip-bursitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/#:~:text=Hip%20bursitis%20can%20affect%20anyone%2C%20but,middle%2Daged%20or%20elderly%20people."
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/pain/4",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/causes3/1",
+      "source": "aaos-hip-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/#:~:text=Repetitive%20stress%20%28overuse%29%20injury.%20This%20can,long%20periods%20of%20time."
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/check/1",
+      "source": "aaos-hip-bursitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/#:~:text=Typically%2C%20the%20pain%20is%20worse%20at,on%20the%20affected%20hip"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/tips1/1",
+      "source": "leap-2018",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/29720374/#:~:text=a%20programme%20of%20load%20management%20education%20plus%20exercise"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/tips2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gluteusMediusMinimus/avoid2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/piriformis/where/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/piriformis/pain/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/piriformis/pain/2",
+      "source": "aaos-low-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=pain%20often%20occurs%20in%20the%20buttock,This%20is%20called%20sciatica"
+    },
+    {
+      "where": "muscle/piriformis/causes1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/piriformis/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/piriformis/tips1/1",
+      "source": "hse-dse-breaks",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.hse.gov.uk/msd/dse/work-routine.htm#:~:text=Breaks%20or%20changes%20of%20activity%20should,workstations%20and%20move%20around"
+    },
+    {
+      "where": "muscle/piriformis/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tensorFasciaeLatae/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/tensorFasciaeLatae/where/2",
+      "source": "aaos-hip-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/#:~:text=The%20IT%20band%20is%20a%20tendon,length%20of%20the%20thigh."
+    },
+    {
+      "where": "muscle/tensorFasciaeLatae/pain/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tensorFasciaeLatae/causes1/1",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=Do%20not%20be%20tempted%20to%20increase,your%20running%20too%20quickly."
+    },
+    {
+      "where": "muscle/tensorFasciaeLatae/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tensorFasciaeLatae/causes3/1",
+      "source": "aaos-pfp",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Muscular%20imbalances%20or%20weaknesses%2C%20especially%20in,away%20from%20your%20body"
+    },
+    {
+      "where": "muscle/tensorFasciaeLatae/tips1/1",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=Do%20not%20be%20tempted%20to%20increase,your%20running%20too%20quickly."
+    },
+    {
+      "where": "muscle/tensorFasciaeLatae/tips2/1",
+      "source": "aaos-hip-bursitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/#:~:text=Your%20doctor%20may%20prescribe%20exercises%20to,hip%20strength%20and%20flexibility."
+    },
+    {
+      "where": "muscle/tensorFasciaeLatae/avoid1/1",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=Do%20not%20run%20if%20you"
+    },
+    {
+      "where": "muscle/quadriceps/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/quadriceps/pain/1",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=you%20may%20develop%20pain%20at%20the,or%20behind%20the%20kneecap"
+    },
+    {
+      "where": "muscle/quadriceps/pain/2",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=The%20pain%20and%20stiffness%20caused%20by,perform%20other%20everyday%20activities."
+    },
+    {
+      "where": "muscle/quadriceps/causes1/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=In%20many%20cases%2C%20PFPS%20is%20caused,squatting%2C%20and%20climbing%20stairs."
+    },
+    {
+      "where": "muscle/quadriceps/causes2/1",
+      "source": "aaos-thigh-strain",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/muscle-strains-in-the-thigh/#:~:text=The%20area%20around%20the%20injury%20may,vessels%20are%20also%20broken."
+    },
+    {
+      "where": "muscle/quadriceps/causes3/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Muscular%20imbalances%20or%20weaknesses%2C%20especially%20in,away%20from%20your%20body"
+    },
+    {
+      "where": "muscle/quadriceps/tips1/1",
+      "source": "pfp-consensus-2016",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975825/#:~:text=Combining%20hip%20and%20knee%20exercises%20is,medium%20and%20long%20term"
+    },
+    {
+      "where": "muscle/quadriceps/tips2/1",
+      "source": "jospt-pfp-2019",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31475628/#:~:text=worsening%20of%20pain%20accompanying%20lower%2Dlimb%20loading%20activities"
+    },
+    {
+      "where": "muscle/quadriceps/tips3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/quadriceps/avoid1/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=In%20many%20cases%2C%20PFPS%20is%20caused,squatting%2C%20and%20climbing%20stairs."
+    },
+    {
+      "where": "muscle/hamstrings/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/hamstrings/where/2",
+      "source": "aaos-hamstring",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries/#:~:text=These%20muscles%20start%20at%20the%20bottom,called%20the%20ischial%20tuberosity."
+    },
+    {
+      "where": "muscle/hamstrings/pain/1",
+      "source": "nhs-hamstring",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hamstring-injury/#:~:text=You%20may%20feel%20a%20sharp%20pain,the%20hamstring%20is%20damaged."
+    },
+    {
+      "where": "muscle/hamstrings/pain/2",
+      "source": "aaos-hamstring",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries/#:~:text=They%20are%20especially%20common%20in%20athletes,sports%20that%20require%20sprinting"
+    },
+    {
+      "where": "muscle/hamstrings/causes1/1",
+      "source": "aaos-hamstring",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries/#:~:text=They%20are%20especially%20common%20in%20athletes,sports%20that%20require%20sprinting"
+    },
+    {
+      "where": "muscle/hamstrings/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/hamstrings/causes3/1",
+      "source": "aaos-hamstring",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries/#:~:text=Muscle%20imbalance.%20When%20one%20muscle%20group,lead%20to%20a%20strain."
+    },
+    {
+      "where": "muscle/hamstrings/causes3/2",
+      "source": "aaos-thigh-strain",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/muscle-strains-in-the-thigh/#:~:text=Warm%20up%20before%20any%20exercise%20session%20or%20sports%20activity%2C%20including%20practice."
+    },
+    {
+      "where": "muscle/hamstrings/check/1",
+      "source": "aaos-hamstring",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries/#:~:text=In%20the%20most%20severe%20hamstring%20injuries%2C,away%20from%20the%20bone."
+    },
+    {
+      "where": "muscle/hamstrings/check/2",
+      "source": "aaos-thigh-strain",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/muscle-strains-in-the-thigh/#:~:text=you%20may%20need%20to%20be%20evaluated,of%20the%20ischial%20tuberosity"
+    },
+    {
+      "where": "muscle/hamstrings/tips1/1",
+      "source": "nhs-hamstring",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hamstring-injury/#:~:text=When%20you%20can%20move%20your%20leg,does%20not%20become%20stiff."
+    },
+    {
+      "where": "muscle/hamstrings/tips2/1",
+      "source": "aaos-hamstring",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries/#:~:text=As%20healing%20progresses%2C%20strengthening%20exercises%20will%20gradually%20be%20added%20to%20your%20program."
+    },
+    {
+      "where": "muscle/hamstrings/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/adductors/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/adductors/pain/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/adductors/causes1/1",
+      "source": "aaos-soft-tissue",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprains-strains-and-other-soft-tissue-injuries/#:~:text=sports%20that%20feature%20quick%20starts%2C%20such,hurdling%2C%20and%20long%20jumping"
+    },
+    {
+      "where": "muscle/adductors/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/adductors/tips1/1",
+      "source": "holmich-1999",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/9989713/#:~:text=is%20very%20effective%20in%20the%20treatment,long%2Dstanding%20adductor%2Drelated%20groin%20pain"
+    },
+    {
+      "where": "muscle/adductors/tips2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/adductors/avoid1/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gastrocnemius/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/gastrocnemius/pain/1",
+      "source": "nhs-leg-cramps",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/leg-cramps/#:~:text=They%20can%20happen%20at%20any%20time%2C,night%20or%20when%20resting."
+    },
+    {
+      "where": "muscle/gastrocnemius/pain/2",
+      "source": "nhs-running-injuries",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=The%20pain%20of%20a%20muscle%20strain,your%20calf%20or%20hamstring."
+    },
+    {
+      "where": "muscle/gastrocnemius/pain/3",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gastrocnemius/causes1/1",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=Do%20not%20be%20tempted%20to%20increase,your%20running%20too%20quickly."
+    },
+    {
+      "where": "muscle/gastrocnemius/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gastrocnemius/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/gastrocnemius/tips1/1",
+      "source": "nhs-leg-cramps",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/leg-cramps/#:~:text=Repeat%20a%20few%20times%20for%205,time%20just%20before%20bed%29."
+    },
+    {
+      "where": "muscle/gastrocnemius/tips2/1",
+      "source": "nhs-dvt",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/#:~:text=throbbing%20pain%20in%201%20leg%20%28rarely,the%20calf%20or%20thigh"
+    },
+    {
+      "where": "muscle/gastrocnemius/avoid1/1",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=You%20will%20not%20be%20able%20to%20run%20with%20a%20muscle%20strain."
+    },
+    {
+      "where": "muscle/soleus/where/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/soleus/pain/1",
+      "source": "aaos-achilles-tendinitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=Pain%20and%20stiffness%20along%20the%20Achilles%20tendon%20in%20the%20morning"
+    },
+    {
+      "where": "muscle/soleus/pain/2",
+      "source": "nhs-shin",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shin-splints/#:~:text=pain%20and%20tenderness%20along%20the%20front%20of%20your%20lower%20leg%20%28shin%29"
+    },
+    {
+      "where": "muscle/soleus/causes1/1",
+      "source": "aaos-achilles-tendinitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=A%20sudden%20increase%20in%20the%20amount%20or%20intensity%20of%20exercise%20activity."
+    },
+    {
+      "where": "muscle/soleus/causes2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/soleus/tips1/1",
+      "source": "alfredson-1998",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/9617396/#:~:text=after%2012%20weeks%20of%20eccentric%20training"
+    },
+    {
+      "where": "muscle/soleus/tips2/1",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=Do%20not%20be%20tempted%20to%20increase,your%20running%20too%20quickly."
+    },
+    {
+      "where": "muscle/soleus/avoid1/1",
+      "source": "aaos-achilles-tendinitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=A%20sudden%20increase%20in%20the%20amount%20or%20intensity%20of%20exercise%20activity."
+    },
+    {
+      "where": "muscle/soleus/avoid2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tibialisAnterior/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/tibialisAnterior/pain/1",
+      "source": "nhs-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shin-splints/#:~:text=pain%20and%20tenderness%20along%20the%20front%20of%20your%20lower%20leg%20%28shin%29"
+    },
+    {
+      "where": "muscle/tibialisAnterior/pain/2",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tibialisAnterior/causes1/1",
+      "source": "nhs-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shin-splints/#:~:text=you%20have%20started%20exercising%20after%20not%20being%20active%20for%20some%20time"
+    },
+    {
+      "where": "muscle/tibialisAnterior/causes2/1",
+      "source": "nhs-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shin-splints/#:~:text=you%20run%20or%20jump%20on%20hard%20surfaces"
+    },
+    {
+      "where": "muscle/tibialisAnterior/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/tibialisAnterior/tips1/1",
+      "source": "nhs-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shin-splints/#:~:text=build%20your%20exercise%20routine%20back%20up%20slowly"
+    },
+    {
+      "where": "muscle/tibialisAnterior/tips2/1",
+      "source": "nhs-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shin-splints/#:~:text=switch%20to%20gentle%20exercise%20such%20as%20yoga%20or%20swimming%20while%20healing"
+    },
+    {
+      "where": "muscle/tibialisAnterior/avoid1/1",
+      "source": "nhs-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shin-splints/#:~:text=do%20not%20continue%20doing%20the%20exercise%20that%20caused%20your%20shin%20splints"
+    },
+    {
+      "where": "muscle/fibularis/where/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/fibularis/pain/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/fibularis/causes1/1",
+      "source": "aaos-ankle",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=Walking%2C%20working%2C%20or%20exercising%20on%20an%20uneven%20surface"
+    },
+    {
+      "where": "muscle/fibularis/causes2/1",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=Walking%2C%20working%2C%20or%20exercising%20on%20an%20uneven%20surface"
+    },
+    {
+      "where": "muscle/fibularis/causes3/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/fibularis/tips1/1",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=Early%20weightbearing%20as%20tolerated%20is%20typically%20recommended%20during%20this%20phase."
+    },
+    {
+      "where": "muscle/fibularis/tips1/2",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=Proprioception%20%28balance%29%20retraining%20exercises"
+    },
+    {
+      "where": "muscle/fibularis/tips2/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "muscle/fibularis/avoid1/1",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=Early%20weightbearing%20as%20tolerated%20is%20typically%20recommended%20during%20this%20phase."
+    },
+    {
+      "where": "muscle/plantarFascia/where/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "muscle/plantarFascia/pain/1",
+      "source": "aaos-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=Pain%20with%20the%20first%20few%20steps,long%20period%20of%20rest"
+    },
+    {
+      "where": "muscle/plantarFascia/pain/2",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=the%20pain%20is%20much%20worse%20when,after%20sleeping%20or%20resting"
+    },
+    {
+      "where": "muscle/plantarFascia/causes1/1",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=do%20a%20lot%20of%20standing%2C%20walking,is%20usual%20for%20you"
+    },
+    {
+      "where": "muscle/plantarFascia/causes2/1",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=are%20overweight"
+    },
+    {
+      "where": "muscle/plantarFascia/causes3/1",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=exercise%20with%20a%20tight%20calf%20or%20heel"
+    },
+    {
+      "where": "muscle/plantarFascia/causes3/2",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=wear%20shoes%20with%20poor%20cushioning%20or%20support"
+    },
+    {
+      "where": "muscle/plantarFascia/tips1/1",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=wear%20shoes%20with%20cushioned%20heels%20and%20good%20arch%20support"
+    },
+    {
+      "where": "muscle/plantarFascia/tips1/2",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=use%20insoles%20or%20heel%20pads%20in%20your%20shoes"
+    },
+    {
+      "where": "muscle/plantarFascia/tips2/1",
+      "source": "aaos-plantar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=More%20than%2090%25%20of%20patients%20with,starting%20simple%20treatment%20methods."
+    },
+    {
+      "where": "muscle/plantarFascia/avoid1/1",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=try%20not%20to%20walk%20barefoot%20on%20hard%20surfaces"
+    },
+    {
+      "where": "muscle/plantarFascia/avoid2/1",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=do%20not%20walk%20or%20stand%20for%20long%20periods"
     }
   ]
 }

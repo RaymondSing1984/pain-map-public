@@ -4,6 +4,7 @@ import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE, SOURCES, SOURCE_MAP } from '../
 import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
 import { RED_FLAGS } from '../src/data/redFlags';
 import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
+import { MUSCLE_EVIDENCE, flattenMuscleEvidence } from '../src/data/muscleEvidence';
 import { EXERCISES, EXERCISE_MAP } from '../src/data/exercises';
 import { SUPPLEMENT_EXERCISES } from '../src/data/exercisesSupplement';
 import { MUSCLES } from '../src/data/muscles';
@@ -18,6 +19,7 @@ const allCites: [string, Citation][] = [
   ...Object.entries(RED_FLAG_EVIDENCE).flatMap(([id, list]) => list.map(c => [`redFlag:${id}`, c] as [string, Citation])),
   ...Object.entries(EXERCISE_EVIDENCE).flatMap(([id, ev]) =>
     (['movement', 'dose', 'caution'] as const).flatMap(part => (ev[part] ?? []).map(c => [`exercise:${id}/${part}`, c] as [string, Citation]))),
+  ...Object.entries(MUSCLE_EVIDENCE).flatMap(([id, ev]) => flattenMuscleEvidence(id, ev)),
 ];
 
 describe('逐条证据溯源：结构', () => {
@@ -59,6 +61,20 @@ describe('逐条证据溯源：结构', () => {
     }
     for (const id of Object.keys(EXERCISE_EVIDENCE)) expect(EXERCISE_MAP[id], `${id} 不是已知练习`).toBeDefined();
     expect(EXERCISES.every(e => !('sources' in e)), '页面级 sources 已由逐条出处取代').toBe(true);
+  });
+
+  it('每块肌肉的每个字段、每条列表项都有出处条目（与 muscles.ts 逐条对应）', () => {
+    expect(Object.keys(MUSCLE_EVIDENCE).sort()).toEqual(MUSCLES.map(m => m.id).sort());
+    for (const m of MUSCLES) {
+      const ev = MUSCLE_EVIDENCE[m.id];
+      expect(ev.where.length && ev.pain.length, `${m.id} 位置/疼痛出处为空`).toBeTruthy();
+      expect(Boolean(ev.check), `${m.id} 自查出处与 check 字段不一致`).toBe(Boolean(m.check));
+      if (ev.check) expect(ev.check.length, `${m.id} 自查出处为空`).toBeGreaterThan(0);
+      for (const part of ['causes', 'tips', 'avoid'] as const) {
+        expect(ev[part].length, `${m.id} ${part} 条数`).toBe(m[part].zh.length);
+        ev[part].forEach((list, i) => expect(list.length, `${m.id} ${part} 第 ${i + 1} 条`).toBeGreaterThan(0));
+      }
+    }
   });
 
   it('书籍出处不写页码', () => {
@@ -123,6 +139,7 @@ describe('逐条证据溯源：结构', () => {
     expect(validateI18n(MED_SAFETY_EVIDENCE, 'medSafetyEvidence')).toEqual([]);
     expect(validateI18n(RED_FLAG_EVIDENCE, 'redFlagEvidence')).toEqual([]);
     expect(validateI18n(EXERCISE_EVIDENCE, 'exerciseEvidence')).toEqual([]);
+    expect(validateI18n(MUSCLE_EVIDENCE, 'muscleEvidence')).toEqual([]);
   });
 });
 

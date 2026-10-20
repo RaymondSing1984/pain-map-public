@@ -134,6 +134,23 @@ export const SOURCES: EvidenceSource[] = [
   { kind: 'web', id: 'cuh-pfp', title: 'Patello femoral syndrome (anterior knee pain or chondromalacia patella)', publisher: "Cambridge University Hospitals NHS FT (Addenbrooke's physiotherapy)", url: 'https://www.cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella/' },
   { kind: 'web', id: 'cuh-ankle-injury', title: 'Caring for your ankle injury', publisher: 'Cambridge University Hospitals NHS FT', url: 'https://www.cuh.nhs.uk/patient-information/caring-for-your-ankle-injury/' },
   { kind: 'web', id: 'cuh-early-knee', title: 'Early knee exercises videos (with transcripts)', publisher: "Cambridge University Hospitals NHS FT (Addenbrooke's physiotherapy)", url: 'https://www.cuh.nhs.uk/our-services/physiotherapy-outpatients/outpatient-physio-resources/resources/knee/early-knee-exercises/' },
+  // ---- 肌肉卡片（2026-10-21）----
+  { kind: 'web', id: 'hse-dse-posture', title: 'Good posture when using display screen equipment', publisher: 'UK Health and Safety Executive (HSE)', url: 'https://www.hse.gov.uk/msd/dse/good-posture.htm' },
+  { kind: 'web', id: 'hse-dse-breaks', title: 'Work routine and breaks (display screen equipment)', publisher: 'UK Health and Safety Executive (HSE)', url: 'https://www.hse.gov.uk/msd/dse/work-routine.htm' },
+  { kind: 'web', id: 'hse-handling', title: 'Good handling technique', publisher: 'UK Health and Safety Executive (HSE)', url: 'https://www.hse.gov.uk/msd/manual-handling/good-handling-technique.htm' },
+  { kind: 'web', id: 'nhs-teeth-grinding', title: 'Teeth grinding (bruxism)', publisher: 'NHS', url: 'https://www.nhs.uk/conditions/teeth-grinding/', date: 'reviewed 8 April 2026' },
+  { kind: 'web', id: 'nhs-cough', title: 'Cough', publisher: 'NHS', url: 'https://www.nhs.uk/symptoms/cough/' },
+  { kind: 'web', id: 'nhs-headaches', title: 'Headaches', publisher: 'NHS', url: 'https://www.nhs.uk/conditions/headaches/' },
+  { kind: 'web', id: 'nhs-leg-cramps', title: 'Leg cramps', publisher: 'NHS', url: 'https://www.nhs.uk/conditions/leg-cramps/' },
+  { kind: 'web', id: 'nhs-running-injuries', title: 'Knee pain and other running injuries', publisher: 'NHS', url: 'https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/' },
+  { kind: 'web', id: 'aaos-impingement', title: 'Shoulder Impingement/Rotator Cuff Tendinitis', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/' },
+  { kind: 'web', id: 'aaos-tennis', title: 'Tennis Elbow (Lateral Epicondylitis)', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/' },
+  { kind: 'web', id: 'aaos-soft-tissue', title: 'Sprains, Strains, and Other Soft-Tissue Injuries', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/sprains-strains-and-other-soft-tissue-injuries/' },
+  { kind: 'web', id: 'aaos-low-back', title: 'Low Back Pain', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/' },
+  { kind: 'web', id: 'aaos-hip-bursitis', title: 'Hip Bursitis', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/' },
+  { kind: 'web', id: 'aaos-pfp', title: 'Patellofemoral Pain Syndrome', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/' },
+  { kind: 'web', id: 'aaos-hamstring', title: 'Hamstring Muscle Injuries', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries/' },
+  { kind: 'web', id: 'aaos-thigh-strain', title: 'Muscle Strains in the Thigh', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/muscle-strains-in-the-thigh/' },
   // ---- 书籍 ----
   {
     kind: 'book', id: 'magee-opa-7', title: 'Orthopedic Physical Assessment', edition: '7th ed.',
