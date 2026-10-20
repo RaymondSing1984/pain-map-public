@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.sw.json",
-    "export:content": "vite-node scripts/export-content.ts"
+    "export:content": "vite-node scripts/export-content.ts",
+    "verify:evidence": "vite-node scripts/verify-evidence.ts"
   },
   "dependencies": {
     "react": "18.3.1",

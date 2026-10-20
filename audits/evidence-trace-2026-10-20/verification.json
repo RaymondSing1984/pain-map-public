@@ -1,0 +1,797 @@
+{
+  "summary": {
+    "checkedAt": "2026-10-20T06:27:28.381Z",
+    "total": 99,
+    "ok": 87,
+    "fail": 0,
+    "skipped": 12
+  },
+  "rows": [
+    {
+      "where": "guidance/headNeck/1.1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=Most%20neck%20pain%20only%20lasts%20a%20few%20weeks."
+    },
+    {
+      "where": "guidance/headNeck/1.2",
+      "source": "nhs-tth",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=Tension%20headaches%20last%20at%20least%2030,sometimes%20for%20several%20days."
+    },
+    {
+      "where": "guidance/headNeck/2.1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=better%20to%20keep%20your%20neck%20moving"
+    },
+    {
+      "where": "guidance/headNeck/2.2",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=put%20heat%20or%20cold%20packs%20on%20your%20neck"
+    },
+    {
+      "where": "guidance/headNeck/2.3",
+      "source": "jospt-neck-2017",
+      "support": "guideline",
+      "result": "skipped",
+      "detail": "页面有机器人验证，未自动核对",
+      "link": "https://www.jospt.org/doi/10.2519/jospt.2017.0302"
+    },
+    {
+      "where": "guidance/headNeck/3.1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=try%20doing%20activities%20to%20help%20you%20relax%20like%20exercise%2C%20yoga%20and%20massage"
+    },
+    {
+      "where": "guidance/headNeck/3.2",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=try%20changing%20your%20sleeping%20habits"
+    },
+    {
+      "where": "guidance/headNeck/3.3",
+      "source": "efns-tth-2010",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/20482606/#:~:text=Information%2C%20reassurance%20and%20identification%20of%20trigger%20factors%20may%20be%20rewarding."
+    },
+    {
+      "where": "guidance/headNeck/4.1",
+      "source": "nice-cg150",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_2_7:~:text=triptans%2C%20opioids%2C%20ergots%20or%20combination%20analgesic,per%20month%20or%20more"
+    },
+    {
+      "where": "guidance/headNeck/4.2",
+      "source": "nice-cg150",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_2_7:~:text=either%20alone%20or%20in%20any%20combination%2C,per%20month%20or%20more"
+    },
+    {
+      "where": "guidance/headNeck/5.1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=neck%20pain%20or%20stiffness%20does%20not%20go%20away%20after%20a%20few%20weeks"
+    },
+    {
+      "where": "guidance/headNeck/5.2",
+      "source": "nice-cg150",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=a%20substantial%20change%20in%20the%20characteristics%20of%20their%20headache"
+    },
+    {
+      "where": "guidance/shoulderArm/1.1",
+      "source": "lewis-2016",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/27083390/#:~:text=a%20graduated%20and%20well%2Dconstructed%20exercise%20approach,that%20derived%20from%20surgery"
+    },
+    {
+      "where": "guidance/shoulderArm/1.2",
+      "source": "nhs-shoulder",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=try%20shoulder%20exercises%20for%206%20to%208%20weeks%20to%20stop%20pain%20returning"
+    },
+    {
+      "where": "guidance/shoulderArm/2.1",
+      "source": "nhs-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=do%20not%20completely%20stop%20using%20your%20shoulder"
+    },
+    {
+      "where": "guidance/shoulderArm/2.2",
+      "source": "nhs-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=do%20not%20do%20things%20that%20seem%20to%20make%20it%20worse"
+    },
+    {
+      "where": "guidance/shoulderArm/3.1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "guidance/shoulderArm/4.1",
+      "source": "nhs-shoulder",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=shoulder%20pain%20is%20getting%20worse%20or%20does%20not%20improve%20after%202%20weeks"
+    },
+    {
+      "where": "guidance/shoulderArm/4.2",
+      "source": "nhs-shoulder",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shoulder-pain/#:~:text=Pain%20and%20stiffness%20that%20does%20not%20go%20away%20over%20months%20or%20years"
+    },
+    {
+      "where": "guidance/elbowHand/1.1",
+      "source": "nhs-tennis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=It%20usually%20goes%20away%20with%20rest,last%20over%20a%20year."
+    },
+    {
+      "where": "guidance/elbowHand/1.2",
+      "source": "nhs-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=avoid%20or%20reduce%20activities%20that%20make%20your%20symptoms%20worse"
+    },
+    {
+      "where": "guidance/elbowHand/1.3",
+      "source": "nhs-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=try%20wearing%20a%20forearm%20strap%20or%20a%20wrist%20or%20elbow%20brace"
+    },
+    {
+      "where": "guidance/elbowHand/1.4",
+      "source": "nhs-tennis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=stretching%20and%20strengthening%20exercises%20for%20your%20wrist%20and%20forearm"
+    },
+    {
+      "where": "guidance/elbowHand/1.5",
+      "source": "jospt-elbow-2022",
+      "support": "guideline",
+      "result": "skipped",
+      "detail": "页面有机器人验证，未自动核对",
+      "link": "https://www.jospt.org/doi/10.2519/jospt.2022.0302"
+    },
+    {
+      "where": "guidance/elbowHand/2.1",
+      "source": "coombes-2013",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/23385272/#:~:text=unilateral%20lateral%20epicondylalgia%20of%20longer%20than%206"
+    },
+    {
+      "where": "guidance/elbowHand/2.2",
+      "source": "coombes-2013",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/23385272/#:~:text=Corticosteroid%20injection%20resulted%20in%20lower%20complete,year%20vs%20placebo%20injection"
+    },
+    {
+      "where": "guidance/elbowHand/2.3",
+      "source": "coombes-2013",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/23385272/#:~:text=greater%201%2Dyear%20recurrence"
+    },
+    {
+      "where": "guidance/elbowHand/3.1",
+      "source": "nhs-cts",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/#:~:text=Stop%20or%20cut%20down%20on%20anything,wrist%20or%20grip%20hard"
+    },
+    {
+      "where": "guidance/elbowHand/4.1",
+      "source": "nhs-cts",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/#:~:text=usually%20worse%20at%20night"
+    },
+    {
+      "where": "guidance/elbowHand/4.2",
+      "source": "nhs-cts",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/#:~:text=You%20wear%20it%20at%20night%20while%20you%20sleep."
+    },
+    {
+      "where": "guidance/elbowHand/4.3",
+      "source": "nhs-cts",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/#:~:text=your%20carpal%20tunnel%20syndrome%20symptoms%20are,are%20not%20going%20away"
+    },
+    {
+      "where": "guidance/chestAbdomen/1.1",
+      "source": "acsm-getp-12",
+      "support": "partial",
+      "result": "skipped",
+      "detail": "书籍：需对照本地电子文本人工核对"
+    },
+    {
+      "where": "guidance/chestAbdomen/1.2",
+      "source": "nhs-chest",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=Most%20chest%20pain%20is%20not%20a,advice%20just%20in%20case."
+    },
+    {
+      "where": "guidance/chestAbdomen/1.3",
+      "source": "nhs-stomach",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stomach-ache/#:~:text=Do%20not%20self%2Ddiagnose."
+    },
+    {
+      "where": "guidance/chestAbdomen/2.1",
+      "source": "nhs-chest",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=Starts%20after%20chest%20injury%20or%20chest,when%20resting%20the%20muscle"
+    },
+    {
+      "where": "guidance/chestAbdomen/3.1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=After%202%20weeks%2C%20most%20sprains%20and%20strains%20will%20feel%20better."
+    },
+    {
+      "where": "guidance/chestAbdomen/4.1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=getting%20worse%20or%20not%20feeling%20better%20after%20treating%20it%20yourself"
+    },
+    {
+      "where": "guidance/chestAbdomen/4.2",
+      "source": "nhs-stomach",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stomach-ache/#:~:text=it%20does%20not%20go%20away%20or%20keeps%20coming%20back"
+    },
+    {
+      "where": "guidance/back/1.1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=It%20usually%20improves%20within%20a%20few,or%20keep%20coming%20back."
+    },
+    {
+      "where": "guidance/back/1.2",
+      "source": "acp-lbp-2017",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28192789/#:~:text=most%20patients%20with%20acute%20or%20subacute,time%20regardless%20of%20treatment"
+    },
+    {
+      "where": "guidance/back/2.1",
+      "source": "nice-ng59",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_2:~:text=specific%20needs%2C%20preferences%20and%20capabilities%20into,the%20type%20of%20exercise"
+    },
+    {
+      "where": "guidance/back/2.2",
+      "source": "nice-ng59",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_1_4:~:text=Do%20not%20routinely%20offer%20imaging%20in%20a%20non%2Dspecialist%20setting"
+    },
+    {
+      "where": "guidance/back/2.3",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "guidance/back/3.1",
+      "source": "nice-ng59",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_1:~:text=encouragement%20to%20continue%20with%20normal%20activities"
+    },
+    {
+      "where": "guidance/back/3.2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=do%20not%20stay%20in%20bed%20for%20long%20periods%20of%20time"
+    },
+    {
+      "where": "guidance/back/4.1",
+      "source": "acp-lbp-2017",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28192789/#:~:text=superficial%20heat%20%28moderate%2Dquality%20evidence%29"
+    },
+    {
+      "where": "guidance/back/4.2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=Activities%20like%20walking%2C%20swimming%2C%20yoga%20and,help%20ease%20back%20pain."
+    },
+    {
+      "where": "guidance/back/4.3",
+      "source": "acp-lbp-2017",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28192789/#:~:text=For%20patients%20with%20chronic%20low%20back,nonpharmacologic%20treatment%20with%20exercise"
+    },
+    {
+      "where": "guidance/back/5.1",
+      "source": "nice-ng59",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_26:~:text=Do%20not%20offer%20paracetamol%20alone%20for%20managing%20low%20back%20pain."
+    },
+    {
+      "where": "guidance/back/5.2",
+      "source": "nice-ng59",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_22:~:text=Consider%20oral%20NSAIDs%20for%20managing%20low%20back%20pain"
+    },
+    {
+      "where": "guidance/back/5.3",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=check%20with%20a%20pharmacist%20or%20GP"
+    },
+    {
+      "where": "guidance/back/6.1",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=cognitive%20behavioural%20therapy%20%28CBT%29%20to%20help%20you%20cope%20with%20the%20pain"
+    },
+    {
+      "where": "guidance/back/7.1",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%20does%20not%20improve%20after%20treating,for%20a%20few%20weeks"
+    },
+    {
+      "where": "guidance/hipThigh/1.1",
+      "source": "nhs-hip",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hip-pain/#:~:text=best%20to%20keep%20moving%20if%20you,not%20to%20overdo%20things"
+    },
+    {
+      "where": "guidance/hipThigh/2.1",
+      "source": "leap-2018",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/29720374/#:~:text=Education%20plus%20exercise%20performed%20better%20than%20corticosteroid%20injection%20use."
+    },
+    {
+      "where": "guidance/hipThigh/2.2",
+      "source": "leap-2018",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/29720374/#:~:text=At%2052%20week%20follow%2Dup%2C%20education%20plus,difference%20in%20pain%20intensity."
+    },
+    {
+      "where": "guidance/hipThigh/2.3",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "guidance/hipThigh/3.1",
+      "source": "holmich-1999",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/9989713/#:~:text=is%20very%20effective%20in%20the%20treatment,long%2Dstanding%20adductor%2Drelated%20groin%20pain"
+    },
+    {
+      "where": "guidance/hipThigh/4.1",
+      "source": "nice-ng226",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=are%2045%20or%20over%20and"
+    },
+    {
+      "where": "guidance/hipThigh/4.2",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_2_2:~:text=the%20core%20treatments%20for%20the%20condition%20are%20therapeutic%20exercise%20and%20weight%20management"
+    },
+    {
+      "where": "guidance/hipThigh/4.3",
+      "source": "nhs-hip",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hip-pain/#:~:text=Over%2045%20years%20of%20age%2C%20pain,and%20stiffness%20after%20moving"
+    },
+    {
+      "where": "guidance/hipThigh/5.1",
+      "source": "nhs-hamstring",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hamstring-injury/#:~:text=When%20you%20can%20move%20your%20leg,to%20keep%20moving%20it"
+    },
+    {
+      "where": "guidance/hipThigh/5.2",
+      "source": "peace-love-2020",
+      "support": "guideline",
+      "result": "skipped",
+      "detail": "页面有机器人验证，未自动核对",
+      "link": "https://bjsm.bmj.com/content/54/2/72"
+    },
+    {
+      "where": "guidance/knee/1.1",
+      "source": "pfp-consensus-2016",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975825/#:~:text=Combining%20hip%20and%20knee%20exercises%20is,medium%20and%20long%20term"
+    },
+    {
+      "where": "guidance/knee/1.2",
+      "source": "jospt-pfp-2019",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31475628/#:~:text=worsening%20of%20pain%20accompanying%20lower%2Dlimb%20loading%20activities"
+    },
+    {
+      "where": "guidance/knee/2.1",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_3_1:~:text=offer%20therapeutic%20exercise%20tailored%20to%20their,strengthening%2C%20general%20aerobic%20fitness%29"
+    },
+    {
+      "where": "guidance/knee/2.2",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "guidance/knee/3.1",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes"
+    },
+    {
+      "where": "guidance/knee/3.2",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_2_2:~:text=the%20core%20treatments%20for%20the%20condition%20are%20therapeutic%20exercise%20and%20weight%20management"
+    },
+    {
+      "where": "guidance/knee/3.3",
+      "source": "nhs-oa-treatment",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/osteoarthritis/treatment/#:~:text=regular%20exercise%20that%20keeps%20you%20active%2C,helps%20to%20improve%20symptoms"
+    },
+    {
+      "where": "guidance/knee/3.4",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_4_2:~:text=Offer%20a%20topical%20non%2Dsteroidal%20anti%2Dinflammatory%20drug%20%28NSAID%29%20to%20people%20with%20knee%20osteoarthritis."
+    },
+    {
+      "where": "guidance/knee/3.5",
+      "source": "nhs-ibuprofen",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/medicines/ibuprofen-for-adults/#:~:text=less%20likely%20to%20get%20side%20effects%20from%20ibuprofen%20gel%20or%20spray"
+    },
+    {
+      "where": "guidance/knee/4.1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=For%20the%20first%202%20to%203,known%20as%20PRICE%20therapy"
+    },
+    {
+      "where": "guidance/knee/4.2",
+      "source": "peace-love-2020",
+      "support": "guideline",
+      "result": "skipped",
+      "detail": "页面有机器人验证，未自动核对",
+      "link": "https://bjsm.bmj.com/content/54/2/72"
+    },
+    {
+      "where": "guidance/knee/5.1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20locks%2C%20gives%20way%20or%20painfully%20clicks"
+    },
+    {
+      "where": "guidance/knee/5.2",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=you%20cannot%20move%20your%20knee%20or%20put%20any%20weight%20on%20it"
+    },
+    {
+      "where": "guidance/knee/5.3",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20is%20badly%20swollen%20or%20has%20changed%20shape"
+    },
+    {
+      "where": "guidance/legFoot/1.1",
+      "source": "aaos-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=Stretching%20your%20calves%20and%20plantar%20fascia,to%20relieve%20the%20pain"
+    },
+    {
+      "where": "guidance/legFoot/1.2",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=use%20insoles%20or%20heel%20pads%20in%20your%20shoes"
+    },
+    {
+      "where": "guidance/legFoot/1.3",
+      "source": "nhs-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=wear%20shoes%20with%20cushioned%20heels%20and%20good%20arch%20support"
+    },
+    {
+      "where": "guidance/legFoot/1.4",
+      "source": "aaos-plantar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=More%20than%2090%25%20of%20patients%20with,starting%20simple%20treatment%20methods."
+    },
+    {
+      "where": "guidance/legFoot/2.1",
+      "source": "alfredson-1998",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/9617396/#:~:text=after%2012%20weeks%20of%20eccentric%20training"
+    },
+    {
+      "where": "guidance/legFoot/2.2",
+      "source": "jospt-achilles-2024",
+      "support": "guideline",
+      "result": "skipped",
+      "detail": "页面有机器人验证，未自动核对",
+      "link": "https://www.jospt.org/doi/10.2519/jospt.2024.0302"
+    },
+    {
+      "where": "guidance/legFoot/3.1",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=Early%20weightbearing%20as%20tolerated%20is%20typically%20recommended%20during%20this%20phase."
+    },
+    {
+      "where": "guidance/legFoot/3.2",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=Proprioception%20%28balance%29%20retraining%20exercises"
+    },
+    {
+      "where": "guidance/legFoot/3.3",
+      "source": "jospt-ankle-2021",
+      "support": "guideline",
+      "result": "skipped",
+      "detail": "页面有机器人验证，未自动核对",
+      "link": "https://www.jospt.org/doi/10.2519/jospt.2021.0302"
+    },
+    {
+      "where": "guidance/legFoot/4.1",
+      "source": "nhs-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shin-splints/#:~:text=build%20your%20exercise%20routine%20back%20up%20slowly"
+    },
+    {
+      "where": "guidance/legFoot/4.2",
+      "source": "aaos-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shin-splints/#:~:text=If%20your%20shin%20splints%20are%20not,have%20a%20stress%20fracture."
+    },
+    {
+      "where": "guidance/legFoot/5.1",
+      "source": "nhs-pad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=painful%20ache%20in%20their%20legs%20when%20they%20walk"
+    },
+    {
+      "where": "guidance/legFoot/5.2",
+      "source": "nhs-pad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=smoking%20%E2%80%93%20the%20most%20significant%20risk%20factor"
+    },
+    {
+      "where": "guidance/legFoot/5.3",
+      "source": "nhs-pad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=You%20should%20see%20a%20GP%20if,leg%20pain%20when%20exercising."
+    },
+    {
+      "where": "medSafety/1.1",
+      "source": "nhsinform-nsaids",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/#:~:text=Ask%20a%20pharmacist%20or%20doctor%20for,an%20NSAID%20if%20you"
+    },
+    {
+      "where": "medSafety/1.2",
+      "source": "nhsinform-nsaids",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/#:~:text=are%20over%2065%20years%20of%20age"
+    },
+    {
+      "where": "medSafety/1.3",
+      "source": "nhs-ibuprofen",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/medicines/ibuprofen-for-adults/#:~:text=you%20have%20a%20stomach%20ulcer%20or%20you"
+    },
+    {
+      "where": "medSafety/2.1",
+      "source": "fda-nsaid-pregnancy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic#:~:text=use%20of%20nonsteroidal%20anti%2Dinflammatory%20drugs%20%28NSAIDs%29,in%20an%20unborn%20baby"
+    },
+    {
+      "where": "medSafety/3.1",
+      "source": "mhra-fq",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate#:~:text=stop%20taking%20your%20fluoroquinolone%20antibiotic%20and%20contact%20your%20doctor%20immediately"
+    },
+    {
+      "where": "medSafety/3.2",
+      "source": "mhra-fq",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate#:~:text=rest%20the%20painful%20area%20until%20you%20can%20see%20your%20doctor"
+    },
+    {
+      "where": "medSafety/4.1",
+      "source": "nhs-paracetamol",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/medicines/paracetamol-for-adults/#:~:text=avoid%20taking%20paracetamol%20at%20the%20same,cold%20and%20flu%20remedies"
+    },
+    {
+      "where": "medSafety/5.1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    }
+  ]
+}

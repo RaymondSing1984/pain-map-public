@@ -83,6 +83,62 @@ export type GuidanceGroupId =
   | 'knee'
   | 'legFoot';
 
+// ---- 证据溯源（见 evidence.ts）----
+
+/**
+ * direct=原文直接支持；partial=只支持一部分，note 说明差异；
+ * guideline=只能定位到整份指南（原文页面有机器人验证或付费墙，未逐段核对）；
+ * none=核对过的来源中未找到出处（项目自定规则），note 说明。
+ */
+export type EvidenceSupport = 'direct' | 'partial' | 'guideline' | 'none';
+
+export interface WebSource {
+  kind: 'web';
+  id: string;
+  title: string;
+  publisher: string;
+  url: string;
+  /** 页面审阅日期或发表年份，按原文书写 */
+  date?: string;
+  /** botCheck=页面有机器人验证，用户可正常打开，但无法自动核对原文 */
+  access?: 'botCheck';
+}
+
+export interface BookSource {
+  kind: 'book';
+  id: string;
+  title: string;
+  edition: string;
+  authors: string;
+  publisher: string;
+  year: string;
+  isbn: string;
+}
+
+export type EvidenceSource = WebSource | BookSource;
+
+/** 书内定位：章 › 节 › 段落/表格行。所用电子文本无页码，以段首原句辅助查找。 */
+export interface BookLocator {
+  chapter: string;
+  section: string;
+  item: string;
+}
+
+export interface Citation {
+  support: EvidenceSupport;
+  /** 来源 id（evidence.ts 的 SOURCES）；support=none 时可省略 */
+  source?: string;
+  /** 原文中的位置，如 “Recommendation 1.2.7”“Abstract – Results” */
+  locator?: string;
+  /** 原文页面的 HTML 锚点 id */
+  anchor?: string;
+  /** 原文逐字摘录（来源语言）；网页链接据此生成文本片段，直接滚动并高亮到该句 */
+  quote?: string;
+  book?: BookLocator;
+  /** 与本项目表述的差异或限制 */
+  note?: L;
+}
+
 export interface GuidanceGroup {
   id: GuidanceGroupId;
   title: L;

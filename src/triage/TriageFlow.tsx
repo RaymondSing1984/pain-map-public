@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useLang } from '../i18n';
 import { UI } from '../data/ui';
-import type { L, Lang, RedFlag, View } from '../data/types';
+import type { GuidanceGroupId, L, Lang, RedFlag, View } from '../data/types';
 import { REGION_MAP } from '../data/regions';
 import { GLOBAL_RED_FLAGS, RED_FLAG_MAP } from '../data/redFlags';
 import { GUIDANCE_MAP, MED_SAFETY_SOURCES } from '../data/guidance';
 import { SourceItem } from '../components/SourceItem';
+import { CiteMarks, EvidenceList, numberCitations, useEvidencePanel } from '../components/Evidence';
+import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE } from '../data/evidence';
 import { buildPrompt } from '../data/prompt';
 import {
   UNANSWERED,
@@ -489,40 +491,9 @@ export function TriageFlow() {
 
               <ExerciseOverview items={overview} openIds={openExercises} setOpen={setExerciseOpen} areaText={areaText} />
 
-              {guidanceIds.map(g => {
-                const gd = GUIDANCE_MAP[g];
-                return (
-                  <section key={g} className="card guidance">
-                    <h3>{t(gd.title)}</h3>
-                    <ul>
-                      {tl(gd.advice).map((a, i) => (
-                        <li key={i}>{a}</li>
-                      ))}
-                    </ul>
-                    <details className="sources">
-                      <summary>{t(UI.guidanceSources)}</summary>
-                      <ul>
-                        {gd.sources.map(s => (
-                          <SourceItem key={s} source={s} openLabel={t(UI.sourceOpenLabel)} />
-                        ))}
-                      </ul>
-                    </details>
-                  </section>
-                );
-              })}
+              {guidanceIds.map(g => <GuidanceCard key={g} id={g} />)}
 
-              <section className="card med-safety">
-                <h3>{t(UI.medSafetyTitle)}</h3>
-                <p>{t(UI.medSafety)}</p>
-                <details className="sources">
-                  <summary>{t(UI.guidanceSources)}</summary>
-                  <ul>
-                    {MED_SAFETY_SOURCES.map(s => (
-                      <SourceItem key={s} source={s} openLabel={t(UI.sourceOpenLabel)} />
-                    ))}
-                  </ul>
-                </details>
-              </section>
+              <MedSafetyCard />
 
               <PromptPanel prompt={prompt} />
               </>
@@ -558,5 +529,66 @@ export function TriageFlow() {
       />
     )}
     </>
+  );
+}
+
+function GuidanceCard({ id }: { id: GuidanceGroupId }) {
+  const { t, tl } = useLang();
+  const gd = GUIDANCE_MAP[id];
+  const { cites, marks } = numberCitations(GUIDANCE_EVIDENCE[id]);
+  const panel = useEvidencePanel();
+  const prefix = `ev-${id}`;
+  return (
+    <section className="card guidance">
+      <h3>{t(gd.title)}</h3>
+      <ul>
+        {tl(gd.advice).map((a, i) => (
+          <li key={i}>
+            {a}
+            <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />
+          </li>
+        ))}
+      </ul>
+      <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />
+      <details className="sources">
+        <summary>{t(UI.guidanceSources)}</summary>
+        <ul>
+          {gd.sources.map(s => (
+            <SourceItem key={s} source={s} openLabel={t(UI.sourceOpenLabel)} />
+          ))}
+        </ul>
+      </details>
+    </section>
+  );
+}
+
+function MedSafetyCard() {
+  const { t } = useLang();
+  const { cites, marks } = numberCitations(MED_SAFETY_EVIDENCE.map(c => c.cites));
+  const panel = useEvidencePanel();
+  const prefix = 'ev-medSafety';
+  return (
+    <section className="card med-safety">
+      <h3>{t(UI.medSafetyTitle)}</h3>
+      <p>{t(UI.medSafety)}</p>
+      <h4 className="evidence-claims-title">{t(UI.medSafetyEvidence)}</h4>
+      <ul className="evidence-claims">
+        {MED_SAFETY_EVIDENCE.map((c, i) => (
+          <li key={i}>
+            {t(c.claim)}
+            <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />
+          </li>
+        ))}
+      </ul>
+      <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />
+      <details className="sources">
+        <summary>{t(UI.guidanceSources)}</summary>
+        <ul>
+          {MED_SAFETY_SOURCES.map(s => (
+            <SourceItem key={s} source={s} openLabel={t(UI.sourceOpenLabel)} />
+          ))}
+        </ul>
+      </details>
+    </section>
   );
 }

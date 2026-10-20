@@ -1,5 +1,7 @@
 // 按身体部位分组的“公认处理原则”。内容提炼自下列临床指南/共识，供用户了解主流建议。
 // sources 记录指南名称、年份与原文链接；更新指南时请同步修改。
+// 每条建议的逐句出处见 evidence.ts（GUIDANCE_EVIDENCE，按 advice 下标对应）。
+// NICE CKS 仅限英国 IP 访问，不作为面向用户的链接。
 import type { GuidanceGroup } from './types';
 
 export const GUIDANCE: GuidanceGroup[] = [
@@ -31,8 +33,8 @@ export const GUIDANCE: GuidanceGroup[] = [
     },
     sources: [
       'JOSPT Clinical Practice Guideline: Neck Pain (Blanpied et al., 2017) https://www.jospt.org/doi/10.2519/jospt.2017.0302',
-      'NICE CKS: Neck pain – non-specific https://cks.nice.org.uk/topics/neck-pain-non-specific/',
-      'NICE CG150: Headaches in over 12s (NICE catalogue lists a 2025 update — full text to be re-checked) https://www.nice.org.uk/guidance/cg150',
+      'NHS: Neck pain https://www.nhs.uk/conditions/neck-pain/',
+      'NICE CG150: Headaches in over 12s (recommendations re-checked 2026-10-20) https://www.nice.org.uk/guidance/cg150/chapter/recommendations',
       'EFNS guideline on the treatment of tension-type headache (Bendtsen et al., 2010) https://pubmed.ncbi.nlm.nih.gov/20482606/',
     ],
   },
@@ -60,7 +62,7 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
     },
     sources: [
-      'NICE CKS: Shoulder pain https://cks.nice.org.uk/topics/shoulder-pain/',
+      'NHS: Shoulder pain https://www.nhs.uk/conditions/shoulder-pain/',
       'BESS/BOA Patient Care Pathway: Subacromial shoulder pain (Kulkarni R et al., Shoulder & Elbow 2015) https://journals.sagepub.com/doi/10.1177/1758573215576456',
       'Lewis J. Rotator cuff related shoulder pain: assessment, management and uncertainties. Man Ther 2016 https://pubmed.ncbi.nlm.nih.gov/27083390/',
     ],
@@ -90,7 +92,7 @@ export const GUIDANCE: GuidanceGroup[] = [
     },
     sources: [
       'JOSPT Clinical Practice Guideline: Lateral Elbow Pain (Lucado et al., 2022) https://www.jospt.org/doi/10.2519/jospt.2022.0302',
-      'NICE CKS: Tennis elbow https://cks.nice.org.uk/topics/tennis-elbow/',
+      'NHS: Tennis elbow https://www.nhs.uk/conditions/tennis-elbow/',
       'Coombes BK et al. JAMA 2013 (corticosteroid injection for lateral epicondylalgia) https://doi.org/10.1001/jama.2013.129',
       'AAOS Clinical Practice Guideline: Management of Carpal Tunnel Syndrome (2024, replaces 2016) https://www.aaos.org/aaos-home/newsroom/press-releases/carpal-tunnel-syndrome-aaos-updates-clinical-practice-guideline/',
     ],
@@ -120,7 +122,7 @@ export const GUIDANCE: GuidanceGroup[] = [
     },
     sources: [
       '2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain https://www.ahajournals.org/doi/10.1161/CIR.0000000000001029',
-      'NICE CKS: Chest pain https://cks.nice.org.uk/topics/chest-pain/',
+      'NHS: Chest pain https://www.nhs.uk/conditions/chest-pain/',
     ],
   },
   {
@@ -265,10 +267,12 @@ export const GUIDANCE: GuidanceGroup[] = [
 
 export const GUIDANCE_MAP = Object.fromEntries(GUIDANCE.map(g => [g.id, g])) as Record<string, GuidanceGroup>;
 
-/** 用药安全权威官方警示与指南来源（FDA、MHRA、NHS），供审核与用户查阅原文 */
+/** 用药安全权威官方警示与指南来源（FDA、MHRA、NHS），供审核与用户查阅原文。
+ * 2026-10-20：原 FDA 2015 年 NSAID 心血管与 2016 年氟喹诺酮两页已下线（404），已替换。 */
 export const MED_SAFETY_SOURCES: string[] = [
-  'FDA Drug Safety Communication: FDA strengthens warning that non-aspirin nonsteroidal anti-inflammatory drugs (NSAIDs) can cause heart attacks or strokes https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-strengthens-warning-non-aspirin-nonsteroidal-anti-inflammatory',
-  'FDA Drug Safety Communication: FDA updates warnings for oral and injectable fluoroquinolone antibiotics due to disabling and potentially permanent side effects https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics',
+  'FDA Drug Safety Communication: FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid (2020) https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic',
+  'NHS: Ibuprofen for adults https://www.nhs.uk/medicines/ibuprofen-for-adults/',
+  'NHS: Paracetamol for adults https://www.nhs.uk/medicines/paracetamol-for-adults/',
   'MHRA Drug Safety Update: Fluoroquinolone antibiotics: must now only be prescribed when other commonly recommended antibiotics are inappropriate (2024) https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate',
   'NHS inform: Non-steroidal anti-inflammatory drugs (NSAIDs) safety, precautions and interactions https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/',
 ];
