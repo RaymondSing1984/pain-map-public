@@ -3,7 +3,7 @@ import { useLang } from '../i18n';
 import { UI } from '../data/ui';
 import { MUSCLE_MAP } from '../data/muscles';
 import { EXERCISE_MAP } from '../data/exercises';
-import { EXERCISE_EVIDENCE } from '../data/exerciseEvidence';
+import { useEvidence } from '../evidenceStore';
 import type { Exercise, Muscle, RegionMuscle } from '../data/types';
 import type { OverviewItem } from '../exerciseOverview';
 import { BodyMap, viewsOf } from './BodyMap';
@@ -31,7 +31,7 @@ export function ExerciseItem({
   doseOverride?: { label: string; text: string; libraryLabel: string };
 }) {
   const { t, tl } = useLang();
-  const ev = EXERCISE_EVIDENCE[ex.id];
+  const ev = useEvidence()?.EXERCISE_EVIDENCE[ex.id];
   const panel = useEvidencePanel();
   // 动作 / 剂量 / 注意 三组出处在同一张卡片内连续编号
   const { cites, marks } = numberCitations(ev ? [ev.movement, ev.dose, ev.caution ?? []] : []);

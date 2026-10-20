@@ -11,6 +11,10 @@ import { exerciseOverview } from '../src/exerciseOverview';
 import { REGION_MAP } from '../src/data/regions';
 import { MUSCLE_MAP } from '../src/data/muscles';
 import { EXERCISE_MAP } from '../src/data/exercises';
+import { loadEvidence } from '../src/evidenceStore';
+
+// 出处数据为按需分包；静态渲染前先加载
+await loadEvidence();
 
 const render = (regions: string[], open: string[]) =>
   renderToStaticMarkup(

@@ -2,7 +2,7 @@
 import { useState, type ReactNode } from 'react';
 import { useLang } from '../i18n';
 import { UI } from '../data/ui';
-import { SOURCE_MAP } from '../data/evidence';
+import { useEvidence } from '../evidenceStore';
 import type { Citation } from '../data/types';
 import { citationUrl } from '../evidenceLink';
 
@@ -44,7 +44,8 @@ export function CiteMarks({ nums, prefix, onJump }: { nums: number[]; prefix: st
 function CitationEntry({ cite, id }: { cite: Citation; id: string }): ReactNode {
   const { t, lang } = useLang();
   const colon = lang === 'en' ? ': ' : '：';
-  const src = cite.source ? SOURCE_MAP[cite.source] : undefined;
+  const sources = useEvidence()?.SOURCE_MAP;
+  const src = cite.source ? sources?.[cite.source] : undefined;
   const url = src ? citationUrl(src, cite) : undefined;
   return (
     <li id={id} className={`evidence-item support-${cite.support}`}>

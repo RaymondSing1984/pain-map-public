@@ -10,6 +10,10 @@ import { CiteMarks, EvidenceList, numberCitations } from '../src/components/Evid
 import { GUIDANCE_EVIDENCE } from '../src/data/evidence';
 import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
 import { UI } from '../src/data/ui';
+import { loadEvidence } from '../src/evidenceStore';
+
+// 出处数据为按需分包；静态渲染前先加载
+await loadEvidence();
 
 const panel = { open: true, setOpen: () => undefined, jump: () => undefined };
 

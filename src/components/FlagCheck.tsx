@@ -6,7 +6,7 @@ import { useLang } from '../i18n';
 import { UI } from '../data/ui';
 import { RED_FLAG_MAP } from '../data/redFlags';
 import { FLAG_SHORT } from '../data/flagGroups';
-import { RED_FLAG_EVIDENCE } from '../data/redFlagEvidence';
+import { useEvidence } from '../evidenceStore';
 import { CiteMarks, EvidenceList, useEvidencePanel } from './Evidence';
 import type { FlagGroupView, GroupedFlags } from '../flagState';
 
@@ -31,16 +31,16 @@ interface Props {
 /** “详情”展开后的完整描述，句末角标对应下方逐条出处 */
 function FlagDetail({ id }: { id: string }) {
   const { t } = useLang();
-  const cites = RED_FLAG_EVIDENCE[id];
+  const cites = useEvidence()?.RED_FLAG_EVIDENCE[id];
   const panel = useEvidencePanel();
   const prefix = `ev-flagcheck-${id}`;
   return (
     <div className="flag-detail">
       <p>
         {t(RED_FLAG_MAP[id].text)}
-        <CiteMarks nums={cites.map((_, i) => i + 1)} prefix={prefix} onJump={panel.jump} />
+        {cites && <CiteMarks nums={cites.map((_, i) => i + 1)} prefix={prefix} onJump={panel.jump} />}
       </p>
-      <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />
+      {cites && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
     </div>
   );
 }

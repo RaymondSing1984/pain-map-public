@@ -7,8 +7,7 @@ import { GLOBAL_RED_FLAGS, RED_FLAG_MAP } from '../data/redFlags';
 import { GUIDANCE_MAP, MED_SAFETY_SOURCES } from '../data/guidance';
 import { SourceItem } from '../components/SourceItem';
 import { CiteMarks, EvidenceList, numberCitations, useEvidencePanel } from '../components/Evidence';
-import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE } from '../data/evidence';
-import { RED_FLAG_EVIDENCE } from '../data/redFlagEvidence';
+import { loadEvidence, useEvidence } from '../evidenceStore';
 import { buildPrompt } from '../data/prompt';
 import {
   UNANSWERED,
@@ -51,6 +50,8 @@ function readAgreed(): boolean {
 export function TriageFlow() {
   const { t, tl, lang } = useLang();
   const [agreed, setAgreed] = useState(readAgreed);
+  // 出处数据单独分包：进入分诊即预取，用户看到危险信号详情或结果前通常已加载完
+  useEffect(() => { loadEvidence().catch(() => undefined); }, []);
   const [view, setView] = useState<View>('front');
   const [selection, setSelection] = useState<Selection>({});
   const [answers, setAnswers] = useState<Answers>({});
@@ -528,7 +529,8 @@ export function TriageFlow() {
 /** 结果页已勾选的危险信号：完整描述 + 逐条出处（同一清单内连续编号） */
 function CheckedFlagsEvidence({ flags }: { flags: RedFlag[] }) {
   const { t } = useLang();
-  const { cites, marks } = numberCitations(flags.map(f => RED_FLAG_EVIDENCE[f.id]));
+  const ev = useEvidence();
+  const { cites, marks } = numberCitations(ev ? flags.map(f => ev.RED_FLAG_EVIDENCE[f.id]) : []);
   const panel = useEvidencePanel();
   const prefix = 'ev-flags';
   return (
@@ -537,11 +539,11 @@ function CheckedFlagsEvidence({ flags }: { flags: RedFlag[] }) {
         {flags.map((f, i) => (
           <li key={f.id} className={f.level}>
             {t(f.text)}
-            <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />
+            {ev && <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />}
           </li>
         ))}
       </ul>
-      <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />
+      {ev && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
     </>
   );
 }
@@ -549,7 +551,8 @@ function CheckedFlagsEvidence({ flags }: { flags: RedFlag[] }) {
 function GuidanceCard({ id }: { id: GuidanceGroupId }) {
   const { t, tl } = useLang();
   const gd = GUIDANCE_MAP[id];
-  const { cites, marks } = numberCitations(GUIDANCE_EVIDENCE[id]);
+  const ev = useEvidence();
+  const { cites, marks } = numberCitations(ev ? ev.GUIDANCE_EVIDENCE[id] : []);
   const panel = useEvidencePanel();
   const prefix = `ev-${id}`;
   return (
@@ -559,11 +562,11 @@ function GuidanceCard({ id }: { id: GuidanceGroupId }) {
         {tl(gd.advice).map((a, i) => (
           <li key={i}>
             {a}
-            <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />
+            {ev && <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />}
           </li>
         ))}
       </ul>
-      <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />
+      {ev && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
       <details className="sources">
         <summary>{t(UI.guidanceSources)}</summary>
         <ul>
@@ -578,23 +581,28 @@ function GuidanceCard({ id }: { id: GuidanceGroupId }) {
 
 function MedSafetyCard() {
   const { t } = useLang();
-  const { cites, marks } = numberCitations(MED_SAFETY_EVIDENCE.map(c => c.cites));
+  const ev = useEvidence();
+  const { cites, marks } = numberCitations(ev ? ev.MED_SAFETY_EVIDENCE.map(c => c.cites) : []);
   const panel = useEvidencePanel();
   const prefix = 'ev-medSafety';
   return (
     <section className="card med-safety">
       <h3>{t(UI.medSafetyTitle)}</h3>
       <p>{t(UI.medSafety)}</p>
-      <h4 className="evidence-claims-title">{t(UI.medSafetyEvidence)}</h4>
-      <ul className="evidence-claims">
-        {MED_SAFETY_EVIDENCE.map((c, i) => (
-          <li key={i}>
-            {t(c.claim)}
-            <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />
-          </li>
-        ))}
-      </ul>
-      <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />
+      {ev && (
+        <>
+          <h4 className="evidence-claims-title">{t(UI.medSafetyEvidence)}</h4>
+          <ul className="evidence-claims">
+            {ev.MED_SAFETY_EVIDENCE.map((c, i) => (
+              <li key={i}>
+                {t(c.claim)}
+                <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />
+              </li>
+            ))}
+          </ul>
+          <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />
+        </>
+      )}
       <details className="sources">
         <summary>{t(UI.guidanceSources)}</summary>
         <ul>
