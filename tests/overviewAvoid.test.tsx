@@ -32,7 +32,8 @@ describe('R5-01：总览直达路径可见相关避免事项', () => {
     const html = render(['kneeFront', 'kneeBack'], ['stationaryCycling']);
     const section = html.split('id="exercise-stationaryCycling"')[1].split('</details>')[0];
     expect(section).toContain(EXERCISE_MAP.stationaryCycling.caution!.zh);
-    expect(section).toContain(EXERCISE_MAP.stationaryCycling.sources![0]);
+    // 出处精确到原文句子：链接带文本片段
+    expect(section).toContain('href="https://www.nhs.uk/tests-and-treatments/knee-replacement/alternatives/#:~:text=');
     expect(section).toContain(REGION_MAP.kneeFront.label.zh);
     expect(section).toContain(REGION_MAP.kneeBack.label.zh);
     expect(section).not.toContain('related-avoid');

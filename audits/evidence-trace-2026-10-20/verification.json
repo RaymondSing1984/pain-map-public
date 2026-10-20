@@ -1,10 +1,10 @@
 {
   "summary": {
-    "checkedAt": "2026-10-20T06:27:28.381Z",
-    "total": 99,
-    "ok": 87,
+    "checkedAt": "2026-10-20T08:52:31.340Z",
+    "total": 593,
+    "ok": 528,
     "fail": 0,
-    "skipped": 12
+    "skipped": 65
   },
   "rows": [
     {
@@ -792,6 +792,3811 @@
       "support": "none",
       "result": "skipped",
       "detail": "无出处（support=none）"
+    },
+    {
+      "where": "redFlag/chestPain/1",
+      "source": "nhs-chest",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=you%20get%20sudden%20pain%20or%20discomfort,does%20not%20go%20away"
+    },
+    {
+      "where": "redFlag/chestPain/2",
+      "source": "nhs-chest",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=you%20get%20pain%20that%20spreads%20to,jaw%2C%20stomach%20or%20back"
+    },
+    {
+      "where": "redFlag/chestPain/3",
+      "source": "nhs-chest",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=you%20have%20chest%20pain%20and%20you,or%20short%20of%20breath"
+    },
+    {
+      "where": "redFlag/chestPain/4",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/strokeSigns/1",
+      "source": "nhs-stroke",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stroke/symptoms/#:~:text=one%20side%20of%20your%20face%20may,be%20hard%20to%20smile"
+    },
+    {
+      "where": "redFlag/strokeSigns/2",
+      "source": "nhs-stroke",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stroke/symptoms/#:~:text=weakness%20or%20numbness%20down%201%20side%20of%20your%20body"
+    },
+    {
+      "where": "redFlag/strokeSigns/3",
+      "source": "nhs-stroke",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stroke/symptoms/#:~:text=blurred%20vision%20or%20loss%20of%20sight%20in%201%20or%20both%20eyes"
+    },
+    {
+      "where": "redFlag/strokeSigns/4",
+      "source": "nhs-stroke",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stroke/symptoms/#:~:text=feeling%20dizzy%20or%20falling%20over"
+    },
+    {
+      "where": "redFlag/strokeSigns/5",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/thunderclap/1",
+      "source": "nhs-sah",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/#:~:text=gets%20a%20sudden%20headache%20that%20is,does%20not%20go%20away"
+    },
+    {
+      "where": "redFlag/thunderclap/2",
+      "source": "nice-cg150",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=headache%20reaching%20maximum%20intensity%20within%205%20minutes"
+    },
+    {
+      "where": "redFlag/feverStiffNeck/1",
+      "source": "nhs-meningitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/meningitis/#:~:text=has%20a%20stiff%20neck%20and%20cannot%20look%20at%20bright%20lights"
+    },
+    {
+      "where": "redFlag/feverStiffNeck/2",
+      "source": "nhs-meningitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/meningitis/#:~:text=has%20a%20rash%20that%20does%20not%20fade%20when%20you%20press%20it"
+    },
+    {
+      "where": "redFlag/feverStiffNeck/3",
+      "source": "nhs-meningitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/meningitis/#:~:text=has%20a%20very%20high%20or%20very,touch%2C%20or%20is%20shivery"
+    },
+    {
+      "where": "redFlag/caudaEquina/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=a%20loss%20of%20feeling%20around%20your%20genitals%20or%20anus"
+    },
+    {
+      "where": "redFlag/caudaEquina/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=changes%20in%20your%20bladder%20or%20bowels%2C,peeing%20or%20pooing%20yourself"
+    },
+    {
+      "where": "redFlag/caudaEquina/3",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=pain%2C%20tingling%2C%20weakness%20or%20numbness%20in%20both%20legs"
+    },
+    {
+      "where": "redFlag/caudaEquina/4",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=not%20being%20able%20to%20get%20or,being%20able%20to%20orgasm"
+    },
+    {
+      "where": "redFlag/caudaEquina/5",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/rapidWeakness/1",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/rapidWeakness/2",
+      "source": "nice-ng234",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_2:~:text=Treat%20this%20as%20an%20oncological%20emergency."
+    },
+    {
+      "where": "redFlag/majorTrauma/1",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%20started%20after%20a%20serious%20accident%2C%20such%20as%20a%20car%20accident"
+    },
+    {
+      "where": "redFlag/majorTrauma/2",
+      "source": "nhs-broken-wrist",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/broken-arm-or-wrist/#:~:text=your%20arm%20or%20wrist%20has%20changed,at%20an%20odd%20angle"
+    },
+    {
+      "where": "redFlag/majorTrauma/3",
+      "source": "nhs-broken-ankle",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/broken-ankle/#:~:text=your%20ankle%20is%20at%20an%20odd%20angle"
+    },
+    {
+      "where": "redFlag/pe/1",
+      "source": "nhs-pe",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/pulmonary-embolism/#:~:text=difficulty%20breathing%20that%20comes%20on%20suddenly"
+    },
+    {
+      "where": "redFlag/pe/2",
+      "source": "nhs-pe",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/pulmonary-embolism/#:~:text=chest%20pain%20that%27s%20worse%20when%20you%20breathe%20in"
+    },
+    {
+      "where": "redFlag/pe/3",
+      "source": "nhs-pe",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/pulmonary-embolism/#:~:text=You%20may%20also%20have%20pain%2C%20redness,legs%20%28usually%20the%20calf%29."
+    },
+    {
+      "where": "redFlag/pe/4",
+      "source": "nhs-pe",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/pulmonary-embolism/#:~:text=you%27re%20coughing%20up%20blood"
+    },
+    {
+      "where": "redFlag/acuteAbdomen/1",
+      "source": "nhs-stomach",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stomach-ache/#:~:text=it%20hurts%20when%20you%20touch%20your%20stomach"
+    },
+    {
+      "where": "redFlag/acuteAbdomen/2",
+      "source": "nhs-stomach",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stomach-ache/#:~:text=you%27re%20vomiting%20blood%20or%20your%20vomit%20looks%20like%20ground%20coffee"
+    },
+    {
+      "where": "redFlag/acuteAbdomen/3",
+      "source": "nhs-stomach",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stomach-ache/#:~:text=your%20poo%20is%20bloody%20or%20black%20and%20sticky%20and%20extremely%20smelly"
+    },
+    {
+      "where": "redFlag/acuteAbdomen/4",
+      "source": "nhs-stomach",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stomach-ache/#:~:text=you%20cannot%20poo%20or%20fart"
+    },
+    {
+      "where": "redFlag/rhabdo/1",
+      "source": "medlineplus-rhabdo",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/article/000473.htm#:~:text=Dark%2C%20red%2C%20or%20cola%2Dcolored%20urine"
+    },
+    {
+      "where": "redFlag/rhabdo/2",
+      "source": "medlineplus-rhabdo",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/article/000473.htm#:~:text=Decreased%20urine%20output"
+    },
+    {
+      "where": "redFlag/rhabdo/3",
+      "source": "medlineplus-rhabdo",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/article/000473.htm#:~:text=Severe%20exertion%2C%20such%20as%20marathon%20running%20or%20calisthenics"
+    },
+    {
+      "where": "redFlag/softTissueInfection/1",
+      "source": "nhs-nf",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/necrotising-fasciitis/#:~:text=you%20have%20a%20cut%20or%20wound%2C,than%20you%20would%20expect"
+    },
+    {
+      "where": "redFlag/softTissueInfection/2",
+      "source": "nhs-nf",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/necrotising-fasciitis/#:~:text=you%20have%20black%2C%20purple%20or%20grey,swollen%20area%20of%20skin"
+    },
+    {
+      "where": "redFlag/softTissueInfection/3",
+      "source": "nhs-nf",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/necrotising-fasciitis/#:~:text=Symptoms%20of%20necrotising%20fasciitis%20can%20develop,over%20a%20few%20days."
+    },
+    {
+      "where": "redFlag/hotJoint/1",
+      "source": "nhs-septic",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/septic-arthritis/#:~:text=hot%2C%20swollen%20or%20red%20skin%20over%20the%20affected%20joint"
+    },
+    {
+      "where": "redFlag/hotJoint/2",
+      "source": "nhs-septic",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/septic-arthritis/#:~:text=not%20being%20able%20to%20move%20or%20put%20weight%20on%20the%20affected%20joint"
+    },
+    {
+      "where": "redFlag/hotJoint/3",
+      "source": "nhs-septic",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/septic-arthritis/#:~:text=you%20have%20pain%20in%20a%20joint,hot%2C%20cold%20or%20shivery"
+    },
+    {
+      "where": "redFlag/systemic/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/systemic/2",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/systemic/3",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=you%27ve%20lost%20weight%20without%20trying%20to"
+    },
+    {
+      "where": "redFlag/cancerHistory/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/cancerHistory/2",
+      "source": "nice-ng234",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=past%20or%20current%20diagnosis%20of%20cancer"
+    },
+    {
+      "where": "redFlag/spinalMets/1",
+      "source": "nice-ng234",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=night%2Dtime%20back%20pain%20disturbing%20sleep"
+    },
+    {
+      "where": "redFlag/spinalMets/2",
+      "source": "nice-ng234",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=severe%20unremitting%20back%20pain"
+    },
+    {
+      "where": "redFlag/spinalMets/3",
+      "source": "nice-ng234",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_3:~:text=Seek%20advice%20through%20the%20MSCC%20coordinator%20%28within%2024%20hours%29"
+    },
+    {
+      "where": "redFlag/nightPain/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/nightPain/2",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/nightPain/3",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/neuroDeficit/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/neuroDeficit/2",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/neuroDeficit/3",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/immune/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/immune/2",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/immune/3",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/headInjury/1",
+      "source": "nice-ng232",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=any%20loss%20of%20consciousness%20because%20of%20the%20injury"
+    },
+    {
+      "where": "redFlag/headInjury/2",
+      "source": "nice-ng232",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=a%20persistent%20headache%20since%20the%20injury"
+    },
+    {
+      "where": "redFlag/headInjury/3",
+      "source": "nice-ng232",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=use%20clinical%20judgement%20about%20the%20cause,the%20need%20for%20referral"
+    },
+    {
+      "where": "redFlag/headInjury/4",
+      "source": "nice-ng232",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=any%20seizure%20since%20the%20injury"
+    },
+    {
+      "where": "redFlag/headInjury/5",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/headInjuryBloodThinner/1",
+      "source": "nice-ng232",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=current%20anticoagulant%20or%20antiplatelet%20%28except%20aspirin%20monotherapy%29%20treatment"
+    },
+    {
+      "where": "redFlag/headInjuryBloodThinner/2",
+      "source": "nhs-head-injury",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/head-injury-and-concussion/#:~:text=have%20a%20condition%20that%20thins%20your,that%20thins%20your%20blood"
+    },
+    {
+      "where": "redFlag/acuteGlaucoma/1",
+      "source": "nhs-glaucoma",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/glaucoma/#:~:text=seeing%20rainbow%2Dcoloured%20circles%20around%20bright%20lights"
+    },
+    {
+      "where": "redFlag/acuteGlaucoma/2",
+      "source": "nhs-glaucoma",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/glaucoma/#:~:text=you%20develop%20symptoms%20of%20glaucoma%20suddenly"
+    },
+    {
+      "where": "redFlag/acuteGlaucoma/3",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/progressiveHeadache/1",
+      "source": "nice-cg150",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=change%20in%20personality"
+    },
+    {
+      "where": "redFlag/progressiveHeadache/2",
+      "source": "nice-cg150",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=valsalva%20%28trying%20to%20breathe%20out%20with%20nose%20and%20mouth%20blocked%29%20or%20sneeze"
+    },
+    {
+      "where": "redFlag/progressiveHeadache/3",
+      "source": "nice-cg150",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=orthostatic%20headache%20%28headache%20that%20changes%20with%20posture%29"
+    },
+    {
+      "where": "redFlag/gca/1",
+      "source": "nhs-gca",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporal-arteritis/#:~:text=pain%20or%20tenderness%20at%20the%20side,or%20on%20the%20scalp"
+    },
+    {
+      "where": "redFlag/gca/2",
+      "source": "nhs-gca",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporal-arteritis/#:~:text=jaw%20pain%20while%20eating%20or%20talking"
+    },
+    {
+      "where": "redFlag/gca/3",
+      "source": "nhs-gca",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporal-arteritis/#:~:text=It%20can%20lead%20to%20serious%20problems,if%20not%20treated%20quickly."
+    },
+    {
+      "where": "redFlag/gca/4",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/neckTrauma/1",
+      "source": "nice-ng232",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_6_2:~:text=age%2065%20or%20over"
+    },
+    {
+      "where": "redFlag/neckTrauma/2",
+      "source": "nice-ng232",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_6_2:~:text=paraesthesia%20in%20the%20upper%20or%20lower%20limbs"
+    },
+    {
+      "where": "redFlag/neckTrauma/3",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/neckArtery/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/neckArtery/2",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/neckInfection/1",
+      "source": "nhs-epiglottitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/epiglottitis/#:~:text=drooling"
+    },
+    {
+      "where": "redFlag/neckInfection/2",
+      "source": "nhs-epiglottitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/epiglottitis/#:~:text=finding%20it%20painful%20and%20difficult%20to%20swallow"
+    },
+    {
+      "where": "redFlag/neckInfection/3",
+      "source": "nhs-tonsillitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tonsillitis/#:~:text=you%20have%20swelling%20inside%20the%20mouth%20and%20throat"
+    },
+    {
+      "where": "redFlag/cardiacExertion/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/cardiacExertion/2",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/cardiacExertion/3",
+      "source": "nhs-angina",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/angina/#:~:text=you%20get%20pain%20that%20spreads%20to,shoulder%2C%20stomach%20or%20back"
+    },
+    {
+      "where": "redFlag/aorta/1",
+      "source": "medlineplus-dissection",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/article/000181.htm#:~:text=Pain%20can%20be%20described%20as%20sharp%2C%20stabbing%2C%20tearing%2C%20or%20ripping."
+    },
+    {
+      "where": "redFlag/aorta/2",
+      "source": "medlineplus-dissection",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/article/000181.htm#:~:text=It%20is%20felt%20below%20the%20breast,or%20to%20the%20back."
+    },
+    {
+      "where": "redFlag/aorta/3",
+      "source": "nhs-aaa",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/#:~:text=have%20sudden%2C%20severe%20pain%20in%20your%20tummy%20or%20back"
+    },
+    {
+      "where": "redFlag/aorta/4",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/shoulderInjury/1",
+      "source": "nhs-dislocated-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/dislocated-shoulder/#:~:text=your%20shoulder%20looks%20out%20of%20place%20or%20has%20changed%20shape"
+    },
+    {
+      "where": "redFlag/shoulderInjury/2",
+      "source": "nhs-dislocated-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/dislocated-shoulder/#:~:text=you%20cannot%20move%20your%20arm"
+    },
+    {
+      "where": "redFlag/shoulderInjury/3",
+      "source": "nhs-dislocated-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/dislocated-shoulder/#:~:text=put%20your%20arm%20in%20a%20sling,support%20the%20affected%20arm"
+    },
+    {
+      "where": "redFlag/shoulderInjury/4",
+      "source": "nhs-dislocated-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/dislocated-shoulder/#:~:text=do%20not%20try%20to%20put%20your%20arm%20back%20in%20yourself"
+    },
+    {
+      "where": "redFlag/shoulderWeakAfterInjury/1",
+      "source": "aaos-rotator-cuff",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/rotator-cuff-tears/#:~:text=Tears%20that%20happen%20suddenly%2C%20such%20as,usually%20cause%20intense%20pain."
+    },
+    {
+      "where": "redFlag/shoulderWeakAfterInjury/2",
+      "source": "aaos-rotator-cuff",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/rotator-cuff-tears/#:~:text=Weakness%20when%20lifting%20or%20rotating%20your%20arm"
+    },
+    {
+      "where": "redFlag/bicepsRupture/1",
+      "source": "aaos-biceps-elbow",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/biceps-tendon-tear-at-the-elbow/#:~:text=There%20is%20often%20a%20pop%20at%20the%20elbow%20when%20the%20tendon%20ruptures."
+    },
+    {
+      "where": "redFlag/bicepsRupture/2",
+      "source": "aaos-biceps-elbow",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/biceps-tendon-tear-at-the-elbow/#:~:text=Visible%20bruising%20in%20the%20elbow%20and%20forearm"
+    },
+    {
+      "where": "redFlag/bicepsRupture/3",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/scaphoid/1",
+      "source": "aaos-scaphoid",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/scaphoid-fracture-of-the-wrist/#:~:text=Symptoms%20of%20a%20scaphoid%20fracture%20typically,base%20of%20the%20thumb."
+    },
+    {
+      "where": "redFlag/scaphoid/2",
+      "source": "aaos-scaphoid",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/scaphoid-fracture-of-the-wrist/#:~:text=In%20some%20cases%2C%20a%20scaphoid%20fracture,an%20X%2Dray%20right%20away."
+    },
+    {
+      "where": "redFlag/scaphoid/3",
+      "source": "aaos-scaphoid",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/scaphoid-fracture-of-the-wrist/#:~:text=An%20MRI%20can%20sometimes%20show%20a,be%20seen%20on%20X%2Dray."
+    },
+    {
+      "where": "redFlag/scaphoid/4",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/handInfection/1",
+      "source": "nhs-cellulitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cellulitis/#:~:text=You%20can%20get%20cellulitis%20on%20your,back%20of%20your%20hands."
+    },
+    {
+      "where": "redFlag/handInfection/2",
+      "source": "nhs-cellulitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cellulitis/#:~:text=a%20very%20high%20temperature%2C%20or%20you%20feel%20hot%2C%20cold%20or%20shivery"
+    },
+    {
+      "where": "redFlag/handInfection/3",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "redFlag/handBite/1",
+      "source": "nhs-bites",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/animal-and-human-bites/#:~:text=you%20were%20bitten%20by%20a%20person"
+    },
+    {
+      "where": "redFlag/handBite/2",
+      "source": "nhs-bites",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/animal-and-human-bites/#:~:text=you%20were%20bitten%20on%20your%20hands%2C%20feet%2C%20face%20or%20head"
+    },
+    {
+      "where": "redFlag/handBite/3",
+      "source": "nhs-bites",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/animal-and-human-bites/#:~:text=check%20your%20risk%20of%20getting%20tetanus%20and%20rabies"
+    },
+    {
+      "where": "redFlag/handBite/4",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "redFlag/gallbladder/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/gallbladder/2",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/gallbladder/3",
+      "source": "nhs-gallstones",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/gallstones/#:~:text=last%20longer%20than%2030%20minutes%2C%20and%20up%20to%20several%20hours"
+    },
+    {
+      "where": "redFlag/gallbladder/4",
+      "source": "nhs-gallstones",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/gallstones/#:~:text=your%20skin%20or%20the%20white%20part%20of%20your%20eyes%20looks%20yellow"
+    },
+    {
+      "where": "redFlag/kidney/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/kidney/2",
+      "source": "nhs-kidney-stones",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-stones/#:~:text=may%20come%20and%20go%20%E2%80%93%20there,when%20it%27s%20very%20severe"
+    },
+    {
+      "where": "redFlag/kidney/3",
+      "source": "nhs-kidney-infection",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-infection/#:~:text=have%20pain%20in%20the%20lower%20tummy,just%20under%20the%20ribs"
+    },
+    {
+      "where": "redFlag/shingles/1",
+      "source": "nhs-shingles",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shingles/#:~:text=The%20rash%20appears%20as%20blotches%20on,of%20your%20body%20only."
+    },
+    {
+      "where": "redFlag/shingles/2",
+      "source": "nhs-shingles",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shingles/#:~:text=This%20works%20best%20if%20you%20start,the%20shingles%20rash%20appearing."
+    },
+    {
+      "where": "redFlag/shingles/3",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/shinglesEye/1",
+      "source": "nhs-shingles",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shingles/#:~:text=the%20rash%20is%20on%20your%20eye%20or%20nose"
+    },
+    {
+      "where": "redFlag/shinglesEye/2",
+      "source": "nhs-shingles",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shingles/#:~:text=you%20have%20changes%20to%20your%20vision"
+    },
+    {
+      "where": "redFlag/fragility/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/fragility/2",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/spinalInfection/1",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/spinalInfection/2",
+      "source": "magee-opa-7",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/spinalInfection/3",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=you%20feel%20hot%2C%20cold%2C%20shivery%20or%20generally%20unwell"
+    },
+    {
+      "where": "redFlag/pregnancy/1",
+      "source": "nhs-ectopic",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ectopic-pregnancy/#:~:text=tummy%20pain%20low%20down%20on%20one%20side"
+    },
+    {
+      "where": "redFlag/pregnancy/2",
+      "source": "nhs-ectopic",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ectopic-pregnancy/#:~:text=pain%20in%20the%20tip%20of%20your%20shoulder"
+    },
+    {
+      "where": "redFlag/pregnancy/3",
+      "source": "nhs-baby-movements",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/#:~:text=your%20baby%20is%20moving%20less%20than%20usual"
+    },
+    {
+      "where": "redFlag/pregnancy/4",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/preeclampsia/1",
+      "source": "nhs-preeclampsia",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/pre-eclampsia/#:~:text=vision%20problems%2C%20such%20as%20blurred%20vision%20or%20seeing%20flashing%20lights"
+    },
+    {
+      "where": "redFlag/preeclampsia/2",
+      "source": "nhs-preeclampsia",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/pre-eclampsia/#:~:text=sudden%20swelling%20of%20the%20face%2C%20hands%20or%20feet"
+    },
+    {
+      "where": "redFlag/preeclampsia/3",
+      "source": "nhs-preeclampsia",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/pre-eclampsia/#:~:text=Pre%2Declampsia%20is%20most%20likely%20from%2020,any%20point%20in%20pregnancy."
+    },
+    {
+      "where": "redFlag/appendicitis/1",
+      "source": "nhs-appendicitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/appendicitis/#:~:text=After%20a%20few%20hours%20the%20pain,abdomen%2C%20and%20gets%20worse."
+    },
+    {
+      "where": "redFlag/appendicitis/2",
+      "source": "nhs-appendicitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/appendicitis/#:~:text=feeling%20or%20being%20sick%2C%20or%20loss%20of%20appetite"
+    },
+    {
+      "where": "redFlag/appendicitis/3",
+      "source": "nhs-appendicitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/appendicitis/#:~:text=moves%20to%20the%20lower%20right%20side%20of%20your%20abdomen"
+    },
+    {
+      "where": "redFlag/hernia/1",
+      "source": "nhs-hernia",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hernia/#:~:text=pain%20in%20or%20around%20the%20hernia"
+    },
+    {
+      "where": "redFlag/hernia/2",
+      "source": "nhs-hernia",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hernia/#:~:text=you%20feel%20sick%20%28nausea%29%20or%20you%27re%20being%20sick%20%28vomiting%29"
+    },
+    {
+      "where": "redFlag/testicular/1",
+      "source": "nhs-testicle-pain",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/symptoms/testicle-pain/#:~:text=sudden%2C%20severe%20pain%20in%20a%20testicle"
+    },
+    {
+      "where": "redFlag/testicular/2",
+      "source": "nhs-testicle-pain",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/symptoms/testicle-pain/#:~:text=testicle%20pain%20along%20with%20feeling%20sick%2C,pain%20in%20your%20tummy"
+    },
+    {
+      "where": "redFlag/testicular/3",
+      "source": "medlineplus-torsion",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/article/000517.htm#:~:text=If%20it%20is%20performed%20within%206,testicle%20can%20be%20saved."
+    },
+    {
+      "where": "redFlag/ovarianTorsion/1",
+      "source": "nhs-ovarian-cyst",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ovarian-cyst/#:~:text=you%20have%20sudden%2C%20severe%20pelvic%20pain"
+    },
+    {
+      "where": "redFlag/ovarianTorsion/2",
+      "source": "nhs-ovarian-cyst",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ovarian-cyst/#:~:text=An%20ovarian%20cyst%20usually%20only%20causes,very%20large%20or%20twists"
+    },
+    {
+      "where": "redFlag/hipFracture/1",
+      "source": "nhs-broken-hip",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/broken-hip/#:~:text=you%20have%20severe%20hip%20pain%20after%20a%20fall%20or%20injury"
+    },
+    {
+      "where": "redFlag/hipFracture/2",
+      "source": "nhs-broken-hip",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/broken-hip/#:~:text=you%27re%20unable%20to%20walk%20or%20put%20weight%20on%20your%20leg"
+    },
+    {
+      "where": "redFlag/hipFracture/3",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/hipFractureWalk/1",
+      "source": "nhs-broken-hip",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/broken-hip/#:~:text=you%20have%20severe%20hip%20pain%20after%20a%20fall%20or%20injury"
+    },
+    {
+      "where": "redFlag/childLimp/1",
+      "source": "aaos-scfe",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/slipped-capital-femoral-epiphysis-scfe/#:~:text=Will%20usually%20have%20occasional%20pain%20in,usually%20worsens%20with%20activity"
+    },
+    {
+      "where": "redFlag/childLimp/2",
+      "source": "aaos-scfe",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/slipped-capital-femoral-epiphysis-scfe/#:~:text=May%20walk%20or%20run%20with%20a%20limp%20after%20a%20period%20of%20activity"
+    },
+    {
+      "where": "redFlag/childLimp/3",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/childFeverLimp/1",
+      "source": "nhs-septic",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/septic-arthritis/#:~:text=not%20being%20able%20to%20move%20or%20put%20weight%20on%20the%20affected%20joint"
+    },
+    {
+      "where": "redFlag/childFeverLimp/2",
+      "source": "nhs-septic",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/septic-arthritis/#:~:text=a%20high%20temperature%20%28fever%29%20%E2%80%93%20although%20not%20everyone%20has%20one."
+    },
+    {
+      "where": "redFlag/dvt/1",
+      "source": "nhs-dvt",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/#:~:text=throbbing%20pain%20in%201%20leg%20%28rarely,the%20calf%20or%20thigh"
+    },
+    {
+      "where": "redFlag/dvt/2",
+      "source": "nhs-dvt",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/#:~:text=swelling%20in%201%20leg%20%28rarely%20both%20legs%29"
+    },
+    {
+      "where": "redFlag/dvt/3",
+      "source": "nhs-dvt",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/#:~:text=take%20the%20combined%20contraceptive%20pill%20or%20use%20contraception%20that%20contains%20oestrogen"
+    },
+    {
+      "where": "redFlag/compartment/1",
+      "source": "aaos-compartment",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/compartment-syndrome/#:~:text=The%20pain%20is%20more%20intense%20than,from%20the%20injury%20itself."
+    },
+    {
+      "where": "redFlag/compartment/2",
+      "source": "aaos-compartment",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/compartment-syndrome/#:~:text=Numbness%20or%20paralysis%20are%20late%20signs%20of%20compartment%20syndrome."
+    },
+    {
+      "where": "redFlag/compartment/3",
+      "source": "nhs-compartment",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/compartment-syndrome/#:~:text=severe%20pain%20in%20a%20muscle%20%E2%80%93,worse%20when%20stretching%20it"
+    },
+    {
+      "where": "redFlag/compartment/4",
+      "source": "magee-opa-7",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "redFlag/coldLimb/1",
+      "source": "nhs-pad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=If%20your%20symptoms%20develop%20quickly%2C%20or,problem%20requiring%20immediate%20treatment."
+    },
+    {
+      "where": "redFlag/kneeInjury/1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20locks%2C%20gives%20way%20or%20painfully%20clicks"
+    },
+    {
+      "where": "redFlag/kneeInjury/2",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=you%20cannot%20move%20your%20knee%20or%20put%20any%20weight%20on%20it"
+    },
+    {
+      "where": "redFlag/kneeInjury/3",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20is%20badly%20swollen%20or%20has%20changed%20shape"
+    },
+    {
+      "where": "redFlag/kneeInjury/4",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "redFlag/ankleInjury/1",
+      "source": "aaos-ankle",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=If%20you%20have%20difficulty%20bearing%20weight%2C,rule%20out%20a%20fracture."
+    },
+    {
+      "where": "redFlag/ankleInjury/2",
+      "source": "nhs-broken-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/broken-ankle/#:~:text=your%20toes%20look%20blue%20or%20white%2C%20or%20feel%20numb"
+    },
+    {
+      "where": "redFlag/ankleInjury/3",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "redFlag/achillesRupture/1",
+      "source": "aaos-achilles",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendon-rupture-tear/#:~:text=When%20an%20Achilles%20tendon%20tears%2C%20you%20may%20hear%20a%20popping%20noise."
+    },
+    {
+      "where": "redFlag/achillesRupture/2",
+      "source": "aaos-achilles",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendon-rupture-tear/#:~:text=You%20may%20find%20you%20are%20unable,of%20the%20injured%20leg."
+    },
+    {
+      "where": "redFlag/achillesRupture/3",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "redFlag/stressFracture/1",
+      "source": "aaos-stress",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/stress-fractures/#:~:text=When%20a%20bone%20stress%20injury%20begins%2C,spot%20along%20your%20bone."
+    },
+    {
+      "where": "redFlag/stressFracture/2",
+      "source": "aaos-stress",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/stress-fractures/#:~:text=This%20pain%20usually%20goes%20away%20with%20rest."
+    },
+    {
+      "where": "redFlag/stressFracture/3",
+      "source": "aaos-shin",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shin-splints/#:~:text=If%20your%20shin%20splints%20are%20not,have%20a%20stress%20fracture."
+    },
+    {
+      "where": "redFlag/diabeticFoot/1",
+      "source": "nice-ng19",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_7_2:~:text=Think%20about%20acute%20Charcot%20arthropathy%20even,pain%20is%20not%20reported."
+    },
+    {
+      "where": "redFlag/diabeticFoot/2",
+      "source": "nice-ng19",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_7_2:~:text=Suspect%20acute%20Charcot%20arthropathy%20if%20there%20is%20redness%2C%20warmth%2C%20swelling%20or%20deformity"
+    },
+    {
+      "where": "redFlag/diabeticFoot/3",
+      "source": "nice-ng19",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_7_3:~:text=Offer%20non%2Dweight%2Dbearing%20treatment%20until%20definitive%20treatment%20can%20be%20started"
+    },
+    {
+      "where": "redFlag/diabeticFoot/4",
+      "source": "nice-ng19",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_4_1:~:text=Ulceration%20with%20fever%20or%20any%20signs%20of%20sepsis."
+    },
+    {
+      "where": "exercise/quadSet/movement/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Tighten%20your%20thigh%20muscle%20and%20gently,knee%20into%20the%20bed."
+    },
+    {
+      "where": "exercise/quadSet/movement/2",
+      "source": "cuh-early-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/our-services/physiotherapy-outpatients/outpatient-physio-resources/resources/knee/early-knee-exercises/#:~:text=hold%20the%20contraction%20for%205%20to%208%20seconds%20and"
+    },
+    {
+      "where": "exercise/quadSet/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/quadSet/caution/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20locks%2C%20gives%20way%20or%20painfully%20clicks"
+    },
+    {
+      "where": "exercise/quadSet/caution/2",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=you%20cannot%20move%20your%20knee%20or%20put%20any%20weight%20on%20it"
+    },
+    {
+      "where": "exercise/quadSet/caution/3",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
+    },
+    {
+      "where": "exercise/quadSet/caution/4",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
+    },
+    {
+      "where": "exercise/seatedKneeExtension/movement/1",
+      "source": "aaos-prog-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=Sit%20up%20straight%20on%20a%20chair%20or%20bench."
+    },
+    {
+      "where": "exercise/seatedKneeExtension/movement/2",
+      "source": "cuh-early-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/our-services/physiotherapy-outpatients/outpatient-physio-resources/resources/knee/early-knee-exercises/#:~:text=In%20a%20sitting%20position%20fully%20straighten%20the%20knee%2C"
+    },
+    {
+      "where": "exercise/seatedKneeExtension/movement/3",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/seatedKneeExtension/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/seatedKneeExtension/caution/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20locks%2C%20gives%20way%20or%20painfully%20clicks"
+    },
+    {
+      "where": "exercise/seatedKneeExtension/caution/2",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=you%20cannot%20move%20your%20knee%20or%20put%20any%20weight%20on%20it"
+    },
+    {
+      "where": "exercise/seatedKneeExtension/caution/3",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
+    },
+    {
+      "where": "exercise/seatedKneeExtension/caution/4",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
+    },
+    {
+      "where": "exercise/miniSquat/movement/1",
+      "source": "nhs-ex-strength",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/strength-exercises/#:~:text=Rest%20your%20hands%20on%20the%20back,your%20feet%20hip%2Dwidth%20apart."
+    },
+    {
+      "where": "exercise/miniSquat/movement/2",
+      "source": "nhs-ex-strength",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/strength-exercises/#:~:text=Slowly%20bend%20your%20knees%20as%20far,keeping%20them%20facing%20forwards."
+    },
+    {
+      "where": "exercise/miniSquat/movement/3",
+      "source": "cuh-early-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/our-services/physiotherapy-outpatients/outpatient-physio-resources/resources/knee/early-knee-exercises/#:~:text=Start%20with%20a%20smaller%20squat"
+    },
+    {
+      "where": "exercise/miniSquat/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/miniSquat/caution/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20locks%2C%20gives%20way%20or%20painfully%20clicks"
+    },
+    {
+      "where": "exercise/miniSquat/caution/2",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=you%20cannot%20move%20your%20knee%20or%20put%20any%20weight%20on%20it"
+    },
+    {
+      "where": "exercise/miniSquat/caution/3",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
+    },
+    {
+      "where": "exercise/miniSquat/caution/4",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
+    },
+    {
+      "where": "exercise/hamstringCurl/movement/1",
+      "source": "aaos-prog-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=Hold%20onto%20the%20back%20of%20a%20chair%20or%20a%20wall%20for%20balance."
+    },
+    {
+      "where": "exercise/hamstringCurl/movement/2",
+      "source": "aaos-prog-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=Bend%20your%20affected%20knee%20and%20raise,as%20possible%20without%20pain."
+    },
+    {
+      "where": "exercise/hamstringCurl/movement/3",
+      "source": "aaos-prog-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=Flex%20your%20foot%20and%20keep%20your%20knees%20close%20together."
+    },
+    {
+      "where": "exercise/hamstringCurl/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/hamstringCurl/caution/1",
+      "source": "nhs-dvt",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/#:~:text=throbbing%20pain%20in%201%20leg%20%28rarely,the%20calf%20or%20thigh"
+    },
+    {
+      "where": "exercise/abdominalBrace/movement/1",
+      "source": "aaos-prog-spine",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Tighten%20your%20abdominal%20muscles%20so%20that,waistband%20%28toward%20the%20floor%29."
+    },
+    {
+      "where": "exercise/abdominalBrace/movement/2",
+      "source": "cuh-back-mobility",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/#:~:text=Breathe%20normally%20and%20do%20not%20allow%20your%20back%20to%20arch%20off%20floor."
+    },
+    {
+      "where": "exercise/abdominalBrace/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/abdominalBrace/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/modifiedSidePlank/movement/1",
+      "source": "aaos-prog-spine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Your%20elbow%20should%20be%20directly%20under,in%20front%20of%20you."
+    },
+    {
+      "where": "exercise/modifiedSidePlank/movement/2",
+      "source": "aaos-prog-spine",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Tighten%20your%20abdominal%20muscles%20and%20raise%20your%20hip%20off%20of%20the%20floor."
+    },
+    {
+      "where": "exercise/modifiedSidePlank/dose/1",
+      "source": "aaos-prog-spine",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Keep%20your%20body%20straight%20and%20hold%20this%20position%20for%2015%20seconds."
+    },
+    {
+      "where": "exercise/modifiedSidePlank/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/stationaryCycling/movement/1",
+      "source": "nhs-knee-replacement-alt",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/tests-and-treatments/knee-replacement/alternatives/#:~:text=low%2Dimpact%20exercise%20such%20as%20swimming%2C%20walking,strengthening%20in%20the%20knee"
+    },
+    {
+      "where": "exercise/stationaryCycling/movement/2",
+      "source": "nice-ng226",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#:~:text=offer%20therapeutic%20exercise%20tailored%20to%20their,strengthening%2C%20general%20aerobic%20fitness%29"
+    },
+    {
+      "where": "exercise/stationaryCycling/dose/1",
+      "source": "aaos-prog-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=warm%20up%20with%205%20to%2010,riding%20a%20stationary%20bicycle"
+    },
+    {
+      "where": "exercise/stationaryCycling/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/upperTrapStretch/movement/1",
+      "source": "nhs-ex-flexibility",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/#:~:text=hold%20your%20left%20shoulder%20down%20with%20your%20right%20hand"
+    },
+    {
+      "where": "exercise/upperTrapStretch/movement/2",
+      "source": "nhs-ex-flexibility",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/#:~:text=Slowly%20tilt%20your%20head%20to%20the%20right%20while%20holding%20your%20shoulder%20down."
+    },
+    {
+      "where": "exercise/upperTrapStretch/movement/3",
+      "source": "cuh-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/#:~:text=Do%20not%20pull%20on%20the%20head%20with%20the%20right%2Fleft%20hand."
+    },
+    {
+      "where": "exercise/upperTrapStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/upperTrapStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/upperTrapStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/upperTrapStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/upperTrapStretch/dose/5",
+      "source": "nhs-ex-flexibility",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/#:~:text=Hold%20each%20stretch%20for%205%20seconds,times%20on%20each%20side."
+    },
+    {
+      "where": "exercise/upperTrapStretch/caution/1",
+      "source": "cuh-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/#:~:text=Stop%20this%20exercise%20if%20dizziness%20occurs."
+    },
+    {
+      "where": "exercise/levatorStretch/movement/1",
+      "source": "cuh-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/#:~:text=With%20the%20right%2Fleft%20hand%2C%20grasp%20the,a%20stretch%20is%20felt."
+    },
+    {
+      "where": "exercise/levatorStretch/movement/2",
+      "source": "cuh-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/#:~:text=Do%20not%20pull%20the%20head%20with%20the%20left%2Fright%20hand."
+    },
+    {
+      "where": "exercise/levatorStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/levatorStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/levatorStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/levatorStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/chinTuck/movement/1",
+      "source": "cuh-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/#:~:text=pull%20your%20chin%20in%2C%20keeping%20your,tipping%20your%20head%20forwards%29"
+    },
+    {
+      "where": "exercise/chinTuck/movement/2",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/chinTuck/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/scaleneStretch/movement/1",
+      "source": "cuh-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/#:~:text=With%20the%20right%2Fleft%20hand%2C%20grasp%20the%20chair%20or%20sit%20on%20the%20hand."
+    },
+    {
+      "where": "exercise/scaleneStretch/movement/2",
+      "source": "cuh-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/#:~:text=Take%20the%20head%20backwards%20slightly%2C%20take,head%20to%20the%20right%2Fleft."
+    },
+    {
+      "where": "exercise/scaleneStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/scaleneStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/scaleneStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/scaleneStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/scaleneStretch/caution/1",
+      "source": "cuh-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/#:~:text=Stop%20this%20exercise%20if%20dizziness%20occurs."
+    },
+    {
+      "where": "exercise/neckRom/movement/1",
+      "source": "nhsinform-ex-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=slowly%20turn%20your%20head%20to%20one%20side%20as%20far%20as%20is%20comfortable"
+    },
+    {
+      "where": "exercise/neckRom/movement/2",
+      "source": "nhsinform-ex-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=slowly%20tilt%20your%20head%20towards%20one%20shoulder%20as%20far%20as%20is%20comfortable"
+    },
+    {
+      "where": "exercise/neckRom/movement/3",
+      "source": "nhsinform-ex-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=Facing%20forwards%2C%20bring%20your%20chin%20down%20towards%20your%20chest."
+    },
+    {
+      "where": "exercise/neckRom/movement/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/neckRom/dose/1",
+      "source": "nhsinform-ex-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=It%E2%80%99s%20better%20to%20do%20small%20amounts%20throughout%20the%20day."
+    },
+    {
+      "where": "exercise/neckRom/dose/2",
+      "source": "nhsinform-ex-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=Over%20time%20you%20can%20try%20to,do%20to%20around%2010."
+    },
+    {
+      "where": "exercise/neckRom/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/suboccipitalRelease/movement/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/suboccipitalRelease/movement/2",
+      "source": "nhs-tth",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=try%20doing%20activities%20to%20help%20you%20relax%20like%20exercise%2C%20yoga%20and%20massage"
+    },
+    {
+      "where": "exercise/suboccipitalRelease/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/suboccipitalRelease/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/jawRelax/movement/1",
+      "source": "nhs-tmd",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=do%20not%20clench%20your%20teeth%20%E2%80%93,teeth%20should%20be%20apart"
+    },
+    {
+      "where": "exercise/jawRelax/movement/2",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=massage%20the%20painful%20jaw%20muscles"
+    },
+    {
+      "where": "exercise/jawRelax/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/jawRelax/caution/1",
+      "source": "nhs-tmd",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/#:~:text=you%20have%20pain%20or%20tenderness%20at,or%20on%20the%20scalp"
+    },
+    {
+      "where": "exercise/jawRelax/caution/2",
+      "source": "nhs-gca",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/temporal-arteritis/#:~:text=pain%20or%20tenderness%20at%20the%20side,or%20on%20the%20scalp"
+    },
+    {
+      "where": "exercise/doorwayStretch/movement/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/doorwayStretch/movement/2",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/doorwayStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/doorwayStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/doorwayStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/doorwayStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/doorwayStretch/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/scapularSqueeze/movement/1",
+      "source": "cuh-shoulder-strength",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/shoulder-strengthening-exercises/#:~:text=Sit%20tall%2C%20gently%20pull%20your%20shoulder%20blades%20back%20and%20down."
+    },
+    {
+      "where": "exercise/scapularSqueeze/movement/2",
+      "source": "aaos-prog-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=Attach%20the%20loop%20to%20a%20doorknob%20or%20other%20stable%20object."
+    },
+    {
+      "where": "exercise/scapularSqueeze/movement/3",
+      "source": "aaos-prog-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=Keep%20your%20arm%20close%20to%20your,your%20elbow%20straight%20back."
+    },
+    {
+      "where": "exercise/scapularSqueeze/movement/4",
+      "source": "aaos-prog-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=Squeeze%20your%20shoulder%20blades%20together%20as%20you%20pull."
+    },
+    {
+      "where": "exercise/scapularSqueeze/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/pendulum/movement/1",
+      "source": "nhsinform-ex-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=lean%20forward%20so%20that%20one%20arm%20hangs%20straight%20down"
+    },
+    {
+      "where": "exercise/pendulum/movement/2",
+      "source": "nhsinform-ex-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=Place%20your%20other%20hand%20on%20the%20table%20or%20chair%20for%20support."
+    },
+    {
+      "where": "exercise/pendulum/movement/3",
+      "source": "aaos-prog-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=Let%20your%20other%20arm%20hang%20freely%20at%20your%20side."
+    },
+    {
+      "where": "exercise/pendulum/movement/4",
+      "source": "aaos-prog-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=Gently%20swing%20your%20arm%20forward%20and,in%20a%20circular%20motion."
+    },
+    {
+      "where": "exercise/pendulum/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/externalRotation/movement/1",
+      "source": "aaos-prog-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=Keeping%20your%20elbow%20close%20to%20your%20side%2C%20slowly%20rotate%20your%20arm%20outward."
+    },
+    {
+      "where": "exercise/externalRotation/movement/2",
+      "source": "aaos-prog-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=Keep%20your%20elbow%20against%20your%20side,to%20a%20vertical%20position."
+    },
+    {
+      "where": "exercise/externalRotation/movement/3",
+      "source": "aaos-prog-shoulder",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=Slowly%20lower%20the%20weight%20to%20the,a%20count%20of%205."
+    },
+    {
+      "where": "exercise/externalRotation/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/crossBody/movement/1",
+      "source": "aaos-prog-shoulder",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=gently%20pull%20one%20arm%20across%20your,at%20your%20upper%20arm"
+    },
+    {
+      "where": "exercise/crossBody/movement/2",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/crossBody/movement/3",
+      "source": "aaos-prog-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=You%20should%20feel%20this%20stretch%20at%20the%20back%20of%20your%20shoulder"
+    },
+    {
+      "where": "exercise/crossBody/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/crossBody/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/crossBody/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/crossBody/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/crossBody/caution/1",
+      "source": "aaos-prog-shoulder",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/rotator-cuff-and-shoulder-conditioning-program/#:~:text=You%20should%20not%20feel%20pain%20during%20an%20exercise."
+    },
+    {
+      "where": "exercise/wallSlide/movement/1",
+      "source": "nhsinform-ex-shoulder",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=Stand%20facing%20a%20wall%20with%20your,angles%20out%20in%20front."
+    },
+    {
+      "where": "exercise/wallSlide/movement/2",
+      "source": "nhsinform-ex-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=then%20slowly%20raise%20both%20arms%20upwards"
+    },
+    {
+      "where": "exercise/wallSlide/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/thoracicExtension/movement/1",
+      "source": "cuh-thoracic",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/thoracic-spine-exercises/#:~:text=Gently%20lean%20backwards%20so%20that%20the,of%20the%20chair%20extends."
+    },
+    {
+      "where": "exercise/thoracicExtension/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/thoracicExtension/caution/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/latStretch/movement/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/latStretch/movement/2",
+      "source": "cuh-thoracic",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/thoracic-spine-exercises/#:~:text=Let%20your%20arms%20slide%20along%20the%20floor%20as%20far%20as%20possible."
+    },
+    {
+      "where": "exercise/latStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/latStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/latStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/latStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/latStretch/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/bicepsStretch/movement/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/bicepsStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/bicepsStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/bicepsStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/bicepsStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/tricepsStretch/movement/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/tricepsStretch/movement/2",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/tricepsStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/tricepsStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/tricepsStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/tricepsStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/tricepsStretch/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/wristExtensorStretch/movement/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/wristExtensorStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/wristExtensorStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/wristExtensorStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/wristExtensorStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/wristExtensorStretch/caution/1",
+      "source": "nhs-tennis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=stretching%20and%20strengthening%20exercises%20for%20your%20wrist%20and%20forearm"
+    },
+    {
+      "where": "exercise/wristExtensorStretch/caution/2",
+      "source": "jospt-elbow-2022",
+      "support": "guideline",
+      "result": "skipped",
+      "detail": "页面有机器人验证，未自动核对",
+      "link": "https://www.jospt.org/doi/10.2519/jospt.2022.0302"
+    },
+    {
+      "where": "exercise/wristFlexorStretch/movement/1",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/wristFlexorStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/wristFlexorStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/wristFlexorStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/wristFlexorStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/wristExtensionStrength/movement/1",
+      "source": "nhsinform-ex-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=Hold%20a%20small%20weight%20such%20as,hand%20you%20are%20exercising"
+    },
+    {
+      "where": "exercise/wristExtensionStrength/movement/2",
+      "source": "nhsinform-ex-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=Use%20your%20opposite%20hand%20raise%20your,far%20as%20you%20can."
+    },
+    {
+      "where": "exercise/wristExtensionStrength/movement/3",
+      "source": "nhsinform-ex-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=slowly%20bend%2Fcontrol%20your%20wrist%20down%20as,of%20the%20other%20hand"
+    },
+    {
+      "where": "exercise/wristExtensionStrength/movement/4",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/wristExtensionStrength/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/wristExtensionStrength/caution/1",
+      "source": "nhsinform-ex-tennis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
+    },
+    {
+      "where": "exercise/wristExtensionStrength/caution/2",
+      "source": "nhsinform-ex-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
+    },
+    {
+      "where": "exercise/wristFlexionStrength/movement/1",
+      "source": "nhsinform-ex-golfers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Start%20with%20your%20arm%20supported%20on,facing%20towards%20the%20ceiling"
+    },
+    {
+      "where": "exercise/wristFlexionStrength/movement/2",
+      "source": "nhsinform-ex-golfers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Hold%20a%20small%20weight%20such%20as,hand%20you%20are%20exercising"
+    },
+    {
+      "where": "exercise/wristFlexionStrength/movement/3",
+      "source": "nhsinform-ex-golfers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Then%20slowly%20bend%2Fcontrol%20your%20wrist%20down,of%20the%20other%20hand."
+    },
+    {
+      "where": "exercise/wristFlexionStrength/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/wristFlexionStrength/caution/1",
+      "source": "nhsinform-ex-golfers",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
+    },
+    {
+      "where": "exercise/wristFlexionStrength/caution/2",
+      "source": "nhsinform-ex-golfers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
+    },
+    {
+      "where": "exercise/walking/movement/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=stay%20active%20and%20try%20to%20continue%20with%20your%20daily%20activities"
+    },
+    {
+      "where": "exercise/walking/movement/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=do%20not%20stay%20in%20bed%20for%20long%20periods%20of%20time"
+    },
+    {
+      "where": "exercise/walking/movement/3",
+      "source": "nhs-walking",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/walking-for-health/#:~:text=A%20brisk%2010%2Dminute%20daily%20walk%20has%20lots%20of%20health%20benefits"
+    },
+    {
+      "where": "exercise/walking/movement/4",
+      "source": "nhs-activity-adults",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/#:~:text=break%20up%20long%20periods%20of%20not%20moving%20with%20some%20activity"
+    },
+    {
+      "where": "exercise/walking/dose/1",
+      "source": "nhs-activity-adults",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/#:~:text=do%20at%20least%20150%20minutes%20of%20moderate%20intensity%20activity%20a%20week"
+    },
+    {
+      "where": "exercise/heat/movement/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=use%20a%20heat%20pack%20%28or%20hot,stiffness%20or%20muscle%20spasms"
+    },
+    {
+      "where": "exercise/heat/movement/2",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=a%20hot%20water%20bottle%20wrapped%20in,3%20times%20a%20day"
+    },
+    {
+      "where": "exercise/heat/movement/3",
+      "source": "nhs-sprains",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=try%20to%20avoid%20heat%20%28such%20as,first%20couple%20of%20days"
+    },
+    {
+      "where": "exercise/heat/movement/4",
+      "source": "peace-love-2020",
+      "support": "guideline",
+      "result": "skipped",
+      "detail": "页面有机器人验证，未自动核对",
+      "link": "https://bjsm.bmj.com/content/54/2/72"
+    },
+    {
+      "where": "exercise/heat/movement/5",
+      "source": "nhs-septic",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/septic-arthritis/#:~:text=hot%2C%20swollen%20or%20red%20skin%20over%20the%20affected%20joint"
+    },
+    {
+      "where": "exercise/heat/movement/6",
+      "source": "nhs-septic",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/septic-arthritis/#:~:text=who%20have%20an%20artificial%20joint%2C%20such%20as%20a%20knee%20or%20hip%20replacement"
+    },
+    {
+      "where": "exercise/heat/dose/1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=a%20hot%20water%20bottle%20wrapped%20in,3%20times%20a%20day"
+    },
+    {
+      "where": "exercise/heat/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/ballRelease/movement/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/ballRelease/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/ballRelease/caution/1",
+      "source": "nhs-dvt",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/#:~:text=throbbing%20pain%20in%201%20leg%20%28rarely,the%20calf%20or%20thigh"
+    },
+    {
+      "where": "exercise/ballRelease/caution/2",
+      "source": "leap-2018",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/29720374/#:~:text=a%20programme%20of%20load%20management%20education%20plus%20exercise"
+    },
+    {
+      "where": "exercise/catCow/movement/1",
+      "source": "nhsinform-ex-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Gently%20pull%20your%20spine%20upwards.%20Tilt,at%20the%20same%20time."
+    },
+    {
+      "where": "exercise/catCow/movement/2",
+      "source": "nhsinform-ex-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Now%20push%20your%20chest%20towards%20the,gently%20towards%20the%20ceiling."
+    },
+    {
+      "where": "exercise/catCow/movement/3",
+      "source": "cuh-thoracic",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/thoracic-spine-exercises/#:~:text=Arch%20your%20spine%20upwards%20while%20letting,down%20between%20your%20arms."
+    },
+    {
+      "where": "exercise/catCow/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/catCow/caution/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/catCow/caution/2",
+      "source": "nhsinform-ex-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain."
+    },
+    {
+      "where": "exercise/kneeToChest/movement/1",
+      "source": "nhsinform-ex-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Lying%20on%20your%20back%2C%20bring%20one%20knee%20up%20towards%20your%20chest."
+    },
+    {
+      "where": "exercise/kneeToChest/movement/2",
+      "source": "nhsinform-ex-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=You%20can%20place%20the%20hands%20over,stretch%20a%20little%20deeper."
+    },
+    {
+      "where": "exercise/kneeToChest/movement/3",
+      "source": "aaos-prog-spine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Repeat%20on%20the%20other%20side%2C%20then%20pull%20both%20legs%20in%20together."
+    },
+    {
+      "where": "exercise/kneeToChest/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/kneeToChest/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/kneeToChest/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/kneeToChest/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/kneeToChest/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/kneeToChest/caution/2",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/kneeToChest/caution/3",
+      "source": "nhsinform-ex-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain."
+    },
+    {
+      "where": "exercise/kneeToChest/caution/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/pelvicTilt/movement/1",
+      "source": "cuh-back-mobility",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/#:~:text=Gently%20flatten%20your%20back%20into%20the%20floor%20by%20tilting%20your%20pelvis%20backwards"
+    },
+    {
+      "where": "exercise/pelvicTilt/movement/2",
+      "source": "cuh-back-mobility",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/#:~:text=Gently%20tighten%20your%20abdominal%20muscles%20by,tummy%20up%20and%20inwards"
+    },
+    {
+      "where": "exercise/pelvicTilt/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/birdDog/movement/1",
+      "source": "aaos-prog-spine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Begin%20on%20your%20hands%20and%20knees,directly%20over%20your%20knees."
+    },
+    {
+      "where": "exercise/birdDog/movement/2",
+      "source": "aaos-prog-spine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Slowly%20lift%20and%20extend%20the%20opposite%20leg%20straight%20out%20from%20your%20hip."
+    },
+    {
+      "where": "exercise/birdDog/movement/3",
+      "source": "aaos-prog-spine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Keep%20your%20stomach%20muscles%20tight%20and%20your%20back%20flat%20to%20stay%20balanced."
+    },
+    {
+      "where": "exercise/birdDog/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/birdDog/caution/1",
+      "source": "aaos-prog-spine",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Hold%20until%20you%20feel%20balanced."
+    },
+    {
+      "where": "exercise/sideBend/movement/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/sideBend/movement/2",
+      "source": "nhs-ex-flexibility",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/#:~:text=Slide%20your%20left%20arm%20down%20your%20side%20as%20far%20as%20is%20comfortable."
+    },
+    {
+      "where": "exercise/sideBend/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/sideBend/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/sideBend/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/sideBend/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/bridge/movement/1",
+      "source": "nhsinform-ex-hip",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-hip-problems/#:~:text=Using%20your%20arms%20for%20support%2C%20slowly,up%20towards%20the%20ceiling."
+    },
+    {
+      "where": "exercise/bridge/movement/2",
+      "source": "aaos-prog-spine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=lift%20your%20pelvis%20so%20that%20your,shoulders%20to%20your%20knees"
+    },
+    {
+      "where": "exercise/bridge/movement/3",
+      "source": "cuh-hip-strength",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/hip-strengthening-exercises/#:~:text=Squeeze%20your%20buttocks%20together%20and%20lift%20your%20bottom%20off%20the%20floor."
+    },
+    {
+      "where": "exercise/bridge/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/clamshell/movement/1",
+      "source": "aaos-prog-hip",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/hip-conditioning-program/#:~:text=Keeping%20your%20feet%20together%2C%20slowly%20lift,without%20moving%20your%20pelvis."
+    },
+    {
+      "where": "exercise/clamshell/movement/2",
+      "source": "cuh-hip-strength",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/hip-strengthening-exercises/#:~:text=Keep%20your%20heels%20together%20and%20lift,off%20the%20other%20one"
+    },
+    {
+      "where": "exercise/clamshell/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/sideLegRaise/movement/1",
+      "source": "cuh-hip-strength",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/hip-strengthening-exercises/#:~:text=Lie%20on%20your%20side%20with%20your,straight%20and%20pelvis%20square."
+    },
+    {
+      "where": "exercise/sideLegRaise/movement/2",
+      "source": "cuh-hip-strength",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/hip-strengthening-exercises/#:~:text=Lift%20the%20straight%20leg%20keeping%20the%20toes%20pointing%20forwards."
+    },
+    {
+      "where": "exercise/sideLegRaise/movement/3",
+      "source": "aaos-prog-hip",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/hip-conditioning-program/#:~:text=The%20outside%20of%20your%20thigh%20should%20be%20lifted%20toward%20the%20ceiling."
+    },
+    {
+      "where": "exercise/sideLegRaise/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/figure4/movement/1",
+      "source": "nhs-ex-cooldown",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/#:~:text=Cross%20your%20right%20leg%20over%20your%20left%20thigh."
+    },
+    {
+      "where": "exercise/figure4/movement/2",
+      "source": "nhs-ex-cooldown",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/#:~:text=Grasp%20the%20back%20of%20your%20left%20thigh%20with%20both%20hands."
+    },
+    {
+      "where": "exercise/figure4/movement/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/figure4/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/figure4/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/figure4/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/figure4/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/figure4/caution/1",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/figure4/caution/2",
+      "source": "leap-2018",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/29720374/#:~:text=a%20programme%20of%20load%20management%20education%20plus%20exercise"
+    },
+    {
+      "where": "exercise/hipFlexorStretch/movement/1",
+      "source": "cuh-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella/#:~:text=In%20half%20kneeling%20with%20the%20leg,front%20of%20your%20thigh."
+    },
+    {
+      "where": "exercise/hipFlexorStretch/movement/2",
+      "source": "cuh-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella/#:~:text=Rotate%20your%20pelvis%20backwards%20to%20increase%20the%20stretch."
+    },
+    {
+      "where": "exercise/hipFlexorStretch/movement/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/hipFlexorStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/hipFlexorStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/hipFlexorStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/hipFlexorStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/tflStretch/movement/1",
+      "source": "aaos-prog-hip",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/hip-conditioning-program/#:~:text=Cross%20the%20leg%20that%20is%20closest,behind%20your%20other%20leg."
+    },
+    {
+      "where": "exercise/tflStretch/movement/2",
+      "source": "aaos-prog-hip",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/hip-conditioning-program/#:~:text=Lean%20your%20hip%20toward%20the%20wall,outside%20of%20your%20hip."
+    },
+    {
+      "where": "exercise/tflStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/tflStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/tflStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/tflStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/tflStretch/caution/1",
+      "source": "leap-2018",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/29720374/#:~:text=a%20programme%20of%20load%20management%20education%20plus%20exercise"
+    },
+    {
+      "where": "exercise/quadStretch/movement/1",
+      "source": "aaos-prog-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=Hold%20on%20to%20the%20back%20of,a%20wall%20for%20balance."
+    },
+    {
+      "where": "exercise/quadStretch/movement/2",
+      "source": "aaos-prog-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=Grasp%20your%20ankle%20with%20your%20hand,closer%20to%20your%20body."
+    },
+    {
+      "where": "exercise/quadStretch/movement/3",
+      "source": "aaos-prog-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=Do%20not%20arch%20or%20twist%20your%20back."
+    },
+    {
+      "where": "exercise/quadStretch/movement/4",
+      "source": "nhs-ex-cooldown",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/#:~:text=Keep%20your%20knees%20touching."
+    },
+    {
+      "where": "exercise/quadStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/quadStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/quadStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/quadStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/quadStretch/caution/1",
+      "source": "cuh-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella/#:~:text=use%20a%20towel%20around%20the%20ankle%20to%20assist"
+    },
+    {
+      "where": "exercise/quadStretch/caution/2",
+      "source": "nhs-ex-cooldown",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/#:~:text=Grab%20the%20top%20of%20your%20left,front%20of%20the%20thigh."
+    },
+    {
+      "where": "exercise/hamstringStretch/movement/1",
+      "source": "nhs-ex-cooldown",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/#:~:text=Keeping%20your%20left%20leg%20bent%20with,you%20keeping%20it%20straight."
+    },
+    {
+      "where": "exercise/hamstringStretch/movement/2",
+      "source": "aaos-prog-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=loop%20a%20towel%20around%20your%20thigh"
+    },
+    {
+      "where": "exercise/hamstringStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/hamstringStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/hamstringStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/hamstringStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/hamstringStretch/caution/1",
+      "source": "nhs-hamstring",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hamstring-injury/#:~:text=For%20the%20first%202%20to%203,known%20as%20PRICE%20therapy"
+    },
+    {
+      "where": "exercise/butterflyStretch/movement/1",
+      "source": "nhs-ex-cooldown",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/#:~:text=Put%20the%20soles%20of%20your%20feet%20together."
+    },
+    {
+      "where": "exercise/butterflyStretch/movement/2",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/butterflyStretch/movement/3",
+      "source": "cuh-hip-stretches",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/stretches-for-the-hip/#:~:text=Grip%20the%20feet%20and%20press%20down%20with%20your%20elbows."
+    },
+    {
+      "where": "exercise/butterflyStretch/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/butterflyStretch/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/butterflyStretch/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/butterflyStretch/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/butterflyStretch/caution/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/adductorSqueeze/movement/1",
+      "source": "cuh-pfp",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella/#:~:text=Sit%20with%20ball%20between%20your%20knees."
+    },
+    {
+      "where": "exercise/adductorSqueeze/movement/2",
+      "source": "holmich-1999",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/9989713/#:~:text=improving%20strength%20and%20coordination%20of%20the,particular%20the%20adductor%20muscles"
+    },
+    {
+      "where": "exercise/adductorSqueeze/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/straightLegRaise/movement/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=With%20one%20leg%20straight%2C%20and%20the,of%20the%20surface%20below."
+    },
+    {
+      "where": "exercise/straightLegRaise/movement/2",
+      "source": "aaos-prog-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=Tighten%20the%20thigh%20muscle%20of%20your,inches%20off%20the%20floor."
+    },
+    {
+      "where": "exercise/straightLegRaise/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/sitToStand/movement/1",
+      "source": "nhs-ex-strength",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/strength-exercises/#:~:text=Sit%20on%20the%20edge%20of%20the,apart.%20Lean%20slightly%20forwards."
+    },
+    {
+      "where": "exercise/sitToStand/movement/2",
+      "source": "nhs-ex-strength",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/strength-exercises/#:~:text=Stand%20up%20slowly%20using%20your%20legs%2C%20not%20arms."
+    },
+    {
+      "where": "exercise/sitToStand/movement/3",
+      "source": "cuh-pfp",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/patello-femoral-syndrome-anterior-knee-pain-or-chondromalacia-patella/#:~:text=keeping%20the%20middle%20of%20your%20kneecap%20over%20your%20second%20toe"
+    },
+    {
+      "where": "exercise/sitToStand/movement/4",
+      "source": "cuh-early-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/our-services/physiotherapy-outpatients/outpatient-physio-resources/resources/knee/early-knee-exercises/#:~:text=by%20changing%20the%20height%20of%20the%20seat."
+    },
+    {
+      "where": "exercise/sitToStand/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/sitToStand/caution/1",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
+    },
+    {
+      "where": "exercise/sitToStand/caution/2",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
+    },
+    {
+      "where": "exercise/calfStretchStraight/movement/1",
+      "source": "aaos-prog-foot",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/#:~:text=Keep%20both%20heels%20flat%20on%20the,forward%20toward%20the%20wall."
+    },
+    {
+      "where": "exercise/calfStretchStraight/movement/2",
+      "source": "aaos-prog-foot",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/#:~:text=Your%20affected%20leg%20is%20straight%20and,toes%20pointed%20in%20slightly."
+    },
+    {
+      "where": "exercise/calfStretchStraight/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/calfStretchStraight/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/calfStretchStraight/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/calfStretchStraight/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/calfStretchStraight/caution/1",
+      "source": "aaos-achilles-tendinitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=Heel%20pain%20when%20stretching%20your%20calf"
+    },
+    {
+      "where": "exercise/calfStretchBent/movement/1",
+      "source": "aaos-prog-foot",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/#:~:text=Your%20affected%20leg%20is%20behind%20you%2C,toes%20pointed%20in%20slightly."
+    },
+    {
+      "where": "exercise/calfStretchBent/dose/1",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
+    },
+    {
+      "where": "exercise/calfStretchBent/dose/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
+    },
+    {
+      "where": "exercise/calfStretchBent/dose/3",
+      "source": "acsm-trainer-6",
+      "support": "direct",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/calfStretchBent/dose/4",
+      "source": "acsm-trainer-6",
+      "support": "partial",
+      "result": "ok",
+      "detail": "书籍摘录在本地电子文本中逐字匹配"
+    },
+    {
+      "where": "exercise/calfStretchBent/caution/1",
+      "source": "aaos-achilles-tendinitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=Heel%20pain%20when%20stretching%20your%20calf"
+    },
+    {
+      "where": "exercise/heelRaise/movement/1",
+      "source": "aaos-prog-foot",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/#:~:text=Hold%20onto%20the%20back%20of%20a%20chair%20or%20a%20wall%20for%20balance."
+    },
+    {
+      "where": "exercise/heelRaise/movement/2",
+      "source": "aaos-prog-foot",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/#:~:text=lift%20your%20unaffected%20foot%20off%20of,on%20your%20affected%20foot"
+    },
+    {
+      "where": "exercise/heelRaise/movement/3",
+      "source": "aaos-achilles-tendinitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=Stand%20at%20the%20edge%20of%20a,foot%20on%20the%20stair."
+    },
+    {
+      "where": "exercise/heelRaise/movement/4",
+      "source": "aaos-achilles-tendinitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=Heel%20drop%20exercises%20should%20be%20performed%20only%20for%20noninsertional%20Achilles%20tendinitis."
+    },
+    {
+      "where": "exercise/heelRaise/movement/5",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/heelRaise/dose/1",
+      "source": "alfredson-1998",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/9617396/#:~:text=after%2012%20weeks%20of%20eccentric%20training"
+    },
+    {
+      "where": "exercise/heelRaise/caution/1",
+      "source": "nhsinform-ex-ankle",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-ankle-pain/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
+    },
+    {
+      "where": "exercise/heelRaise/caution/2",
+      "source": "nhsinform-ex-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-ankle-pain/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
+    },
+    {
+      "where": "exercise/plantarStretch/movement/1",
+      "source": "aaos-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=Cross%20your%20affected%20foot%20over%20the%20knee%20of%20your%20other%20leg."
+    },
+    {
+      "where": "exercise/plantarStretch/movement/2",
+      "source": "aaos-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=Grasp%20the%20toes%20of%20your%20painful,in%20a%20controlled%20way."
+    },
+    {
+      "where": "exercise/plantarStretch/movement/3",
+      "source": "aaos-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=This%20exercise%20is%20best%20done%20in%20the%20morning%20before%20standing%20or%20walking."
+    },
+    {
+      "where": "exercise/plantarStretch/movement/4",
+      "source": "aaos-prog-foot",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/#:~:text=Roll%20a%20golf%20ball%20under%20the,foot%20for%202%20minutes."
+    },
+    {
+      "where": "exercise/plantarStretch/dose/1",
+      "source": "aaos-plantar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=Hold%20the%20stretch%20for%2010%20seconds.,times%20for%20each%20foot."
+    },
+    {
+      "where": "exercise/plantarStretch/caution/1",
+      "source": "nhs-plantar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=you%20have%20diabetes%20and%20foot%20pain,if%20you%20have%20diabetes"
+    },
+    {
+      "where": "exercise/toeRaise/movement/1",
+      "source": "cuh-ankle-injury",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/caring-for-your-ankle-injury/#:~:text=rock%20back%20onto%20your%20heels%2C%20lifting%20your%20toes%20off%20the%20ground"
+    },
+    {
+      "where": "exercise/toeRaise/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/bandEversion/movement/1",
+      "source": "cuh-ankle-injury",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/caring-for-your-ankle-injury/#:~:text=slowly%20turn%20your%20injured%20foot%20upward%20and%20outward"
+    },
+    {
+      "where": "exercise/bandEversion/dose/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exercise/singleLegBalance/movement/1",
+      "source": "aaos-prog-foot",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/#:~:text=Stand%20next%20to%20a%20support%20surface,feet%20on%20the%20floor."
+    },
+    {
+      "where": "exercise/singleLegBalance/movement/2",
+      "source": "aaos-prog-foot",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/foot-and-ankle-conditioning-program/#:~:text=Remove%20your%20hands%20from%20the%20support,prevent%20loss%20of%20balance."
+    },
+    {
+      "where": "exercise/singleLegBalance/movement/3",
+      "source": "cuh-ankle-injury",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/caring-for-your-ankle-injury/#:~:text=Begin%20with%20your%20eyes%20open%20and,with%20your%20eyes%20closed."
+    },
+    {
+      "where": "exercise/singleLegBalance/dose/1",
+      "source": "cuh-ankle-injury",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.cuh.nhs.uk/patient-information/caring-for-your-ankle-injury/#:~:text=Hold%20the%20single%2Dleg%20position%20for%2030%20seconds.%20Repeat%20three%20times."
+    },
+    {
+      "where": "exercise/singleLegBalance/caution/1",
+      "source": "nhs-ex-balance",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/balance-exercises/#:~:text=Consider%20doing%20the%20exercises%20near%20a,you%20lose%20your%20balance."
     }
   ]
 }

@@ -1,9 +1,12 @@
 // 联网逐句核对证据摘录：npm run verify:evidence
 // 对每条网页引用下载原文页，确认 quote 逐字出现（忽略空白与行内标签），并检查锚点 id 存在。
 // PubMed 页面用 NCBI E-utilities 取摘要文本，PMC 全文用 Europe PMC；有机器人验证的页面只记录、不核对。
+// 书籍摘录：设置 EVIDENCE_BOOK_TEXT="来源id=本地全文路径;..."（全文不进仓库）时逐句比对，否则记为 skipped。
 // 结果写入 audits/evidence-trace-2026-10-20/verification.json；有失败项时以非零状态退出。
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE, SOURCE_MAP } from '../src/data/evidence';
+import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
+import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
 import type { Citation, WebSource } from '../src/data/types';
 import { citationUrl } from '../src/evidenceLink';
 
@@ -63,13 +66,26 @@ async function load(src: WebSource): Promise<{ text: string; ids: Set<string>; s
   return cache.get(fetchUrl)!;
 }
 
+const bookTexts = new Map<string, string>(
+  (process.env.EVIDENCE_BOOK_TEXT ?? '').split(';').filter(Boolean).map(pair => {
+    const [id, path] = pair.split(/=(.*)/s);
+    return [id, norm(readFileSync(path, 'utf8'))] as [string, string];
+  }),
+);
+
 interface Row { where: string; source: string; support: string; result: 'ok' | 'fail' | 'skipped'; detail: string; link?: string }
 
 async function check(where: string, c: Citation): Promise<Row> {
   const base = { where, source: c.source ?? '-', support: c.support };
   if (!c.source) return { ...base, result: 'skipped', detail: '无出处（support=none）' };
   const src = SOURCE_MAP[c.source];
-  if (src.kind === 'book') return { ...base, result: 'skipped', detail: '书籍：需对照本地电子文本人工核对' };
+  if (src.kind === 'book') {
+    const text = bookTexts.get(src.id);
+    if (!text) return { ...base, result: 'skipped', detail: '书籍：需对照本地电子文本人工核对' };
+    return text.includes(norm(c.quote ?? ''))
+      ? { ...base, result: 'ok', detail: '书籍摘录在本地电子文本中逐字匹配' }
+      : { ...base, result: 'fail', detail: `本地电子文本中未找到摘录：${c.quote}` };
+  }
   const link = citationUrl(src, c);
   if (src.access === 'botCheck') return { ...base, result: 'skipped', detail: '页面有机器人验证，未自动核对', link };
   try {
@@ -88,6 +104,10 @@ async function main() {
   for (const [group, items] of Object.entries(GUIDANCE_EVIDENCE))
     items.forEach((cites, i) => cites.forEach((c, j) => jobs.push(check(`guidance/${group}/${i + 1}.${j + 1}`, c))));
   MED_SAFETY_EVIDENCE.forEach((claim, i) => claim.cites.forEach((c, j) => jobs.push(check(`medSafety/${i + 1}.${j + 1}`, c))));
+  for (const [id, cites] of Object.entries(RED_FLAG_EVIDENCE)) cites.forEach((c, j) => jobs.push(check(`redFlag/${id}/${j + 1}`, c)));
+  for (const [id, ev] of Object.entries(EXERCISE_EVIDENCE))
+    for (const part of ['movement', 'dose', 'caution'] as const)
+      (ev[part] ?? []).forEach((c, j) => jobs.push(check(`exercise/${id}/${part}/${j + 1}`, c)));
   const rows = await Promise.all(jobs);
   const count = (r: Row['result']) => rows.filter(x => x.result === r).length;
   const summary = { checkedAt: new Date().toISOString(), total: rows.length, ok: count('ok'), fail: count('fail'), skipped: count('skipped') };

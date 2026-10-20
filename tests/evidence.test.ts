@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { GUIDANCE } from '../src/data/guidance';
 import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE, SOURCES, SOURCE_MAP } from '../src/data/evidence';
+import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
+import { RED_FLAGS } from '../src/data/redFlags';
+import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
+import { EXERCISES, EXERCISE_MAP } from '../src/data/exercises';
+import { SUPPLEMENT_EXERCISES } from '../src/data/exercisesSupplement';
+import { MUSCLES } from '../src/data/muscles';
 import type { Citation } from '../src/data/types';
 import { citationUrl, encodeTextFragment, textDirective } from '../src/evidenceLink';
 import { numberCitations } from '../src/components/Evidence';
@@ -9,6 +15,9 @@ import { validateI18n } from './i18nCheck';
 const allCites: [string, Citation][] = [
   ...Object.entries(GUIDANCE_EVIDENCE).flatMap(([g, items]) => items.flatMap((list, i) => list.map(c => [`${g}#${i + 1}`, c] as [string, Citation]))),
   ...MED_SAFETY_EVIDENCE.flatMap((claim, i) => claim.cites.map(c => [`medSafety#${i + 1}`, c] as [string, Citation])),
+  ...Object.entries(RED_FLAG_EVIDENCE).flatMap(([id, list]) => list.map(c => [`redFlag:${id}`, c] as [string, Citation])),
+  ...Object.entries(EXERCISE_EVIDENCE).flatMap(([id, ev]) =>
+    (['movement', 'dose', 'caution'] as const).flatMap(part => (ev[part] ?? []).map(c => [`exercise:${id}/${part}`, c] as [string, Citation]))),
 ];
 
 describe('逐条证据溯源：结构', () => {
@@ -24,6 +33,40 @@ describe('逐条证据溯源：结构', () => {
   it('用药安全每个要点都有出处条目', () => {
     expect(MED_SAFETY_EVIDENCE.length).toBeGreaterThanOrEqual(4);
     for (const c of MED_SAFETY_EVIDENCE) expect(c.cites.length).toBeGreaterThan(0);
+  });
+
+  it('每一条危险信号都有出处条目，且没有多余的 id', () => {
+    const ids = RED_FLAGS.map(f => f.id);
+    for (const id of ids) {
+      expect(RED_FLAG_EVIDENCE[id], `${id} 缺少出处`).toBeDefined();
+      expect(RED_FLAG_EVIDENCE[id].length, `${id} 出处为空`).toBeGreaterThan(0);
+      // 至少一条可核对的出处（direct/partial），不能只有“未找到”
+      expect(RED_FLAG_EVIDENCE[id].some(c => c.support === 'direct' || c.support === 'partial'), `${id} 没有可核对的出处`).toBe(true);
+    }
+    expect(Object.keys(RED_FLAG_EVIDENCE).sort()).toEqual([...ids].sort());
+  });
+
+  it('肌肉卡片关联的练习与补充练习都有出处：动作、剂量分开标注，注意事项与 caution 一一对应', () => {
+    const ids = new Set([...MUSCLES.flatMap(m => m.exercises), ...SUPPLEMENT_EXERCISES.map(e => e.id)]);
+    expect(ids.size).toBeGreaterThanOrEqual(55);
+    for (const id of ids) {
+      const ev = EXERCISE_EVIDENCE[id];
+      expect(ev, `${id} 缺少出处`).toBeDefined();
+      expect(ev.movement.length, `${id} 动作出处为空`).toBeGreaterThan(0);
+      expect(ev.dose.length, `${id} 剂量出处为空`).toBeGreaterThan(0);
+      expect(Boolean(ev.caution), `${id} 注意事项出处与 caution 字段不一致`).toBe(Boolean(EXERCISE_MAP[id].caution));
+      if (ev.caution) expect(ev.caution.length, `${id} 注意出处为空`).toBeGreaterThan(0);
+    }
+    for (const id of Object.keys(EXERCISE_EVIDENCE)) expect(EXERCISE_MAP[id], `${id} 不是已知练习`).toBeDefined();
+    expect(EXERCISES.every(e => !('sources' in e)), '页面级 sources 已由逐条出处取代').toBe(true);
+  });
+
+  it('书籍出处不写页码', () => {
+    for (const [where, c] of allCites) {
+      if (!c.book) continue;
+      const text = `${c.book.chapter} ${c.book.section} ${c.book.item}`;
+      expect(text, `${where} 不应出现页码`).not.toMatch(/\b(p|pp|page)\.?\s*\d/i);
+    }
   });
 
   it('出处标注规则：支持程度与字段一致', () => {
@@ -78,6 +121,8 @@ describe('逐条证据溯源：结构', () => {
   it('说明文字三语齐全', () => {
     expect(validateI18n(GUIDANCE_EVIDENCE, 'guidanceEvidence')).toEqual([]);
     expect(validateI18n(MED_SAFETY_EVIDENCE, 'medSafetyEvidence')).toEqual([]);
+    expect(validateI18n(RED_FLAG_EVIDENCE, 'redFlagEvidence')).toEqual([]);
+    expect(validateI18n(EXERCISE_EVIDENCE, 'exerciseEvidence')).toEqual([]);
   });
 });
 

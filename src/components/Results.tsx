@@ -3,10 +3,12 @@ import { useLang } from '../i18n';
 import { UI } from '../data/ui';
 import { MUSCLE_MAP } from '../data/muscles';
 import { EXERCISE_MAP } from '../data/exercises';
+import { EXERCISE_EVIDENCE } from '../data/exerciseEvidence';
 import type { Exercise, Muscle, RegionMuscle } from '../data/types';
 import type { OverviewItem } from '../exerciseOverview';
 import { BodyMap, viewsOf } from './BodyMap';
 import { Pictogram } from './Pictogram';
+import { CiteMarks, EvidenceList, numberCitations, useEvidencePanel } from './Evidence';
 
 /** 练习总览中某个练习条目的 DOM id（肌肉卡片里的练习名称链接到这里） */
 export const exerciseAnchor = (id: string) => `exercise-${id}`;
@@ -29,6 +31,13 @@ export function ExerciseItem({
   doseOverride?: { label: string; text: string; libraryLabel: string };
 }) {
   const { t, tl } = useLang();
+  const ev = EXERCISE_EVIDENCE[ex.id];
+  const panel = useEvidencePanel();
+  // 动作 / 剂量 / 注意 三组出处在同一张卡片内连续编号
+  const { cites, marks } = numberCitations(ev ? [ev.movement, ev.dose, ev.caution ?? []] : []);
+  const prefix = `ev-ex-${ex.id}`;
+  const cite = (k: number) => ev && marks[k].length > 0 && <CiteMarks nums={marks[k]} prefix={prefix} onJump={panel.jump} />;
+  const steps = tl(ex.steps);
   return (
     <details className="exercise" id={exerciseAnchor(ex.id)} open={open} onToggle={e => onToggle((e.currentTarget as HTMLDetailsElement).open)}>
       <summary>
@@ -46,8 +55,11 @@ export function ExerciseItem({
             </p>
           )}
           <ol className="steps">
-            {tl(ex.steps).map((s, i) => (
-              <li key={i}>{s}</li>
+            {steps.map((s, i) => (
+              <li key={i}>
+                {s}
+                {i === steps.length - 1 && cite(0)}
+              </li>
             ))}
           </ol>
           {doseOverride && (
@@ -65,6 +77,7 @@ export function ExerciseItem({
               {t(UI.colon)}
             </strong>
             {t(ex.dose)}
+            {cite(1)}
           </p>
           {ex.caution && (
             <p className="caution">
@@ -73,12 +86,7 @@ export function ExerciseItem({
                 {t(UI.colon)}
               </strong>
               {t(ex.caution)}
-            </p>
-          )}
-          {ex.sources && (
-            <p className="small muted">
-              {t(UI.guidanceSources)}{t(UI.colon)}
-              {ex.sources.map((url, i) => <span key={url}>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener noreferrer">{new URL(url).hostname}</a></span>)}
+              {cite(2)}
             </p>
           )}
           {relatedMuscles && relatedMuscles.length > 0 && (
@@ -99,6 +107,7 @@ export function ExerciseItem({
               ))}
             </div>
           )}
+          {ev && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
         </div>
       </div>
     </details>

@@ -58,8 +58,6 @@ export interface Exercise {
   steps: LList;
   dose: L;
   caution?: L;
-  /** 支持动作/训练类别的来源；具体入门剂量不等于指南统一处方 */
-  sources?: string[];
   /** 简笔画姿势 id（见 components/pictograms.ts）；缺省则不显示配图 */
   pose?: string;
 }
@@ -137,6 +135,14 @@ export interface Citation {
   book?: BookLocator;
   /** 与本项目表述的差异或限制 */
   note?: L;
+}
+
+/** 一个练习的出处：动作本身、剂量、注意事项分开标注（剂量多为本项目约定，如实标为 none） */
+export interface ExerciseEvidence {
+  movement: Citation[];
+  dose: Citation[];
+  /** 仅当练习有 caution 字段时存在 */
+  caution?: Citation[];
 }
 
 export interface GuidanceGroup {

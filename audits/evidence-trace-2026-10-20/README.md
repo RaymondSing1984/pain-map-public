@@ -43,6 +43,14 @@ PubMed 摘要用 NCBI E-utilities 取文本核对，PMC 全文用 Europe PMC。�
 
 ## 未覆盖
 
-- 肌肉卡片（疼痛特点、诱因、自查、牵涉痛）、危险信号、练习剂量、部位“非肌肉原因”提示尚未逐条标注出处。危险信号可沿用 Magee《Orthopedic Physical Assessment》7e 的章节表格定位（见 round2 审核材料），牵涉痛需 Travell & Simons，本次未取得该书文本。
+- 肌肉卡片（疼痛特点、诱因、自查、牵涉痛）、部位“非肌肉原因”提示尚未逐条标注出处（危险信号与练习已完成，见下文）。危险信号可沿用 Magee《Orthopedic Physical Assessment》7e 的章节表格定位（见 round2 审核材料），牵涉痛需 Travell & Simons，本次未取得该书文本。
 - JOSPT 指南 4 份与 PEACE & LOVE 一文只能定位到整篇。
 - 未经执业医师审阅；标注出处不等于医学批准。
+
+## 危险信号
+
+全部 59 条危险信号的逐条出处、Magee 书籍核对方法与差异清单见 [red-flags.md](red-flags.md)。
+
+## 练习
+
+肌肉卡片关联的 48 个练习与补充库 7 个练习（动作 / 剂量 / 注意事项分开标注）、ACSM 私教教材核对方法与差异清单见 [exercises.md](exercises.md)。

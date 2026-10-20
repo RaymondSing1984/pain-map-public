@@ -8,6 +8,7 @@ import { GUIDANCE_MAP, MED_SAFETY_SOURCES } from '../data/guidance';
 import { SourceItem } from '../components/SourceItem';
 import { CiteMarks, EvidenceList, numberCitations, useEvidencePanel } from '../components/Evidence';
 import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE } from '../data/evidence';
+import { RED_FLAG_EVIDENCE } from '../data/redFlagEvidence';
 import { buildPrompt } from '../data/prompt';
 import {
   UNANSWERED,
@@ -428,15 +429,7 @@ export function TriageFlow() {
               <h2>{t(UI.results)}</h2>
 
               <FlagAlert level={flagLevel} />
-              {checkedFlags.length > 0 && (
-                <ul className="checked-flags">
-                  {checkedFlags.map(f => (
-                    <li key={f.id} className={f.level}>
-                      {t(f.text)}
-                    </li>
-                  ))}
-                </ul>
-              )}
+              {checkedFlags.length > 0 && <CheckedFlagsEvidence flags={checkedFlags} />}
               {gated && (
                 <div className="row center">
                   <button className="btn" onClick={() => setShowGeneral(true)}>
@@ -528,6 +521,27 @@ export function TriageFlow() {
         alert={flagDialog ? <FlagAlert level={flagLevel} inline ref={dialogAlertRef} /> : null}
       />
     )}
+    </>
+  );
+}
+
+/** 结果页已勾选的危险信号：完整描述 + 逐条出处（同一清单内连续编号） */
+function CheckedFlagsEvidence({ flags }: { flags: RedFlag[] }) {
+  const { t } = useLang();
+  const { cites, marks } = numberCitations(flags.map(f => RED_FLAG_EVIDENCE[f.id]));
+  const panel = useEvidencePanel();
+  const prefix = 'ev-flags';
+  return (
+    <>
+      <ul className="checked-flags">
+        {flags.map((f, i) => (
+          <li key={f.id} className={f.level}>
+            {t(f.text)}
+            <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />
+          </li>
+        ))}
+      </ul>
+      <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />
     </>
   );
 }

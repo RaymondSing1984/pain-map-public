@@ -5,6 +5,7 @@ import { LANGS, type L, type LList } from '../src/data/types';
 import { REGIONS } from '../src/data/regions';
 import { MUSCLE_MAP, MUSCLES } from '../src/data/muscles';
 import { EXERCISES } from '../src/data/exercises';
+import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
 import { GLOBAL_RED_FLAGS, RED_FLAGS } from '../src/data/redFlags';
 import { GUIDANCE, MED_SAFETY_SOURCES } from '../src/data/guidance';
 import { UI } from '../src/data/ui';
@@ -46,7 +47,12 @@ for (const e of EXERCISES) {
   out.push(`### ${e.id} · ${e.kind} · ${e.name.zh} / ${e.name.en} / ${e.name.ja}`);
   out.push(fieldList('步骤', e.steps), field('频率', e.dose));
   if (e.caution) out.push(field('注意', e.caution));
-  if (e.sources?.length) out.push(`- 依据：${e.sources.join('；')}`);
+  const ev = EXERCISE_EVIDENCE[e.id];
+  if (ev) {
+    const list = (cites: typeof ev.dose) => cites.map(c => `${c.support}${c.source ? ` ${c.source}` : ''}`).join('；');
+    out.push(`- 出处（动作）：${list(ev.movement)}`, `- 出处（剂量）：${list(ev.dose)}`);
+    if (ev.caution) out.push(`- 出处（注意）：${list(ev.caution)}`);
+  }
   out.push('');
 }
 

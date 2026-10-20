@@ -8,6 +8,7 @@ vi.mock('../src/i18n', () => ({
 
 import { CiteMarks, EvidenceList, numberCitations } from '../src/components/Evidence';
 import { GUIDANCE_EVIDENCE } from '../src/data/evidence';
+import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
 import { UI } from '../src/data/ui';
 
 const panel = { open: true, setOpen: () => undefined, jump: () => undefined };
@@ -37,5 +38,24 @@ describe('证据清单渲染', () => {
       expect(sup).toContain(`href="#ev-chestAbdomen-${k}"`);
       expect(html).toContain(`id="ev-chestAbdomen-${k}"`);
     }
+  });
+});
+
+describe('危险信号出处渲染', () => {
+  const html = renderToStaticMarkup(<EvidenceList cites={RED_FLAG_EVIDENCE.caudaEquina} prefix="ev-flagcheck-caudaEquina" title="t" panel={panel} />);
+
+  it('NHS 条目直达原句，Magee 条目精确到表格列且不生成链接', () => {
+    expect(html).toContain('href="https://www.nhs.uk/conditions/back-pain/#:~:text=');
+    expect(html).toContain('Chapter 9 Lumbar Spine › Patient History › Table 9.8');
+    expect(html).toContain('ISBN 978-0-323-52299-1');
+    const bookItem = html.split('<li').find(s => s.includes('978-0-323-52299-1'))!;
+    expect(bookItem).not.toContain('href=');
+  });
+
+  it('角标编号与条目 id 对应', () => {
+    const n = RED_FLAG_EVIDENCE.caudaEquina.length;
+    const sup = renderToStaticMarkup(<CiteMarks nums={[1, n]} prefix="ev-flagcheck-caudaEquina" onJump={() => undefined} />);
+    expect(sup).toContain(`href="#ev-flagcheck-caudaEquina-${n}"`);
+    expect(html).toContain(`id="ev-flagcheck-caudaEquina-${n}"`);
   });
 });

@@ -6,6 +6,8 @@ import { useLang } from '../i18n';
 import { UI } from '../data/ui';
 import { RED_FLAG_MAP } from '../data/redFlags';
 import { FLAG_SHORT } from '../data/flagGroups';
+import { RED_FLAG_EVIDENCE } from '../data/redFlagEvidence';
+import { CiteMarks, EvidenceList, useEvidencePanel } from './Evidence';
 import type { FlagGroupView, GroupedFlags } from '../flagState';
 
 const LEVEL_LABEL = { emergency: UI.levelEmergency, sameDay: UI.levelSameDay, urgent: UI.levelUrgent } as const;
@@ -24,6 +26,23 @@ interface Props {
   onClose: () => void;
   /** 勾选了急救/当天就医项时显示的行动提示 */
   alert: ReactNode;
+}
+
+/** “详情”展开后的完整描述，句末角标对应下方逐条出处 */
+function FlagDetail({ id }: { id: string }) {
+  const { t } = useLang();
+  const cites = RED_FLAG_EVIDENCE[id];
+  const panel = useEvidencePanel();
+  const prefix = `ev-flagcheck-${id}`;
+  return (
+    <div className="flag-detail">
+      <p>
+        {t(RED_FLAG_MAP[id].text)}
+        <CiteMarks nums={cites.map((_, i) => i + 1)} prefix={prefix} onJump={panel.jump} />
+      </p>
+      <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />
+    </div>
+  );
 }
 
 export function FlagCheck({ open, areas, groups, checked, newIds, isNone, needsRecheck, onToggle, onNone, onConfirm, onClose, alert }: Props) {
@@ -93,7 +112,7 @@ export function FlagCheck({ open, areas, groups, checked, newIds, isNone, needsR
                 <button type="button" className="link-btn detail-btn" aria-expanded={showDetail} onClick={() => setDetails(d => flip(d, id))}>
                   {t(UI.flagDetails)} {showDetail ? '▴' : '▾'}
                 </button>
-                {showDetail && <p className="flag-detail">{t(f.text)}</p>}
+                {showDetail && <FlagDetail id={id} />}
               </div>
             );
           })}

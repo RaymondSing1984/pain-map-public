@@ -1202,6 +1202,13 @@ a.chip {
   color: var(--muted);
   line-height: 1.5;
 }
+.flag-detail p {
+  margin: 0;
+}
+.flag-detail .evidence {
+  margin-top: 6px;
+  color: var(--text);
+}
 .flag-check .alert.inline {
   margin-top: 16px;
 }
