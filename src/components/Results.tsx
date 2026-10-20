@@ -17,6 +17,7 @@ export function ExerciseItem({
   onToggle,
   related,
   relatedMuscles,
+  doseOverride,
 }: {
   ex: Exercise;
   open: boolean;
@@ -24,6 +25,8 @@ export function ExerciseItem({
   related?: string;
   /** 总览入口：相关肌肉（已按 id 去重），其“避免”事项随条目展示，不必先展开肌肉卡片（R5-01） */
   relatedMuscles?: Muscle[];
+  /** 康复模块：医生剂量优先显示，库剂量改标为“通用参考” */
+  doseOverride?: { label: string; text: string; libraryLabel: string };
 }) {
   const { t, tl } = useLang();
   return (
@@ -47,9 +50,18 @@ export function ExerciseItem({
               <li key={i}>{s}</li>
             ))}
           </ol>
+          {doseOverride && (
+            <p className="dose doctor-dose">
+              <strong>
+                {doseOverride.label}
+                {t(UI.colon)}
+              </strong>
+              {doseOverride.text}
+            </p>
+          )}
           <p className="dose">
             <strong>
-              {t(UI.dose)}
+              {doseOverride ? doseOverride.libraryLabel : t(UI.dose)}
               {t(UI.colon)}
             </strong>
             {t(ex.dose)}

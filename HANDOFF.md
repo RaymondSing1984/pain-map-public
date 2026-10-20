@@ -73,7 +73,13 @@ npm run export:content   # 导出全部医疗内容到 content-export.md（可�
 
 ```
 src/
-  App.tsx                 主流程：免责声明 → 选部位（第一个为主要部位）→ 关于主要部位的问题 → 危险信号自查（勾选急救项立即显示行动提示）→ 结果
+  App.tsx                 外壳：顶栏、顶层导航（疼痛自查 / 我的康复）、页脚；两个模块切换时保持挂载
+  route.ts                hash 路由（#/triage、#/journal/<页面>），记住上次停留的入口
+  triage/TriageFlow.tsx   分诊主流程：免责声明 → 选部位（第一个为主要部位）→ 关于主要部位的问题 → 危险信号自查（勾选急救项立即显示行动提示）→ 结果
+  journal/                “我的康复”试用版（设计见 docs/rehab-journal-design.md 第 10 节；按需加载）
+    logic.ts              全部规则（今日优先级、逐条确认、冲突、安全暂停、交接单汇总、试用摘要），纯函数
+    store.ts / backup.ts  IndexedDB（库名带部署路径）与内存适配器；导出 / 导入（全部替换）
+    ui.ts                 康复模块三语文案（tests/journal.test.ts 校验）
   answerState.ts          主要部位与症状回答归属（换主要部位时清空症状、保留年龄）
   exerciseOverview.ts     练习按 id 去重的总览（保留部位与肌肉对应关系）
   flagState.ts            危险信号作答状态机（未作答 / 以上都没有 / 有勾选 / 需重新确认），纯函数
@@ -84,6 +90,7 @@ src/
   i18n.tsx                语言检测/切换（localStorage 记忆），设置 <html lang> 以显示正确的中/日字形
   model/bodyModel.ts      人体多边形（区域 id ↔ 坐标）、左右侧判断
   components/
+    FlagAlert.tsx         危险信号行动提示（分诊与康复模块共用）
     BodyMap.tsx           人体图（交互模式 / 高亮展示模式），点空白处吸附最近区域
     Results.tsx           肌肉卡片、练习条目
     Pictogram.tsx         简笔画渲染器
