@@ -63,6 +63,12 @@ export function ExerciseItem({
               {t(ex.caution)}
             </p>
           )}
+          {ex.sources && (
+            <p className="small muted">
+              {t(UI.guidanceSources)}{t(UI.colon)}
+              {ex.sources.map((url, i) => <span key={url}>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener noreferrer">{new URL(url).hostname}</a></span>)}
+            </p>
+          )}
           {relatedMuscles && relatedMuscles.length > 0 && (
             <div className="related-avoid">
               <h5>{t(UI.relatedAvoidTitle)}</h5>
@@ -186,7 +192,10 @@ export function ExerciseOverview({
       <p className="muted">{t(UI.overviewIntro)}</p>
       <div className="exercise-list">
         {items.map(item => {
-          const related = item.refs.map(r => `${areaText(r.region)} · ${t(MUSCLE_MAP[r.muscle].name)}`).join(t(UI.listSep));
+          const related = [
+            ...item.refs.map(r => `${areaText(r.region)} · ${t(MUSCLE_MAP[r.muscle].name)}`),
+            ...(item.regionRefs ?? []).filter(region => !item.refs.some(r => r.region === region)).map(areaText),
+          ].join(t(UI.listSep));
           return (
             <ExerciseItem
               key={item.exercise}

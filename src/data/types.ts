@@ -16,8 +16,10 @@ export interface Region {
   label: L;
   /** 对应的健康指导分组（见 guidance.ts） */
   group: GuidanceGroupId;
-  /** 候选肌肉，按“常见程度”从高到低排序 */
+  /** 候选解剖结构，顺序不表示诊断概率 */
   muscles: RegionMuscle[];
+  /** 部位相关的训练选项，不代表这些肌肉是疼痛来源 */
+  exercises?: string[];
   /** 区域特有的危险信号 id（见 redFlags.ts） */
   redFlags: string[];
   /** 该区域疼痛常见的非肌肉原因提示（让用户知道“不一定是肌肉”） */
@@ -56,6 +58,8 @@ export interface Exercise {
   steps: LList;
   dose: L;
   caution?: L;
+  /** 支持动作/训练类别的来源；具体入门剂量不等于指南统一处方 */
+  sources?: string[];
   /** 简笔画姿势 id（见 components/pictograms.ts）；缺省则不显示配图 */
   pose?: string;
 }

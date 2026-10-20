@@ -1,0 +1,52 @@
+{
+  "covered": 20,
+  "full_candidate_count": 200,
+  "remaining": 180,
+  "clinical_approved": 0,
+  "batches": [
+    {
+      "batch": "verified-flags",
+      "ids": [
+        "chestPain",
+        "strokeSigns",
+        "caudaEquina",
+        "neckArtery",
+        "dvt",
+        "compartment",
+        "achillesRupture"
+      ],
+      "references": 25,
+      "source_id": "0c0cde0f-988e-4c20-9010-a3c3ef38384f",
+      "status": "screened-not-approved"
+    },
+    {
+      "batch": "verified-exercises",
+      "ids": [
+        "scaleneStretch",
+        "ballRelease",
+        "kneeToChest",
+        "figure4",
+        "tflStretch",
+        "hamstringStretch",
+        "heelRaise",
+        "heat"
+      ],
+      "references": 13,
+      "source_id": "0c4c2ba4-ff53-4cad-9e28-2121b96836b9",
+      "status": "screened-not-approved"
+    },
+    {
+      "batch": "verified-guidance",
+      "ids": [
+        "headNeck",
+        "shoulderArm",
+        "back",
+        "medSafety",
+        "exerciseRules"
+      ],
+      "references": 24,
+      "source_id": "0c4c2ba4-ff53-4cad-9e28-2121b96836b9",
+      "status": "screened-not-approved"
+    }
+  ]
+}

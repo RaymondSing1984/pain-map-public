@@ -12,6 +12,7 @@ export interface ExerciseRef {
 export interface OverviewItem {
   exercise: string;
   refs: ExerciseRef[];
+  regionRefs?: string[];
 }
 
 /** 按部位顺序 → 肌肉顺序 → 练习顺序首次出现的先后排列 */
@@ -24,6 +25,12 @@ export function exerciseOverview(regionIds: string[]): OverviewItem[] {
         if (!item) byId.set(exercise, (item = { exercise, refs: [] }));
         if (!item.refs.some(r => r.region === region && r.muscle === muscle)) item.refs.push({ region, muscle });
       }
+    }
+    for (const exercise of REGION_MAP[region].exercises ?? []) {
+      let item = byId.get(exercise);
+      if (!item) byId.set(exercise, (item = { exercise, refs: [] }));
+      item.regionRefs ??= [];
+      if (!item.regionRefs.includes(region)) item.regionRefs.push(region);
     }
   }
   return [...byId.values()];

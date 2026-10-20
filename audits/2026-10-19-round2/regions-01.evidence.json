@@ -1,0 +1,326 @@
+[
+  {
+    "key": "regions/headFront",
+    "model_status": "部分支持",
+    "evidence": "图/表3.30与表4.7确认咬肌、颞肌、胸锁乳突肌、斜方肌上部及枕下肌向额面部牵涉痛 [1-3]；表2.15/2.18/4.2记录偏头痛、鼻窦炎、牙痛、眼病及高血压头痛 [4-8]。",
+    "limitations": "药物过度使用性头痛的具体月使用天数界限（15天/10天）及高血压头痛无症状流行病学描述。",
+    "recommendation": "补充神经内科与高血压诊疗指南校验药物性头痛与血压控制。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 1,
+        "text": "Constant, tight (bandlike), bilateral Muscle contraction TABLE 2.16 Location of Headache and Usual Causes Location Usual Causes Forehead Sinusitis, eye or nose disorder, muscle spasm of occipital or suboccipital region Side of head Migraine, eye or ear disorder, auriculotemporal neuralgia Occipital Myofascial problems, herniated disc, eyestrain, hypertension, occipital neuralgia Parietal Hysteria (viselike), meningitis, constipation, tumor Face Maxillary sinusitis, trigeminal neuralgia, dental problems, tumor "
+      },
+      {
+        "number": 2,
+        "text": "Fig. 3.72 Referral of symptoms from the cervical spine to areas of the spine, head, shoulder girdle, and upper limb. Semispinalis Levator scapulae Splenius muscles Trapezius Sternocleidomastoid Suboccipital Fig. 3.73 Muscles and their referred pain patterns. Diagram shows primarily one side.  Chapter 3 Cervical Spine 223 TABLE 3.30 Muscles of the Cervical Spine and Their Referral of Pain Muscle Referral Pattern Trapezius Right and left occiput, lateral aspect of head above ear to behind eye, tip of jaw "
+      },
+      {
+        "number": 3,
+        "text": "Masseter Cheek, mandible to forehead or ear Temporalis Maxilla to forehead and side of head above ear Medial pterygoid Posterior mandible to temporomandibular joint Lateral pterygoid Cheek to temporomandibular joint Digastric Lateral cervical spine to posterolateral skull Occipitofrontal Above eye, over eyelid, and up over lateral aspect of skull  Chapter 4 Temporomandibular Joint264 and any other soft tissues for tenderness or indications of pathology (see Fig. 4.39). This procedure is followed by palpation of the following structures. "
+      },
+      {
+        "number": 4,
+        "text": "TABLE 2.15 Type of Headache Pain and Usual Causes Type of Pain Usual Causes Acute Trauma, acute infection, impending cerebrovascular accident, subarachnoid hemorrhage Chronic, recurrent Migraine (definite pattern or irregular interval); eyestrain; noise; excessive eating, drinking, or smoking; inadequate ventilation Continuous, recurrent Trauma Severe, intense Meningitis, aneurysm (ruptured), migraine, brain tumor Intense, transient, shocklike Neuralgia Throbbing, pulsating (vascular) Migraine, fever, hypertension, aortic insufficiency, neuralgia "
+      },
+      {
+        "number": 5,
+        "text": "Cluster (histamine) headache Male/40–60 years Excruciating, stabbing, burning, pulsating 1–4 episodes per 24 h; nocturnal manifestation Unilateral eye, temple, forehead Minutes to hours Sleep disturbances or personality changes can occur Unknown, may be serotonin, histamine, hormonal blood flow Vasomotor Minor Ipsilateral sweating of face, lacrimation, nasal congestion or discharge Hypertension headache None Dull, throbbing, nonlocalized Variable Entire cranium, especially occipital region Variable None Activity that increases blood pressure "
+      },
+      {
+        "number": 6,
+        "text": "Unilateral retrolingual area to ear 30 seconds to 1 minute None Movement or contact of the pharynx Neurological None Cervical neuralgia None Dull pain or pressure in head Bilateral, occipital, frontal, or facial Variable None Posture or head movement Neurological, pressure on roots of spinal nerves None Dizziness, auditory disturbances Eye disorders None Generalized discomfort in or around the eyes Intensifies with sustained visual effort Entire cranium During and after visual effort None Impairment of eye function "
+      },
+      {
+        "number": 7,
+        "text": "Continuous, deep, sharp pain Hot or cold stimuli Biting, eating Hot or cold stimuli Visible decay Often difficult to visualize crack Loss of clot, exposed bone Giant cell arteritis Temporal region Sudden onset of continuous dull pain Visual disturbance, loss of vision Scalp tenderness, absence of temporal artery pulse Migraine headache Temporal region, behind the eye, cutaneous allodynia Acute throbbing, occasionally with aura Activity, nausea, phonophobia, photophobia Often normal, aversion during ophthalmoscopic examination, normal cranial nerve findings "
+      },
+      {
+        "number": 8,
+        "text": "TABLE 4.2 Classification and Clinical Patterns of Primary Recurrent Temporomandibular Disorder Myogenic Arthrogenic Disc Displacement with Reduction Disc Displacement without Reduction Cervical Spine Involvement Associated with stress, anxiety, clenching, bruxism; secondary component to all other forms of TMD Palpable tenderness of musculature (temporalis, masseter, pterygoids) Palpable MTrPs of TMJ musculature Provocation with activity (mastication, bruxing, etc.) Often bilateral when the primary disorder Confirmed through muscular management techniques and patient education to reduce contributing factors Associated with joint line pain, arthritis or arthrosis, arthralgia, hypermobility and joint pain with movement Palpable joint line tenderness Crepitus (palpable or audible to the patient and/or clinician) Positive joint compression test Accessory motion irregularities Confirmed through joint techniques including joint mobilization when applicable patient education for hypermobile joints Associated with joint noises (popping/ clicking) and blocked opening, may resolve spontaneously Opening and/or reciprocal noise Generally not associated with severe locking of the joint Positive joint compression test Generally unilateral Confirmed through "
+      }
+    ]
+  },
+  {
+    "key": "regions/neckFront",
+    "model_status": "部分支持",
+    "evidence": "表3.30与第3章记录胸锁乳突肌、斜角肌、斜方肌解剖及其颈部表现 [2, 9]；表1.1记录感染、发热、咽喉/声嘶红旗信号 [10, 11]。",
+    "limitations": "“颈部肿块超过3周不消即就医”的具体诊疗时间阈值。",
+    "recommendation": "补充耳鼻喉科与普通外科颈部肿块诊诊指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 2,
+        "text": "Fig. 3.72 Referral of symptoms from the cervical spine to areas of the spine, head, shoulder girdle, and upper limb. Semispinalis Levator scapulae Splenius muscles Trapezius Sternocleidomastoid Suboccipital Fig. 3.73 Muscles and their referred pain patterns. Diagram shows primarily one side.  Chapter 3 Cervical Spine 223 TABLE 3.30 Muscles of the Cervical Spine and Their Referral of Pain Muscle Referral Pattern Trapezius Right and left occiput, lateral aspect of head above ear to behind eye, tip of jaw "
+      },
+      {
+        "number": 9,
+        "text": " 11.  Does the patient complain of weakness and heaviness in the limb after activity? Does the limb tire easily? These findings may indicate vascular involvement. Are there any venous symptoms, such as swelling or stiffness, that may extend all the way to the fingers? Are there any arterial symptoms, such as coolness or Scalene muscles Brachial plexus Subclavian artery Subclavian vein Brachial plexus Subclavian artery Scaleni Cervical rib Brachial plexus Subclavian artery A B C D Brachial plexus "
+      },
+      {
+        "number": 10,
+        "text": "4.5–6.8 kg [10–15 lbs] in 2 weeks or less) (5% or more in 4 weeks) \t•\t \tLoss\tof\tappetite \t•\t \tUnusual\tlumps\tor\tgrowths \t•\t \tUnwarranted\tfatigue \t•\t \tChange\tin\tbowel\tor\tbladder\thabits \t•\t \tSores\tthat\twill\tnot\theal \t•\t \tUnusual\tbleeding\tor\tdischarge \t•\t \tObvious\tchange\tin\twart\tor\tmole \t•\t \tNagging\tcough\tor\thoarseness Cardiovascular \t•\t \tShortness\tof\tbreath \t•\t \tDizziness \t•\t \tPain\tor\ta\tfeeling\tof\theaviness\tin\tthe\t chest \t•\t \tPulsating\tpain\tanywhere\tin\tthe\tbody \t•\t \tConstant\tand\tsevere\tpain\tin\tlower\tleg\t "
+      },
+      {
+        "number": 11,
+        "text": "(calf) or arm \t•\t \tDiscolored\tor\tpainful\tfeet \t•\t \tSwelling\t(no\thistory\tof\tinjury) Gastrointestinal/ Genitourinary \t•\t \tFrequent\tor\tsevere\tabdominal\tpain \t•\t \tFrequent\theartburn\tor\tindigestion \t•\t \tFrequent\tnausea\tor\tvomiting \t•\t \tChange\tin\tor\tproblems\twith\tbowel\t and/or bladder function (e.g., urinary tract infection), incontinence \t•\t \tUnusual\tmenstrual\tirregularities Miscellaneous \t•\t \tFever\tor\tnight\tsweats \t•\t \tRecent\tsevere\temotional\tdisturbances \t•\t \tSwelling\tor\tredness\tin\tany\tjoint\twith\t "
+      }
+    ]
+  },
+  {
+    "key": "regions/chest",
+    "model_status": "部分支持",
+    "evidence": "表8.1与表8.2明确记录胸大肌/胸小肌/斜角肌（触发点向胸壁牵涉痛） [12, 13]，及心肌梗死、心绞痛、肋软骨炎、反流/溃疡、带状疱疹与胸痛心源性优先排除原则 [14-18]。",
+    "limitations": "无显著矛盾；急诊级别与社区分诊时限需外部指南补充。",
+    "recommendation": "保留胸痛优先排除心源性原则；补充心血管急诊指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 12,
+        "text": "tuberculosis) Pneumothorax Chest pain that is intensified with inspiration, ventilation, or expanding rib cage Recent bout of coughing or strenuous exercise or trauma Hyperresonance upon percussion Decreased breath sounds Pneumonia Pleuritic pain that may be referred to shoulder Fever, chills, headache, malaise, or nausea Productive cough Cholecystitis Colicky pain in the right upper abdominal quadrant with accompanying right scapula pain Symptoms may worsen with ingestion of fatty foods Symptoms unaffected by activity or rest "
+      },
+      {
+        "number": 13,
+        "text": "Abdominal oblique trigger points: pain referred up into the chest area Upper rectus abdominis trigger points (left side), pectoralis, serratus anterior, and sternalis muscles: precordial pain Pectoralis trigger points: pain referred down medial bilateral arms along ulnar nerve distribution (fourth and fifth fingers) Precordium region (upper central abdomen and diaphragm) Sternum, axillary lines, and either side of vertebrae; lateral and anterior chest wall; occasionally to one or both arms Neurological "
+      },
+      {
+        "number": 14,
+        "text": " TABLE 8.1 Thoracic Spine and Rib Cage Red Flags Condition Red Flags Myocardial infarction Chest pain Pallor, sweating, dyspnea, nausea, or palpitations Presence of risk factors: previous history of coronary heart disease, hypertension, smoking, diabetes, and elevated blood serum cholesterol (>240 mg/dL) Men aged over 40 years and women aged over 50 years Symptoms lasting greater than 30 minutes and not relieved with sublingual nitroglycerin Stable angina pectoris Chest pain or pressure that occurs with predictable levels of exertion (if not, suspect unstable angina pectoris) "
+      },
+      {
+        "number": 15,
+        "text": "Symptoms are also predictably alleviated with the rest or sublingual nitroglycerin (if not, suspect unstable angina pectoris) Pericarditis Sharp or stabbing chest pain that may be referred to the lateral neck or either shoulder Increased pain with left side lying Relieved with forward lean while sitting (supporting arms on knees or a table) Pulmonary embolus Chest, shoulder, or upper abdominal pain Dyspnea Pleurisy Severe, sharp knife- like pain with inspiration History of a recent or coexisting respiratory disorder (e.g., infection, pneumonia, tumor, or "
+      },
+      {
+        "number": 16,
+        "text": "Peptic ulcer Dull, gnawing pain, or burning sensation in the epigastrium, mid back, or supraclavicular regions Symptoms relieved with food Localized tenderness at the right epigastrium Constipation, bleeding, vomiting, tarry colored stools, and coffee ground emeses Pyelonephritis Recent or coexisting urinary tract infection Enlarged prostate Kidney stone or past kidney stone Nephrolithiasis  (kidney stones) Sudden, severe back or flank pain Chills and fever Nausea or vomiting Renal colic Symptoms of urinary tract infection Reside in hot and humid environment Past episode(s) of kidney stone(s) "
+      },
+      {
+        "number": 17,
+        "text": "Substernal, anterior chest Neck, jaw, back, and bilateral arms Myocardial infarction Substernal or above the sternum Neck, upper back, upper trapezius, supraclavicular area, left arm, and costal margin Pericarditis Anterior chest (thoracic aneurysm); abdomen (abdominal aneurysm) Posterior thoracic, chest, neck, shoulders, interscapular, or lumbar region Dissecting aortic aneurysm Variable Variable, depending on structures involved Musculoskeletal Costochondritis (inflammation of the costal cartilage): sternum and rib margins "
+      },
+      {
+        "number": 18,
+        "text": "pain is referred to T6–T8 posteriorly. Ulcers may be referred to T4–T6 posteriorly.7  14.  Is the skin in the thorax area normal? Conditions, such as herpes zoster, can cause unilateral, spontaneous pain. In the observation, the examiner should watch for erythema and grouped vesicles.9  15.  Have there been previous examinations for other systemic problems? Does the patient have a history of heart problems? High blood pressure? Diabetes? Fever? Being bedridden? Difficulty breathing? Receiving a blow to the chest? All these questions are related to possible problems beyond the musculoskeletal system.  "
+      }
+    ]
+  },
+  {
+    "key": "regions/shoulderFront",
+    "model_status": "部分支持",
+    "evidence": "第5章表5.4与表8.1记录肩袖、三角肌、二头肌腱、胸小肌及斜角肌牵涉痛 [12, 19, 20]；记录冻结肩（45–60岁、糖尿病相关、外旋外展功能受限）与运动诱发心源性肩痛 [14, 19, 21]。",
+    "limitations": "风湿性多肌痛“晨僵超过45分钟”的具体分钟数阈值。",
+    "recommendation": "补充风湿免疫科指南校验风湿性多肌痛晨僵时间要求。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 12,
+        "text": "tuberculosis) Pneumothorax Chest pain that is intensified with inspiration, ventilation, or expanding rib cage Recent bout of coughing or strenuous exercise or trauma Hyperresonance upon percussion Decreased breath sounds Pneumonia Pleuritic pain that may be referred to shoulder Fever, chills, headache, malaise, or nausea Productive cough Cholecystitis Colicky pain in the right upper abdominal quadrant with accompanying right scapula pain Symptoms may worsen with ingestion of fatty foods Symptoms unaffected by activity or rest "
+      },
+      {
+        "number": 19,
+        "text": "TABLE 5.4 Differential Diagnosis of Rotator Cuff Degeneration, Frozen Shoulder, Atraumatic Instability, and Cervical Spondylosis Rotator Cuff Lesions Frozen Shoulder Atraumatic Instability Cervical Spondylosis History Age 30–50 years Pain and weakness after eccentric load Age 45+ (insidious type) Insidious onset or after trauma or surgery Functional restriction of lateral rotation, abduction, and medial rotation Age 10–35 years Pain and instability with activity No history of trauma Age 50+ years Acute or chronic "
+      },
+      {
+        "number": 20,
+        "text": "Supraspinatus, infraspinatus (arm lateral rotation) Top of shoulder from clavicle to spine of scapula Pain in posterior shoulder radiating into arm None Compression in suprascapular notch Stretch into scapular protraction plus horizontal adduction Compression in spinoglenoid notch Direct blow Space- occupying lesion (e.g., ganglion) Axillary (circumflex) nerve (posterior cord; C5, C6) Deltoid, teres minor (arm abduction) Deltoid area Anterior shoulder pain None Anterior glenohumeral dislocation or fracture of surgical neck of humerus "
+      },
+      {
+        "number": 14,
+        "text": " TABLE 8.1 Thoracic Spine and Rib Cage Red Flags Condition Red Flags Myocardial infarction Chest pain Pallor, sweating, dyspnea, nausea, or palpitations Presence of risk factors: previous history of coronary heart disease, hypertension, smoking, diabetes, and elevated blood serum cholesterol (>240 mg/dL) Men aged over 40 years and women aged over 50 years Symptoms lasting greater than 30 minutes and not relieved with sublingual nitroglycerin Stable angina pectoris Chest pain or pressure that occurs with predictable levels of exertion (if not, suspect unstable angina pectoris) "
+      },
+      {
+        "number": 21,
+        "text": "twenties, especially those involved in vigorous overhead activities such as swimming or pitching in base-ball.59 Calcium deposits may occur between the ages of 20 and 40 years.60 Chondrosarcomas may be seen in those above 30 years of age, whereas frozen shoulder resulting from causes other than trauma is seen in persons between the ages of 45 and 60 years (Tables 5.4 and 5.5). Frozen shoulder due to trauma can occur at any age but is more common with increased age. Overuse damage to the proximal humeral physis (i.e., Little Leaguer’s shoulder or apophysitis) may be seen in young, skeletally immature baseball pitchers and tennis players due to chronic repetitive, microtraumatic shear, torque, or traction forces to the physis when the arm is used.61 "
+      }
+    ]
+  },
+  {
+    "key": "regions/upperArmFront",
+    "model_status": "部分支持",
+    "evidence": "表1.11、表3.10及表5.4记录肱二头肌、三角肌、肩袖（牵涉至上臂）及斜角肌 [19, 20, 22]，并证实颈椎神经根受压（C5-C7）引发臂部向手指放射的麻木刺痛 [22]。",
+    "limitations": "无显著矛盾；具体皮节与神经定位需结合体格检查。",
+    "recommendation": "保留神经根性臂痛与肌肉牵涉痛鉴别诊断。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 19,
+        "text": "TABLE 5.4 Differential Diagnosis of Rotator Cuff Degeneration, Frozen Shoulder, Atraumatic Instability, and Cervical Spondylosis Rotator Cuff Lesions Frozen Shoulder Atraumatic Instability Cervical Spondylosis History Age 30–50 years Pain and weakness after eccentric load Age 45+ (insidious type) Insidious onset or after trauma or surgery Functional restriction of lateral rotation, abduction, and medial rotation Age 10–35 years Pain and instability with activity No history of trauma Age 50+ years Acute or chronic "
+      },
+      {
+        "number": 20,
+        "text": "Supraspinatus, infraspinatus (arm lateral rotation) Top of shoulder from clavicle to spine of scapula Pain in posterior shoulder radiating into arm None Compression in suprascapular notch Stretch into scapular protraction plus horizontal adduction Compression in spinoglenoid notch Direct blow Space- occupying lesion (e.g., ganglion) Axillary (circumflex) nerve (posterior cord; C5, C6) Deltoid, teres minor (arm abduction) Deltoid area Anterior shoulder pain None Anterior glenohumeral dislocation or fracture of surgical neck of humerus "
+      },
+      {
+        "number": 22,
+        "text": "L1 Back,\tover\ttrochanter\tand\t groin None None Groin; after holding posture, which causes pain L2 Back,\tfront\tof\tthigh\tto\t knee Psoas, hip adductors None Occasionally anterior thigh L3 Back,\tupper\tbuttock,\t anterior thigh and knee, medial lower leg Psoas, quadriceps, thigh atrophy Knee jerk sluggish,\tPKB\t positive, pain on full SLR Medial knee, anterior lower leg Continued  Chapter 1\t Principles\tand\tConcepts22  typesetter TNQ Technologies Pvt Ltd. It is not allowed to publish this proof online or in print.  This proof copy is the copyright property of the publisher and is confidential until formal publication. "
+      }
+    ]
+  },
+  {
+    "key": "regions/forearmFront",
+    "model_status": "部分支持",
+    "evidence": "第7章及表1.11记录前臂屈肌群、肱二头肌远端 [22, 23]，并证实正中神经（腕管）、尺神经（肘管）及颈椎神经受压致前臂与手部麻木无力 [22, 24, 25]。",
+    "limitations": "无显著矛盾；压迫部位定位需专科神经电生理或体格检查。",
+    "recommendation": "保留压迫性神经病变与前臂肌群劳损鉴别诊断。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 22,
+        "text": "L1 Back,\tover\ttrochanter\tand\t groin None None Groin; after holding posture, which causes pain L2 Back,\tfront\tof\tthigh\tto\t knee Psoas, hip adductors None Occasionally anterior thigh L3 Back,\tupper\tbuttock,\t anterior thigh and knee, medial lower leg Psoas, quadriceps, thigh atrophy Knee jerk sluggish,\tPKB\t positive, pain on full SLR Medial knee, anterior lower leg Continued  Chapter 1\t Principles\tand\tConcepts22  typesetter TNQ Technologies Pvt Ltd. It is not allowed to publish this proof online or in print.  This proof copy is the copyright property of the publisher and is confidential until formal publication. "
+      },
+      {
+        "number": 23,
+        "text": "Testing affected by pain? Flexion Extension Pronation Supination Grip strength (Kg) Y/N Y/N 0 1 2 3 4 5 0 1 2 3 4 5 0 1 2 3 4 5 0 1 2 3 4 5 0 1 2 3 4 5 0 1 2 3 4 5 0 1 2 3 4 5 0 1 2 3 4 5 0 1 2 3 4 5 0 1 2 3 4 5 RIGHT LEFT PHYSICIAN ASSESSMENT:SIGNS 0=none; 1=mild; 2=moderate; 3=severe SIGN Ulnohumeral tenderness Radiocapitellar tenderness Medial flexor origin tenderness Lateral extensor origin tenderness Medial collateral ligament tenderness Posterior interosseous nerve tenderness Other tenderness—specify: Impingement pain in flexion Impingement pain in extension Pain on resisted wrist extension Pain on resisted wrist flexion Pain on resisted long finger extension Pain on resisted wrist pronation Pain on resisted wrist supination Ulnohumeral crepitus Radiocapitellar crepitus Scars (location) Atrophy (location) Deformity (describe) Ulnar nerve tinels Cubital tunnel stretch test Other joints limiting activity: Shoulder/wrist Other physical findings "
+      },
+      {
+        "number": 24,
+        "text": "sure on the digital nerve on the outer aspect of the thumb.  2.  A “pins and needles” feeling in the thumb may be caused by a contusion of the thenar branch of the median nerve.  3.  Paresthesia in the thumb and index finger may be caused by a C5 disc lesion or C6 nerve root palsy.  4.  Paresthesia in the thumb, index finger, and middle finger may be caused by a C5 disc lesion, C6 nerve root palsy, or thoracic outlet syndrome.  5.  Paresthesia of the thumb, index finger, middle finger, and half of the ring finger on the palmar aspect may be caused by an injury to the median nerve, possibly through the carpal tunnel; on the dorsal aspect, it could be caused by injury to the radial nerve. "
+      },
+      {
+        "number": 25,
+        "text": "Little finger, half of ring finger Palm often not affected Thumb adduction Inability to extend PIP and DIP joints of fourth and fifth fingers Finger abduction Finger adduction Flexion of little finger DIP, Distal interphalangeal; PIP, proximal interphalangeal. TABLE 7.14 The 6- Item Carpal Tunnel Syndrome Symptoms Scale The following questions refer to your symptoms for a typical 24- hour period during the past 2 weeks. Mark one answer to each symptom. How severe are the following symptoms in your hand? "
+      }
+    ]
+  },
+  {
+    "key": "regions/hand",
+    "model_status": "部分支持",
+    "evidence": "第7章图7.17、表7.14及p.493明确记录腕屈/伸肌牵涉痛、腕管综合征（夜间麻木/支具）、德奎万氏腱鞘炎、手骨关节炎（Heberden/Bouchard结节）及扳机指（弹响指） [25-29]。",
+    "limitations": "无显著矛盾；全套临床特征与专著高度吻合。",
+    "recommendation": "保留手部神经压迫、腱鞘炎与关节炎分诊说明。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 25,
+        "text": "Little finger, half of ring finger Palm often not affected Thumb adduction Inability to extend PIP and DIP joints of fourth and fifth fingers Finger abduction Finger adduction Flexion of little finger DIP, Distal interphalangeal; PIP, proximal interphalangeal. TABLE 7.14 The 6- Item Carpal Tunnel Syndrome Symptoms Scale The following questions refer to your symptoms for a typical 24- hour period during the past 2 weeks. Mark one answer to each symptom. How severe are the following symptoms in your hand? "
+      },
+      {
+        "number": 26,
+        "text": "1st CMC joint arthritis STT joint arthritis Radial styloid arthritis De Quervain’s tenosynovitis Intersection syndrome Wartenberg syndrome ECRL/ECRB tendinitis Scapholunate instability RSC instability Extensor carpi radialis tendonitis 1st CMC joint arthritis FCR tendinitis Scaphoid fracture/non-union Carpal tunnel syndrome CMC instability CMC arthritis Intersection syndrome FCU tendonitis Ulna nerve compression   (Guyon's canal) Pisotriquetral arthritis TFCC tear Ulnocarpal abutment/impact   syndrome Fracture hook of hamate Midcarpal instability Scapholunate dysfunction Keinbock s disease SLAC wrist Carpal tunnel syndrome Ganglion Wrist osteoarthritis Wartenberg syndrome Median nerve neuropathy Lunotriquetral instability DRUJ osteoarthritis DRUJ instability ECU tendonitis ECU instability "
+      },
+      {
+        "number": 27,
+        "text": "A C B Fig. 7.17 (A) Bouchard nodes. (B) Heberden nodes. (C) Osteoarthritis of both hands. Note the large swellings of the distal interphalangeal joints (Heberden nodes) associated with some inflammation, and the earlier changes in the proximal interphalangeal joints (Bouchard nodes). (C, From Creamer P, Kidd BL, Conaghan PG: Osteoarthritis and related disorders. In Waldman SD, editor: Pain management, ed 2, Philadelphia, 2011, Elsevier.)  Chapter 7 Forearm, Wrist, and Hand 493 Any ulcerations may indicate neurological or circulatory problems. Any alteration in the color of the limb with changes in position may indicate a circulatory problem. "
+      },
+      {
+        "number": 28,
+        "text": "Trigger Finger.72 Also known as digital tenovaginitis stenosans, this deformity is the result of a thickening of the flexor tendon sheath (Notta’s nodule), which causes sticking of the tendon when the patient attempts to flex the finger (Fig. 7.29C). A low- grade inflammation of the proximal fold of the flexor tendon leads to swelling and constriction (stenosis) in the digital flexor tendon. When the patient attempts to flex the finger, the tendon sticks, and the finger “let’s go,” often with a snap. As the condition worsens, eventually the finger will flex but not let go, and it will have to be passively extended until finally a fixed flexion deformity occurs. The condition is more likely to occur in middle- aged women, whereas “trigger thumb” with a flexion defor-mity of the interphalangeal joint is more common in young children.73 The condition usually occurs in the third or fourth finger. In adults, it is most often associated with rheumatoid arthritis and tends to be worse in the morning.  "
+      },
+      {
+        "number": 29,
+        "text": "None Mild Moderate Severe Very Severe     Pain at night □ □ □ □ □     Pain during daytime □ □ □ □ □     Numbness or tingling at night □ □ □ □ □     Numbness or tingling during daytime □ □ □ □ □ How often did the following symptoms in your hand wake you up at night? Never Once 2 or 3 Times 4 or 5 Times More Than 5 Times     Pain □ □ □ □ □     Numbness or tingling □ □ □ □ □ From Atroshi I, Lyrén PE, Gummesson C: The 6- item CTS symptoms scale: a brief outcomes measure for carpal tunnel syndrome, Qual Life Res 18:347–358, 2009. "
+      }
+    ]
+  },
+  {
+    "key": "regions/abdomen",
+    "model_status": "部分支持",
+    "evidence": "第8章、第9章及第11章表8.1与表11.2记录腹直肌、腹斜肌、髂腰肌 [13, 30]，以及阑尾炎、消化性溃疡、肾脏病变、妇科及腹壁肌肉/运动疝（特定动作诱发痛） [12, 16, 30-33]。",
+    "limitations": "无显著矛盾；急腹症鉴别需急诊外科指南补充。",
+    "recommendation": "保留腹痛优先排除内脏病变原则。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 13,
+        "text": "Abdominal oblique trigger points: pain referred up into the chest area Upper rectus abdominis trigger points (left side), pectoralis, serratus anterior, and sternalis muscles: precordial pain Pectoralis trigger points: pain referred down medial bilateral arms along ulnar nerve distribution (fourth and fifth fingers) Precordium region (upper central abdomen and diaphragm) Sternum, axillary lines, and either side of vertebrae; lateral and anterior chest wall; occasionally to one or both arms Neurological "
+      },
+      {
+        "number": 30,
+        "text": "Pain reproduced with resisted hip flexion and/or pain with hip flexor stretching Inguinal- related groin paina Pain in the inguinal region that worsens with activity. If pain is severe, inguinal pain often occurs when patient is coughing or sneezing or sitting up in bed. Pain in the inguinal canal and inguinal canal tenderness, or pain with Valsalva maneuver, coughing, and/or sneezing. No palpable inguinal hernia found, including on invagination of the scrotum to palpate the inguinal canal. Pain reproduced with resisted abdominal muscle testing "
+      },
+      {
+        "number": 12,
+        "text": "tuberculosis) Pneumothorax Chest pain that is intensified with inspiration, ventilation, or expanding rib cage Recent bout of coughing or strenuous exercise or trauma Hyperresonance upon percussion Decreased breath sounds Pneumonia Pleuritic pain that may be referred to shoulder Fever, chills, headache, malaise, or nausea Productive cough Cholecystitis Colicky pain in the right upper abdominal quadrant with accompanying right scapula pain Symptoms may worsen with ingestion of fatty foods Symptoms unaffected by activity or rest "
+      },
+      {
+        "number": 16,
+        "text": "Peptic ulcer Dull, gnawing pain, or burning sensation in the epigastrium, mid back, or supraclavicular regions Symptoms relieved with food Localized tenderness at the right epigastrium Constipation, bleeding, vomiting, tarry colored stools, and coffee ground emeses Pyelonephritis Recent or coexisting urinary tract infection Enlarged prostate Kidney stone or past kidney stone Nephrolithiasis  (kidney stones) Sudden, severe back or flank pain Chills and fever Nausea or vomiting Renal colic Symptoms of urinary tract infection Reside in hot and humid environment Past episode(s) of kidney stone(s) "
+      },
+      {
+        "number": 31,
+        "text": "A B C Fig. 8.7 Actions of the ribs. (A) Pump handle action (T1–T6). (B) Bucket- handle action (T7–T10). (C) Caliper action (T11–T12). (A and B, Modified from Williams P, Warwick R, editors: Gray’s anatomy, ed 37, Edinburgh, 1989, Churchill Livingstone, p 498.)  Chapter 8 Thoracic (Dorsal) Spine582 along the rib. Progressive abdominal pain preceding nausea, vomiting, diarrhea, fever, and loss of appetite in children is suggestive of acute appendicitis.6 There may also be localized tenderness on the right side, muscle guarding, tachycardia, and rebound tenderness.6 "
+      },
+      {
+        "number": 32,
+        "text": "Tests for Medical Screening  Kehr’s Sign. Kehr’s sign is pain referred from the diaphragm via the phrenic nerve to cause pain above the clavicle at the tip of the shoulder. It may be due to blood in the peritoneal cavity, injury to the spleen, renal calculi, or ruptured ectopic pregnancy.47 Testing for the sign is pain when the patient is lying down with the legs elevated. The sign has also been called the Saegesser’s Sign or Phrenic-Point test. In this case, the examiner, standing at the head of the patient, places the thumb of one hand on the right side of the neck between the sternocleidomastoid and scalenus anterior muscles. The examiner then directs pressure with the thumb backward toward the larynx and vertebral column (Fig. 8.51). This pressure will cause pain in the upper or lower part of the abdomen, usually in line with the lateral border of the rectus abdominis muscle on the side of the body on which the pressure was exerted.48  "
+      },
+      {
+        "number": 33,
+        "text": "A sports hernia—which is commonly caused by a deficient inguinal canal posterior wall, nerve entrapment, or adductor tendonopathies—may have an insidious C Fig. 11.6 “C”  sign indicating hip pathology. Femoral nerve artery and vein Piriformis muscle Sciatic nerve Greater saphenous vein Greater saphenous vein Aortic aneurysm Hernia Meralgia paresthetica Fracture Hip arthritis Ilioinguinal bursitis Ischial bursitis Coccydynia Trochanteric bursitis Sacroiliac disease Spinal stenosis Deep venous thrombosis Inguinal-femoral adenopathy "
+      }
+    ]
+  },
+  {
+    "key": "regions/flank",
+    "model_status": "部分支持",
+    "evidence": "表8.1、第8章及第9章记录腹斜肌、腰方肌、背阔肌解剖位置 [13, 34, 35]，以及肾结石、肾盂肾炎、带状疱疹及肋骨/肋椎关节病变的侧腹痛鉴别 [16, 18, 36]。",
+    "limitations": "无显著矛盾。",
+    "recommendation": "保留侧腹痛肌肉与肾脏/带状疱疹鉴别诊断。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 13,
+        "text": "Abdominal oblique trigger points: pain referred up into the chest area Upper rectus abdominis trigger points (left side), pectoralis, serratus anterior, and sternalis muscles: precordial pain Pectoralis trigger points: pain referred down medial bilateral arms along ulnar nerve distribution (fourth and fifth fingers) Precordium region (upper central abdomen and diaphragm) Sternum, axillary lines, and either side of vertebrae; lateral and anterior chest wall; occasionally to one or both arms Neurological "
+      },
+      {
+        "number": 34,
+        "text": "Pelvic organs \t•\t \tProstatitis \t•\t \tEndometriosis \t•\t \tPelvic\tinflammatory\tdisease Renal disease \t•\t \tNephrolithiasis \t•\t \tPyelonephritis \t•\t \tPerinephric\tabscess Vascular disease \t•\t \tAbdominal\taortic\taneurysm \t•\t \tAortoiliac\tdisease Gastrointestinal disease \t•\t \tPancreatitis \t•\t \tCholecystitis \t•\t \tPerforated\tbowel aLumbar strains or sprains can be considered due to a nonspecific (idiopathic) musculoligamentous etiology. bThe relationship between symptoms and objective findings for these conditions is not clearly established. cSpondylolysis is a defect in the pars interarticularis without vertebral slippage. dSpondylolisthesis is anterior displacement of one vertebra, typically L5, over the one beneath it. Modified from Atlas SJ, Nardin RA: Evaluation and treatment of low back pain: an evidence- based approach to clinical care, Muscle Nerve 27:267, 2003. "
+      },
+      {
+        "number": 35,
+        "text": " Chapter 10 Pelvis 753  typesetter TNQ Technologies Pvt Ltd. It is not allowed to publish this proof online or in print.  This proof copy is the copyright property of the publisher and is confidential until formal publication.  been reports in the literature86–89 that this nerve may be entrapped with injury to the external oblique muscle aponeurosis (hockey player’s syndrome). The patient feels pain especially on ipsilateral hip extension and contralateral torso rotation. The pain may radiate to the groin, scrotum, hip, and back.  "
+      },
+      {
+        "number": 16,
+        "text": "Peptic ulcer Dull, gnawing pain, or burning sensation in the epigastrium, mid back, or supraclavicular regions Symptoms relieved with food Localized tenderness at the right epigastrium Constipation, bleeding, vomiting, tarry colored stools, and coffee ground emeses Pyelonephritis Recent or coexisting urinary tract infection Enlarged prostate Kidney stone or past kidney stone Nephrolithiasis  (kidney stones) Sudden, severe back or flank pain Chills and fever Nausea or vomiting Renal colic Symptoms of urinary tract infection Reside in hot and humid environment Past episode(s) of kidney stone(s) "
+      },
+      {
+        "number": 18,
+        "text": "pain is referred to T6–T8 posteriorly. Ulcers may be referred to T4–T6 posteriorly.7  14.  Is the skin in the thorax area normal? Conditions, such as herpes zoster, can cause unilateral, spontaneous pain. In the observation, the examiner should watch for erythema and grouped vesicles.9  15.  Have there been previous examinations for other systemic problems? Does the patient have a history of heart problems? High blood pressure? Diabetes? Fever? Being bedridden? Difficulty breathing? Receiving a blow to the chest? All these questions are related to possible problems beyond the musculoskeletal system.  "
+      },
+      {
+        "number": 36,
+        "text": " 4.  Does the pain occur on inspiration, expiration, or both? Pain related to breathing may signal pulmonary problems or may be related to movement of the ribs. Pain referred around the chest wall tends to be costovertebral in origin. Does the patient have any difficulty in breathing? If a breathing problem exists, it may be caused by a structural deformity (e.g., scoliosis); thoracic trauma, such as disc lesions, fractures, or contusions; or thoracic pathology, such as pneumothorax, pleurisy, tumors, or pericarditis. "
+      }
+    ]
+  },
+  {
+    "key": "regions/groin",
+    "model_status": "部分支持",
+    "evidence": "第11章表11.2（Doha共识）、表11.6及图11.7记录内收肌、髂腰肌 [30, 33, 37]，以及髋骨关节炎（>50岁、走路腹股沟痛）、疝气、淋巴结、体育性耻骨痛、撞击综合征（FAI/唇损伤卡局弹响） [33, 38-41]。",
+    "limitations": "无显著矛盾；分类与鉴别要点完全吻合。",
+    "recommendation": "保留腹股沟痛多源性鉴别与 Doha 共识分类。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 30,
+        "text": "Pain reproduced with resisted hip flexion and/or pain with hip flexor stretching Inguinal- related groin paina Pain in the inguinal region that worsens with activity. If pain is severe, inguinal pain often occurs when patient is coughing or sneezing or sitting up in bed. Pain in the inguinal canal and inguinal canal tenderness, or pain with Valsalva maneuver, coughing, and/or sneezing. No palpable inguinal hernia found, including on invagination of the scrotum to palpate the inguinal canal. Pain reproduced with resisted abdominal muscle testing "
+      },
+      {
+        "number": 33,
+        "text": "A sports hernia—which is commonly caused by a deficient inguinal canal posterior wall, nerve entrapment, or adductor tendonopathies—may have an insidious C Fig. 11.6 “C”  sign indicating hip pathology. Femoral nerve artery and vein Piriformis muscle Sciatic nerve Greater saphenous vein Greater saphenous vein Aortic aneurysm Hernia Meralgia paresthetica Fracture Hip arthritis Ilioinguinal bursitis Ischial bursitis Coccydynia Trochanteric bursitis Sacroiliac disease Spinal stenosis Deep venous thrombosis Inguinal-femoral adenopathy "
+      },
+      {
+        "number": 37,
+        "text": "Nomenclature Symptoms Definition More Likely if Patient Presents With Adductor- related groin paina Pain around the insertion of the adductor longus tendon at the pubic bone; pain may radiate distally along the medial thigh Adductor tenderness and pain on resisted adduction testing Pain on adductor stretching Iliopsoas- related groin paina Pain in the anterior part of the proximal thigh, more laterally located than adductor- related groin pain Iliopsoas tenderness (either suprainguinal or infrainguinal) "
+      },
+      {
+        "number": 38,
+        "text": "eAPPENDIX 10.1   Hip The hip joint is one of the largest and most stable joints in the body. If it is injured or exhibits pathology, the lesion is usually immediately perceptible during walking, as any hip pathology will affect the patient’s ability to ambulate.1 Because pain from the hip can be referred to the sacroiliac joint, lumbar spine, or abdominal area (e.g., athletic  pubalgia [i.e., involvement of the pubic bone], sports hernia, Gilmore’s groin, osteitis pubis) or vice versa, it is imperative—unless there is evidence of direct trauma to the hip—that these joints be examined along with the hip.2,3 In addition, in some cases, assessment of the gastrointestinal, urinary, or genital systems may have to be considered.4 That being said, a limp, groin pain, or limited medial rotation is more likely to indicate a hip problem.5,6 In the last two decades, issues of impingement and related dysplasias, ligamentum teres tears, and labral lesions have become major areas of focus in pathology of the hip. "
+      },
+      {
+        "number": 39,
+        "text": "Unremitting, long duration Paget disease, metastatic carcinoma, severe arthrosis (occasionally) From Schon L, Zuckerman JD: Hip pain in the elderly: evaluation and diagnosis, Geriatrics 43:58, 1988.  Chapter 11 Hip 771 older adults, osteoarthritis and fractures should be considered first.60 Anterior or groin pain may be related to intra- articular hip problems, apophysitis in children (at the anterosuperior iliac spine [ASIS] or anterior inferior iliac spine [AIIS]), iliopsoas or adductor tendinitis, FAI, labral or chondral injuries, or athletic pubalgia.18,58 Lateral hip pain may be related to extra- articular hip problems such as abductor injuries, greater trochanteric pain syndrome "
+      },
+      {
+        "number": 40,
+        "text": "Pubic- related groin paina Pain in the region of the symphysis joint and the immediately adjacent bone Local tenderness of the pubic symphysis and the immediately adjacent bone No particular resistance test but more likely if pain is reproduced by resisted abdominal and hip adductor testing Hip- related groin paina Clinical suspicion that the hip joint is the source of the pain, either through history or clinical examination Mechanical symptoms present, such as catching, locking, clicking, or giving way "
+      },
+      {
+        "number": 41,
+        "text": "FAI syndromeb Motion- or position- related pain in the hip or groin. Pain may also be felt in the back, buttock, or thigh. Patients may also describe clicking, catching, locking, stiffness, restricted range of motion, or giving way. Motion- related clinical disorder of the hip with a triad of symptoms, clinical signs, and imaging findings. Cam and/ or pincer morphology must be present on imaging. Limited range of hip motion, typically restricted internal rotation, and evidence of labral and/or chondral damage on imaging "
+      }
+    ]
+  }
+]

@@ -1,0 +1,163 @@
+[
+  {
+    "key": "guidance/elbowHand",
+    "model_status": "未找到依据",
+    "evidence": "本书侧重于慢性病与心血管人群的整体运动处方及测试筛查，未包含网球肘（肱骨外上髁炎）、高尔夫球肘或腕管综合征（CTS）的专项诊疗与局部处理依据。",
+    "limitations": "网球肘/高尔夫球肘自然转归、局部糖皮质激素注射长期预后（Coombes试验）、腕管综合征夜间中立位支具及拇短展肌萎缩转诊指标。",
+    "recommendation": "补充 JOSPT、AAOS 或 NICE 等上肢肌腱病与压迫性神经病变的临床实践指南（CPG）进行核对。",
+    "invalid": [],
+    "references": []
+  },
+  {
+    "key": "guidance/chestAbdomen",
+    "model_status": "部分支持",
+    "evidence": "本书将胸部疼痛/不适（Chest pain/discomfort）列为心血管与缺血性心脏病（IHD）的核心危险信号与运动测试前必须排除的筛查指标 [1-4]。",
+    "limitations": "胸腹部肌肉拉伤（Muscle strain）的急性期处置流程（暂停1–2周、热敷及恢复训练）、以及肌肉源性胸腹痛的非心源性排除细节。",
+    "recommendation": "保留胸痛需优先排除心源性与内脏危症的筛查原则；胸腹部肌肉拉伤的康复处方补充运动损伤治疗指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 1,
+        "text": "The following section provides guidance for using the preparticipation health screening algorithm with respect to: Determining current PA levels Identifying signs and symptoms of underlying CV, metabolic, and renal disease (Table\t2.1)TABLE\t2.1\tMajor\tSigns\tor\tSymptoms\tSuggestive\tof\tCardiovascular, Metabolic,\tand\tRenal\tDiseasea Pain; discomfort (or other anginal equivalent) in the chest, neck, jaw, arms, or other areas that may result from myocardial ischemia; or other recent onset pain of unknown origin "
+      },
+      {
+        "number": 2,
+        "text": "One of the cardinal manifestations of cardiac disease; in particular, coronary artery disease Key features favoring\tan\tischemic\torigin include the following: Character: constricting, squeezing, burning, “heaviness,” or “heavy feeling” Location: substernal, across midthorax, anteriorly; in one or both arms, shoulders; in neck, cheeks, teeth; in forearms, \u0000ingers, in interscapular region Provoking\tfactors: exercise or exertion, excitement, other forms of stress, cold weather, occurrence after meals "
+      },
+      {
+        "number": 3,
+        "text": "continued communication between health care providers and exercise professionals is strongly encouraged. To better understand the preparticipation screening algorithm, case studies are presented in Box\t2.1.Box\t2.1\tPreparticipation\tScreening\tCase\tStudies The following case studies are presented as an example how to utilize the American College of Sports Medicine preparticipation screening algorithm. CASE\tSTUDY\tI A 50-year-old nonsmoking male was recently invited by colleagues to participate in a 10-km trail run. Currently, he walks at a moderate intensity for 40 minutes every Monday, Wednesday, and Friday — something he has done “for years.” His goal is to run the entire race without stopping, and he is seeking training services. He reports having what he describes as a “mild heart attack” at 45 years old, completed cardiac rehabilitation, and has had no problems since. He takes a statin, an angiotensin-converting enzyme inhibitor, and aspirin daily. During the last visit with his cardiologist, which took place 2 years ago, the cardiologist noted no changes in his medical condition. "
+      },
+      {
+        "number": 4,
+        "text": "INDICATIONS\tFOR\tA\tCLINICAL\tEXERCISE TEST Indications for clinical exercise testing encompass three general categories: (a) diagnosis (e.g., presence of disease or abnormal physiologic response), (b) prognosis (e.g., risk for an adverse event), and (c) evaluation of the physiologic response to exercise (e.g., blood pressure [BP] and peak exercise capacity). These indications are useful for evaluating therapy for individuals with cardiovascular or pulmonary disease. The most common diagnostic indication is the assessment of symptoms suggestive of IHD. The American College of Cardiology (ACC) and the American Heart Association (AHA) recommend a logistic approach to determining the type of test to be used in the evaluation of someone presenting with chest pain (3). In this approach, a symptom-limited maximal exercise test with electrocardiographic monitoring only (i.e., without adjunctive cardiac imaging) should initially be considered when the diagnosis of IHD is not certain, the individual has an interpretable resting electrocardiogram (ECG) (see “Electrocardiogram” section), and the individual can tolerate exercise (5, 6). "
+      }
+    ]
+  },
+  {
+    "key": "guidance/hipThigh",
+    "model_status": "部分支持",
+    "evidence": "本书明确指出骨关节炎（OA，含髋关节）的核心非药物治疗包含规律运动训练、控制体重以及有氧与抗阻联合处方 [5-8]。",
+    "limitations": "臀肌腱病（Gluteal tendinopathy）姿势管理与 LEAP 试验结论、内收肌相关腹股沟痛（Hölmich 方案）及大腿肌肉拉伤早期加载与拉伸禁忌。",
+    "recommendation": "保留髋骨关节炎（Hip OA）运动与体重管理核心建议；臀肌腱病与腹股沟痛补充 BJSM/Doha 运动医学共识及专科指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 5,
+        "text": "The two most common forms of arthritis are OA and rheumatoid arthritis (RA), with the latter being the most well-investigated in\u0000lammatory joint disease. OA is a progressive local degenerative joint disease affecting one or more synovial joints (e.g., hands, hips, spine, and knees) and is associated with risk factors including the following: having overweight or obesity, history of joint injury or surgery, genetic predisposition, aging, female sex, and certain occupations. RA is a chronic, systemic, in\u0000lammatory autoimmune disease of unknown etiology, in which the local in\u0000lammatory response, causes swelling (in\u0000lammation) of the joint lining (synovitis), damage to articular cartilage and supporting ligaments, and may lead to bony erosions; and, systemically, results in signi\u0000icant fatigue, muscle loss, fat gain, increased risk of osteoporosis, and signi\u0000icantly exacerbated cardiovascular disease (CVD) risk primarily due to accelerated atherosclerosis (5, 6). Other common rheumatic diseases include gout, spondyloarthropathies (e.g., ankylosing spondylitis, psoriatic arthritis, reactive arthritis, and enteropathic arthritis), and speci\u0000ic connective tissue diseases (e.g., systemic lupus erythematosus, systemic sclerosis [scleroderma], and dermatomyositis). "
+      },
+      {
+        "number": 6,
+        "text": "Although pain and functional limitations can present challenges to individuals with arthritis in terms of performing PA, regular exercise is essential for managing these conditions and hence are a core component of international guidelines and recommendations. For instance, the disease process in those with in\u0000lammatory arthropathies may lead to more muscle wasting and excess adiposity compared to same age and sex matched healthy individuals (4, 16), and this is a phenomenon that cannot be reversed through medication (17). Thus, regular exercise plays an important role in weight control and achieving a healthy body composition both through the anabolic and lipolytic effects of exercise itself and via the anti-in\u0000lammatory effects of regular PA (18). Regular exercise provides numerous additional bene\u0000its to individuals with arthritis, including minimizing functional decline or improving functional capacity in the deconditioned; reducing fall risk; attenuating pain and joint stiffness; reducing comorbidities such as CVD, Type 2 diabetes mellitus (T2DM), metabolic syndrome, and osteoporosis; and improving mental health and quality of life (11, 19–24). "
+      },
+      {
+        "number": 7,
+        "text": "FITT\tFITT\tRECOMMENDATIONS\tFOR\tINDIVIDUALS WITH\tARTHRITIS\t(11,\t14,\t23,\t27–32) Frequency 3–5 d ∙ wk−1 2–3 d ∙ wk−1 Daily Intensity Moderate (40%–59%V\u0000 O2R or HRR) to vigorous (≥60%V\u0000 O2R or HRR). 60%–80% 1-RM. Initial intensity should be lower (i.e., 50%–60% 1-RM) for those unaccustomed to resistance training. Move through ROM feeling tightness/stretch without pain. Progress ROM of each exercise only when there is little or no joint pain. Time Accumulate 150 min ∙ wk−1 of moderate intensity, or 75 min ∙ "
+      },
+      {
+        "number": 8,
+        "text": "wk−1 of vigorous intensity, or an equivalent combination of the two. Use healthy adult values and adjust accordingly (i.e., 8–12 repetitions for 1–3 sets); include all major muscle groups. Up to 10 repetitions for dynamic movements; hold static stretches for 10–30 s and repeat two to four times. Type Activities with low joint stress, such as walking, cycling, swimming, or aquatic exercise 1 Machine, free weights, resistance bands, tubing. Body weight exercises are also appropriate for most individuals with arthritis. "
+      }
+    ]
+  },
+  {
+    "key": "guidance/knee",
+    "model_status": "部分支持",
+    "evidence": "本书支持膝骨关节炎（Knee OA）以运动训练与体重控制为核心，明确记载晨僵（Morning stiffness）特征及适量运动不会恶化关节软骨 [5-10]。",
+    "limitations": "髌股疼痛综合征（PFP）的髋/大腿针对性强化、软组织损伤“PEACE & LOVE”急性期管理流程，以及外用非甾体抗炎药（NSAIDs）的用药指导。",
+    "recommendation": "保留膝骨关节炎运动与减重核心建议；髌股疼痛及急性软组织损伤（PEACE & LOVE）补充 JOSPT 或 BJSM 专项指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 5,
+        "text": "The two most common forms of arthritis are OA and rheumatoid arthritis (RA), with the latter being the most well-investigated in\u0000lammatory joint disease. OA is a progressive local degenerative joint disease affecting one or more synovial joints (e.g., hands, hips, spine, and knees) and is associated with risk factors including the following: having overweight or obesity, history of joint injury or surgery, genetic predisposition, aging, female sex, and certain occupations. RA is a chronic, systemic, in\u0000lammatory autoimmune disease of unknown etiology, in which the local in\u0000lammatory response, causes swelling (in\u0000lammation) of the joint lining (synovitis), damage to articular cartilage and supporting ligaments, and may lead to bony erosions; and, systemically, results in signi\u0000icant fatigue, muscle loss, fat gain, increased risk of osteoporosis, and signi\u0000icantly exacerbated cardiovascular disease (CVD) risk primarily due to accelerated atherosclerosis (5, 6). Other common rheumatic diseases include gout, spondyloarthropathies (e.g., ankylosing spondylitis, psoriatic arthritis, reactive arthritis, and enteropathic arthritis), and speci\u0000ic connective tissue diseases (e.g., systemic lupus erythematosus, systemic sclerosis [scleroderma], and dermatomyositis). "
+      },
+      {
+        "number": 6,
+        "text": "Although pain and functional limitations can present challenges to individuals with arthritis in terms of performing PA, regular exercise is essential for managing these conditions and hence are a core component of international guidelines and recommendations. For instance, the disease process in those with in\u0000lammatory arthropathies may lead to more muscle wasting and excess adiposity compared to same age and sex matched healthy individuals (4, 16), and this is a phenomenon that cannot be reversed through medication (17). Thus, regular exercise plays an important role in weight control and achieving a healthy body composition both through the anabolic and lipolytic effects of exercise itself and via the anti-in\u0000lammatory effects of regular PA (18). Regular exercise provides numerous additional bene\u0000its to individuals with arthritis, including minimizing functional decline or improving functional capacity in the deconditioned; reducing fall risk; attenuating pain and joint stiffness; reducing comorbidities such as CVD, Type 2 diabetes mellitus (T2DM), metabolic syndrome, and osteoporosis; and improving mental health and quality of life (11, 19–24). "
+      },
+      {
+        "number": 7,
+        "text": "FITT\tFITT\tRECOMMENDATIONS\tFOR\tINDIVIDUALS WITH\tARTHRITIS\t(11,\t14,\t23,\t27–32) Frequency 3–5 d ∙ wk−1 2–3 d ∙ wk−1 Daily Intensity Moderate (40%–59%V\u0000 O2R or HRR) to vigorous (≥60%V\u0000 O2R or HRR). 60%–80% 1-RM. Initial intensity should be lower (i.e., 50%–60% 1-RM) for those unaccustomed to resistance training. Move through ROM feeling tightness/stretch without pain. Progress ROM of each exercise only when there is little or no joint pain. Time Accumulate 150 min ∙ wk−1 of moderate intensity, or 75 min ∙ "
+      },
+      {
+        "number": 8,
+        "text": "wk−1 of vigorous intensity, or an equivalent combination of the two. Use healthy adult values and adjust accordingly (i.e., 8–12 repetitions for 1–3 sets); include all major muscle groups. Up to 10 repetitions for dynamic movements; hold static stretches for 10–30 s and repeat two to four times. Type Activities with low joint stress, such as walking, cycling, swimming, or aquatic exercise 1 Machine, free weights, resistance bands, tubing. Body weight exercises are also appropriate for most individuals with arthritis. "
+      },
+      {
+        "number": 9,
+        "text": "Figure 10.1 Visual numeric pain scale. Reprinted from (26). Muscle strength and endurance can be measured using standard protocols (see Chapter\t3). However, the tester should be aware that pain and swelling may impair maximum voluntary muscle contraction via neural inhibition of muscle \u0000iber recruitment in affected joints. Exercise\tPrescription A major barrier to individuals with arthritis starting an exercise program is the belief that exercise, particularly weight-bearing exercise, will exacerbate joint damage and symptoms such as pain and fatigue (27, 28). This fear is prevalent not only among individuals with arthritis but also among some physicians and allied health professionals (29). Thus, individuals with arthritis need to be reassured that exercise is not only safe but also widely and consistently reported to reduce pain, fatigue, in\u0000lammation, and disease activity (11, 20–24, 30–34). Those with arthritis, particularly those with pain and those who are deconditioned, should gradually progress to exercise intensities and volumes that provide clinically signi\u0000icant health bene\u0000its. However, pain medication is not recommended for patients with RMD to have relief and thus participate in exercise programs (35). In general, recommendations for Ex Rx are consistent with those for apparently healthy adults (see Chapter\t5) with observance of FITT recommendations and additional consideration of an individual’s disease activity, pain, joint integrity, functional limitations, and personal exercise/PA preferences (1). Although these recommendations will likely be appropriate for most individuals with arthritis for both aerobic and resistance training, an individual’s personal exercise mode and intensity preference needs to be considered to optimize adoption and adherence to exercise. "
+      },
+      {
+        "number": 10,
+        "text": "re\u0000lexes, they should approach high-impact exercise cautiously in order to minimize the risk of incurring injury or aggravating joint symptoms. Long, continuous bouts of aerobic exercise may initially be dif\u0000icult for those who are very deconditioned and restricted by pain and joint mobility, so breaking up sedentary behavior by encouraging movement throughout the day is bene\u0000icial and should be encouraged (37). It is appropriate to start with short bouts of as little as 5 minutes, or what can be initially tolerated. In addition to improving muscular strength and endurance, research evidence indicates that resistance training improves physical function and is likely to reduce chronic pain through local (i.e., enhanced dynamic stability, attenuated joint forces) and systemic changes (i.e., decreased in\u0000lammation, elevated endogenous opioids) (38, 39). Flexibility training is important to enhance range of motion (ROM) and to counteract the negative effects of arthritis on joint mobility. Additionally, active ROM can shorten episodes of “morning stiffness” in individuals with RA. Balance and agility training are important for individuals with lower limb involvement as pain and impaired coordination, protective re\u0000lexes, and proprioception put them at greater risk of falling. Both static (e.g., standing in tandem foot position or on one leg) and dynamic (e.g., walking, changing directions, stepping over obstacles) balance activities are recommended."
+      }
+    ]
+  },
+  {
+    "key": "guidance/legFoot",
+    "model_status": "部分支持",
+    "evidence": "本书明确将间歇性跛行（Intermittent claudication）与下肢动脉闭塞性疾病（PAD）列为运动诱发的小腿痛，指出吸烟与糖尿病为主要危险因素，首选间歇性步行训练 [11-24]。",
+    "limitations": "足底筋膜炎拉伸与鞋垫（6–12个月预后）、跟腱病12周提踵力量训练、踝关节扭伤功能性护踝与 Ottawa 规则，以及小腿前侧应力性骨折压痛点。",
+    "recommendation": "保留间歇性跛行/下肢血管病变相关小腿痛与运动处方；足底筋膜炎、跟腱病及踝扭伤规范补充 JOSPT 临床实践指南（CPG）。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 11,
+        "text": "Signs\tor\tSymptoms Clari\u0000ication/Signi\u0000icanceIntermittent claudication Intermittent claudication refers to the pain that occurs in the lower extremities with an inadequate blood supply (usually as a result of atherosclerosis) that is brought on by exercise. The pain does not occur with standing or sitting, is reproducible from day to day, is more severe when walking upstairs or up a hill, and is often described as a cramp, which disappears within 1–2 min after stopping exercise. Coronary artery disease is more prevalent in individuals with intermittent claudication. Patients with diabetes are at increased risk for this condition. "
+      },
+      {
+        "number": 12,
+        "text": "PERIPHERAL\tARTERIAL\tDISEASE Peripheral arterial disease (PAD) is atherosclerosis of the arteries outside of those that supply blood to the heart and brain, particularly the lower extremities. Among adults ≥40 years, approximately 8.5 million Americans and 110 million people worldwide have PAD of their lower extremities, including more than 14% of people over 70 years old and 22% of people over 80 years old (1). PAD represents an advanced burden of cardiovascular disease, and patients with PAD have a high risk of morbidity and mortality. Among individuals with PAD, the risk of stroke, MI (88), and mortality (89) is equivalent to or greater than the risk in those with CHD. The 10-year mortality among individuals with PAD ranges from 22% to 70% depending on age and severity of risk factors (90, 91). The major risk factors for PAD include hypertension, smoking, diabetes mellitus, and chronic kidney disease (1). "
+      },
+      {
+        "number": 13,
+        "text": "In addition to a high risk of cardiovascular events, PAD leads to an accelerated decline in physical function and increased disability in both symptomatic and asymptomatic patients (92–94). For symptomatic patients, the greatest limitation to activity is ischemic pain in the legs known as intermittent claudication. Claudication originating from PAD typically presents as a cramping or tightness sensation in the lower extremities caused by reduced arterial blood \u0000low that predictably waxes and wanes with exercise and rest. Claudication most often presents itself in one or both calves but can also occur in the buttocks or thighs. PAD severity and chronic limb-threatening ischemia can be ranked based on the presence of signs and symptoms (Table 8.2) (95, 96) and/or by the ankle/brachial pressure index (ABI) (Table\t8.3) (97)."
+      },
+      {
+        "number": 14,
+        "text": "TABLE\t8.2\tClassi\u0000ication\tof\tPeripheral\tArtery\tDisease 1 Asymptomatic 2 Intermittent claudication 2a Distance to pain onset >200 m 2b Distance to pain onset <200 m 3 Pain at rest 4 Gangrene, tissue loss Rutherford\tClassi\u0000ication Grade Category Clinical\tDescription Objective\tCriteria 0 0 Asymptomatic no hemodynamically signi\u0000icant occlusive disease Normal treadmill or reactive hyperemia test 1 Mild claudication Completes treadmill exercise; AP after exercise >50 mm Hg but at least 20 mm Hg lower than resting value "
+      },
+      {
+        "number": 15,
+        "text": "I 2 Moderate claudication Between categories 1 and 3 3 Severe claudication Cannot complete standard treadmill exercise and AP after exercise <50 mm Hg II 4 Ischemic rest pain Resting AP < 40 mm Hg, \u0000lat or barely pulsatile ankle or metatarsal PVR; TP < 30 mm Hg III 5 Minor tissue loss — nonhealing ulcer, focal gangrene with diffuse pedal ischemia Resting AP < 60 mm Hg, ankle or metatarsal PVR \u0000lat or barely pulsatile; TP < 40 mm Hg Fountaine\tClassi\u0000ication Stage Symptoms6 Major tissue loss — extending above TM level, functional foot no longer salvageable "
+      },
+      {
+        "number": 16,
+        "text": "Same as category 5 AP, ankle pressure; PVR, pulse volume recording; TP, toe pressure; TM, transmetatarsal. TABLE\t8.3\tAnkle/Brachial\tPressure\tIndex\tScale\tfor\tPeripheral Arterial\tDisease\t(97) >0.90 Normal ≤0.90 Threshold for PAD con\u0000irmation Decrease of >0.15 over time Signi\u0000icant PAD progression Postexercise\tABI Interpretation No change Normal Decrease of >30 mm Hg or >20% from resting ABI Reasonable to consider as threshold for PAD con\u0000irmation, whether ABI is normal or abnormal at rest Decrease of >0.15 over time "
+      },
+      {
+        "number": 17,
+        "text": "Signi\u0000icant PAD progression ABI, ankle/brachial pressure index; PAD, peripheral arterial disease. Exercise\tTesting Exercise testing can be performed in individuals with PAD to determine functional capacity, although individuals with claudication will likely be limited by their pain. Exercise testing is most useful to determine the time of onset of claudication pain and total walking time before and following therapeutic intervention and to diagnose the presence of cardiovascular disease and assess for other exercise safety factors (97, 98): "
+      },
+      {
+        "number": 18,
+        "text": "Fountaine\tClassi\u0000ication Stage Symptoms Supine,\tResting\tABI InterpretationMedication dose and timing should be noted and repeated in an identical manner in subsequent exercise tests assessing potential therapeutic changes. Ankle and brachial artery SBP should be measured bilaterally after 5–10 minutes of rest in the supine position following standardized ABI procedures (99). The ABI is calculated by dividing the highest ankle SBP reading by the highest brachial artery reading. Note there are multiple diagnostic criteria using the ABI at rest and during exercise (100). A standardized motorized treadmill protocol should be used to ensure reproducibility of pain-free maximal walking time (97). Claudication pain perception can be monitored using a numerical rating scale (see Figure\t4.3) (101). The exercise test should begin with a slow speed and have gradual increments in grade (102) (see Chapter\t4). Following the completion of the exercise test, individuals should recover in the seated position. The 6-minute walk test can be used to objectively assess ambulatory functional limitations in those not amenable to treadmill testing (97). "
+      },
+      {
+        "number": 19,
+        "text": "Exercise\tPrescription The AHA and ACC strongly recommend supervised exercise training for patients with claudication and as a treatment option before revascularization (103, 104). Data support supervised exercise over community-based programs, and the primary exercise should be walking to moderate-to-maximum claudication alternating with periods of no exercise rest (103, 104). Revascularization might be considered when lifestyle-limiting claudication persists despite guideline-directed medical therapy and to avoid chronic limb ischemia (103). "
+      },
+      {
+        "number": 20,
+        "text": "Multiple review articles and position statements support walking as bene\u0000icial and as the primary mode of exercise for patients with PAD (102– 105). A meta-analysis looking at exercise in patients with PAD concluded that the optimal exercise program included intermittent walking at near-maximalclaudication pain (106). In these studies, the distance to claudication onset increased an average of 179% and the distance to maximal claudication increased an average of 122% (106). Although exercise training for patients with PAD should focus on weightbearing exercise (walking is preferred), they should be individualized relative to intensity, work-to-rest ratios, duration, and frequency (104). An exercise workload should be selected that elicits mild claudication pain within 5 minutes and moderate to moderately severe claudication within 10 minutes followed by rest (104). Exercise should resume when claudication has fully subsided (104). Analogous to outpatient CR for patients with heart disease, supervised exercise therapy for symptomatic PAD (aka, SET PAD) is the primary model of clinic-based, supervised exercise training programs for patients with PAD (107). In the United States, it is a covered bene\u0000it by Medicare and many third-party health insurance providers for patients with symptomatic PAD (107). The reader is referred to the review by Ehrman et al. (107) for more information on SET PAD. "
+      },
+      {
+        "number": 21,
+        "text": "Special\tConsiderations Studies have shown that improvement in PAD with exercise training might be most noticeable in the initial 2–3 months (108). However, improvement in PAD continues to increase in programs lasting 6 months or longer (109). Exercise training protocols emphasizing lower intensity (i.e., below claudication threshold) and longer duration walking might be as bene\u0000icial as protocols that emphasize higher intensity and shorter duration walking (110); however, guidelines recommend exercise to moderate-severe pain (97, 102, 104, 108). Some individuals may need to begin exercise by accumulating only 15 min · d−1, gradually increasing time by 5 min · d−1 biweekly. Although the focus of an exercise training program in individuals with PAD should be walking, non–weight-bearing exercise may provide additional bene\u0000its (104, 108)."
+      },
+      {
+        "number": 22,
+        "text": "Resistance training has not consistently been shown to improve pain-free walking ability in individuals with PAD (104, 108). Cycling or other non–weight-bearing exercise modalities may be used as a warm-up but should not be the primary type of activity (104). The optimal work-to-rest ratio has not been determined for individuals with PAD and may need to be adjusted for each individual (104).FITT\tRECOMMENDATIONS\tFOR INDIVIDUALS\tWITH\tLOWER\tEXTREMITY, SYMPTOMATIC\tPERIPHERAL\tARTERIAL DISEASE\t(104,\t107) "
+      },
+      {
+        "number": 23,
+        "text": "Frequency Minimally 3 d · wk−1; preferably up to 5 d · wk−1 2–3 nonconsecutive d · wk−1 ≥2–3 d · wk−1 with daily being most effective Intensity Exercise workload that elicits moderate to moderate-severe claudication (i.e., 3–4 out of 4 on the claudication pain scale) within 10 min, followed by rest with resumption of exercise when pain is completely alleviated Perform 10–15 repetitions at 60%–70% 1-RM Stretch to the point of feeling tightness or slight discomfort Time 30–45 min · d−1 (excluding rest "
+      },
+      {
+        "number": 24,
+        "text": "periods) for a minimum of 12 wk; may progress to 60 min · d−1 1–2 sets 10–30 s hold for static stretching; 2–4 repetitions of each exercise Type (mode) Weight-bearing is preferred (free or treadmill walking is best). Consider non–weight-bearing as an adjunct or if weight-bearing exercise is not tolerated Multijoint and single-joint exercises focusing on major muscle groups using multiple modalities Exercise for each of the major muscle-tendon units 1-RM, one repetition maximum. A cold environment may aggravate the symptoms of intermittent claudication; therefore, a longer warm-up may be necessary (111). "
+      }
+    ]
+  }
+]

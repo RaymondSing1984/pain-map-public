@@ -200,6 +200,7 @@ export const REGIONS: Region[] = [
   },
   {
     id: 'kneeFront',
+    exercises: ['quadSet', 'seatedKneeExtension', 'miniSquat', 'clamshell', 'sideLegRaise', 'singleLegBalance', 'stationaryCycling'],
     group: 'knee',
     label: { zh: '膝盖前方', en: 'Front of the knee', ja: 'ひざの前' },
     muscles: [
@@ -239,7 +240,7 @@ export const REGIONS: Region[] = [
       { muscle: 'fibularis', kind: 'local' },
       { muscle: 'plantarFascia', kind: 'local' },
     ],
-    redFlags: ['ankleInjury', 'diabeticFoot', 'coldLimb', 'childLimp', 'childFeverLimp'],
+    redFlags: ['ankleInjury', 'diabeticFoot', 'coldLimb', 'stressFracture', 'childLimp', 'childFeverLimp'],
     notMuscle: {
       zh: '踝关节扭伤主要伤的是韧带；大脚趾根部突然红肿热痛常是痛风；前脚掌（脚趾根部）疼痛、足趾间麻木可能是莫顿神经瘤；长时间走路后足背骨头痛要警惕疲劳性骨折。',
       en: 'Ankle sprains mainly injure ligaments. Sudden red, hot, swollen pain at the base of the big toe is often gout. Pain in the ball of the foot with numbness between the toes may be Morton\'s neuroma. Bone pain on top of the foot after a lot of walking may be a stress fracture.',
@@ -349,6 +350,7 @@ export const REGIONS: Region[] = [
   },
   {
     id: 'lowerBack',
+    exercises: ['abdominalBrace', 'modifiedSidePlank'],
     group: 'back',
     label: { zh: '腰部', en: 'Lower back', ja: '腰' },
     muscles: [
@@ -414,6 +416,7 @@ export const REGIONS: Region[] = [
   },
   {
     id: 'kneeBack',
+    exercises: ['hamstringCurl', 'singleLegBalance', 'stationaryCycling'],
     group: 'knee',
     label: { zh: '膝盖后方（腘窝）', en: 'Back of the knee', ja: 'ひざの裏' },
     muscles: [

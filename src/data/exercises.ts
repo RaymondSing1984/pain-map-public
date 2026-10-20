@@ -2,6 +2,7 @@
 // 通用剂量原则（在界面“练习须知”中统一显示，见 ui.ts → exerciseRules）：
 //   拉伸：轻微牵拉感、不痛，保持 20–30 秒；力量：练习时疼痛不超过 3/10，次日不加重。
 import type { Exercise } from './types';
+import { SUPPLEMENT_EXERCISES } from './exercisesSupplement';
 
 const STRETCH_DOSE = {
   zh: '每侧保持 20–30 秒，重复 2–3 次，每天 1–2 轮',
@@ -10,6 +11,7 @@ const STRETCH_DOSE = {
 };
 
 export const EXERCISES: Exercise[] = [
+  ...SUPPLEMENT_EXERCISES,
   // ======================= 头颈 =======================
   {
     id: 'upperTrapStretch',
@@ -614,12 +616,12 @@ export const EXERCISES: Exercise[] = [
     pose: 'singleLegBalance',
     name: { zh: '单脚站立平衡', en: 'Single-leg balance', ja: '片足立ちバランス' },
     steps: {
-      zh: ['站在墙边或桌边，手可以随时扶住。', '抬起一只脚，用疼痛侧单脚站立。', '能稳定站 30 秒后，可尝试闭眼或站在软垫上。'],
-      en: ['Stand next to a wall or table so you can hold on if needed.', 'Lift one foot and balance on the painful side.', 'Once you can stand steady for 30 seconds, try with eyes closed or on a cushion.'],
-      ja: ['すぐにつかまれるよう、壁や机の横に立ちます。', '片足を上げ、痛む側の足で立ちます。', '30秒安定して立てたら、目を閉じる、またはクッションの上で行います。'],
+      zh: ['在稳固扶手旁、平坦地面上练习，睁眼并扶稳。', '能舒适负重时抬起一只脚，短暂单脚站立；需要时立即放下。', '逐渐延长到 30 秒。闭眼或软垫练习仅在专业人员评估和保护下进阶。'],
+      en: ['Use a level surface beside a fixed support, eyes open and holding on.', 'If weight-bearing is comfortable, lift one foot and balance briefly; put it down whenever needed.', 'Build toward 30 seconds. Progress to closed eyes or unstable surfaces only with professional assessment and supervision.'],
+      ja: ['平らな床で安定した支えにつかまり、目を開けて行います。', '楽に体重をかけられる場合に片足を上げ、短く保ちます。必要ならすぐ下ろします。', '徐々に30秒を目指します。閉眼や不安定な面での練習は専門家の評価と見守りの下で進めます。'],
     },
     dose: { zh: '30 秒 × 3 次，每天', en: '30 seconds × 3 times, daily', ja: '30秒×3回、毎日' },
-    caution: { zh: '有跌倒风险的老年人务必在稳固支撑旁练习。', en: 'Older adults at risk of falls must practise next to a solid support.', ja: '転倒のおそれがある高齢者は、必ず安定したものの近くで行ってください。' },
+    caution: { zh: '膝打软腿、急性肿痛或不能负重时先评估。有跌倒风险者需有人保护，不要独自尝试。', en: 'Get assessed first for knee giving way, acute swelling or pain, or inability to bear weight. Anyone at risk of falls needs assistance; do not try alone.', ja: '膝くずれ、急な腫れや痛み、荷重できない場合は先に評価を。転倒リスクがある人は介助を受け、一人で試さないでください。' },
   },
 ];
 

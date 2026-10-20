@@ -1,0 +1,40 @@
+[
+  {
+    "name": "verified-flags",
+    "source": "0c0cde0f-988e-4c20-9010-a3c3ef38384f",
+    "ids": [
+      "chestPain",
+      "strokeSigns",
+      "caudaEquina",
+      "neckArtery",
+      "dvt",
+      "compartment",
+      "achillesRupture"
+    ]
+  },
+  {
+    "name": "verified-exercises",
+    "source": "0c4c2ba4-ff53-4cad-9e28-2121b96836b9",
+    "ids": [
+      "scaleneStretch",
+      "ballRelease",
+      "kneeToChest",
+      "figure4",
+      "tflStretch",
+      "hamstringStretch",
+      "heelRaise",
+      "heat"
+    ]
+  },
+  {
+    "name": "verified-guidance",
+    "source": "0c4c2ba4-ff53-4cad-9e28-2121b96836b9",
+    "ids": [
+      "headNeck",
+      "shoulderArm",
+      "back",
+      "medSafety",
+      "exerciseRules"
+    ]
+  }
+]

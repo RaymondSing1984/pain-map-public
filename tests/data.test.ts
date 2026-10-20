@@ -42,6 +42,7 @@ describe('引用完整性', () => {
       expect(r.muscles.length, r.id).toBeGreaterThan(0);
       r.muscles.forEach(m => expect(MUSCLE_MAP[m.muscle], `${r.id} → ${m.muscle}`).toBeDefined());
       r.redFlags.forEach(f => expect(RED_FLAG_MAP[f], `${r.id} → ${f}`).toBeDefined());
+      r.exercises?.forEach(e => expect(EXERCISE_MAP[e], `${r.id} → ${e}`).toBeDefined());
       expect(GUIDANCE_MAP[r.group], `${r.id} → ${r.group}`).toBeDefined();
     }
     GLOBAL_RED_FLAGS.forEach(f => expect(RED_FLAG_MAP[f], f).toBeDefined());
@@ -56,8 +57,8 @@ describe('引用完整性', () => {
     const used = new Set(REGIONS.flatMap(r => r.muscles.map(m => m.muscle)));
     MUSCLES.forEach(m => expect(used.has(m.id), `${m.id} 未被任何区域引用`).toBe(true));
   });
-  it('每个动作至少被一块肌肉引用', () => {
-    const used = new Set(MUSCLES.flatMap(m => m.exercises));
+  it('每个动作至少被一个部位或肌肉引用', () => {
+    const used = new Set([...MUSCLES.flatMap(m => m.exercises), ...REGIONS.flatMap(r => r.exercises ?? [])]);
     EXERCISES.forEach(e => expect(used.has(e.id), `${e.id} 未被引用`).toBe(true));
   });
   it('动作的简笔画姿势存在', () => {

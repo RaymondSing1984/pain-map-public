@@ -1,0 +1,342 @@
+[
+  {
+    "key": "muscles/obliques",
+    "model_status": "部分支持",
+    "evidence": "书中支持腹外斜肌与腹内斜肌解剖名称 [1-3]，记录其参与躯干侧屈与旋转动作 [2, 4]，且触发点可向胸部、腹部与腹股沟区引出牵涉痛及活动痛 [5-7]。",
+    "limitations": "高尔夫、网球等特定运动病因归因，“逐渐恢复”及特定训练处方（侧湾拉伸、骨盆后倾）。",
+    "recommendation": "保留腹斜肌侧屈/旋转解剖功能与牵涉痛警示；特定运动病因与动作处方补充运动损伤康复指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 1,
+        "text": "lateralis \t•\t \tGluteus\tmaximus,\t medius, and minimus \t•\t \tRectus\tabdominis \t•\t \tExternal\toblique \t•\t \tSerratus\tanterior \t•\t \tRhomboids \t•\t \tLower\tportion\tof\t trapezius \t•\t \tShort\tcervical\tflexors \t•\t \tExtensors\tof\tupper\tlimb aJanda considers all other muscles neutral. Modified from Jull G, Janda V: Muscles and motor control in low back pain. In Twomey LT, Taylor JR, editors: Physical therapy for the low back: clinics in physical therapy, New York, 1987, Churchill Livingstone, p 258.  Chapter 1\t Principles\tand\tConcepts 39 "
+      },
+      {
+        "number": 2,
+        "text": "pelvis tilts \t•\t \tGood\t(4)\t=\tAble\tto\treach\t16°\tto\t45°\tfrom\ttable\tbefore\t pelvis tilts \t•\t \tFair\t(3)\t=\tAble\tto\treach\t46°\tto\t75°\tfrom\ttable\tbefore\t pelvis tilts \t•\t \tPoor\t(2)\t=\tAble\tto\treach\t75°\tto\t90°\tfrom\ttable\tbefore\t pelvis tilts \t•\t \tTrace\t(1)\t=\tUnable\tto\thold\tpelvis\tin\tneutral\tat\tall  Internal/External Abdominal Obliques Test.134,135 This test checks the combined action of the internal oblique muscle of one side and the external oblique muscle on the opposite side. The patient is in the supine position with hands by the side. The patient is asked to lift the head and shoulder on one side and reach over and touch the fingernails of the other hand (Fig. 9.44A). The examiner counts the number of repetitions the patient performs. The patient’s feet should not be supported and the patient should breathe normally. The test can be made "
+      },
+      {
+        "number": 3,
+        "text": " Chapter 9 Lumbar Spine 707 Fig. 9.121 Transducer placement for viewing the lateral abdominal wall. TA IO EO SS Fig. 9.122 Image of lateral abdominal wall, demonstrating superficial soft tissue (SS), external oblique (EO) muscles, internal oblique (IO) muscles, and transverse abdominus (TA). Fig. 9.123 Transducer placement to view bilateral rectus abdominis. RA LA RA Fig. 9.124 Image of bilateral rectus abdominis (RA) with linea alba (LA) in between. the intervertebral discs, spinal canal, facet joints, and intervertebral foramina. It may be used to evaluate spinal stenosis, the shape of the spinal canal, epidural scarring (after surgery), facet joint arthritis, tumors, and trauma.149,341,342 It may be used in conjunction with a water- soluble contrast medium (computer- assisted myelography) to further delineate the structures.  "
+      },
+      {
+        "number": 4,
+        "text": "NOTE: Suspected pathology will determine which Special Tests are to be performed. History Observation (standing) Examination Active movements (standing or sitting) Forward flexion Extension Side flexion (left and right) Rotation (left and right) Combined movements (if necessary) Repetitive movements (if necessary) Sustained postures (if necessary) Passive movements (sitting) Forward flexion Extension Side flexion (left and right) Rotation (left and right) Resisted isometric movements (sitting) Forward flexion Extension Side flexion (left and right) Rotation (left and right) "
+      },
+      {
+        "number": 5,
+        "text": "Abdominal oblique trigger points: pain referred up into the chest area Upper rectus abdominis trigger points (left side), pectoralis, serratus anterior, and sternalis muscles: precordial pain Pectoralis trigger points: pain referred down medial bilateral arms along ulnar nerve distribution (fourth and fifth fingers) Precordium region (upper central abdomen and diaphragm) Sternum, axillary lines, and either side of vertebrae; lateral and anterior chest wall; occasionally to one or both arms Neurological "
+      },
+      {
+        "number": 6,
+        "text": " considered positive for possible sacroiliac joint problems. At the same time, the examiner can check the contraction of the pelvic floor/transverse abdominis/multifidus force couple by palpating medial to the ASIS bilaterally. If the force couple functions properly, tension is felt symmetrically and the abdomen moves inward. If superficial tension is felt, it means that the internal obliques are contracting and there is a force- couple imbalance.15 The multifidus may be palpated close to the spinous process, and it should contract when the pelvic floor muscles contract. Another modification tests force closure at the sacroiliac joints.16 The patient is asked to flex and rotate the trunk toward the side on which the SLR is actively being performed. The trunk motion is resisted by the examiner (Fig. 10.41C). The two sides are compared for any difference. Force closure tests the ability of the muscles to stabilize the sacroiliac joints during movement. "
+      },
+      {
+        "number": 7,
+        "text": " Chapter 10 Pelvis 753  typesetter TNQ Technologies Pvt Ltd. It is not allowed to publish this proof online or in print.  This proof copy is the copyright property of the publisher and is confidential until formal publication.  been reports in the literature86–89 that this nerve may be entrapped with injury to the external oblique muscle aponeurosis (hockey player’s syndrome). The patient feels pain especially on ipsilateral hip extension and contralateral torso rotation. The pain may radiate to the groin, scrotum, hip, and back.  "
+      }
+    ]
+  },
+  {
+    "key": "muscles/iliopsoas",
+    "model_status": "部分支持",
+    "evidence": "书中支持髂腰肌起自腰椎与骨盆止于小转子 [8-10]，记载“髂腰肌相关腹股沟痛”（Doha共识）表现为前髋/大腿/腰部痛，久坐加重，抗阻屈髋（坐姿抬膝）及髋屈肌拉伸可重现疼痛 [11-13]。",
+    "limitations": "“每30–45分钟起身”的具体时间节点，以及仰卧起坐/举腿的特定禁忌说明。",
+    "recommendation": "保留髂腰肌解剖、腹股沟/腰部牵涉痛及抗阻屈髋检查；起身间隔与特定动作禁忌补充工效学与纠正性训练指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 8,
+        "text": "L1 Back,\tover\ttrochanter\tand\t groin None None Groin; after holding posture, which causes pain L2 Back,\tfront\tof\tthigh\tto\t knee Psoas, hip adductors None Occasionally anterior thigh L3 Back,\tupper\tbuttock,\t anterior thigh and knee, medial lower leg Psoas, quadriceps, thigh atrophy Knee jerk sluggish,\tPKB\t positive, pain on full SLR Medial knee, anterior lower leg Continued  Chapter 1\t Principles\tand\tConcepts22  typesetter TNQ Technologies Pvt Ltd. It is not allowed to publish this proof online or in print.  This proof copy is the copyright property of the publisher and is confidential until formal publication. "
+      },
+      {
+        "number": 9,
+        "text": "Centralization Peripheralization Fig. 9.14 Centralization of pain is the progressive retreat of the most distal extent of referred or radicular pain toward the lumbar midline. Peripheralization of pain moves in the opposite direction. Iliopsoas and           rectus femoris Erector spinae Abdominals Hamstrings Gluteus maximus , ,           and sartorius Fig. 9.15 Muscles “balancing” the pelvis. (Modified from Dyrek DA, Micheli LJ, Magee DJ: Injuries to the thoracolumbar spine and pelvis. In Zachazewski JE, Magee DJ, Quillen WS, editors: Athletic injuries and rehabilitation, Philadelphia, 1996, WB Saunders, p 470.) "
+      },
+      {
+        "number": 10,
+        "text": "Janda and Jull described a lumbar or pelvic crossed syndrome (Fig. 9.21) to show the effect of mus-cle imbalance on the ability of a patient to hold and maintain a neutral pelvis.98 With this syndrome, they hypothesized that there was a combination of weak long muscles and short strong muscles that resulted in an imbalance pattern leading to low back pain.99 They felt that only by treating the different groups appropriately could the back pain be relieved. The weak and long inhibited muscles were the abdominals and gluteus maximus, whereas the strong and tight (shortened) muscles were the hip flexors (primarily the iliopsoas) and the back extensors. The imbalance pattern promotes increased lumbar lordosis because of the forward pelvic tilt and hip flexion contracture and overactivity of the hip flexors, which are compensating for the weak abdominals. The weak gluteals result in increased "
+      },
+      {
+        "number": 11,
+        "text": "Nomenclature Symptoms Definition More Likely if Patient Presents With Adductor- related groin paina Pain around the insertion of the adductor longus tendon at the pubic bone; pain may radiate distally along the medial thigh Adductor tenderness and pain on resisted adduction testing Pain on adductor stretching Iliopsoas- related groin paina Pain in the anterior part of the proximal thigh, more laterally located than adductor- related groin pain Iliopsoas tenderness (either suprainguinal or infrainguinal) "
+      },
+      {
+        "number": 12,
+        "text": " 5.  Does any type of activity ease the pain or make it worse? For example, trochanteric bursitis (i.e., GTPS) often results from abnormal running mechanics with the feet crossing over midline (increased hip adduction), a wide pelvis and genu valgum, or running on running tracks with no banking.82 Pain on sitting may be due to pinching of an inflamed psoas bursa or an FAI.  6.  Are there any movements that the patient feels are weak or abnormal? For example, in piriformis syndrome (also called deep gluteal space syndrome),89 the sci-atic nerve may be compressed, the piriformis muscle is tender, and hip abduction and lateral rotation are weak. Does the hip feel as though it “gives way”? FAI, trauma (e.g., lateral impact force to greater trochanter), labral lesions and avascular necrosis may lead to chondral lesions.9,26 Cam- type FAI leads to damage to the labrum and articular surface to the anterosuperior acetabulum, and a pincer type of impingement causes more circumferential damage to the acetabular carti-lage.26 More information on FAI and other types of impingement can be found in the “Active Movements” "
+      },
+      {
+        "number": 13,
+        "text": " 3.  Can the patient control dynamic movement of the pelvis while doing hip movements? Resisted Isometric Movements of the Hip \t•\t \tFlexion\tof\tthe\thip \t•\t \tExtension\tof\tthe\thip \t•\t \tAbduction\tof\tthe\thip \t•\t \tAdduction\tof\tthe\thip \t•\t \tMedial\trotation\tof\tthe\thip \t•\t \tLateral\trotation\tof\tthe\thip \t•\t \tFlexion\tof\tthe\tknee \t•\t \tExtension\tof\tthe\tknee Because the hip muscles are very strong and there are many of them (Table 11.9; Fig. 11.17), the examiner should position the patient’s hip properly and say to the patient, “Don’t let me move your hip,” to ensure that the movement is isometric and that the patient does not initiate any compensatory movements (e.g., grasping the table, rotating the trunk).89 Delahunt et al.175–177 advocate testing the adductors with the hip flexed to 30° to 45° as the optimal test position (thigh adductor squeeze test or the fist squeeze test)178 [also see “Special Tests,” later]). Reiman et al.89 reported that testing the adduc-tors bilaterally with the knees extended (bilateral adductor test) was the most diagnostic of the adductor tests. By carefully noting which movements cause pain or show weakness when the tests are done isometrically, the examiner should be able to determine which muscle, if any, is at fault (see Table 11.9).44,89 For example, the gluteus maximus is the only muscle that is involved in all of the following movements: extension, adduction, and lateral rotation. Therefore, if pain resulted from only these three movements, the examiner would expect the gluteus maximus muscle to be at fault. As with active movements, the most painful movements are performed last. "
+      }
+    ]
+  },
+  {
+    "key": "muscles/gluteusMaximus",
+    "model_status": "部分支持",
+    "evidence": "书中支持臀大肌为臀部主要表浅伸髋肌群 [1, 9, 10]，记载跌倒臀部着地为损伤机制 [14, 15]，臀大肌萎缩/无力可致臀部痛及伸髋/爬楼受限 [10, 16, 17]。",
+    "limitations": "尾骨痛（coccydynia）归因于臀大肌、“后裤袋放钱包久坐”的特定避坑提示。",
+    "recommendation": "保留臀大肌伸髋功能与跌倒损伤机制；尾骨痛鉴别与后裤袋皮质钱包综合征补充物理治疗与神经科指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 1,
+        "text": "lateralis \t•\t \tGluteus\tmaximus,\t medius, and minimus \t•\t \tRectus\tabdominis \t•\t \tExternal\toblique \t•\t \tSerratus\tanterior \t•\t \tRhomboids \t•\t \tLower\tportion\tof\t trapezius \t•\t \tShort\tcervical\tflexors \t•\t \tExtensors\tof\tupper\tlimb aJanda considers all other muscles neutral. Modified from Jull G, Janda V: Muscles and motor control in low back pain. In Twomey LT, Taylor JR, editors: Physical therapy for the low back: clinics in physical therapy, New York, 1987, Churchill Livingstone, p 258.  Chapter 1\t Principles\tand\tConcepts 39 "
+      },
+      {
+        "number": 9,
+        "text": "Centralization Peripheralization Fig. 9.14 Centralization of pain is the progressive retreat of the most distal extent of referred or radicular pain toward the lumbar midline. Peripheralization of pain moves in the opposite direction. Iliopsoas and           rectus femoris Erector spinae Abdominals Hamstrings Gluteus maximus , ,           and sartorius Fig. 9.15 Muscles “balancing” the pelvis. (Modified from Dyrek DA, Micheli LJ, Magee DJ: Injuries to the thoracolumbar spine and pelvis. In Zachazewski JE, Magee DJ, Quillen WS, editors: Athletic injuries and rehabilitation, Philadelphia, 1996, WB Saunders, p 470.) "
+      },
+      {
+        "number": 10,
+        "text": "Janda and Jull described a lumbar or pelvic crossed syndrome (Fig. 9.21) to show the effect of mus-cle imbalance on the ability of a patient to hold and maintain a neutral pelvis.98 With this syndrome, they hypothesized that there was a combination of weak long muscles and short strong muscles that resulted in an imbalance pattern leading to low back pain.99 They felt that only by treating the different groups appropriately could the back pain be relieved. The weak and long inhibited muscles were the abdominals and gluteus maximus, whereas the strong and tight (shortened) muscles were the hip flexors (primarily the iliopsoas) and the back extensors. The imbalance pattern promotes increased lumbar lordosis because of the forward pelvic tilt and hip flexion contracture and overactivity of the hip flexors, which are compensating for the weak abdominals. The weak gluteals result in increased "
+      },
+      {
+        "number": 14,
+        "text": "been more than one episode? For example, the sacro-iliac joints are commonly injured by a sudden jar caused by inadvertently stepping off a curb, an overzealous kick (either missing the object or hitting the ground), a fall on the buttocks, or a lift and twist maneuver, thus commonly combining axial loading and rotation.24,25 Has the patient experienced any recent falls, twists, or strains? These movements increase the chance of sacroiliac joint sprains.  2.  Where is the pain and does it radiate? With a lesion of the sacroiliac joint, deep, diffuse, dull, undefined pain that is difficult to localize, tends to be unilateral and can be referred to the posterior thigh, iliac fossa, and buttock on the affected side.7 Sacroiliac joint pain can spread to the abdominal area and sometimes to the groin, although groin pain is more commonly associated with hip problems.6 The pain has been described as sclerotomal pain.7 Sacroiliac pain does not commonly extend below the knee, although it can.6 Both pain and numbness can originate from the sacroiliac joint and its ligaments, primarily the posterior sacroiliac ligaments.11 Symptoms from sacroiliac problems do not usually follow a dermatomal pattern, which is common in the lumbar spine if the nerve roots are aggravated.6 Most patients with sacroiliac joint pathology indicate pain around the posterior superior iliac spine (PSIS) or buttock. Thus the point sign (Fortin finger test), in which the patient points slightly inferior and medial to the PSIS as the source of pain, may help with diagnosis.26 Pain arising from the posterior sacroiliac ligament is mainly on the lateral, posterolateral, and posteromedial thigh.4,7,27 When doing movements, it is often better to ask whether the movement or test reproduces the pain of complaint rather than if it is just painful. If the pain of complaint is reproduced, it is likely that the tissue at fault is being stressed.4 "
+      },
+      {
+        "number": 15,
+        "text": " 1.  A 20- year- old female softball player reports an insidious onset of bilateral lower back and hip pain that causes radiating pain along the lateral hip and into the anterior thigh; the pain is increased with running. She does not remember any traumatic event that caused these symptoms. They are usually worse after softball practice. Describe your assessment of this condition and how to differentiate (sacroiliac vs. neurological dysfunction).  2.  A 54- year- old male professor fell on ice a week earlier and landed directly on his buttocks. He reports right- sided low back and sacroiliac pain. He reports feeling as though his hip and sacroiliac joint were “jammed up” on the right. He is walking with a limp on the right due to pain. His ASIS and PSIS are both higher on the right as compared with the left. He has significant lumbar paraspinal muscle tone on the right compared with the left. Describe your assessment of his condition and how "
+      },
+      {
+        "number": 16,
+        "text": "the buttocks from the level of the buttocks. The affected gluteus maximus muscle appears flat as a result of atrophy. The patient is asked to contract the gluteal muscles. The affected side may show less contraction, or it may be atonic and remain flat. If this occurs, the test is positive and may indicate damage to the inferior gluteal nerve or pressure on the L5, S1, or S2 nerve roots.   Knee Flexion Test.208 The patient, who has com-plained of sciatica, is in a standing position. The patient is asked to bend forward to touch the toes. If the patient bends the knee on the affected side while forward flexing the spine, the test is positive for sciatic nerve root compression. Likewise, if the patient is not allowed to bend the knee, spinal flexion is decreased.  "
+      },
+      {
+        "number": 17,
+        "text": "Forces on the Hip Standing: 0.3 times body weight Standing on one limb: 2.4–2.6 times body weight Walking: 1.3–5.8 times body weight Walking up stairs: 3 times body weight Running: 4.5+ times body weight Adductor brevis Adductor magnus Gluteus maximus on gluteal tuberosity Adductor magnus on medial supracondylar line and adductor tubercle Lateral supracondylar line Intercondylar notch Medial epicondyle Lateral epicondyle Gastrocnemius (lateral head) Popliteus Plantaris Gastrocnemius (medial head) "
+      }
+    ]
+  },
+  {
+    "key": "muscles/gluteusMediusMinimus",
+    "model_status": "部分支持",
+    "evidence": "书中支持臀中肌与臀小肌为外展肌群及单腿站立稳定肌 [1, 18-20]，支持大转子疼痛综合征（GTPS）/臀肌腱病致髋外侧/臀部痛及侧卧压迫痛 [12, 21, 22]，单腿站立测试（Trendelenburg）可评估其无力 [20, 23]。",
+    "limitations": "“40–60岁女性”特定人群划分、两膝夹枕头护理及GTPS禁用交叉腿拉伸的特定禁忌。",
+    "recommendation": "保留GTPS/臀肌腱病髋外侧痛、侧卧痛及单腿站立测试；两膝夹枕与交叉腿拉伸禁忌补充臀肌腱病专病指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 1,
+        "text": "lateralis \t•\t \tGluteus\tmaximus,\t medius, and minimus \t•\t \tRectus\tabdominis \t•\t \tExternal\toblique \t•\t \tSerratus\tanterior \t•\t \tRhomboids \t•\t \tLower\tportion\tof\t trapezius \t•\t \tShort\tcervical\tflexors \t•\t \tExtensors\tof\tupper\tlimb aJanda considers all other muscles neutral. Modified from Jull G, Janda V: Muscles and motor control in low back pain. In Twomey LT, Taylor JR, editors: Physical therapy for the low back: clinics in physical therapy, New York, 1987, Churchill Livingstone, p 258.  Chapter 1\t Principles\tand\tConcepts 39 "
+      },
+      {
+        "number": 18,
+        "text": "Extensor hallucis, peroneals, gluteus medius, dorsiflexors, hamstring and calf atrophy SLR limited one side, neck flexion painful, ankle decreased, cross leg raising—pain Lateral aspect of leg, medial three toes S1 Buttock,\tthigh,\tand\tleg\t posterior Calf and hamstring, wasting of gluteals, peroneals, plantar flexors SLR limited, Achilles reflex weak or absent Lateral two toes, lateral foot, lateral leg to knee, plantar aspect of foot S2 Same as S1 Same as S1 except peroneals Same as S1 Lateral leg, knee, and heel "
+      },
+      {
+        "number": 19,
+        "text": "The muscles that support the pelvic girdle as well as the lumbar spine and hips can be divided into groups.16,22,23 The outer group consists of four groupings, which act primarily in crossing or oblique patterns of force couples to stabilize the pelvis. The deep posterior longitudinal system consists of the erector spinae, thoracolumbar fascia, and hamstring muscles along with the sacrotuberous liga-ment (Fig. 10.4). The superficial posterior oblique system includes the latissimus dorsi, gluteus maximus, and intervening thoracolumbar fascia (Fig. 10.5A). The anterior oblique system consists of the internal and external obliques, the contralateral adductors, and the abdominal fascia in between (Fig. 10.5B). The lateral system consists of the gluteus medius and minimus and the contralateral adductors (Fig. 10.6). The innermost muscle group con-sists of the multifidus, transverse abdominis, diaphragm (Fig. 10.7), and pelvic floor muscles (Fig. 10.8), which can play a role in stabilizing the pelvis and indirectly the lumbar spine. The anterior- posterior superficial group controls the anteroposterior rotation of the pelvis on the fixed femur. This group consists of the hamstrings and "
+      },
+      {
+        "number": 20,
+        "text": " Trendelenburg Test or Sign. The patient is asked to stand or balance first on one leg and then the other (Fig. 10.56). While the patient is balancing on one leg, the examiner watches the movement of the pelvis. If the pelvis on the side of the nonstance leg rises, the test is considered negative, because the gluteus medius muscle on the opposite (stance) side lifts it up as it normally does in one- legged stance. If the pelvis on the side of the nonstance leg falls, the test is considered positive and is an indication of weakness or instability of the hip abductor muscles, primarily the gluteus medius on the stance leg "
+      },
+      {
+        "number": 12,
+        "text": " 5.  Does any type of activity ease the pain or make it worse? For example, trochanteric bursitis (i.e., GTPS) often results from abnormal running mechanics with the feet crossing over midline (increased hip adduction), a wide pelvis and genu valgum, or running on running tracks with no banking.82 Pain on sitting may be due to pinching of an inflamed psoas bursa or an FAI.  6.  Are there any movements that the patient feels are weak or abnormal? For example, in piriformis syndrome (also called deep gluteal space syndrome),89 the sci-atic nerve may be compressed, the piriformis muscle is tender, and hip abduction and lateral rotation are weak. Does the hip feel as though it “gives way”? FAI, trauma (e.g., lateral impact force to greater trochanter), labral lesions and avascular necrosis may lead to chondral lesions.9,26 Cam- type FAI leads to damage to the labrum and articular surface to the anterosuperior acetabulum, and a pincer type of impingement causes more circumferential damage to the acetabular carti-lage.26 More information on FAI and other types of impingement can be found in the “Active Movements” "
+      },
+      {
+        "number": 21,
+        "text": "(GTPS), and acetabular dysplasia.63 Isolated posterior buttock pain is usually related to lumbar or sacroiliac pa-thology or issues with the sciatic nerve (e.g., deep gluteal pain syndrome).18,58 Like pain in the shoulder, pain in the hip can be derived from several structures that produce the same signs and symptoms.64 Pain that is not reproduced by high- level strenuous activity, does not have a predictable pattern, or involves only vague symptoms should lead the TABLE 11.2 Classification System for Groin Pain in Athletes "
+      },
+      {
+        "number": 22,
+        "text": "I have significant difficulty negotiating slopes or ramps because of hip pain I cannot walk up or down a slope or ramp because of hip pain VISA-G second draft Please mark one box in each question. Choose the box that best suits you – it may not be perfect. All the questions relate to your HIP pain. Question 1: My usual hip pain is... 10 0 no pain 0 987654321 10 09 8 7 7 6 5 5 4 3 2 2 10 0 7 5 2 Ouestion 5: After sitting for 30 minutes, moving to standing and then walking is... Not a problem Difficult for a few steps "
+      },
+      {
+        "number": 23,
+        "text": "Therapist Instructions: The test should, ideally, be performed with the patient's shoes off. Demonstrate the test for the patient. Use a coin to determine randomly which leg they will do first each time. Repeat three times for each leg. Average the scores. Age-Matched Norms: Single-Limb Stance  20-29 30-39 40-49 50-59 60-69 70-79 Timed single leg stance (SLS) has been correlated with amplitude and speed of sway in people without disease (Billek, 1990). The ability to maintain SLS generally decreases with increasing age (Bohannon et al, 1985; Ekdahl et al, 1989). Single leg stance has been shown to improve over the course of 6 months of rehabilitation (Judge et al, 1993) and during multi-site FIXCIT trials. Initial foot position affects the ability to stand in single leg stance (Kirby, Price, and Macleod, 1987). Rossiter and Wolf et al (1995) found that older adults in the community could maintain SLS for 10 sec about 89% of the time and nursing home residents for 45% of the time. "
+      }
+    ]
+  },
+  {
+    "key": "muscles/piriformis",
+    "model_status": "部分支持",
+    "evidence": "书中支持梨状肌起自骶骨止于大腿骨上端并与坐骨神经相邻 [24-26]，梨状肌综合征/深臀综合征引发臀深部痛、久坐（>20–30分钟）加重及放射痛 [12, 27, 28]，并指出真正的坐骨神经痛（过膝+麻木）多源于腰椎根性压迫 [28-30]。",
+    "limitations": "“每小时起身活动”的精确时间节点及特定动作处方列表。",
+    "recommendation": "保留梨状肌深臀痛、久坐加重及腰椎根性坐骨神经痛的鉴别诊断；活动间隔与动作处方补充深臀综合征专项指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 24,
+        "text": "S1 Ankle plantar flexion Ankle eversion Gastrocnemius, soleus, gluteus maximus, obturator internus, piriformis, biceps femoris, semitendinosus, popliteus, peroneus longus and brevis, extensor digitorum brevis S2 Hip extension Knee flexion Biceps femoris, piriformis, soleus, gastrocnemius, flexor digitorum longus, flexor hallucis longus, intrinsic foot muscles S3 Knee flexion Intrinsic foot muscles (except abductor hallucis, flexor hallucis brevis, flexor digitorum brevis, extensor digitorum brevis) "
+      },
+      {
+        "number": 25,
+        "text": "Local trauma Entrapment above medial femoral condyle Sciatic nerve (L4–L5, S1) Anterior and posterior leg Sole and dorsum of foot Entire foot Foot dorsiflexion Foot inversion ± plantar flexion ± knee flexion Diminished ankle jerk Pelvic mass Hip fracture Piriformis entrapment Misplaced buttock injection Common peroneal nerve (division of sciatic nerve) Anterior leg, dorsum of foot None or dorsal foot Foot dorsiflexion, inversion, and eversion (positive Tinel sign at lateral fibular neck) None (positive Tinel sign at lateral fibular neck) "
+      },
+      {
+        "number": 26,
+        "text": "Iliac Crest, Ischial Tuberosity, and Sciatic Nerve. Beginning at the PSISs, the examiner moves along the iliac crest, palpating for signs of pathology. Then, moving slightly distally, the examiner palpates the gluteal muscles for spasm, tenderness, or the presence of abnormal nodules. Just under the gluteal folds, the examiner should palpate the ischial tuberosities on both sides for any abnormality. As the examiner moves laterally, the greater trochanter of the femur is palpated. It is often easier to palpate if the hip is flexed to 90°. Midway between the ischial tuberosity and the greater trochanter, the examiner may be able to palpate the path of the sciatic nerve. The nerve itself is not usually palpable. Deep to the gluteal muscles, the piriformis muscle should also be palpated for potential pathology. This muscle is in a line dividing the PSIS of "
+      },
+      {
+        "number": 12,
+        "text": " 5.  Does any type of activity ease the pain or make it worse? For example, trochanteric bursitis (i.e., GTPS) often results from abnormal running mechanics with the feet crossing over midline (increased hip adduction), a wide pelvis and genu valgum, or running on running tracks with no banking.82 Pain on sitting may be due to pinching of an inflamed psoas bursa or an FAI.  6.  Are there any movements that the patient feels are weak or abnormal? For example, in piriformis syndrome (also called deep gluteal space syndrome),89 the sci-atic nerve may be compressed, the piriformis muscle is tender, and hip abduction and lateral rotation are weak. Does the hip feel as though it “gives way”? FAI, trauma (e.g., lateral impact force to greater trochanter), labral lesions and avascular necrosis may lead to chondral lesions.9,26 Cam- type FAI leads to damage to the labrum and articular surface to the anterosuperior acetabulum, and a pincer type of impingement causes more circumferential damage to the acetabular carti-lage.26 More information on FAI and other types of impingement can be found in the “Active Movements” "
+      },
+      {
+        "number": 27,
+        "text": "radiate into the lower leg, as the sciatic nerve lies close by.152,155 Limitation of hip extension can lead, over time, to increased load on L3- L4 and L4- L5 lumbar facets, lead-ing to back pain (sometimes called hip- spine syndrome because of hyperlordosis and excessive pelvic rotation).157 On examination, most end- range movements are painful and there may be a snapping sensation, crepitation, or locking.155,161 The mean femoral anteversion is greater in patients with this problem.159 In the posterior hip, the examiner must be able to differentiate between different extra- articular impingements—IFI, DGS, and hamstring syndrome—all of which involve the sciatic nerve.159,162 If the sciatic nerve is trapped along its course through the hip area, the patient will demonstrate an inability to sit for more than 30 minutes, with radicular pain and paresthesia into the affected leg.162 Activities that hold the hip in 30° hip flexion can produce sciatic symptoms when the hamstrings are activated (hamstring syndrome). Patients with IFI are comfortable sitting, while long- stride walking can exacerbate the pain.157 Patients with IFI may also present with low back pain.157,159,162 Short stride or hip abduction alleviates the pain.163 With IFI there is deep gluteal pain and distal pain lateral to the ischium.162,163 The condition is caused by narrowing between the ischium and the lesser trochanter, increased neck- shaft angle, or coxa breva (i.e., short femoral neck). If the foot is medially rotated and if the hip adducts during gait, the pelvic tilt associated with the rotary motion may contribute to lesser "
+      },
+      {
+        "number": 28,
+        "text": "tears,164,166 as posttraumatic scar tissue or congenital fibrotic bands may irritate the sciatic nerve.160 If pain is felt in the extended hip, it is more likely due to hip pathology (e.g., arthritis). Pain is in the lower gluteal area and may spread to the popliteal space. Sitting is painful, as is forcefully driving the leg forward (e.g., sprinting, hurdling, or kicking a ball hard). There will be local tenderness around the ischial tuberosity.166 For DGS (including piriformis syndrome), the spinal, sacroiliac, and intrapelvic structures as well as the gluteal space must be examined and cleared. Pain is more proximal at the level of the piriformis, and is felt when the active and passive piriformis tests—the Pace’s and Freiberg’s tests—are positive (see “Special Tests,” later).162,165 Tenderness is usually felt over the piriformis muscle and retrotrochanteric area, and sitting for more than 20 to 30 minutes is painful.165 In addition to piriformis syndrome, the DGS may include involvement of fibrous bands, obturator internus/gemellus syndrome, and quadratus femoris muscle. They all result in neurological signs due to involvement of the sciatic nerve.63 "
+      },
+      {
+        "number": 29,
+        "text": "any assessment of the area, especially in the history, similar to the thoracic spine.29,30 Most of the examination commonly revolves around differentiating symptoms of a herniated disc (or space- occupying lesion), which refers radicular symptoms into the leg from other conditions (e.g., inflammatory reaction, sprains, strains, facet syndrome) more likely to cause localized pain.31 If there are no radicular symptoms below the knee, it often becomes difficult for the examiner to determine where in the spine the problem is or, for that matter, whether the problem is truly in the lumbar spine or coming from problems in the pelvic joints, primarily the sacroiliac joints, the hips, or visceral disorders (Table 9.3). Waddell pointed out that in only about 15% of cases can a definitive diagnosis as to the pathology of back pain be made.3 Hall broke low back pain into four categories—two of which are back pain dominant and two of which are leg pain dominant (Table 9.4).32 Pattern 1 suggests disc involvement, whereas pattern 2 suggests facet joint involvement. Pattern 3 suggests nerve root involvement (primarily by a disc or some other space- occupying lesion or an injury accompanied by inflammatory swelling), and pattern 4 suggests neurogenic intermittent claudication (pressure on the cauda equina). Thus, only by taking a careful history followed by a detailed examination is the examiner able to determine the cause of the problem.33–35 Even then, some doubt may remain. "
+      },
+      {
+        "number": 30,
+        "text": "erect position  \tPain\tis\toften\tproduced\tor\taggravated\tby\textension,\tside\tflexion,\t rotation, standing, walking, sitting, and exercise in general  \tPain\tusually\tbecomes\tworse\tover\tthe\tcourse\tof\tthe\tday  \tPain\tis\trelieved\tby\ta\tchange\tof\tposition  \tPain\tis\trelieved\tby\tlying\tdown,\tespecially\tin\tthe\tfetal\tposition  7.  Is there any radiation of pain? Is the pain centralizing or peripheralizing (Fig. 9.14)?47,48 Centralization im-plies that the pain is moving toward or is centered in the lumbar spine.49–52 Peripheralization implies the pain is being referred or is moving into the limb. If so, it is helpful for the examiner to remember and correlate this information with dermatome findings when sensation is being evaluated. With regard to the lumbar spine, the examiner must be careful not to consider every back problem a disc problem. It has been reported that disc problems account for only about 5% of patients with low back pain.53 Some authors feel the only definitive clinical diagnosis of a disc problem is neurological pain extending below the knee.32 This means that although there may be pain in the back and in the leg, the leg pain is dominant.3 Pain on the anterolateral aspect of the leg is highly suggestive of L4 disc problems, whereas, if the history indicates that a disc may be injured, pain radiating to the posterior "
+      }
+    ]
+  },
+  {
+    "key": "muscles/tensorFasciaeLatae",
+    "model_status": "部分支持",
+    "evidence": "书中支持阔筋膜张肌（TFL）与髂胫束（ITB）解剖，记载髂胫束摩擦/卡压可致跑步者膝外侧痛（Ober测试可评估张力） [12, 31]，且外展肌无力可加重ITB负荷 [12, 32]。",
+    "limitations": "“泡沫轴滚压ITB效果有限”的具体文案评述，以及“下坡跑”特定诱因。",
+    "recommendation": "保留ITBS膝外侧痛、Ober测试与外展肌强化方向；泡沫轴说明与下坡跑病因补充跑步损伤康复指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 12,
+        "text": " 5.  Does any type of activity ease the pain or make it worse? For example, trochanteric bursitis (i.e., GTPS) often results from abnormal running mechanics with the feet crossing over midline (increased hip adduction), a wide pelvis and genu valgum, or running on running tracks with no banking.82 Pain on sitting may be due to pinching of an inflamed psoas bursa or an FAI.  6.  Are there any movements that the patient feels are weak or abnormal? For example, in piriformis syndrome (also called deep gluteal space syndrome),89 the sci-atic nerve may be compressed, the piriformis muscle is tender, and hip abduction and lateral rotation are weak. Does the hip feel as though it “gives way”? FAI, trauma (e.g., lateral impact force to greater trochanter), labral lesions and avascular necrosis may lead to chondral lesions.9,26 Cam- type FAI leads to damage to the labrum and articular surface to the anterosuperior acetabulum, and a pincer type of impingement causes more circumferential damage to the acetabular carti-lage.26 More information on FAI and other types of impingement can be found in the “Active Movements” "
+      },
+      {
+        "number": 31,
+        "text": "This is also a traction test for the nerve roots at the midlumbar area (L2–L4). As with the straight leg raising test, there is also a contralateral positive test. That is, when the test is performed, the symptoms occur in the opposite limb. This is called the crossed femoral stretching test.206 Pain in the groin and hip that radiates along the anterior medial thigh indicates an L3 nerve root problem; pain extending to the midtibia indicates an L4 nerve root problem. This test is similar to Ober’s test for a tight iliotibial band, so the examiner must be able to differentiate between the two conditions. If the iliotibial band is tight, the test leg does not adduct but remains elevated away from the table as the tight tendon riding over the greater trochanter keeps the leg abducted. Femoral nerve injury presents with a different history, and the referred pain (anteriorly) tends to be stronger.  "
+      },
+      {
+        "number": 32,
+        "text": "Pathology in the hip region can lead to tight adductors, iliopsoas, piriformis, tensor fasciae latae, rectus femoris, and hamstrings; at the same time, the gluteus maximus, medius, and minimus become weak.90,91 Weak abduc-tors can lead to a Trendelenburg gait or an “abductor lurch,” which is a lateral pelvic shift of more than 2 cm (0.8 inches) toward the weight- bearing side and may be accompanied by trunk inclination.60,61,92,93 Internal hip pathology or a flexion contracture may lead to a “pelvic wink” or “butt wink.” This is excessive posterior pelvic rotation in the axial plane (more than 40°) (i.e., loss of lordosis) toward the affected hip as the patient flexes the hip and knee in an attempt to obtain terminal hip extension in the opposite leg.43,92–94 It may be due to muscle tightness (i.e., iliopsoas) or structural change (e.g., anteversion angle of acetabulum or femoral neck, diameter of femoral neck, or depth of acetabulum). If there is an imbalance of the flexors or extensors in the sagittal plane, the forward–backward motion of the trunk is altered to help maintain balance. For example, a bilateral hip flexion contracture causes the lumbar spine to extend to a greater degree (i.e., increased lordosis) as a compensating mechanism. Weak extensors cause the patient to move the trunk backward to maintain balance and avoid falling as a result "
+      }
+    ]
+  },
+  {
+    "key": "muscles/quadriceps",
+    "model_status": "部分支持",
+    "evidence": "书中支持股四头肌解剖 [8, 33]，记载髌股疼痛综合征（PFP）/膝盖周围痛在上下楼梯、下蹲及久坐屈膝（“电影院征”）时加重 [34, 35]，直腿抬高（SLR）与股四头肌强化为膝康复核心 [33, 36, 37]。",
+    "limitations": "“臀部+大腿力量证据最充分”的语篇定性表述，以及深蹲/跪地特定禁忌。",
+    "recommendation": "保留PFP上下楼/久坐屈膝痛及股四头肌/SLR强化方向；特定动作禁忌与证据等级补充 PFP 临床实践指南（CPG）。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 8,
+        "text": "L1 Back,\tover\ttrochanter\tand\t groin None None Groin; after holding posture, which causes pain L2 Back,\tfront\tof\tthigh\tto\t knee Psoas, hip adductors None Occasionally anterior thigh L3 Back,\tupper\tbuttock,\t anterior thigh and knee, medial lower leg Psoas, quadriceps, thigh atrophy Knee jerk sluggish,\tPKB\t positive, pain on full SLR Medial knee, anterior lower leg Continued  Chapter 1\t Principles\tand\tConcepts22  typesetter TNQ Technologies Pvt Ltd. It is not allowed to publish this proof online or in print.  This proof copy is the copyright property of the publisher and is confidential until formal publication. "
+      },
+      {
+        "number": 33,
+        "text": "A B Fig. 9.54 Femoral nerve traction test. (A) The hip and knee are extended. (B) Then the knee is flexed.  Chapter 9 Lumbar Spine670 the lumbar area, buttock, or posterior thigh or sometimes the anterior thigh may indicate an L2 or L3 nerve root lesion (Fig. 9.56). This test also stretches the femoral nerve. Pain in the anterior thigh indicates tight quadriceps muscles or stretching of the femoral nerve. A careful history and pain differentiation can help to delineate the problem. If the rectus femoris is tight, the examiner should remember that taking the heel to the buttock may cause anterior torsion to the ilium, which could lead to sacroiliac or lumbar pain. The flexed knee position should be maintained for 45 to 60 seconds. Butler has suggested modifications of the PKB test to stress individual peripheral nerves192 (Table 9.15 and Fig. 9.57).  "
+      },
+      {
+        "number": 34,
+        "text": "Pelvis position Greater static standing anterior pelvic tilt or posterior pelvic tilt. Soft tissue and joint restriction Tight iliopsoas, hip joint, and lumbosacral mobility restrictions may be present. Joint ROM Decreased hip flexion and medial rotation. Muscle weakness Weakness in hip flexors, extensors, abductors, adductors, and external rotators. Function Limited motion with bilateral squats, stair ambulation, decreased motion with motion that causes hip flexion and adduction. Gait Slower cadence, kinematically less peak hip extension, adduction, and medial rotation during stance phase. Less peak hip flexion and lateral rotation moments may be present. "
+      },
+      {
+        "number": 35,
+        "text": "Standing Test leg off floor (patient may hold on to something for balance) laterally rotate non–weight- bearing hip 10–12 Repetitions: functional 5–9 Repetitions: functionally fair 1–4 Repetitions: functionally poor 0 Repetitions: nonfunctional Data from Palmer ML, Epler M: Clinical assessment procedures in physical therapy, Philadelphia, 1990, JB Lippincott, pp 251–254. Clinical Prediction Rule for Hip Osteoarthritisa,228 \t•\t \tLimited\tactive\thip\tflexion\twith\tlateral\thip\tpain \t•\t \tActive\thip\textension\tcauses\tpain \t•\t \tLimited\tpassive\thip\tmedial\trotation\t(25°\tor\tless) \t•\t \tSquatting\tlimited\tand\tpainful \t•\t \tScour\ttest\twith\tadduction\tcauses\tlateral\thip\tor\tgroin\tpain "
+      },
+      {
+        "number": 36,
+        "text": "Resisted isometric flexion and extension of the knee must also be performed, because there are two joint muscles (hamstrings and rectus femoris) that act over the knee as well as the hip. If the history has indicated that concentric, eccentric, or econcentric movement causes symptoms, these movements should also be tested, but only after the isometric tests have been completed. For example, strength of the hamstrings may be determined by doing a supine plank test in which the patient is in crook lying, resting on his or her elbows (Fig. 11.18).181 The patient then lifts the buttocks off the table while maintaining the body weight on the elbows and heels. The patient then alternately lifts the injured leg and then the good leg. If pain occurs at the ischial origin or in the hamstrings musculature, or if pelvic “collapse” or rotation occurs, the test is positive for weak hamstrings. "
+      },
+      {
+        "number": 37,
+        "text": "Age in years Mean in seconds 30.0 30.0 29.7 +/- 1.3 29.4 +/- 2.9 22.5 +/- 8.6 14.2 +/- 9.3 eTool 11.9, cont’d (B) Single-leg stance test.  Chapter 11 Hip 791.e9 Description: A measure of ability to ascend and descend a flight of stairs 1. Mizner RL, Petterson SC, Stevens JE, Snyder-Mackler L (2005). Preoperative quadriceps strength predicts functional ability one year after total knee arthroplasty. The Journal of Rheumatology, 32(8), 1533-1539. 2. Mizner RL, Petterson SC, Snyder-Mackler L (2005). Quadriceps strength and the time course of functional recovery after total knee arthroplasty. Journal of Orthopaedic & Sports PhysicaI Therapy, 35(7), 424-436. "
+      }
+    ]
+  },
+  {
+    "key": "muscles/hamstrings",
+    "model_status": "部分支持",
+    "evidence": "书中支持腘绳肌解剖（股二头肌、半腱肌、半膜肌） [24]，记载近端腘绳肌止点/坐骨结节拉伤/撕脱伴“啪”响、皮下瘀斑、坐位痛及行走障碍，需结合MRI评估 [14, 28, 38, 39]。",
+    "limitations": "“1周内就医”的精确手术评估时限，以及早期禁止用力拉伸的具体天数规定。",
+    "recommendation": "保留腘绳肌近端拉伤/撕脱（坐骨痛、瘀斑、撕脱响声）红旗警示；手术评估时限与急性期拉伸禁忌补充运动医学指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 24,
+        "text": "S1 Ankle plantar flexion Ankle eversion Gastrocnemius, soleus, gluteus maximus, obturator internus, piriformis, biceps femoris, semitendinosus, popliteus, peroneus longus and brevis, extensor digitorum brevis S2 Hip extension Knee flexion Biceps femoris, piriformis, soleus, gastrocnemius, flexor digitorum longus, flexor hallucis longus, intrinsic foot muscles S3 Knee flexion Intrinsic foot muscles (except abductor hallucis, flexor hallucis brevis, flexor digitorum brevis, extensor digitorum brevis) "
+      },
+      {
+        "number": 14,
+        "text": "been more than one episode? For example, the sacro-iliac joints are commonly injured by a sudden jar caused by inadvertently stepping off a curb, an overzealous kick (either missing the object or hitting the ground), a fall on the buttocks, or a lift and twist maneuver, thus commonly combining axial loading and rotation.24,25 Has the patient experienced any recent falls, twists, or strains? These movements increase the chance of sacroiliac joint sprains.  2.  Where is the pain and does it radiate? With a lesion of the sacroiliac joint, deep, diffuse, dull, undefined pain that is difficult to localize, tends to be unilateral and can be referred to the posterior thigh, iliac fossa, and buttock on the affected side.7 Sacroiliac joint pain can spread to the abdominal area and sometimes to the groin, although groin pain is more commonly associated with hip problems.6 The pain has been described as sclerotomal pain.7 Sacroiliac pain does not commonly extend below the knee, although it can.6 Both pain and numbness can originate from the sacroiliac joint and its ligaments, primarily the posterior sacroiliac ligaments.11 Symptoms from sacroiliac problems do not usually follow a dermatomal pattern, which is common in the lumbar spine if the nerve roots are aggravated.6 Most patients with sacroiliac joint pathology indicate pain around the posterior superior iliac spine (PSIS) or buttock. Thus the point sign (Fortin finger test), in which the patient points slightly inferior and medial to the PSIS as the source of pain, may help with diagnosis.26 Pain arising from the posterior sacroiliac ligament is mainly on the lateral, posterolateral, and posteromedial thigh.4,7,27 When doing movements, it is often better to ask whether the movement or test reproduces the pain of complaint rather than if it is just painful. If the pain of complaint is reproduced, it is likely that the tissue at fault is being stressed.4 "
+      },
+      {
+        "number": 28,
+        "text": "tears,164,166 as posttraumatic scar tissue or congenital fibrotic bands may irritate the sciatic nerve.160 If pain is felt in the extended hip, it is more likely due to hip pathology (e.g., arthritis). Pain is in the lower gluteal area and may spread to the popliteal space. Sitting is painful, as is forcefully driving the leg forward (e.g., sprinting, hurdling, or kicking a ball hard). There will be local tenderness around the ischial tuberosity.166 For DGS (including piriformis syndrome), the spinal, sacroiliac, and intrapelvic structures as well as the gluteal space must be examined and cleared. Pain is more proximal at the level of the piriformis, and is felt when the active and passive piriformis tests—the Pace’s and Freiberg’s tests—are positive (see “Special Tests,” later).162,165 Tenderness is usually felt over the piriformis muscle and retrotrochanteric area, and sitting for more than 20 to 30 minutes is painful.165 In addition to piriformis syndrome, the DGS may include involvement of fibrous bands, obturator internus/gemellus syndrome, and quadratus femoris muscle. They all result in neurological signs due to involvement of the sciatic nerve.63 "
+      },
+      {
+        "number": 38,
+        "text": "The examiner should also be aware that coxa valga (i.e., neck- shaft angle >135°) and femoral anteversion, which are associated with hip dysplasia, will also demonstrate limited extension, adduction, and lateral rotation.149 For the hamstring syndrome (or ischial tunnel syndrome), the pain is lateral to the ischium and pain occurs at heel strike (Fig. 11.14).164,165 During the heel strike, the hamstrings act eccentrically, decelerating the forward leg. If pain is referred lateral to the ischium, there has probably been a proximal hamstring injury.162 It is often associated with recurrent proximal hamstring "
+      },
+      {
+        "number": 39,
+        "text": "MRI showing decreased ischiofemoral and quadratus femoris space, and quadratus femoris muscle edema Greater trochanter ischial impingement Sciatic nerve complaints Laxity? Limping Tenderness at the posterior aspect of the greater trochanter Pain in deep flexion, abduction, and external rotation Injection guided by imaging Ischial tunnel syndrome Sciatic nerve complaints Limping Pain increased by flexion of the hip and extension of the knee Tenderness at lateral ischium Positive hamstring active test "
+      }
+    ]
+  },
+  {
+    "key": "muscles/adductors",
+    "model_status": "部分支持",
+    "evidence": "书中支持大腿内收肌群解剖（长/短/大内收肌、股薄肌、耻骨肌） [11, 17]，记载“内收肌相关腹股沟痛”（Doha共识）表现为耻骨止点压痛、抗阻内收（挤压测试）及拉伸痛，常见于足球/急停变向运动 [11, 13]。",
+    "limitations": "“无痛夹紧枕头后恢复运动”的具体恢复标准及特定动作处方列表。",
+    "recommendation": "保留内收肌相关腹股沟痛诊断要点（止点压痛、抗阻内收痛）；重返运动标准与康复动作补充腹股沟痛（Doha）专病指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 11,
+        "text": "Nomenclature Symptoms Definition More Likely if Patient Presents With Adductor- related groin paina Pain around the insertion of the adductor longus tendon at the pubic bone; pain may radiate distally along the medial thigh Adductor tenderness and pain on resisted adduction testing Pain on adductor stretching Iliopsoas- related groin paina Pain in the anterior part of the proximal thigh, more laterally located than adductor- related groin pain Iliopsoas tenderness (either suprainguinal or infrainguinal) "
+      },
+      {
+        "number": 17,
+        "text": "Forces on the Hip Standing: 0.3 times body weight Standing on one limb: 2.4–2.6 times body weight Walking: 1.3–5.8 times body weight Walking up stairs: 3 times body weight Running: 4.5+ times body weight Adductor brevis Adductor magnus Gluteus maximus on gluteal tuberosity Adductor magnus on medial supracondylar line and adductor tubercle Lateral supracondylar line Intercondylar notch Medial epicondyle Lateral epicondyle Gastrocnemius (lateral head) Popliteus Plantaris Gastrocnemius (medial head) "
+      },
+      {
+        "number": 13,
+        "text": " 3.  Can the patient control dynamic movement of the pelvis while doing hip movements? Resisted Isometric Movements of the Hip \t•\t \tFlexion\tof\tthe\thip \t•\t \tExtension\tof\tthe\thip \t•\t \tAbduction\tof\tthe\thip \t•\t \tAdduction\tof\tthe\thip \t•\t \tMedial\trotation\tof\tthe\thip \t•\t \tLateral\trotation\tof\tthe\thip \t•\t \tFlexion\tof\tthe\tknee \t•\t \tExtension\tof\tthe\tknee Because the hip muscles are very strong and there are many of them (Table 11.9; Fig. 11.17), the examiner should position the patient’s hip properly and say to the patient, “Don’t let me move your hip,” to ensure that the movement is isometric and that the patient does not initiate any compensatory movements (e.g., grasping the table, rotating the trunk).89 Delahunt et al.175–177 advocate testing the adductors with the hip flexed to 30° to 45° as the optimal test position (thigh adductor squeeze test or the fist squeeze test)178 [also see “Special Tests,” later]). Reiman et al.89 reported that testing the adduc-tors bilaterally with the knees extended (bilateral adductor test) was the most diagnostic of the adductor tests. By carefully noting which movements cause pain or show weakness when the tests are done isometrically, the examiner should be able to determine which muscle, if any, is at fault (see Table 11.9).44,89 For example, the gluteus maximus is the only muscle that is involved in all of the following movements: extension, adduction, and lateral rotation. Therefore, if pain resulted from only these three movements, the examiner would expect the gluteus maximus muscle to be at fault. As with active movements, the most painful movements are performed last. "
+      }
+    ]
+  },
+  {
+    "key": "muscles/gastrocnemius",
+    "model_status": "部分支持",
+    "evidence": "书中支持腓肠肌跨膝双关节解剖 [17, 24]，记载急性突然发力蹬地致腓肠肌拉伤（网球腿） [40, 41]、夜间小腿抽筋 [42]，以及单侧小腿肿痛需鉴别深静脉血栓（DVT） [43, 44]。",
+    "limitations": "“高跟鞋、出汗多补水不足”特定病因归因，以及“睡前拉伸”的具体时机规定。",
+    "recommendation": "保留网球腿急发拉伤、夜间抽筋及DVT鉴别警示；高跟鞋/脱水病因与睡前拉伸指导补充足踝运动医学指南。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 17,
+        "text": "Forces on the Hip Standing: 0.3 times body weight Standing on one limb: 2.4–2.6 times body weight Walking: 1.3–5.8 times body weight Walking up stairs: 3 times body weight Running: 4.5+ times body weight Adductor brevis Adductor magnus Gluteus maximus on gluteal tuberosity Adductor magnus on medial supracondylar line and adductor tubercle Lateral supracondylar line Intercondylar notch Medial epicondyle Lateral epicondyle Gastrocnemius (lateral head) Popliteus Plantaris Gastrocnemius (medial head) "
+      },
+      {
+        "number": 24,
+        "text": "S1 Ankle plantar flexion Ankle eversion Gastrocnemius, soleus, gluteus maximus, obturator internus, piriformis, biceps femoris, semitendinosus, popliteus, peroneus longus and brevis, extensor digitorum brevis S2 Hip extension Knee flexion Biceps femoris, piriformis, soleus, gastrocnemius, flexor digitorum longus, flexor hallucis longus, intrinsic foot muscles S3 Knee flexion Intrinsic foot muscles (except abductor hallucis, flexor hallucis brevis, flexor digitorum brevis, extensor digitorum brevis) "
+      },
+      {
+        "number": 40,
+        "text": "cartilage, and dura mater. Table 1.16 demonstrates differential diagnosis of injuries to contractile tissue (strains and paratenonitis) and inert tissue (sprains). Some examiners separate vascular tissues from the other inert tissues; however, for the most part, when doing a musculoskeletal TABLE 1.16 Differential Diagnosis of Muscle Strains, Tendon Injury, and Ligament Sprains 1° Strain 2° Strain 3° Strain (Rupture) Paratenonitis* Tendinosis† 1° Sprain 2° Sprain 3° Sprain Definition Few fibers of muscle torn "
+      },
+      {
+        "number": 41,
+        "text": "About half of muscle fibers torn All muscle fibers torn (rupture) *Inflammation of tendon †Intratendinous degeneration Few fibers of ligament torn About half of ligament torn All fibers of ligament torn Mechanism of Injury Overstretch Overload Overstretch Overload Crushing Overstretch Overload Overuse Overstretch Overload †Aging Overload Overstretch Overload Overstretch Overload Overstretch Onset Acute Acute Acute Chronic Acute Acute Acute Acute Weakness Minor Moderate to major (reflex inhibition) "
+      },
+      {
+        "number": 42,
+        "text": "\t •\t \tSDC\t2.9353 CRAMP FINDING Sensitivity Specificity Responsiveness Odds Ratio \t •\t \t100%\t(MRI)354 \t •\t \t72%\t(MRI)354 \t •\t \t72%\t(MRI)354 \t •\t \tPositive\tlikelihood\tratios\t 72; negative likelihood ratios 0.28354 CRANIOSACRAL RHYTHM Reliability \t •\t \tIntrarater\tICC\t=\t0.78,\tinterrater\tICC\t=\t0.22355 DOUBLE STRAIGHT LEG LOWERING TEST Validity \t •\t \tThe\tEMG\tof\tabdominal\tmuscles\tincreases\taccording\tto\tthe\tincrease\tof\tlevel\tof\tthe\ttest;\tdifferent\tmuscles\tact\tdifferently\tat\t each stage.356 \t •\t \tThe\tcorrelation\tcoefficient\tfor\tthe\tinternal\toblique/transverse\tabdominis\tis\t0.26\tand\tthat\tfor\tthe\tupper\trectus\tabdominis\tis\t 0.44.357 "
+      },
+      {
+        "number": 43,
+        "text": "(calf) or arm \t•\t \tDiscolored\tor\tpainful\tfeet \t•\t \tSwelling\t(no\thistory\tof\tinjury) Gastrointestinal/ Genitourinary \t•\t \tFrequent\tor\tsevere\tabdominal\tpain \t•\t \tFrequent\theartburn\tor\tindigestion \t•\t \tFrequent\tnausea\tor\tvomiting \t•\t \tChange\tin\tor\tproblems\twith\tbowel\t and/or bladder function (e.g., urinary tract infection), incontinence \t•\t \tUnusual\tmenstrual\tirregularities Miscellaneous \t•\t \tFever\tor\tnight\tsweats \t•\t \tRecent\tsevere\temotional\tdisturbances \t•\t \tSwelling\tor\tredness\tin\tany\tjoint\twith\t "
+      },
+      {
+        "number": 44,
+        "text": "A sports hernia—which is commonly caused by a deficient inguinal canal posterior wall, nerve entrapment, or adductor tendonopathies—may have an insidious C Fig. 11.6 “C”  sign indicating hip pathology. Femoral nerve artery and vein Piriformis muscle Sciatic nerve Greater saphenous vein Greater saphenous vein Aortic aneurysm Hernia Meralgia paresthetica Fracture Hip arthritis Ilioinguinal bursitis Ischial bursitis Coccydynia Trochanteric bursitis Sacroiliac disease Spinal stenosis Deep venous thrombosis Inguinal-femoral adenopathy "
+      }
+    ]
+  }
+]

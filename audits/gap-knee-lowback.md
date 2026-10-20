@@ -1,4 +1,6 @@
-# 膝部与腰部练习缺口清单（只列清单，未实现）
+# 膝部与腰部练习缺口清单（原始评估）
+
+> 2026-10-20 已实施一批补充；实际完成项、替代方案与保留项见 [补充记录](medical-gap-fill-2026-10-20.md)。下文保留原始评估，不代表所有建议均已实施或均为必需。
 
 日期：2026-10-20
 依据文件：`src/data/exercises.ts`、`src/data/muscles.ts`、`src/data/guidance.ts`、`src/data/regions.ts`

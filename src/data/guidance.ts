@@ -1,5 +1,5 @@
 // 按身体部位分组的“公认处理原则”。内容提炼自下列临床指南/共识，供用户了解主流建议。
-// sources 仅记录指南名称与年份，便于后续审核者核对原文；更新指南时请同步修改。
+// sources 记录指南名称、年份与原文链接；更新指南时请同步修改。
 import type { GuidanceGroup } from './types';
 
 export const GUIDANCE: GuidanceGroup[] = [
@@ -129,6 +129,7 @@ export const GUIDANCE: GuidanceGroup[] = [
     advice: {
       zh: [
         '大多数腰背痛属于非特异性疼痛，并不严重，多数急性发作在数周内明显好转。',
+        '运动应按能力、偏好和症状反应选择，腹部轻度收紧、鸟狗式或屈膝侧桥是不同难度的选项，不必全部做；反复后伸并不适合所有腰痛。无危险信号时通常不需要常规拍片或 MRI；是否检查由医生判断。',
         '尽量保持日常活动和工作，避免卧床；疼痛不等于损伤。',
         '热敷可在短期内缓解；规律运动（散步、拉伸、力量训练、瑜伽、普拉提等，选自己能坚持的）是长期改善的关键。',
         '如考虑用药，请先咨询药师或医生（口服抗炎药的禁忌见页面下方“用药安全”）。英国 NICE 不推荐单用对乙酰氨基酚治疗腰痛（效果很小）；不能使用抗炎药时，应由医生决定替代方案。',
@@ -137,6 +138,7 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
       en: [
         'Most back pain is non-specific and not serious; most acute episodes improve a lot within a few weeks.',
+        'Choose exercise for your ability, preferences and symptom response. Gentle bracing, bird dog and modified side plank offer different levels; you do not need all of them. Repeated back extension does not suit everyone. Routine X-rays or MRI are usually unnecessary without warning signs; a clinician should decide whether imaging is needed.',
         'Keep up your normal activities and work as much as possible, and avoid bed rest. Hurt does not equal harm.',
         'Heat can help in the short term. Regular exercise — walking, stretching, strengthening, yoga, Pilates, whatever you can keep doing — is the key to long-term improvement.',
         'If you are thinking of taking medicine, ask a pharmacist or doctor first (see "Medicine safety" below for who should not take anti-inflammatory tablets). The UK NICE guideline does not recommend paracetamol alone for low back pain (the benefit is very small); if you cannot take anti-inflammatories, a doctor should decide on an alternative.',
@@ -145,6 +147,7 @@ export const GUIDANCE: GuidanceGroup[] = [
       ],
       ja: [
         '腰や背中の痛みの多くは非特異的で深刻なものではなく、急な痛みの多くは数週間で大きく改善します。',
+        '能力、好み、症状の反応に合わせて運動を選びます。軽い腹部収縮、バードドッグ、ひざつきサイドプランクは難度の違う選択肢で、全部行う必要はありません。腰を反らす反復運動は全員に合うわけではありません。危険サインがなければ通常は一律のX線・MRI検査は不要で、必要性は医師が判断します。',
         'できるだけ普段の活動や仕事を続け、寝たままでいるのは避けましょう。痛み＝損傷ではありません。',
         '温めると短期的に楽になります。長期的な改善のカギは規則的な運動（ウォーキング、ストレッチ、筋トレ、ヨガ、ピラティスなど続けられるもの）です。',
         '薬を使う場合は、まず薬剤師か医師に相談を（飲み薬の消炎鎮痛薬が適さない人はページ下の「薬の安全」を参照）。英国NICEは腰痛にアセトアミノフェン単独の使用を推奨していません（効果はごくわずか）。消炎鎮痛薬が使えない場合の代わりの薬は医師に決めてもらってください。',
@@ -198,18 +201,21 @@ export const GUIDANCE: GuidanceGroup[] = [
     advice: {
       zh: [
         '膝盖骨周围痛（髌股疼痛）：髋部 + 大腿的力量训练证据最充分；暂时减少爬楼、深蹲、跑跳等诱发活动的量。',
+        '按能力选择局部力量训练和有氧活动，例如股四头肌收缩、坐姿伸膝、扶稳浅蹲或低阻力固定自行车。不是一套必须全部完成的处方；从少量开始，按当时和次日反应调整，持续加重或肿胀需评估。',
         '45 岁以上活动时膝痛、晨僵不超过 30 分钟，多为膝骨关节炎：运动训练和控制体重是核心治疗，适量活动不会“磨坏”膝盖；如需用药，可先咨询药师使用外用抗炎药（药膏/贴剂），全身副作用较少。',
         '软组织扭伤的头 1–3 天：保护、抬高患肢、可适当加压包扎；之后逐步恢复负重和活动。',
         '受伤后迅速肿胀、卡住、打软腿或无法负重，应就医。',
       ],
       en: [
         'Pain around the kneecap (patellofemoral pain): combined hip and thigh strengthening has the best evidence; temporarily reduce stairs, deep squats, running and jumping.',
+        'Choose local strengthening and aerobic activity to match your ability, such as quadriceps setting, seated knee extension, supported mini squats or low-resistance stationary cycling. These are options, not a prescription to complete them all. Start small and adjust to symptoms during exercise and the next day; persistent worsening or swelling needs assessment.',
         'Knee pain with activity after age 45 and morning stiffness of 30 minutes or less is usually knee osteoarthritis: exercise and weight control are the core treatments, and sensible activity does not "wear out" the knee. If you need medicine, ask a pharmacist about anti-inflammatory gels or patches, which have fewer whole-body side effects.',
         'For the first 1–3 days after a soft-tissue sprain: protect it, raise the leg, and use light compression if helpful; then gradually return to weight-bearing and activity.',
         'See a doctor if the knee swells quickly after an injury, locks, gives way, or you cannot bear weight.',
       ],
       ja: [
         '膝のお皿のまわりの痛み（膝蓋大腿関節痛）：股関節＋太ももの筋トレが最も根拠があります。階段、深いスクワット、ランニング、ジャンプは一時的に量を減らします。',
+        '能力に合わせて局所の筋トレと有酸素運動を選びます。大腿四頭筋の収縮、座位ひざ伸ばし、支えを使う浅いスクワット、低負荷のエアロバイクなどが選択肢です。全部を行う処方ではありません。少量から始め、当日と翌日の症状で調整し、悪化や腫れが続く場合は評価を受けます。',
         '45歳以上で動くとひざが痛み、朝のこわばりが30分以内なら多くは変形性膝関節症です。運動と体重管理が治療の中心で、適度な活動でひざが「すり減る」ことはありません。薬が必要な場合は、全身の副作用が少ない塗り薬・貼り薬の消炎鎮痛薬を薬剤師に相談してください。',
         '軟部組織を痛めた最初の1〜3日：保護し、脚を高くし、必要なら軽く圧迫します。その後少しずつ体重をかけ活動を戻します。',
         'けがの後すぐ腫れた、引っかかる、膝くずれがある、体重をかけられない場合は受診してください。',

@@ -1,0 +1,11 @@
+[
+  {
+    "key": "ui/modelsNote",
+    "model_status": "未找到依据",
+    "evidence": "本书仅在第5章提及机器学习属于人工智能（Artificial Intelligence）分支，并在 Chapter 2 记录通用健康信息隐私（HIPAA）与医学免责声明，未包含大语言模型（LLM）的软件配置与操作指导。",
+    "limitations": "“使用各家最新最强模型”、“打开深度思考/推理模式”、“不要上传身份证号”等 AI 软件提示词与数据隐私防护条款。",
+    "recommendation": "补充大语言模型应用指南、AI 交互规范及个人信息保护法（PIPL/HIPAA）进行技术与法律合规校验。",
+    "invalid": [],
+    "references": []
+  }
+]

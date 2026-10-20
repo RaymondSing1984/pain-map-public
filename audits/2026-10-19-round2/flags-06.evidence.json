@@ -1,0 +1,32 @@
+[
+  {
+    "key": "flags/diabeticFoot",
+    "model_status": "部分支持",
+    "evidence": "书中记载糖尿病（Diabetes mellitus）可引发周围神经病变（Polyneuritis/Neuropathy）及感觉异常 [1, 2]，下肢周围神经/血管损伤可致感觉丧失、足部皮肤颜色改变、营养性改变及溃疡（Ulceration） [3-5]。",
+    "limitations": "夏科氏足（Charcot foot）特异性骨关节破坏与“请不要负重”的护理指导；“当天就医（sameDay）”及急诊分诊的具体处置时限。",
+    "recommendation": "保留糖尿病神经病变、无痛性足部溃疡及皮肤异常等红旗警示；夏科氏足非负重管理及社区分诊时限补充糖尿病足专科诊疗指南依据。",
+    "invalid": [],
+    "references": [
+      {
+        "number": 1,
+        "text": "(calf) or arm \t•\t \tDiscolored\tor\tpainful\tfeet \t•\t \tSwelling\t(no\thistory\tof\tinjury) Gastrointestinal/ Genitourinary \t•\t \tFrequent\tor\tsevere\tabdominal\tpain \t•\t \tFrequent\theartburn\tor\tindigestion \t•\t \tFrequent\tnausea\tor\tvomiting \t•\t \tChange\tin\tor\tproblems\twith\tbowel\t and/or bladder function (e.g., urinary tract infection), incontinence \t•\t \tUnusual\tmenstrual\tirregularities Miscellaneous \t•\t \tFever\tor\tnight\tsweats \t•\t \tRecent\tsevere\temotional\tdisturbances \t•\t \tSwelling\tor\tredness\tin\tany\tjoint\twith\t "
+      },
+      {
+        "number": 2,
+        "text": "no history of injury \t•\t \tPregnancy Neurological \t•\t \tChanges\tin\thearing \t•\t \tFrequent\tor\tsevere\theadaches\twith\t no history of injury \t•\t \tProblems\twith\tswallowing\tor\tchanges\t in speech \t•\t \tChanges\tin\tvision\t(e.g.,\tblurriness\tor\t loss of sight) \t•\t \tProblems\twith\tbalance,\tcoordination,\t or falling \t•\t \tFainting\tspells\t(drop\tattacks) \t•\t \tSudden\tweakness \t•\t \tBilateral\tpins\tand\tneedles Adapted from Stith JS, Sahrmann SA, Dixon KK, et al: Curriculum to prepare diagnosticians in physical therapy, J Phys Ther Educ 9:50, 1995. "
+      },
+      {
+        "number": 3,
+        "text": " 5.  Was the onset of the problem slow or sudden? Did the condition start as an insidious, mild ache and then progress to continuous pain, or was there a specific episode in which the body part was injured? If inciting trauma has occurred, it is often relatively easy to determine the location of the problem. Does the pain get worse as the day progresses? Was the sudden onset caused by trauma, or was it sudden with locking because of muscle spasm (spasm lock) or Yellow Flag Findings in Patient History That Indicate a More Extensive Examination May Be Required "
+      },
+      {
+        "number": 4,
+        "text": "\t•\t \tAbnormal\tsigns\tand\tsymptoms\t(unusual\tpatterns\tof\tcomplaint) \t•\t \tBilateral\tsymptoms \t•\t \tSymptoms\tperipheralizing \t•\t \tNeurological\tsymptoms\t(nerve\troot\tor\tperipheral\tnerve) \t•\t \tMultiple\tnerve\troot\tinvolvement \t•\t \tAbnormal\tsensation\tpatterns\t(do\tnot\tfollow\tdermatome\tor\tperipheral\t nerve\tpatterns) \t•\t \tSaddle\tanesthesia \t•\t \tUpper\tmotor\tneuron\tsymptoms\t(spinal\tcord)\tsigns \t•\t \tFainting \t•\t \tDrop\tattacks \t•\t \tVertigo \t•\t \tAutonomic\tnervous\tsystem\tsymptoms \t•\t \tProgressive\tweakness \t•\t \tProgressive\tgait\tdisturbances \t•\t \tMultiple\tinflamed\tjoints \t•\t \tPsychosocial\tstresses \t•\t \tCirculatory\tor\tskin\tchanges "
+      },
+      {
+        "number": 5,
+        "text": " 7.  Where was the pain or other symptoms when the patient first had the complaint? Pain is subjective, and its manifestations are unique to each individual. It is a complex experience involving several dimensions (Fig. 1.1).15,16 If the intensity of the pain or symptoms is such that the patient is unable to move in a certain direction or hold a particular posture because of the symptoms, the symptoms are said to be severe. If the symptoms or pain become progressively worse with movement or the longer a position is held, the symptoms are said to be irritable.17,18 Acute pain is new pain that is often severe, continuous, and perhaps disabling and is of sufficient quality or duration that the patient seeks help. Acute injuries tend to be more irritable resulting in pain earlier in the movement, or minimal activity will bring on symptoms, and often the pain will remain after movement has stopped.4 "
+      }
+    ]
+  }
+]

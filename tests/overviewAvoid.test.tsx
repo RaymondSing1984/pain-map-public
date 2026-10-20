@@ -23,6 +23,28 @@ const render = (regions: string[], open: string[]) =>
   );
 
 describe('R5-01：总览直达路径可见相关避免事项', () => {
+  it('部位直接关联练习显示步骤、禁忌和证据链接，不伪造肌肉归属', () => {
+    const items = exerciseOverview(['kneeFront', 'kneeBack']);
+    const cycling = items.filter(i => i.exercise === 'stationaryCycling');
+    expect(cycling).toHaveLength(1);
+    expect(cycling[0].refs).toEqual([]);
+    expect(cycling[0].regionRefs).toEqual(['kneeFront', 'kneeBack']);
+    const html = render(['kneeFront', 'kneeBack'], ['stationaryCycling']);
+    const section = html.split('id="exercise-stationaryCycling"')[1].split('</details>')[0];
+    expect(section).toContain(EXERCISE_MAP.stationaryCycling.caution!.zh);
+    expect(section).toContain(EXERCISE_MAP.stationaryCycling.sources![0]);
+    expect(section).toContain(REGION_MAP.kneeFront.label.zh);
+    expect(section).toContain(REGION_MAP.kneeBack.label.zh);
+    expect(section).not.toContain('related-avoid');
+  });
+
+  it('已有肌肉练习与新增部位练习合并时仍保留各自关联', () => {
+    const items = exerciseOverview(['kneeFront', 'lowerBack', 'kneeFront']);
+    expect(items.filter(i => i.exercise === 'clamshell')).toHaveLength(1);
+    const brace = items.find(i => i.exercise === 'abdominalBrace')!;
+    expect(brace.refs).toEqual([]);
+    expect(brace.regionRefs).toEqual(['lowerBack']);
+  });
   it('跟腱区域的散步条目带出比目鱼肌的鞋类/步行限制，且无需展开肌肉卡片', () => {
     const html = render(['achilles'], ['walking']);
     expect(html).toContain(EXERCISE_MAP.walking.steps.zh[2]);

@@ -26,6 +26,7 @@ out.push('## 2. 体表区域', '');
 for (const r of REGIONS) {
   out.push(`### ${r.id} · ${r.label.zh} / ${r.label.en} / ${r.label.ja}`);
   out.push(`- 指南分组：${r.group}`);
+  if (r.exercises?.length) out.push(`- 部位训练选项（不代表痛源）：${r.exercises.join(', ')}`);
   out.push(`- 候选肌肉：${r.muscles.map(m => `${MUSCLE_MAP[m.muscle].name.zh}(${m.kind})`).join('、')}`);
   out.push(`- 区域危险信号：${r.redFlags.join(', ') || '（无）'}`);
   if (r.notMuscle) out.push(field('也可能不是肌肉', r.notMuscle));
@@ -45,6 +46,7 @@ for (const e of EXERCISES) {
   out.push(`### ${e.id} · ${e.kind} · ${e.name.zh} / ${e.name.en} / ${e.name.ja}`);
   out.push(fieldList('步骤', e.steps), field('频率', e.dose));
   if (e.caution) out.push(field('注意', e.caution));
+  if (e.sources?.length) out.push(`- 依据：${e.sources.join('；')}`);
   out.push('');
 }
 

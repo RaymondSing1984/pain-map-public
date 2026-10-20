@@ -74,6 +74,37 @@ const seatedSide = (cx: number) => ({
 });
 
 export const POSES: Record<string, Pose> = {
+  abdominalBrace: {
+    ...supine, ...kneesBent, props: [FLOOR], target: [[45, 73]],
+  },
+  quadSet: {
+    ...supine, legN: [[74, 77], [96, 79], [100, 73]], legF: [[74, 76], [96, 78], [100, 72]],
+    props: [FLOOR, { t: 'rect', x: 67, y: 78, w: 14, h: 4, r: 2 }], target: [[65, 75]], arrows: [[[74, 65], [74, 75]]],
+  },
+  seatedKneeExtension: {
+    head: [46, 13], neck: [46, 21], hip: [47, 49],
+    armN: [[43, 35], [47, 48]], armF: [[49, 35], [52, 48]],
+    legN: [[69, 49], [90, 47], [96, 43]], legF: [[68, 51], [68, 77], [77, 79]],
+    props: [FLOOR, { t: 'chair', x: 37, y: 53, w: 31, back: 26, side: 'left' }],
+    target: [[58, 48]], arrows: [[[84, 68], [90, 53]]],
+  },
+  miniSquat: {
+    head: [48, 17], neck: [48, 25], hip: [39, 48],
+    armN: [[61, 34], [75, 37]], armF: [[60, 33], [74, 36]],
+    legN: [[59, 60], [51, 79], [60, 80]], legF: [[55, 60], [47, 79], [56, 80]],
+    props: [FLOOR, { t: 'table', x: 72, y: 38, w: 25 }], target: [[49, 54]], arrows: [[[30, 35], [30, 48]]],
+  },
+  hamstringCurl: {
+    ...standSide, armN: [[64, 30], [77, 38]], armF: [[63, 29], [76, 37]],
+    legN: [[49, 61], [30, 60], [26, 55]],
+    props: [FLOOR, { t: 'table', x: 73, y: 39, w: 24 }], target: [[47, 52]], arrows: [[[30, 76], [25, 65]]],
+  },
+  modifiedSidePlank: {
+    head: [27, 40], neck: [35, 48], hip: [63, 63],
+    armN: [[35, 77], [52, 79]], armF: [[51, 45], [63, 63]],
+    legN: [[91, 78], [69, 79], [63, 80]], legF: [[90, 76], [68, 77], [62, 78]],
+    props: [FLOOR], target: [[55, 59]], arrows: [[[62, 78], [62, 69]]],
+  },
   upperTrapStretch: {
     ...seatedFront,
     head: [63.4, 22.6],
