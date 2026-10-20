@@ -1,4 +1,6 @@
+import { useEffect, useRef, useState, type RefObject } from 'react';
 import { POSES, type P, type Pose, type Prop } from './pictograms';
+import { MOTIONS, movedProps, poseAt, startOffset, type Motion } from './pictogramMotion';
 
 const path = (pts: P[]) => pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ');
 
@@ -76,18 +78,82 @@ function Figure({ pose }: { pose: Pose }) {
   );
 }
 
+const reducedMotion = () =>
+  typeof window === 'undefined' || !window.matchMedia || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/**
+ * 有动画定义且用户未要求减少动态效果时，用 requestAnimationFrame 在关键帧之间插值。
+ * 首次渲染（含服务端渲染 / 测试）始终是静态基准姿势；离开视口时暂停。
+ */
+function useAnimatedPose(base: Pose | undefined, motion: Motion | undefined, svg: RefObject<SVGSVGElement>) {
+  const [state, setState] = useState({ base, pose: base });
+  useEffect(() => {
+    const setCur = (pose: Pose | undefined) => setState({ base, pose });
+    setCur(base);
+    const el = svg.current;
+    if (!base || !motion || !el) return;
+    let raf = 0;
+    let visible = true;
+    let reduce = reducedMotion();
+    // 累计播放时间：暂停（离开视口）后从原处继续，不跳帧
+    let elapsed = startOffset(motion);
+    let last = 0;
+    const tick = (now: number) => {
+      if (last) elapsed += Math.min(now - last, 100);
+      last = now;
+      setCur(poseAt(base, motion, elapsed));
+      raf = requestAnimationFrame(tick);
+    };
+    const update = () => {
+      cancelAnimationFrame(raf);
+      raf = 0;
+      last = 0;
+      if (reduce) {
+        elapsed = startOffset(motion);
+        setCur(base);
+      } else if (visible) raf = requestAnimationFrame(tick);
+    };
+    const mq = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    const onMq = () => {
+      reduce = reducedMotion();
+      update();
+    };
+    mq?.addEventListener?.('change', onMq);
+    let io: IntersectionObserver | undefined;
+    if (typeof IntersectionObserver !== 'undefined') {
+      io = new IntersectionObserver(entries => {
+        visible = entries.some(e => e.isIntersecting);
+        update();
+      });
+      io.observe(el);
+    } else update();
+    return () => {
+      cancelAnimationFrame(raf);
+      io?.disconnect();
+      mq?.removeEventListener?.('change', onMq);
+    };
+  }, [base, motion, svg]);
+  // 换了动作时，在新的动画开始前先显示新的基准姿势
+  return state.base === base ? state.pose : base;
+}
+
 export function Pictogram({ pose: id, label }: { pose: string; label: string }) {
-  const pose = POSES[id];
-  if (!pose) return null;
+  const base = POSES[id];
+  const motion = MOTIONS[id];
+  const svg = useRef<SVGSVGElement>(null);
+  const pose = useAnimatedPose(base, motion, svg);
+  if (!base || !pose) return null;
+  const animating = !!motion && pose !== base;
+  const showArrows = !animating || motion.arrows !== false;
   const markerId = `arrow-${id}`;
   return (
-    <svg className="pictogram" viewBox="0 0 120 90" role="img" aria-label={label}>
+    <svg ref={svg} className="pictogram" viewBox="0 0 120 90" role="img" aria-label={label}>
       <defs>
         <marker id={markerId} viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
           <path d="M0 0 L10 5 L0 10 z" className="pg-arrowhead" />
         </marker>
       </defs>
-      <Props props={pose.props ?? []} />
+      <Props props={motion ? movedProps(base, pose, motion) : base.props ?? []} />
       {pose.target?.map(([x, y], i) => (
         <g key={i} className="pg-target">
           <circle cx={x} cy={y} r={6.5} className="pg-target-halo" />
@@ -95,7 +161,7 @@ export function Pictogram({ pose: id, label }: { pose: string; label: string }) 
         </g>
       ))}
       <Figure pose={pose} />
-      {pose.arrows?.map(([a, b], i) => (
+      {showArrows && pose.arrows?.map(([a, b], i) => (
         <line key={i} x1={a[0]} y1={a[1]} x2={b[0]} y2={b[1]} className="pg-arrow" markerEnd={`url(#${markerId})`} />
       ))}
     </svg>
