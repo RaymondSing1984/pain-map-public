@@ -5,6 +5,10 @@ import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
 import { RED_FLAGS } from '../src/data/redFlags';
 import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
 import { MUSCLE_EVIDENCE, flattenMuscleEvidence } from '../src/data/muscleEvidence';
+import { EMERGENCY_NUMBER_EVIDENCE, EXERCISE_RULES_EVIDENCE, NOTE_EVIDENCE } from '../src/data/uiEvidence';
+import { REGION_EVIDENCE } from '../src/data/regionEvidence';
+import { REGIONS } from '../src/data/regions';
+import { UI } from '../src/data/ui';
 import { EXERCISES, EXERCISE_MAP } from '../src/data/exercises';
 import { SUPPLEMENT_EXERCISES } from '../src/data/exercisesSupplement';
 import { MUSCLES } from '../src/data/muscles';
@@ -20,6 +24,10 @@ const allCites: [string, Citation][] = [
   ...Object.entries(EXERCISE_EVIDENCE).flatMap(([id, ev]) =>
     (['movement', 'dose', 'caution'] as const).flatMap(part => (ev[part] ?? []).map(c => [`exercise:${id}/${part}`, c] as [string, Citation]))),
   ...Object.entries(MUSCLE_EVIDENCE).flatMap(([id, ev]) => flattenMuscleEvidence(id, ev)),
+  ...EXERCISE_RULES_EVIDENCE.flatMap((list, i) => list.map(c => [`exerciseRules#${i + 1}`, c] as [string, Citation])),
+  ...EMERGENCY_NUMBER_EVIDENCE.map((c, i) => [`emergencyNumbers#${i + 1}`, c] as [string, Citation]),
+  ...Object.entries(NOTE_EVIDENCE).flatMap(([k, list]) => list.map(c => [`note:${k}`, c] as [string, Citation])),
+  ...Object.entries(REGION_EVIDENCE).flatMap(([id, list]) => list.map(c => [`region:${id}`, c] as [string, Citation])),
 ];
 
 describe('逐条证据溯源：结构', () => {
@@ -61,6 +69,18 @@ describe('逐条证据溯源：结构', () => {
     }
     for (const id of Object.keys(EXERCISE_EVIDENCE)) expect(EXERCISE_MAP[id], `${id} 不是已知练习`).toBeDefined();
     expect(EXERCISES.every(e => !('sources' in e)), '页面级 sources 已由逐条出处取代').toBe(true);
+  });
+
+  it('练习前必读逐条、急救电话逐个、分诊与就医提示、部位提示都有出处条目', () => {
+    expect(EXERCISE_RULES_EVIDENCE.length).toBe(UI.exerciseRules.zh.length);
+    EXERCISE_RULES_EVIDENCE.forEach((list, i) => expect(list.length, `练习前必读第 ${i + 1} 条`).toBeGreaterThan(0));
+    const numbers = UI.emergencyNumbers.en.match(/\b\d{3}\b/g)!;
+    // 8 个号码覆盖 11 个地区（如 US/Canada 911）：每个地区一条出处，每个号码都要有出处
+    expect(EMERGENCY_NUMBER_EVIDENCE.length, '每个地区一条出处').toBe(UI.emergencyNumbers.en.split('·').reduce((k, part) => k + part.split('/').length, 0));
+    for (const num of numbers) expect(EMERGENCY_NUMBER_EVIDENCE.some(c => c.quote?.includes(num)), `急救电话 ${num}`).toBe(true);
+    expect(UI.emergencyNumbersAlert.en).toBe(UI.emergencyNumbers.en);
+    for (const k of Object.keys(NOTE_EVIDENCE)) expect((UI as Record<string, unknown>)[k], `${k} 不是界面文字`).toBeDefined();
+    expect(Object.keys(REGION_EVIDENCE).sort()).toEqual(REGIONS.filter(r => r.notMuscle).map(r => r.id).sort());
   });
 
   it('每块肌肉的每个字段、每条列表项都有出处条目（与 muscles.ts 逐条对应）', () => {
@@ -125,6 +145,7 @@ describe('逐条证据溯源：结构', () => {
     expect(validateI18n(RED_FLAG_EVIDENCE, 'redFlagEvidence')).toEqual([]);
     expect(validateI18n(EXERCISE_EVIDENCE, 'exerciseEvidence')).toEqual([]);
     expect(validateI18n(MUSCLE_EVIDENCE, 'muscleEvidence')).toEqual([]);
+    expect(validateI18n([EXERCISE_RULES_EVIDENCE, EMERGENCY_NUMBER_EVIDENCE, NOTE_EVIDENCE, REGION_EVIDENCE], 'uiRegionEvidence')).toEqual([]);
   });
 });
 

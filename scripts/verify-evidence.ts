@@ -7,6 +7,8 @@ import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE, SOURCE_MAP } from '../src/data/
 import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
 import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
 import { MUSCLE_EVIDENCE, flattenMuscleEvidence } from '../src/data/muscleEvidence';
+import { EMERGENCY_NUMBER_EVIDENCE, EXERCISE_RULES_EVIDENCE, NOTE_EVIDENCE } from '../src/data/uiEvidence';
+import { REGION_EVIDENCE } from '../src/data/regionEvidence';
 import type { Citation, WebSource } from '../src/data/types';
 import { citationUrl } from '../src/evidenceLink';
 
@@ -47,6 +49,27 @@ function ncbiQueued(url: string): Promise<Response> {
   return p;
 }
 
+// 普通网页：最多 6 个并发，网络错误时重试 2 次
+let active = 0;
+const waiting: (() => void)[] = [];
+async function limitedFetch(url: string): Promise<Response> {
+  if (active >= 6) await new Promise<void>(r => waiting.push(r));
+  active++;
+  try {
+    for (let attempt = 0; ; attempt++) {
+      try {
+        return await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'en' } });
+      } catch (e) {
+        if (attempt >= 2) throw e;
+        await sleep(1500 * (attempt + 1));
+      }
+    }
+  } finally {
+    active--;
+    waiting.shift()?.();
+  }
+}
+
 const cache = new Map<string, Promise<{ text: string; ids: Set<string>; status: string }>>();
 
 async function load(src: WebSource): Promise<{ text: string; ids: Set<string>; status: string }> {
@@ -57,7 +80,7 @@ async function load(src: WebSource): Promise<{ text: string; ids: Set<string>; s
     : pmc ? `https://www.ebi.ac.uk/europepmc/webservices/rest/${pmc}/fullTextXML` : src.url;
   if (!cache.has(fetchUrl)) {
     cache.set(fetchUrl, (async () => {
-      const res = pmid ? await ncbiQueued(fetchUrl) : await fetch(fetchUrl, { headers: { 'User-Agent': UA, 'Accept-Language': 'en' } });
+      const res = pmid ? await ncbiQueued(fetchUrl) : await limitedFetch(fetchUrl);
       const body = await res.text();
       const ids = new Set([...body.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
       return { text: norm(pmid ? body : htmlToText(body)), ids, status: `HTTP ${res.status}` };
@@ -96,6 +119,10 @@ async function main() {
       (ev[part] ?? []).forEach((c, j) => jobs.push(check(`exercise/${id}/${part}/${j + 1}`, c)));
   for (const [id, ev] of Object.entries(MUSCLE_EVIDENCE))
     for (const [where, c] of flattenMuscleEvidence(id, ev)) jobs.push(check(where, c));
+  EXERCISE_RULES_EVIDENCE.forEach((cites, i) => cites.forEach((c, j) => jobs.push(check(`exerciseRules/${i + 1}.${j + 1}`, c))));
+  EMERGENCY_NUMBER_EVIDENCE.forEach((c, j) => jobs.push(check(`emergencyNumbers/${j + 1}`, c)));
+  for (const [k, cites] of Object.entries(NOTE_EVIDENCE)) cites.forEach((c, j) => jobs.push(check(`note/${k}/${j + 1}`, c)));
+  for (const [id, cites] of Object.entries(REGION_EVIDENCE)) cites.forEach((c, j) => jobs.push(check(`region/${id}/notMuscle/${j + 1}`, c)));
   const rows = await Promise.all(jobs);
   const count = (r: Row['result']) => rows.filter(x => x.result === r).length;
   const summary = { checkedAt: new Date().toISOString(), total: rows.length, ok: count('ok'), fail: count('fail'), skipped: count('skipped') };

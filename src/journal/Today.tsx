@@ -15,6 +15,7 @@ import { JOURNAL_UI as J, fmt } from './ui';
 import { itemDayStatus, logOf, newBase, pendingNextDay, resolveToday, updateLogItem, type TodayItem } from './logic';
 import { clinicianLabel, exerciseName, formatDose, hasDose } from './format';
 import type { Condition, DailyLog, DailyLogItem, WeeklyRecheck } from './types';
+import { CitedList } from '../components/Evidence';
 
 export function Today({ condition }: { condition: Condition }) {
   const { data, meta, today, t, tl, now, put, updateMeta } = useJournalList();
@@ -163,11 +164,7 @@ export function Today({ condition }: { condition: Condition }) {
       <details className="card rules">
         <summary>{t(J.stopRulesTitle)}</summary>
         <p className="muted small">{t(J.stopRulesNote)}</p>
-        <ul>
-          {tl(UI.exerciseRules).map((a, i) => (
-            <li key={i}>{a}</li>
-          ))}
-        </ul>
+        <CitedList items={tl(UI.exerciseRules)} pick={ev => ev.EXERCISE_RULES_EVIDENCE} prefix="ev-journal-rules" />
       </details>
 
       <RecheckDialog open={recheckOpen} condition={condition} onClose={() => setRecheckOpen(false)} />

@@ -1,10 +1,10 @@
 {
   "summary": {
-    "checkedAt": "2026-10-21T00:22:19.251Z",
-    "total": 833,
-    "ok": 672,
-    "fail": 0,
-    "skipped": 161
+    "checkedAt": "2026-10-21T01:19:24.824Z",
+    "total": 952,
+    "ok": 655,
+    "fail": 130,
+    "skipped": 167
   },
   "rows": [
     {
@@ -75,16 +75,16 @@
       "where": "guidance/headNeck/4.1",
       "source": "nice-cg150",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_2_7:~:text=triptans%2C%20opioids%2C%20ergots%20or%20combination%20analgesic,per%20month%20or%20more"
     },
     {
       "where": "guidance/headNeck/4.2",
       "source": "nice-cg150",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_2_7:~:text=either%20alone%20or%20in%20any%20combination%2C,per%20month%20or%20more"
     },
     {
@@ -99,8 +99,8 @@
       "where": "guidance/headNeck/5.2",
       "source": "nice-cg150",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=a%20substantial%20change%20in%20the%20characteristics%20of%20their%20headache"
     },
     {
@@ -322,16 +322,16 @@
       "where": "guidance/back/2.1",
       "source": "nice-ng59",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_2:~:text=specific%20needs%2C%20preferences%20and%20capabilities%20into,the%20type%20of%20exercise"
     },
     {
       "where": "guidance/back/2.2",
       "source": "nice-ng59",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_1_4:~:text=Do%20not%20routinely%20offer%20imaging%20in%20a%20non%2Dspecialist%20setting"
     },
     {
@@ -345,8 +345,8 @@
       "where": "guidance/back/3.1",
       "source": "nice-ng59",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_1:~:text=encouragement%20to%20continue%20with%20normal%20activities"
     },
     {
@@ -385,16 +385,16 @@
       "where": "guidance/back/5.1",
       "source": "nice-ng59",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_26:~:text=Do%20not%20offer%20paracetamol%20alone%20for%20managing%20low%20back%20pain."
     },
     {
       "where": "guidance/back/5.2",
       "source": "nice-ng59",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_22:~:text=Consider%20oral%20NSAIDs%20for%20managing%20low%20back%20pain"
     },
     {
@@ -464,16 +464,16 @@
       "where": "guidance/hipThigh/4.1",
       "source": "nice-ng226",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=are%2045%20or%20over%20and"
     },
     {
       "where": "guidance/hipThigh/4.2",
       "source": "nice-ng226",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_2_2:~:text=the%20core%20treatments%20for%20the%20condition%20are%20therapeutic%20exercise%20and%20weight%20management"
     },
     {
@@ -520,8 +520,8 @@
       "where": "guidance/knee/2.1",
       "source": "nice-ng226",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_3_1:~:text=offer%20therapeutic%20exercise%20tailored%20to%20their,strengthening%2C%20general%20aerobic%20fitness%29"
     },
     {
@@ -535,16 +535,16 @@
       "where": "guidance/knee/3.1",
       "source": "nice-ng226",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes"
     },
     {
       "where": "guidance/knee/3.2",
       "source": "nice-ng226",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_2_2:~:text=the%20core%20treatments%20for%20the%20condition%20are%20therapeutic%20exercise%20and%20weight%20management"
     },
     {
@@ -559,8 +559,8 @@
       "where": "guidance/knee/3.4",
       "source": "nice-ng226",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_4_2:~:text=Offer%20a%20topical%20non%2Dsteroidal%20anti%2Dinflammatory%20drug%20%28NSAID%29%20to%20people%20with%20knee%20osteoarthritis."
     },
     {
@@ -727,16 +727,16 @@
       "where": "medSafety/1.1",
       "source": "nhsinform-nsaids",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/#:~:text=Ask%20a%20pharmacist%20or%20doctor%20for,an%20NSAID%20if%20you"
     },
     {
       "where": "medSafety/1.2",
       "source": "nhsinform-nsaids",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/#:~:text=are%20over%2065%20years%20of%20age"
     },
     {
@@ -854,8 +854,8 @@
       "where": "redFlag/thunderclap/2",
       "source": "nice-cg150",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=headache%20reaching%20maximum%20intensity%20within%205%20minutes"
     },
     {
@@ -918,8 +918,8 @@
       "where": "redFlag/rapidWeakness/1",
       "source": "nice-ng234",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_2:~:text=Treat%20this%20as%20an%20oncological%20emergency."
     },
     {
@@ -1094,48 +1094,48 @@
       "where": "redFlag/cancerHistory/1",
       "source": "nice-ng234",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=past%20or%20current%20diagnosis%20of%20cancer"
     },
     {
       "where": "redFlag/spinalMets/1",
       "source": "nice-ng234",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=night%2Dtime%20back%20pain%20disturbing%20sleep"
     },
     {
       "where": "redFlag/spinalMets/2",
       "source": "nice-ng234",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=severe%20unremitting%20back%20pain"
     },
     {
       "where": "redFlag/spinalMets/3",
       "source": "nice-ng234",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_3:~:text=Seek%20advice%20through%20the%20MSCC%20coordinator%20%28within%2024%20hours%29"
     },
     {
       "where": "redFlag/nightPain/1",
       "source": "nice-ng234",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=night%2Dtime%20back%20pain%20disturbing%20sleep"
     },
     {
       "where": "redFlag/nightPain/2",
       "source": "nice-ng234",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=progressive%20back%20pain"
     },
     {
@@ -1198,40 +1198,40 @@
       "where": "redFlag/headInjury/1",
       "source": "nice-ng232",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=any%20loss%20of%20consciousness%20because%20of%20the%20injury"
     },
     {
       "where": "redFlag/headInjury/2",
       "source": "nice-ng232",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=a%20persistent%20headache%20since%20the%20injury"
     },
     {
       "where": "redFlag/headInjury/3",
       "source": "nice-ng232",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=use%20clinical%20judgement%20about%20the%20cause,the%20need%20for%20referral"
     },
     {
       "where": "redFlag/headInjury/4",
       "source": "nice-ng232",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=any%20seizure%20since%20the%20injury"
     },
     {
       "where": "redFlag/headInjuryBloodThinner/1",
       "source": "nice-ng232",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=current%20anticoagulant%20or%20antiplatelet%20%28except%20aspirin%20monotherapy%29%20treatment"
     },
     {
@@ -1262,24 +1262,24 @@
       "where": "redFlag/progressiveHeadache/1",
       "source": "nice-cg150",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=change%20in%20personality"
     },
     {
       "where": "redFlag/progressiveHeadache/2",
       "source": "nice-cg150",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=valsalva%20%28trying%20to%20breathe%20out%20with%20nose%20and%20mouth%20blocked%29%20or%20sneeze"
     },
     {
       "where": "redFlag/progressiveHeadache/3",
       "source": "nice-cg150",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=orthostatic%20headache%20%28headache%20that%20changes%20with%20posture%29"
     },
     {
@@ -1310,16 +1310,16 @@
       "where": "redFlag/neckTrauma/1",
       "source": "nice-ng232",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_6_2:~:text=age%2065%20or%20over"
     },
     {
       "where": "redFlag/neckTrauma/2",
       "source": "nice-ng232",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_6_2:~:text=paraesthesia%20in%20the%20upper%20or%20lower%20limbs"
     },
     {
@@ -1979,40 +1979,40 @@
       "where": "redFlag/diabeticFoot/1",
       "source": "nice-ng19",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_7_2:~:text=Think%20about%20acute%20Charcot%20arthropathy%20even,pain%20is%20not%20reported."
     },
     {
       "where": "redFlag/diabeticFoot/2",
       "source": "nice-ng19",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_7_2:~:text=Suspect%20acute%20Charcot%20arthropathy%20if%20there%20is%20redness%2C%20warmth%2C%20swelling%20or%20deformity"
     },
     {
       "where": "redFlag/diabeticFoot/3",
       "source": "nice-ng19",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_7_3:~:text=Offer%20non%2Dweight%2Dbearing%20treatment%20until%20definitive%20treatment%20can%20be%20started"
     },
     {
       "where": "redFlag/diabeticFoot/4",
       "source": "nice-ng19",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_4_1:~:text=Ulceration%20with%20fever%20or%20any%20signs%20of%20sepsis."
     },
     {
       "where": "exercise/quadSet/movement/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Tighten%20your%20thigh%20muscle%20and%20gently,knee%20into%20the%20bed."
     },
     {
@@ -2050,16 +2050,16 @@
       "where": "exercise/quadSet/caution/3",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
     },
     {
       "where": "exercise/quadSet/caution/4",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
     },
     {
@@ -2112,16 +2112,16 @@
       "where": "exercise/seatedKneeExtension/caution/3",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
     },
     {
       "where": "exercise/seatedKneeExtension/caution/4",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
     },
     {
@@ -2175,16 +2175,16 @@
       "where": "exercise/miniSquat/caution/3",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
     },
     {
       "where": "exercise/miniSquat/caution/4",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
     },
     {
@@ -2299,8 +2299,8 @@
       "where": "exercise/stationaryCycling/movement/2",
       "source": "nice-ng226",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#:~:text=offer%20therapeutic%20exercise%20tailored%20to%20their,strengthening%2C%20general%20aerobic%20fitness%29"
     },
     {
@@ -2346,16 +2346,16 @@
       "where": "exercise/upperTrapStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/upperTrapStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -2394,16 +2394,16 @@
       "where": "exercise/levatorStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/levatorStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -2448,16 +2448,16 @@
       "where": "exercise/scaleneStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/scaleneStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -2472,40 +2472,40 @@
       "where": "exercise/neckRom/movement/1",
       "source": "nhsinform-ex-neck",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=slowly%20turn%20your%20head%20to%20one%20side%20as%20far%20as%20is%20comfortable"
     },
     {
       "where": "exercise/neckRom/movement/2",
       "source": "nhsinform-ex-neck",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=slowly%20tilt%20your%20head%20towards%20one%20shoulder%20as%20far%20as%20is%20comfortable"
     },
     {
       "where": "exercise/neckRom/movement/3",
       "source": "nhsinform-ex-neck",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=Facing%20forwards%2C%20bring%20your%20chin%20down%20towards%20your%20chest."
     },
     {
       "where": "exercise/neckRom/dose/1",
       "source": "nhsinform-ex-neck",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=It%E2%80%99s%20better%20to%20do%20small%20amounts%20throughout%20the%20day."
     },
     {
       "where": "exercise/neckRom/dose/2",
       "source": "nhsinform-ex-neck",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=Over%20time%20you%20can%20try%20to,do%20to%20around%2010."
     },
     {
@@ -2594,16 +2594,16 @@
       "where": "exercise/doorwayStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/doorwayStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -2656,16 +2656,16 @@
       "where": "exercise/pendulum/movement/1",
       "source": "nhsinform-ex-shoulder",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=lean%20forward%20so%20that%20one%20arm%20hangs%20straight%20down"
     },
     {
       "where": "exercise/pendulum/movement/2",
       "source": "nhsinform-ex-shoulder",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=Place%20your%20other%20hand%20on%20the%20table%20or%20chair%20for%20support."
     },
     {
@@ -2742,16 +2742,16 @@
       "where": "exercise/crossBody/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/crossBody/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -2766,16 +2766,16 @@
       "where": "exercise/wallSlide/movement/1",
       "source": "nhsinform-ex-shoulder",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=Stand%20facing%20a%20wall%20with%20your,angles%20out%20in%20front."
     },
     {
       "where": "exercise/wallSlide/movement/2",
       "source": "nhsinform-ex-shoulder",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=then%20slowly%20raise%20both%20arms%20upwards"
     },
     {
@@ -2819,16 +2819,16 @@
       "where": "exercise/latStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/latStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -2849,16 +2849,16 @@
       "where": "exercise/bicepsStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/bicepsStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -2872,16 +2872,16 @@
       "where": "exercise/tricepsStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/tricepsStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -2903,16 +2903,16 @@
       "where": "exercise/wristExtensorStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/wristExtensorStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -2935,48 +2935,48 @@
       "where": "exercise/wristFlexorStretch/movement/1",
       "source": "nhsinform-ex-golfers",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=use%20your%20other%20hand%20to%20passively,far%20as%20you%20can"
     },
     {
       "where": "exercise/wristFlexorStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/wristFlexorStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
       "where": "exercise/wristExtensionStrength/movement/1",
       "source": "nhsinform-ex-tennis",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=Hold%20a%20small%20weight%20such%20as,hand%20you%20are%20exercising"
     },
     {
       "where": "exercise/wristExtensionStrength/movement/2",
       "source": "nhsinform-ex-tennis",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=Use%20your%20opposite%20hand%20raise%20your,far%20as%20you%20can."
     },
     {
       "where": "exercise/wristExtensionStrength/movement/3",
       "source": "nhsinform-ex-tennis",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=slowly%20bend%2Fcontrol%20your%20wrist%20down%20as,of%20the%20other%20hand"
     },
     {
@@ -2997,40 +2997,40 @@
       "where": "exercise/wristExtensionStrength/caution/1",
       "source": "nhsinform-ex-tennis",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
     },
     {
       "where": "exercise/wristExtensionStrength/caution/2",
       "source": "nhsinform-ex-tennis",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
     },
     {
       "where": "exercise/wristFlexionStrength/movement/1",
       "source": "nhsinform-ex-golfers",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Start%20with%20your%20arm%20supported%20on,facing%20towards%20the%20ceiling"
     },
     {
       "where": "exercise/wristFlexionStrength/movement/2",
       "source": "nhsinform-ex-golfers",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Hold%20a%20small%20weight%20such%20as,hand%20you%20are%20exercising"
     },
     {
       "where": "exercise/wristFlexionStrength/movement/3",
       "source": "nhsinform-ex-golfers",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Then%20slowly%20bend%2Fcontrol%20your%20wrist%20down,of%20the%20other%20hand."
     },
     {
@@ -3044,16 +3044,16 @@
       "where": "exercise/wristFlexionStrength/caution/1",
       "source": "nhsinform-ex-golfers",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
     },
     {
       "where": "exercise/wristFlexionStrength/caution/2",
       "source": "nhsinform-ex-golfers",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
     },
     {
@@ -3193,16 +3193,16 @@
       "where": "exercise/catCow/movement/1",
       "source": "nhsinform-ex-back",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Gently%20pull%20your%20spine%20upwards.%20Tilt,at%20the%20same%20time."
     },
     {
       "where": "exercise/catCow/movement/2",
       "source": "nhsinform-ex-back",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Now%20push%20your%20chest%20towards%20the,gently%20towards%20the%20ceiling."
     },
     {
@@ -3224,24 +3224,24 @@
       "where": "exercise/catCow/caution/1",
       "source": "nhsinform-ex-back",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain."
     },
     {
       "where": "exercise/kneeToChest/movement/1",
       "source": "nhsinform-ex-back",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Lying%20on%20your%20back%2C%20bring%20one%20knee%20up%20towards%20your%20chest."
     },
     {
       "where": "exercise/kneeToChest/movement/2",
       "source": "nhsinform-ex-back",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=You%20can%20place%20the%20hands%20over,stretch%20a%20little%20deeper."
     },
     {
@@ -3256,16 +3256,16 @@
       "where": "exercise/kneeToChest/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/kneeToChest/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -3279,8 +3279,8 @@
       "where": "exercise/kneeToChest/caution/2",
       "source": "nhsinform-ex-back",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain."
     },
     {
@@ -3357,24 +3357,24 @@
       "where": "exercise/sideBend/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/sideBend/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
       "where": "exercise/bridge/movement/1",
       "source": "nhsinform-ex-hip",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-hip-problems/#:~:text=Using%20your%20arms%20for%20support%2C%20slowly,up%20towards%20the%20ceiling."
     },
     {
@@ -3474,16 +3474,16 @@
       "where": "exercise/figure4/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/figure4/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -3514,16 +3514,16 @@
       "where": "exercise/hipFlexorStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/hipFlexorStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -3546,16 +3546,16 @@
       "where": "exercise/tflStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/tflStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -3602,16 +3602,16 @@
       "where": "exercise/quadStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/quadStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -3650,16 +3650,16 @@
       "where": "exercise/hamstringStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/hamstringStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -3690,16 +3690,16 @@
       "where": "exercise/butterflyStretch/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/butterflyStretch/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -3736,8 +3736,8 @@
       "where": "exercise/straightLegRaise/movement/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=With%20one%20leg%20straight%2C%20and%20the,of%20the%20surface%20below."
     },
     {
@@ -3798,16 +3798,16 @@
       "where": "exercise/sitToStand/caution/1",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
     },
     {
       "where": "exercise/sitToStand/caution/2",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
     },
     {
@@ -3830,16 +3830,16 @@
       "where": "exercise/calfStretchStraight/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/calfStretchStraight/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -3862,16 +3862,16 @@
       "where": "exercise/calfStretchBent/dose/1",
       "source": "nhsinform-ex-knee",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=You%20should%20try%20to%20hold%20stretches,30%20seconds%20if%20possible."
     },
     {
       "where": "exercise/calfStretchBent/dose/2",
       "source": "nhsinform-ex-knee",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=do%202%20to%203%20sets%20of,3%20times%20a%20day."
     },
     {
@@ -3933,16 +3933,16 @@
       "where": "exercise/heelRaise/caution/1",
       "source": "nhsinform-ex-ankle",
       "support": "partial",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-ankle-pain/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
     },
     {
       "where": "exercise/heelRaise/caution/2",
       "source": "nhsinform-ex-ankle",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-ankle-pain/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised"
     },
     {
@@ -5379,8 +5379,8 @@
       "where": "muscle/erectorSpinae/tips2/1",
       "source": "nice-ng59",
       "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
+      "result": "fail",
+      "detail": "HTTP 403",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_1:~:text=encouragement%20to%20continue%20with%20normal%20activities"
     },
     {
@@ -6517,6 +6517,952 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.nhs.uk/conditions/plantar-fasciitis/#:~:text=do%20not%20walk%20or%20stand%20for%20long%20periods"
+    },
+    {
+      "where": "exerciseRules/1.1",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=you%20should%20be%20able%20to%20feel%20a%20gentle%20stretch"
+    },
+    {
+      "where": "exerciseRules/2.1",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205."
+    },
+    {
+      "where": "exerciseRules/2.2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Exercise%20should%20not%20make%20your%20existing%20knee%20pain%20worse%20overall."
+    },
+    {
+      "where": "exerciseRules/3.1",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain."
+    },
+    {
+      "where": "exerciseRules/3.2",
+      "source": "nhsinform-ex-knee",
+      "support": "direct",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately."
+    },
+    {
+      "where": "exerciseRules/4.1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "exerciseRules/5.1",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=After%202%20weeks%2C%20most%20sprains%20and%20strains%20will%20feel%20better."
+    },
+    {
+      "where": "exerciseRules/5.2",
+      "source": "aaos-impingement",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/#:~:text=it%20may%20take%20several%20weeks%20to%20months%20for%20complete%20recovery"
+    },
+    {
+      "where": "exerciseRules/5.3",
+      "source": "aaos-plantar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=More%20than%2090%25%20of%20patients%20with,starting%20simple%20treatment%20methods."
+    },
+    {
+      "where": "exerciseRules/5.4",
+      "source": "nhs-tennis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tennis-elbow/#:~:text=It%20usually%20goes%20away%20with%20rest,last%20over%20a%20year."
+    },
+    {
+      "where": "exerciseRules/6.1",
+      "source": "nhs-pregnancy-exercise",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/pregnancy/keeping-well/exercise/#:~:text=In%20later%20pregnancy%2C%20try%20to%20avoid,than%20a%20few%20minutes."
+    },
+    {
+      "where": "exerciseRules/6.2",
+      "source": "nhs-activity-adults",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/#:~:text=Speak%20to%20your%20GP%20first%20if,medical%20conditions%20or%20concerns."
+    },
+    {
+      "where": "exerciseRules/7.1",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%20does%20not%20improve%20after%20treating,for%20a%20few%20weeks"
+    },
+    {
+      "where": "emergencyNumbers/1",
+      "source": "govuk-china-help",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/foreign-travel-advice/china/getting-help#:~:text=Ambulance%3A%20120"
+    },
+    {
+      "where": "emergencyNumbers/2",
+      "source": "govuk-hongkong-help",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/foreign-travel-advice/hong-kong/getting-help#:~:text=Telephone%3A%20999%20%28ambulance%2C%20fire%2C%20police%29"
+    },
+    {
+      "where": "emergencyNumbers/3",
+      "source": "govuk-macao-help",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/foreign-travel-advice/macao/getting-help#:~:text=Telephone%3A%20999%20%28ambulance%2C%20fire%2C%20police%29"
+    },
+    {
+      "where": "emergencyNumbers/4",
+      "source": "govuk-taiwan-help",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/foreign-travel-advice/taiwan/getting-help#:~:text=Ambulance%20and%20fire%3A%20119"
+    },
+    {
+      "where": "emergencyNumbers/5",
+      "source": "govuk-japan-help",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/foreign-travel-advice/japan/getting-help#:~:text=Ambulance%3A%20119"
+    },
+    {
+      "where": "emergencyNumbers/6",
+      "source": "govuk-usa-help",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/foreign-travel-advice/usa/getting-help#:~:text=Telephone%3A%20911%20%28ambulance%2C%20fire%2C%20police%29"
+    },
+    {
+      "where": "emergencyNumbers/7",
+      "source": "govuk-canada-help",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/foreign-travel-advice/canada/getting-help#:~:text=Telephone%3A%20911%20%28ambulance%2C%20fire%2C%20police%29"
+    },
+    {
+      "where": "emergencyNumbers/8",
+      "source": "nhs-999",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/#:~:text=999%20is%20for%20life%2Dthreatening%20emergencies%20like,strokes%20and%20heart%20attacks."
+    },
+    {
+      "where": "emergencyNumbers/9",
+      "source": "govuk-australia-help",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/foreign-travel-advice/australia/getting-help#:~:text=Telephone%3A%20000%20%28ambulance%2C%20fire%2C%20police%29"
+    },
+    {
+      "where": "emergencyNumbers/10",
+      "source": "ec-112",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://digital-strategy.ec.europa.eu/en/policies/112#:~:text=112%20is%20the%20European%20emergency%20phone,EU%2C%20free%20of%20charge."
+    },
+    {
+      "where": "emergencyNumbers/11",
+      "source": "govuk-india-help",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/foreign-travel-advice/india/getting-help#:~:text=Telephone%3A%20112%20%28ambulance%2C%20fire%2C%20police%29"
+    },
+    {
+      "where": "note/severeNote/1",
+      "source": "nhs-hip",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hip-pain/#:~:text=hip%20pain%20is%20stopping%20you%20doing%20normal%20activities%20or%20affecting%20your%20sleep"
+    },
+    {
+      "where": "note/injuryNote/1",
+      "source": "nhs-sprains",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=you%20cannot%20put%20any%20weight%20on,than%20a%20few%20steps"
+    },
+    {
+      "where": "note/injuryNote/2",
+      "source": "nhs-sprains",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=the%20injured%20body%20part%20has%20changed,at%20an%20odd%20angle"
+    },
+    {
+      "where": "note/injuryNote/3",
+      "source": "nhs-sprains",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sprains-and-strains/#:~:text=a%20large%20amount%20of%20swelling%20or%20bruising"
+    },
+    {
+      "where": "note/chronicNote/1",
+      "source": "nice-ng193",
+      "support": "direct",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations#:~:text=pain%20that%20persists%20or%20recurs%20for%20more%20than%203%20months"
+    },
+    {
+      "where": "note/chronicNote/2",
+      "source": "nice-ng193",
+      "support": "partial",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations#:~:text=Offer%20a%20supervised%20group%20exercise%20programme,manage%20chronic%20primary%20pain"
+    },
+    {
+      "where": "note/chronicNote/3",
+      "source": "nhs-chronic-pain",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/pain/ways-to-manage-chronic-pain/#:~:text=if%20you%20become%20more%20active%20gradually%2C%20it"
+    },
+    {
+      "where": "note/chronicNote/4",
+      "source": "nhs-chronic-pain",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/pain/ways-to-manage-chronic-pain/#:~:text=Sleep%20deprivation%20can%20also%20make%20pain%20worse."
+    },
+    {
+      "where": "note/childNote/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "note/olderNote/1",
+      "source": "nice-ng226",
+      "support": "partial",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#:~:text=are%2045%20or%20over%20and"
+    },
+    {
+      "where": "note/noAmbulance/1",
+      "source": "nhs-ae",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-go-to-ae/#:~:text=Do%20not%20drive%20to%20A%26E.%20Ask,ask%20for%20an%20ambulance."
+    },
+    {
+      "where": "note/cannotReachDoctor/1",
+      "source": "nhs-ae",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-go-to-ae/#:~:text=NHS%20111%20can%20check%20your%20symptoms%20and%20tell%20you%20what%20to%20do."
+    },
+    {
+      "where": "region/headFront/notMuscle/1",
+      "source": "nhs-migraine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/migraine/#:~:text=Migraine%20is%20a%20condition%20that%20causes,and%20sensitivity%20to%20light."
+    },
+    {
+      "where": "region/headFront/notMuscle/2",
+      "source": "nhs-sinusitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/#:~:text=pain%2C%20swelling%20and%20tenderness%20around%20your%20cheeks%2C%20eyes%20or%20forehead"
+    },
+    {
+      "where": "region/headFront/notMuscle/3",
+      "source": "nice-cg150",
+      "support": "direct",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_2_7:~:text=triptans%2C%20opioids%2C%20ergots%20or%20combination%20analgesic,per%20month%20or%20more"
+    },
+    {
+      "where": "region/headFront/notMuscle/4",
+      "source": "nhs-hbp",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/high-blood-pressure-hypertension/#:~:text=High%20blood%20pressure%20does%20not%20usually%20cause%20any%20symptoms."
+    },
+    {
+      "where": "region/neckFront/notMuscle/1",
+      "source": "nhs-swollen-glands",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=Swollen%20glands%20are%20usually%20a%20sign%20the%20body%20is%20fighting%20an%20infection."
+    },
+    {
+      "where": "region/neckFront/notMuscle/2",
+      "source": "nhs-goitre",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/goitre/#:~:text=A%20goitre%20is%20a%20lump%20or,by%20a%20swollen%20thyroid."
+    },
+    {
+      "where": "region/neckFront/notMuscle/3",
+      "source": "nhs-lumps",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/lumps/#:~:text=you%20have%20a%20swelling%20on%20the,down%20within%202%20weeks"
+    },
+    {
+      "where": "region/chest/notMuscle/1",
+      "source": "nhs-chest",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=In%20most%20cases%2C%20chest%20pain%20is%20not%20caused%20by%20a%20heart%20problem."
+    },
+    {
+      "where": "region/chest/notMuscle/2",
+      "source": "nhs-costochondritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/costochondritis/#:~:text=Costochondritis%20is%20inflammation%20where%20your%20ribs,of%20your%20chest%20%28breastbone%29."
+    },
+    {
+      "where": "region/chest/notMuscle/3",
+      "source": "nhs-shingles",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shingles/#:~:text=a%20tingling%20or%20painful%20feeling%20in%20an%20area%20of%20skin"
+    },
+    {
+      "where": "region/shoulderFront/notMuscle/1",
+      "source": "nhs-frozen-shoulder",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/frozen-shoulder/#:~:text=Frozen%20shoulder%20means%20your%20shoulder%20is,for%20months%2C%20sometimes%20years."
+    },
+    {
+      "where": "region/shoulderFront/notMuscle/2",
+      "source": "nhs-frozen-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/frozen-shoulder/#:~:text=you%20have%20diabetes"
+    },
+    {
+      "where": "region/shoulderFront/notMuscle/3",
+      "source": "nhs-pmr",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/#:~:text=The%20main%20symptom%20is%20muscle%20stiffness,longer%20than%2045%20minutes."
+    },
+    {
+      "where": "region/shoulderFront/notMuscle/4",
+      "source": "nhs-pmr",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/#:~:text=very%20rare%20in%20people%20younger%20than%2050"
+    },
+    {
+      "where": "region/shoulderFront/notMuscle/5",
+      "source": "nhs-angina",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/angina/#:~:text=The%20main%20symptom%20of%20angina%20is,shoulders%2C%20jaw%20or%20arms."
+    },
+    {
+      "where": "region/upperArmFront/notMuscle/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=occurs%20when%20a%20nerve%20in%20the,from%20the%20spinal%20cord"
+    },
+    {
+      "where": "region/upperArmFront/notMuscle/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Tingling%20or%20the%20feeling%20of%20%22pins,the%20fingers%20or%20hand"
+    },
+    {
+      "where": "region/forearmFront/notMuscle/1",
+      "source": "nhs-cts",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/#:~:text=numb%20hands"
+    },
+    {
+      "where": "region/forearmFront/notMuscle/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=occurs%20when%20a%20nerve%20in%20the,from%20the%20spinal%20cord"
+    },
+    {
+      "where": "region/hand/notMuscle/1",
+      "source": "nhs-cts",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/#:~:text=They%27re%20usually%20worse%20at%20night."
+    },
+    {
+      "where": "region/hand/notMuscle/2",
+      "source": "nhs-cts",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/#:~:text=You%20wear%20it%20at%20night%20while%20you%20sleep."
+    },
+    {
+      "where": "region/hand/notMuscle/3",
+      "source": "aaos-dequervain",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/de-quervains-tendinosis/#:~:text=This%20condition%20can%20cause%20pain%20and,side%20of%20the%20wrist."
+    },
+    {
+      "where": "region/hand/notMuscle/4",
+      "source": "nhs-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/arthritis/#:~:text=Arthritis%20is%20a%20condition%20that%20causes,one%20or%20more%20joints."
+    },
+    {
+      "where": "region/hand/notMuscle/5",
+      "source": "nhs-trigger-finger",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/trigger-finger/#:~:text=The%20main%20symptom%20of%20trigger%20finger,in%20a%20bent%20position"
+    },
+    {
+      "where": "region/abdomen/notMuscle/1",
+      "source": "nhs-stomach",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/stomach-ache/#:~:text=Do%20not%20self%2Ddiagnose."
+    },
+    {
+      "where": "region/flank/notMuscle/1",
+      "source": "nhs-kidney-stones",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-stones/#:~:text=usually%20starts%20in%20the%20side%20of%20your%20tummy%20%28abdomen%29%20or%20lower%20back"
+    },
+    {
+      "where": "region/flank/notMuscle/2",
+      "source": "nhs-kidney-infection",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-infection/#:~:text=pain%20in%20your%20lower%20back%20or%20side"
+    },
+    {
+      "where": "region/flank/notMuscle/3",
+      "source": "nhs-shingles",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shingles/#:~:text=a%20tingling%20or%20painful%20feeling%20in%20an%20area%20of%20skin"
+    },
+    {
+      "where": "region/groin/notMuscle/1",
+      "source": "nhs-hip",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hip-pain/#:~:text=Over%2045%20years%20of%20age%2C%20pain,and%20stiffness%20after%20moving"
+    },
+    {
+      "where": "region/groin/notMuscle/2",
+      "source": "nhs-hernia",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/hernia/#:~:text=Most%20hernias%20develop%20in%20the%20tummy%20%28abdomen%29%20or%20groin"
+    },
+    {
+      "where": "region/groin/notMuscle/3",
+      "source": "aaos-fai",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/femoroacetabular-impingement/#:~:text=Pain%20often%20occurs%20in%20the%20groin,outside%20of%20the%20hip."
+    },
+    {
+      "where": "region/thighFront/notMuscle/1",
+      "source": "nhs-sciatica",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=Sciatica%20happens%20when%20the%20sciatic%20nerve%2C,is%20irritated%20or%20compressed."
+    },
+    {
+      "where": "region/thighFront/notMuscle/2",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "region/thighOuter/notMuscle/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "region/kneeFront/notMuscle/1",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes"
+    },
+    {
+      "where": "region/kneeFront/notMuscle/2",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "fail",
+      "detail": "HTTP 403",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_2_2:~:text=the%20core%20treatments%20for%20the%20condition%20are%20therapeutic%20exercise%20and%20weight%20management"
+    },
+    {
+      "where": "region/kneeFront/notMuscle/3",
+      "source": "aaos-patellar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Although%20it%20is%20more%20common%20in,referred%20to%20as%20%22jumper"
+    },
+    {
+      "where": "region/kneeFront/notMuscle/4",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Catching%20or%20locking%20of%20your%20knee"
+    },
+    {
+      "where": "region/shin/notMuscle/1",
+      "source": "nhs-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shin-splints/#:~:text=pain%20and%20tenderness%20along%20the%20front%20of%20your%20lower%20leg%20%28shin%29"
+    },
+    {
+      "where": "region/shin/notMuscle/2",
+      "source": "aaos-shin",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/shin-splints/#:~:text=If%20your%20shin%20splints%20are%20not,have%20a%20stress%20fracture."
+    },
+    {
+      "where": "region/shin/notMuscle/3",
+      "source": "nhs-sciatica",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=Sciatica%20happens%20when%20the%20sciatic%20nerve%2C,is%20irritated%20or%20compressed."
+    },
+    {
+      "where": "region/footFront/notMuscle/1",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=An%20ankle%20sprain%20occurs%20when%20the,their%20limits%20and%20tear."
+    },
+    {
+      "where": "region/footFront/notMuscle/2",
+      "source": "nhs-gout",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/gout/#:~:text=sudden%20severe%20pain%20in%20a%20joint%20%E2%80%93%20usually%20your%20big%20toe"
+    },
+    {
+      "where": "region/footFront/notMuscle/3",
+      "source": "nhs-mortons",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/mortons-neuroma/#:~:text=Some%20people%20may%20also%20have%20tingling%20or%20numbness%20in%20their%20foot."
+    },
+    {
+      "where": "region/footFront/notMuscle/4",
+      "source": "aaos-stress-foot",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/stress-fractures-of-the-foot-and-ankle/#:~:text=Stress%20fractures%20in%20the%20foot%20and,in%20the%20metatarsal%20bones."
+    },
+    {
+      "where": "region/headBack/notMuscle/1",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "region/headBack/notMuscle/2",
+      "source": "nhs-hbp",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/high-blood-pressure-hypertension/#:~:text=High%20blood%20pressure%20does%20not%20usually%20cause%20any%20symptoms."
+    },
+    {
+      "where": "region/neckBack/notMuscle/1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=a%20pinched%20nerve"
+    },
+    {
+      "where": "region/neckBack/notMuscle/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=occurs%20when%20a%20nerve%20in%20the,from%20the%20spinal%20cord"
+    },
+    {
+      "where": "region/neckBack/notMuscle/3",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Tingling%20or%20the%20feeling%20of%20%22pins,the%20fingers%20or%20hand"
+    },
+    {
+      "where": "region/shoulderBack/notMuscle/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=occurs%20when%20a%20nerve%20in%20the,from%20the%20spinal%20cord"
+    },
+    {
+      "where": "region/shoulderBack/notMuscle/2",
+      "source": "nhs-frozen-shoulder",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/frozen-shoulder/#:~:text=Frozen%20shoulder%20means%20your%20shoulder%20is,for%20months%2C%20sometimes%20years."
+    },
+    {
+      "where": "region/shoulderBack/notMuscle/3",
+      "source": "nhs-pmr",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/#:~:text=The%20main%20symptom%20is%20muscle%20stiffness,longer%20than%2045%20minutes."
+    },
+    {
+      "where": "region/shoulderBack/notMuscle/4",
+      "source": "nhs-angina",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/angina/#:~:text=The%20main%20symptom%20of%20angina%20is,shoulders%2C%20jaw%20or%20arms."
+    },
+    {
+      "where": "region/shoulderBlade/notMuscle/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=pain%20between%20your%20shoulder%20blades"
+    },
+    {
+      "where": "region/shoulderBlade/notMuscle/2",
+      "source": "nhs-angina",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/angina/#:~:text=The%20main%20symptom%20of%20angina%20is,shoulders%2C%20jaw%20or%20arms."
+    },
+    {
+      "where": "region/shoulderBlade/notMuscle/3",
+      "source": "nhs-gallstones",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/gallstones/#:~:text=be%20in%20the%20middle%20of%20your,on%20the%20right%20side"
+    },
+    {
+      "where": "region/shoulderBlade/notMuscle/4",
+      "source": "nhs-shingles",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/shingles/#:~:text=a%20tingling%20or%20painful%20feeling%20in%20an%20area%20of%20skin"
+    },
+    {
+      "where": "region/shoulderBlade/notMuscle/5",
+      "source": "nhs-osteoporosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=Sometimes%20a%20cough%20or%20sneeze%20can,bones%20of%20the%20spine."
+    },
+    {
+      "where": "region/upperArmBack/notMuscle/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=occurs%20when%20a%20nerve%20in%20the,from%20the%20spinal%20cord"
+    },
+    {
+      "where": "region/upperArmBack/notMuscle/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Tingling%20or%20the%20feeling%20of%20%22pins,the%20fingers%20or%20hand"
+    },
+    {
+      "where": "region/forearmBack/notMuscle/1",
+      "source": "nhs-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=Bursitis%20can%20affect%20any%20joint%2C%20but,hips%2C%20elbows%20or%20knees."
+    },
+    {
+      "where": "region/forearmBack/notMuscle/2",
+      "source": "nhs-bursitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=you%20have%20a%20high%20temperature%2C%20or%20you%20feel%20hot%2C%20cold%20or%20shivery"
+    },
+    {
+      "where": "region/lowerBack/notMuscle/1",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=It%27s%20not%20always%20obvious%20what%20causes,better%20on%20its%20own."
+    },
+    {
+      "where": "region/lowerBack/notMuscle/2",
+      "source": "nhs-sciatica",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=Sciatica%20happens%20when%20the%20sciatic%20nerve%2C,is%20irritated%20or%20compressed."
+    },
+    {
+      "where": "region/lowerBack/notMuscle/3",
+      "source": "nhs-as",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=AS%20and%20non%2Dradiographic%20axial%20spondyloarthritis%20tend,teenagers%20and%20young%20adults."
+    },
+    {
+      "where": "region/buttock/notMuscle/1",
+      "source": "nhs-sciatica",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=Sciatica%20happens%20when%20the%20sciatic%20nerve%2C,is%20irritated%20or%20compressed."
+    },
+    {
+      "where": "region/buttock/notMuscle/2",
+      "source": "nhs-tailbone",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/#:~:text=Tailbone%20pain%20is%20pain%20in%20the,top%20of%20your%20bottom."
+    },
+    {
+      "where": "region/buttock/notMuscle/3",
+      "source": "-",
+      "support": "none",
+      "result": "skipped",
+      "detail": "无出处（support=none）"
+    },
+    {
+      "where": "region/innerThighBack/notMuscle/1",
+      "source": "nhs-sciatica",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=Sciatica%20happens%20when%20the%20sciatic%20nerve%2C,is%20irritated%20or%20compressed."
+    },
+    {
+      "where": "region/innerThighBack/notMuscle/2",
+      "source": "nhs-dvt",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/#:~:text=throbbing%20pain%20in%201%20leg%20%28rarely,the%20calf%20or%20thigh"
+    },
+    {
+      "where": "region/thighBack/notMuscle/1",
+      "source": "nhs-sciatica",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=Sciatica%20happens%20when%20the%20sciatic%20nerve%2C,is%20irritated%20or%20compressed."
+    },
+    {
+      "where": "region/kneeBack/notMuscle/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=A%20Baker%27s%20cyst%20%28popliteal%20cyst%29%20is,back%20of%20the%20knee."
+    },
+    {
+      "where": "region/kneeBack/notMuscle/2",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=These%20could%20be%20symptoms%20of%20a,DVT%20%28deep%20vein%20thrombosis%29"
+    },
+    {
+      "where": "region/calf/notMuscle/1",
+      "source": "nhs-dvt",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/#:~:text=throbbing%20pain%20in%201%20leg%20%28rarely,the%20calf%20or%20thigh"
+    },
+    {
+      "where": "region/calf/notMuscle/2",
+      "source": "nhs-pad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=painful%20ache%20in%20their%20legs%20when%20they%20walk"
+    },
+    {
+      "where": "region/calf/notMuscle/3",
+      "source": "nhs-pad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=smoking%20%E2%80%93%20the%20most%20significant%20risk%20factor"
+    },
+    {
+      "where": "region/calf/notMuscle/4",
+      "source": "nhs-sciatica",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=Sciatica%20happens%20when%20the%20sciatic%20nerve%2C,is%20irritated%20or%20compressed."
+    },
+    {
+      "where": "region/achilles/notMuscle/1",
+      "source": "aaos-achilles-tendinitis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=Achilles%20tendinitis%20pain%20can%20occur%20within,to%20the%20heel%20bone"
+    },
+    {
+      "where": "region/achilles/notMuscle/2",
+      "source": "mhra-fq",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate#:~:text=stop%20taking%20your%20fluoroquinolone%20antibiotic%20and%20contact%20your%20doctor%20immediately"
+    },
+    {
+      "where": "region/achilles/notMuscle/3",
+      "source": "mhra-fq",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate#:~:text=rest%20the%20painful%20area%20until%20you%20can%20see%20your%20doctor"
+    },
+    {
+      "where": "region/heel/notMuscle/1",
+      "source": "nhs-heel",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/heel-pain/#:~:text=Heel%20fracture%20or%20ruptured%20Achilles%20tendon"
+    },
+    {
+      "where": "region/heel/notMuscle/2",
+      "source": "aaos-plantar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/#:~:text=Tight%20calf%20muscles"
     }
   ]
 }

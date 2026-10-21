@@ -6,7 +6,7 @@ import { REGION_MAP } from '../data/regions';
 import { GLOBAL_RED_FLAGS, RED_FLAG_MAP } from '../data/redFlags';
 import { GUIDANCE_MAP, MED_SAFETY_SOURCES } from '../data/guidance';
 import { SourceItem } from '../components/SourceItem';
-import { CiteMarks, EvidenceList, numberCitations, useEvidencePanel } from '../components/Evidence';
+import { CiteMarks, CitedList, CitedParagraph, EvidenceList, numberCitations, useEvidencePanel } from '../components/Evidence';
 import { loadEvidence, useEvidence } from '../evidenceStore';
 import { buildPrompt } from '../data/prompt';
 import {
@@ -307,7 +307,7 @@ export function TriageFlow() {
               ))}
             </ul>
           </details>
-          <p className="emergency-numbers">{t(UI.emergencyNumbers)}</p>
+          <CitedParagraph className="emergency-numbers" text={t(UI.emergencyNumbers)} pick={ev => ev.EMERGENCY_NUMBER_EVIDENCE} prefix="ev-numbers-intro" />
           <button className="btn primary big" onClick={agree}>
             {t(UI.agree)}
           </button>
@@ -442,19 +442,15 @@ export function TriageFlow() {
               <>
               {(hasEmergency || hasSameDay) && <p className="note results-note">{t(hasEmergency ? UI.gatedActionNoteEmergency : UI.gatedActionNote)}</p>}
               <p className="note results-note">{t(UI.resultsNote)}</p>
-              {answers.severity === 2 && <p className="note">{t(UI.severeNote)}</p>}
-              {answers.onset === 2 && <p className="note">{t(UI.injuryNote)}</p>}
-              {answers.duration === 3 && <p className="note">{t(UI.chronicNote)}</p>}
-              {answers.age === 0 && <p className="note">{t(UI.childNote)}</p>}
-              {(answers.age === 2 || answers.age === 3) && <p className="note">{t(UI.olderNote)}</p>}
+              {answers.severity === 2 && <CitedParagraph className="note" text={t(UI.severeNote)} pick={ev => ev.NOTE_EVIDENCE.severeNote} prefix="ev-note-severe" />}
+              {answers.onset === 2 && <CitedParagraph className="note" text={t(UI.injuryNote)} pick={ev => ev.NOTE_EVIDENCE.injuryNote} prefix="ev-note-injury" />}
+              {answers.duration === 3 && <CitedParagraph className="note" text={t(UI.chronicNote)} pick={ev => ev.NOTE_EVIDENCE.chronicNote} prefix="ev-note-chronic" />}
+              {answers.age === 0 && <CitedParagraph className="note" text={t(UI.childNote)} pick={ev => ev.NOTE_EVIDENCE.childNote} prefix="ev-note-child" />}
+              {(answers.age === 2 || answers.age === 3) && <CitedParagraph className="note" text={t(UI.olderNote)} pick={ev => ev.NOTE_EVIDENCE.olderNote} prefix="ev-note-older" />}
 
               <section className="card rules">
                 <h3>{t(UI.exerciseRulesTitle)}</h3>
-                <ul>
-                  {tl(UI.exerciseRules).map((a, i) => (
-                    <li key={i}>{a}</li>
-                  ))}
-                </ul>
+                <CitedList items={tl(UI.exerciseRules)} pick={ev => ev.EXERCISE_RULES_EVIDENCE} prefix="ev-rules" />
               </section>
 
               {regionIds.map(id => {
@@ -464,7 +460,7 @@ export function TriageFlow() {
                 const notMuscle = r.notMuscle && (
                   <aside className={`not-muscle ${organFirst ? 'first' : ''}`}>
                     <h4>{t(UI.notMuscleTitle)}</h4>
-                    <p>{t(r.notMuscle)}</p>
+                    <CitedParagraph text={t(r.notMuscle)} pick={ev => ev.REGION_EVIDENCE[id]} prefix={`ev-region-${id}`} />
                   </aside>
                 );
                 return (

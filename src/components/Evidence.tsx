@@ -87,3 +87,48 @@ export function EvidenceList({
     </details>
   );
 }
+
+type Bundle = NonNullable<ReturnType<typeof useEvidence>>;
+
+/** 单段文字 + 句末角标 + 下方出处清单；出处数据未加载时只显示文字 */
+export function CitedParagraph({
+  text, pick, prefix, className,
+}: { text: ReactNode; pick: (ev: Bundle) => Citation[] | undefined; prefix: string; className?: string }): ReactNode {
+  const { t } = useLang();
+  const ev = useEvidence();
+  const panel = useEvidencePanel();
+  const cites = ev ? pick(ev) : undefined;
+  return (
+    <>
+      <p className={className}>
+        {text}
+        {cites && cites.length > 0 && <CiteMarks nums={cites.map((_, i) => i + 1)} prefix={prefix} onJump={panel.jump} />}
+      </p>
+      {cites && cites.length > 0 && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
+    </>
+  );
+}
+
+/** 列表逐条角标 + 列表末尾出处清单（同一清单内连续编号） */
+export function CitedList({
+  items, pick, prefix,
+}: { items: string[]; pick: (ev: Bundle) => Citation[][] | undefined; prefix: string }): ReactNode {
+  const { t } = useLang();
+  const ev = useEvidence();
+  const panel = useEvidencePanel();
+  const groups = ev ? pick(ev) : undefined;
+  const { cites, marks } = numberCitations(groups ?? []);
+  return (
+    <>
+      <ul>
+        {items.map((a, i) => (
+          <li key={i}>
+            {a}
+            {groups && marks[i]?.length > 0 && <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />}
+          </li>
+        ))}
+      </ul>
+      {groups && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
+    </>
+  );
+}
