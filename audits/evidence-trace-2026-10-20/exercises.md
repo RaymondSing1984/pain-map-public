@@ -1,5 +1,7 @@
 # 练习逐条出处（2026-10-20）
 
+> **2026-10-21 更新**：项目已删除全部 NotebookLM 书籍来源，本文中涉及 Magee、ACSM 书籍出处的统计和说明是删除前的记录，现状见 [book-removal.md](book-removal.md)。
+
 范围：肌肉卡片关联的全部 48 个练习，加上补充库的 7 个膝/腰练习（原来只有页面级链接，已改为逐句出处），共 55 个。每个练习分三部分标注：**动作本身**（步骤）、**剂量**、**注意事项**。练习条目里，最后一步、剂量、注意事项后各有编号角标，卡片末尾是可展开的“逐条出处”清单。**本次没有修改任何练习的医疗文案或剂量**，差异写在每条 note 和下文中，供临床专业人员审阅。
 
 数据：[src/data/exerciseEvidence.ts](../../src/data/exerciseEvidence.ts)（来源登记在 [evidence.ts](../../src/data/evidence.ts) 的 `SOURCES`）；界面：[Results.tsx](../../src/components/Results.tsx) 的 `ExerciseItem`（练习总览与“我的康复”共用）。补充库原有的 `sources` 字段已删除，由逐句出处取代。

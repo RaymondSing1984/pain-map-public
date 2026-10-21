@@ -102,25 +102,8 @@ export interface WebSource {
   access?: 'botCheck';
 }
 
-export interface BookSource {
-  kind: 'book';
-  id: string;
-  title: string;
-  edition: string;
-  authors: string;
-  publisher: string;
-  year: string;
-  isbn: string;
-}
-
-export type EvidenceSource = WebSource | BookSource;
-
-/** 书内定位：章 › 节 › 段落/表格行。所用电子文本无页码，以段首原句辅助查找。 */
-export interface BookLocator {
-  chapter: string;
-  section: string;
-  item: string;
-}
+/** 2026-10-21 起只使用网页来源（不再使用 NotebookLM 中的书籍） */
+export type EvidenceSource = WebSource;
 
 export interface Citation {
   support: EvidenceSupport;
@@ -132,7 +115,6 @@ export interface Citation {
   anchor?: string;
   /** 原文逐字摘录（来源语言）；网页链接据此生成文本片段，直接滚动并高亮到该句 */
   quote?: string;
-  book?: BookLocator;
   /** 与本项目表述的差异或限制 */
   note?: L;
 }

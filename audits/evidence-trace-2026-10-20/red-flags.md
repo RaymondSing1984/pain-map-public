@@ -1,5 +1,7 @@
 # 危险信号逐条出处（2026-10-20）
 
+> **2026-10-21 更新**：项目已删除全部 NotebookLM 书籍来源，本文中涉及 Magee、ACSM 书籍出处的统计和说明是删除前的记录，现状见 [book-removal.md](book-removal.md)。
+
 范围：[src/data/redFlags.ts](../../src/data/redFlags.ts) 的全部 59 条危险信号。每条都有出处。危险信号自查弹窗中点“详情”后，完整描述句末会显示编号角标，下方是可展开的出处清单。结果页已勾选的危险信号同样带角标和清单。**本次没有修改任何危险信号的医疗文案或分级**，只标注出处，并把与来源不一致的地方记录在每条的 note 和下文中，供临床专业人员审阅。
 
 数据：[src/data/redFlagEvidence.ts](../../src/data/redFlagEvidence.ts)（来源登记在 [evidence.ts](../../src/data/evidence.ts) 的 `SOURCES`）；界面：[FlagCheck.tsx](../../src/components/FlagCheck.tsx)、[TriageFlow.tsx](../../src/triage/TriageFlow.tsx) 的 `CheckedFlagsEvidence`。

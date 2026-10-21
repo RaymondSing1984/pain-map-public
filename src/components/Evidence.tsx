@@ -1,4 +1,4 @@
-// 逐条证据：结论后的编号角标 + 可展开的出处清单（网页直达原文句子，书籍到章节段落）。
+// 逐条证据：结论后的编号角标 + 可展开的出处清单（网页链接直达原文句子）。
 import { useState, type ReactNode } from 'react';
 import { useLang } from '../i18n';
 import { UI } from '../data/ui';
@@ -57,14 +57,9 @@ function CitationEntry({ cite, id }: { cite: Citation; id: string }): ReactNode 
           <span className="sr-only"> ({t(UI.sourceOpenLabel)})</span>
         </a>
       )}
-      {src?.kind === 'book' && (
-        <span className="source-title">
-          {src.authors}. <cite>{src.title}</cite>, {src.edition} {src.publisher}, {src.year}. ISBN {src.isbn}
-        </span>
-      )}
-      {(cite.locator || cite.book) && (
+      {cite.locator && (
         <div className="evidence-meta">
-          {t(UI.evidenceLocator)}{colon}{cite.book ? `${cite.book.chapter} › ${cite.book.section} › ${cite.book.item}` : cite.locator}
+          {t(UI.evidenceLocator)}{colon}{cite.locator}
         </div>
       )}
       {cite.quote && (
@@ -72,7 +67,6 @@ function CitationEntry({ cite, id }: { cite: Citation; id: string }): ReactNode 
           {t(UI.evidenceQuote)}{colon}<span lang="en">“{cite.quote}”</span>
         </blockquote>
       )}
-      {src?.kind === 'book' && <div className="evidence-meta">{t(UI.evidenceBook)}</div>}
       {src?.kind === 'web' && src.access === 'botCheck' && <div className="evidence-meta">{t(UI.evidenceBotCheck)}</div>}
       {cite.note && <div className="evidence-note">{t(cite.note)}</div>}
     </li>

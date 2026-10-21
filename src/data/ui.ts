@@ -307,9 +307,9 @@ export const UI = {
   // ---- 逐条证据溯源 ----
   evidenceTitle: { zh: '逐条出处', en: 'Source for each point', ja: '項目ごとの出典' },
   evidenceHint: {
-    zh: '每条后的编号对应下列出处。网页链接会直接跳到并高亮原文那一句（部分旧浏览器只打开页面，可按“原文”文字查找）；书籍按章、节、段落定位。',
-    en: 'Each number points to a source below. Web links jump to and highlight the exact sentence (some older browsers only open the page — search for the quoted text). Books are located by chapter, section and paragraph.',
-    ja: '各項目の番号は下の出典に対応します。ウェブのリンクは原文の該当文に直接移動して強調表示します（古いブラウザではページが開くだけなので、引用文で検索してください）。書籍は章・節・段落で示します。',
+    zh: '每条后的编号对应下列出处。网页链接会直接跳到并高亮原文那一句（部分旧浏览器只打开页面，可按“原文”文字查找）。',
+    en: 'Each number points to a source below. Web links jump to and highlight the exact sentence (some older browsers only open the page — search for the quoted text).',
+    ja: '各項目の番号は下の出典に対応します。ウェブのリンクは原文の該当文に直接移動して強調表示します（古いブラウザではページが開くだけなので、引用文で検索してください）。',
   },
   citeMarkLabel: { zh: '出处', en: 'Source', ja: '出典' },
   evidenceSupport: {
@@ -320,11 +320,6 @@ export const UI = {
   },
   evidenceQuote: { zh: '原文', en: 'Quote', ja: '原文' },
   evidenceLocator: { zh: '位置', en: 'Location', ja: '位置' },
-  evidenceBook: {
-    zh: '书籍（电子文本无页码，按章节与段首原句查找）',
-    en: 'Book (the e-text has no page numbers; find it by chapter, section and the quoted opening)',
-    ja: '書籍（電子テキストにページ番号がないため、章・節と引用文で探してください）',
-  },
   evidenceBotCheck: {
     zh: '该网站有机器人验证，本项目未能逐段核对，链接打开的是整份指南。',
     en: 'This site uses a bot check, so the paragraph was not verified; the link opens the whole guideline.',

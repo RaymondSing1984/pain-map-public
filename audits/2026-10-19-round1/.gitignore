@@ -1,3 +1,0 @@
-# Private book text and temporary transpilation output stay local.
-*.fulltext.txt
-runtime/

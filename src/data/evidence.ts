@@ -4,7 +4,7 @@
 // - 网页来源必须是全球可直接打开的原文页；quote 为原文逐字摘录（来源语言），
 //   链接据此生成文本片段，点击后直接滚动并高亮到该句。
 //   NICE CKS 只对英国 IP 开放，不作为逐条出处。
-// - 书籍来源精确到 章 › 节 › 段落/表格行，并附段首原句。所用电子文本没有页码，不写页码。
+// - 2026-10-21 起不再使用 NotebookLM 中的书籍来源；只用可直接打开的网页（含 OpenStax 开放教材网页版）。
 // - support 如实标注：直接支持、部分支持（note 写差异）、只到指南级别、未找到出处。
 //   不得为了“有出处”而放宽：一般原则不能证明具体天数、阈值或年龄界限。
 // - 修改后运行 npm test（结构校验）和 npm run verify:evidence（联网逐句核对原文）。
@@ -151,19 +151,16 @@ export const SOURCES: EvidenceSource[] = [
   { kind: 'web', id: 'aaos-pfp', title: 'Patellofemoral Pain Syndrome', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/' },
   { kind: 'web', id: 'aaos-hamstring', title: 'Hamstring Muscle Injuries', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries/' },
   { kind: 'web', id: 'aaos-thigh-strain', title: 'Muscle Strains in the Thigh', publisher: 'AAOS OrthoInfo', url: 'https://orthoinfo.aaos.org/en/diseases--conditions/muscle-strains-in-the-thigh/' },
-  // ---- 书籍 ----
-  {
-    kind: 'book', id: 'magee-opa-7', title: 'Orthopedic Physical Assessment', edition: '7th ed.',
-    authors: 'Magee DJ, Manske RC', publisher: 'Elsevier', year: '2021', isbn: '978-0-323-52299-1',
-  },
-  {
-    kind: 'book', id: 'acsm-getp-12', title: "ACSM's Guidelines for Exercise Testing and Prescription", edition: '12th ed.',
-    authors: 'American College of Sports Medicine; Ozemek C, Bonikowske A, et al. (eds)', publisher: 'Wolters Kluwer', year: '2026', isbn: '978-1-9752-1920-8',
-  },
-  {
-    kind: 'book', id: 'acsm-trainer-6', title: "ACSM's Resources for the Personal Trainer", edition: '6th ed.',
-    authors: 'American College of Sports Medicine; Hargens TA, Edwards ES, Musto AA, Piercy KL (eds)', publisher: 'Wolters Kluwer', year: '2022', isbn: '978-1-9751-5320-5',
-  },
+  // ---- 替换书籍出处（2026-10-21）----
+  { kind: 'web', id: 'ostax-head-neck', title: 'Anatomy and Physiology 2e, 11.3 Axial Muscles of the Head, Neck, and Back', publisher: 'OpenStax (Rice University, open textbook)', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back' },
+  { kind: 'web', id: 'ostax-trunk', title: 'Anatomy and Physiology 2e, 11.4 Axial Muscles of the Abdominal Wall and Thorax', publisher: 'OpenStax (Rice University, open textbook)', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax' },
+  { kind: 'web', id: 'ostax-upper-limb', title: 'Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs', publisher: 'OpenStax (Rice University, open textbook)', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs' },
+  { kind: 'web', id: 'ostax-lower-limb', title: 'Anatomy and Physiology 2e, 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs', publisher: 'OpenStax (Rice University, open textbook)', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs' },
+  { kind: 'web', id: 'doha-2015', title: 'Weir A et al. Doha agreement meeting on terminology and definitions in groin pain in athletes. Br J Sports Med 2015;49:768-74', publisher: 'PubMed Central (full text)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4484366/' },
+  { kind: 'web', id: 'nhs-cervical-spondylosis', title: 'Cervical spondylosis', publisher: 'NHS', url: 'https://www.nhs.uk/conditions/cervical-spondylosis/' },
+  { kind: 'web', id: 'nhs-osteomyelitis', title: 'Osteomyelitis', publisher: 'NHS', url: 'https://www.nhs.uk/conditions/osteomyelitis/' },
+  { kind: 'web', id: 'nhs-osteoporosis', title: 'Osteoporosis', publisher: 'NHS', url: 'https://www.nhs.uk/conditions/osteoporosis/' },
+  { kind: 'web', id: 'pmc-vad-2023', title: 'Symptoms of Patients With Vertebral Artery Dissection Presenting to Chiropractors: A Systematic Review and Meta-Analysis. Cureus 2023;15:e51297', publisher: 'PubMed Central (full text)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10822691/' },
 ];
 
 export const SOURCE_MAP = Object.fromEntries(SOURCES.map(s => [s.id, s])) as Record<string, EvidenceSource>;
@@ -250,10 +247,6 @@ export const GUIDANCE_EVIDENCE: Record<GuidanceGroupId, Citation[][]> = {
   ],
   chestAbdomen: [
     [
-      { support: 'partial', source: 'acsm-getp-12',
-        book: { chapter: 'Chapter 2 Preparticipation Evaluation', section: 'Exercise Preparticipation Health Screening › American College of Sports Medicine Preparticipation Screening Process', item: 'Table 2.1 Major Signs or Symptoms Suggestive of Cardiovascular, Metabolic, and Renal Disease — row 1' },
-        quote: 'Pain; discomfort (or other anginal equivalent) in the chest, neck, jaw, arms',
-        note: n('这是运动前健康筛查表：胸部等部位的疼痛可能源于心肌缺血，需要先评估。它不提供腹痛病因的比例。', 'A pre-exercise screening table: chest pain may come from myocardial ischaemia and needs assessment first. It gives no figures on causes of abdominal pain.', '運動前の健康スクリーニング表で、胸などの痛みは心筋虚血の可能性があり先に評価が必要としています。腹痛の原因の割合は示していません。') },
       { support: 'partial', source: 'nhs-chest', locator: 'Page summary', quote: 'Most chest pain is not a sign of anything serious but get medical advice just in case.',
         note: n('NHS 同时指出多数胸痛并不严重；支持“先就医评估”，不支持“常由内脏引起”的比例判断。', 'NHS also notes that most chest pain is not serious; it supports getting checked, not any claim about how often organs are the cause.', 'NHSは多くの胸痛は深刻でないとも述べています。受診して確認することは支持しますが、内臓が原因である頻度の主張は支持しません。') },
       { support: 'partial', source: 'nhs-stomach', locator: 'Other causes of stomach ache', quote: 'Do not self-diagnose.',

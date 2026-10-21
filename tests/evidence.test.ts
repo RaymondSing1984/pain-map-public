@@ -77,14 +77,6 @@ describe('逐条证据溯源：结构', () => {
     }
   });
 
-  it('书籍出处不写页码', () => {
-    for (const [where, c] of allCites) {
-      if (!c.book) continue;
-      const text = `${c.book.chapter} ${c.book.section} ${c.book.item}`;
-      expect(text, `${where} 不应出现页码`).not.toMatch(/\b(p|pp|page)\.?\s*\d/i);
-    }
-  });
-
   it('出处标注规则：支持程度与字段一致', () => {
     for (const [where, c] of allCites) {
       const src = c.source ? SOURCE_MAP[c.source] : undefined;
@@ -103,10 +95,6 @@ describe('逐条证据溯源：结构', () => {
         expect(c.quote, `${where} 必须附原文摘录`).toBeTruthy();
         expect(src!.kind === 'web' && src!.access === 'botCheck', `${where} 有机器人验证的页面不能标为已核对`).toBe(false);
       }
-      if (src!.kind === 'book') {
-        expect(c.book?.chapter && c.book.section && c.book.item, `${where} 书籍须精确到 章/节/段落或表格行`).toBeTruthy();
-        expect(c.quote, `${where} 书籍须附段首原句`).toBeTruthy();
-      }
       if (c.quote) expect(c.quote.split(/\s+/).length, `${where} 摘录过长`).toBeLessThanOrEqual(30);
     }
   });
@@ -119,12 +107,9 @@ describe('逐条证据溯源：结构', () => {
     }
   });
 
-  it('书籍来源著录完整（版次、出版社、年份、ISBN）', () => {
-    for (const s of SOURCES) {
-      if (s.kind !== 'book') continue;
-      expect(s.edition && s.publisher && s.year && s.authors, s.id).toBeTruthy();
-      expect(s.isbn.replace(/-/g, ''), s.id).toMatch(/^97[89]\d{10}$/);
-    }
+  it('不再使用书籍来源（2026-10-21 起只用可直接打开的网页）', () => {
+    expect(SOURCES.every(s => s.kind === 'web')).toBe(true);
+    for (const [where, c] of allCites) expect('book' in c, `${where} 不应有书籍定位`).toBe(false);
   });
 
   it('来源 id 唯一，且每个来源都被引用', () => {
@@ -154,10 +139,9 @@ describe('证据链接：直达原文句子', () => {
     expect(textDirective(long)).toBe('Combining%20hip%20and%20knee%20exercises%20is,medium%20and%20long%20term');
   });
 
-  it('锚点与文本片段组合，书籍不生成链接', () => {
+  it('锚点与文本片段组合', () => {
     const url = citationUrl(SOURCE_MAP['nice-cg150'], { anchor: 'cg150-1_2_7', quote: 'on 15 days per month or more' });
     expect(url).toBe('https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_2_7:~:text=on%2015%20days%20per%20month%20or%20more');
-    expect(citationUrl(SOURCE_MAP['acsm-getp-12'], { quote: 'x' })).toBeUndefined();
   });
 
   it('同一卡片内编号连续', () => {

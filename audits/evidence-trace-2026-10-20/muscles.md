@@ -1,5 +1,7 @@
 # 肌肉卡片逐条出处（2026-10-21）
 
+> **2026-10-21 更新**：项目已删除全部 NotebookLM 书籍来源，本文中涉及 Magee、ACSM 书籍出处的统计和说明是删除前的记录，现状见 [book-removal.md](book-removal.md)。
+
 范围：全部 34 块肌肉（组）卡片的 6 个字段：位置、疼痛特点、常见诱因、自查、避免、日常建议。诱因、避免、建议这三个列表**逐条**标注，与 [muscles.ts](../../src/data/muscles.ts) 的条目一一对应。卡片上每段文字或每条列表项后有编号角标，卡片末尾是可展开的“逐条出处”清单。**本次没有修改任何肌肉卡片的医疗文案**，差异写在每条 note 和下文中，供临床专业人员审阅。
 
 数据：[src/data/muscleEvidence.ts](../../src/data/muscleEvidence.ts)（新来源登记在 [evidence.ts](../../src/data/evidence.ts) 的 `SOURCES`）；界面：[Results.tsx](../../src/components/Results.tsx) 的 `MuscleCard`。

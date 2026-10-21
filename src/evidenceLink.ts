@@ -15,8 +15,7 @@ export function textDirective(quote: string): string {
   return `${encodeTextFragment(words.slice(0, 6).join(' '))},${encodeTextFragment(words.slice(-4).join(' '))}`;
 }
 
-export function citationUrl(source: EvidenceSource, cite: Pick<Citation, 'anchor' | 'quote'>): string | undefined {
-  if (source.kind !== 'web') return undefined;
+export function citationUrl(source: EvidenceSource, cite: Pick<Citation, 'anchor' | 'quote'>): string {
   const base = source.url.split('#')[0];
   let frag = cite.anchor ?? '';
   if (cite.quote) frag += `:~:text=${textDirective(cite.quote)}`;

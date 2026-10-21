@@ -2,10 +2,10 @@
 //
 // 补充规则（2026-10-20 建立）：
 // - 动作优先用全球可直接打开的患者练习页（NHS inform、NHS、AAOS OrthoInfo、NHS 医院理疗讲义），
-//   摘录为原文逐字句子；书籍用《ACSM's Resources for the Personal Trainer》第 6 版，定位到 章 › 节 › 图注/段落。
+//   摘录为原文逐字句子。2026-10-21 起不再使用 NotebookLM 中的书籍来源。
 // - 次数、组数、每天几轮大多是本项目的入门约定：只有原文给出相同或相近数字时才标 direct/partial，
 //   否则标 none 并在 note 里写明参考页面给的数字，不拿一般原则去“证明”具体剂量。
-// - 修改后运行 npm test 与 npm run verify:evidence（书籍摘录可用 EVIDENCE_BOOK_TEXT 对照本地电子文本）。
+// - 修改后运行 npm test 与 npm run verify:evidence。
 import type { Citation, ExerciseEvidence, L } from './types';
 
 const n = (zh: string, en: string, ja: string): L => ({ zh, en, ja });
@@ -13,25 +13,13 @@ const d = (source: string, locator: string, quote: string): Citation => ({ suppo
 const p = (source: string, locator: string, quote: string, note: L): Citation => ({ support: 'partial', source, locator, quote, note });
 const none = (note: L): Citation => ({ support: 'none', note });
 
-const CH16 = 'Chapter 16 Guidelines for Designing Flexibility Programs';
-const FIGS = 'Types of Stretching (static stretch figures)';
-/** ACSM 私教教材第 16 章 */
-const tr = (section: string, item: string, quote: string, note?: L): Citation =>
-  ({ support: note ? 'partial' : 'direct', source: 'acsm-trainer-6', book: { chapter: CH16, section, item }, quote, ...(note ? { note } : {}) });
-const OSTEO = 'Precautions for Individuals with Health Concerns › Osteoporosis';
-const OSTEO_ITEM = 'Paragraph beginning "Osteoporosis is a disease in which bone mineral density (BMD) is reduced", closing list';
 
 /** 通用拉伸剂量（exercises.ts 的 STRETCH_DOSE） */
 const stretchDose = (): Citation[] => [
-  d('nhsinform-ex-knee', 'How many and how often – Stretching exercises', 'You should try to hold stretches for 20 to 30 seconds if possible.'),
-  p('nhsinform-ex-knee', 'How many and how often – Stretching exercises', 'do 2 to 3 sets of stretches. Aim to do this 2 to 3 times a day.',
+      d('nhsinform-ex-knee', 'How many and how often – Stretching exercises', 'You should try to hold stretches for 20 to 30 seconds if possible.'),
+      p('nhsinform-ex-knee', 'How many and how often – Stretching exercises', 'do 2 to 3 sets of stretches. Aim to do this 2 to 3 times a day.',
     n('NHS inform 建议每天 2–3 次（其各部位练习页写法相同）；本项目写每天 1–2 轮，更保守。', 'NHS inform suggests 2–3 times a day (the same advice appears on its other body-area pages); this project suggests a more conservative 1–2 rounds a day.', 'NHS informは1日2〜3回を勧めています（他の部位のページも同じ記載）。本プロジェクトはより控えめに1日1〜2セットとしています。')),
-  tr('Flexibility Program Development › Frequency', 'Paragraph beginning "It is currently recommended that stretches be performed at least 2–3 d ∙ wk−1"',
-    'stretching exercises are most effective when performed daily, including two to four stretch repetitions per muscle group'),
-  tr('Flexibility Program Development › Volume', 'Paragraph beginning "A total of 60 seconds of flexibility exercises per joint is recommended."',
-    'two 30-s stretches or three 20-s stretches or four 15-s stretches',
-    n('ACSM 以每个关节每次累计 60 秒为目标，并指出一天多次拉伸未见额外益处；“每天 1–2 轮”是本项目的安排。', 'ACSM aims for 60 seconds per joint per session and notes no added benefit from stretching more than once a day; "1–2 rounds a day" is this project’s choice.', 'ACSMは1関節あたり1回合計60秒を目標とし、1日に複数回行っても上乗せ効果は見られないとしています。「1日1〜2セット」は本プロジェクトの設定です。')),
-];
+    ];
 
 /** NHS inform 的疼痛分级：允许到 5/10，本项目更严格（≤3/10） */
 const painRule = (source: string): Citation[] => [
@@ -52,9 +40,6 @@ const ownDose = (zh: string, en: string, ja: string): Citation[] => [none(n(
 const ownCaution = (zh: string, en: string, ja: string): Citation =>
   none(n(`本项目的安全提示，核对过的来源中未找到对应原文。${zh}`, `A safety note by this project; no matching passage was found in the sources checked. ${en}`.trim(), `本プロジェクトの安全上の注意で、確認した出典に該当する記述は見つかりませんでした。${ja}`));
 
-const hipReplacement = (): Citation => tr('Precautions for Individuals with Health Concerns › Hip Fracture or Replacement',
-  'Paragraph beginning "For individuals who have recently had a hip fracture or hip replacement", list', 'Hip flexion (thigh more than parallel to floor)',
-  n('ACSM 建议髋部骨折或置换术后不久避免过度屈髋、内收、内旋；“听从手术医生意见”是本项目的说法。', 'ACSM advises avoiding excessive hip flexion, adduction and internal rotation soon after hip fracture or replacement; "follow your surgeon’s advice" is this project’s wording.', 'ACSMは股関節骨折・置換術後まもない時期に過度な屈曲・内転・内旋を避けるよう勧めています。「執刀医の指示に従う」は本プロジェクトの表現です。'));
 
 const leap = (zh: string, en: string, ja: string): Citation => p('leap-2018', 'Abstract – Objective', 'a programme of load management education plus exercise',
   n(`LEAP 试验支持臀肌腱病采用负荷管理教育加运动；摘要未提及拉伸或按压。${zh}`, `The LEAP trial supports load-management education plus exercise for gluteal tendinopathy; the abstract does not mention stretching or pressure. ${en}`, `LEAP試験は殿筋腱障害に負荷管理の教育と運動を支持していますが、抄録はストレッチや圧迫に触れていません。${ja}`));
@@ -192,8 +177,6 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
       d('nhsinform-ex-neck', 'Video 1 in the playlist – written steps show when that video is selected', 'slowly turn your head to one side as far as is comfortable'),
       d('nhsinform-ex-neck', 'Video 2 in the playlist – written steps show when that video is selected', 'slowly tilt your head towards one shoulder as far as is comfortable'),
       d('nhsinform-ex-neck', 'Video 3 in the playlist – written steps show when that video is selected', 'Facing forwards, bring your chin down towards your chest.'),
-      tr(FIGS, 'Figure 16.2 (Forward flexion and extension), caption', 'Avoid dropping head back onto the upper back.',
-        n('支持抬头幅度要小；书中是拉伸示范，并非颈痛处方。', 'Supports keeping the upward look small; the book shows a stretch, not a neck-pain prescription.', '上を向く動きを小さくする点を支持します。本書の図はストレッチの例で、首の痛みの処方ではありません。')),
     ],
     dose: [
       d('nhsinform-ex-neck', 'How many and how often – Movement exercises', 'It’s better to do small amounts throughout the day.'),
@@ -204,7 +187,7 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
   },
   suboccipitalRelease: {
     movement: [
-      none(n('可直接打开的患者页面和 ACSM 私教教材都没有“网球垫在后脑下沿”的做法，属临床常用自我放松。', 'Neither the openly reachable patient pages nor the ACSM trainer textbook describe resting the skull base on tennis balls; it is a common self-release technique.', '公開の患者向けページにもACSMの教科書にも、テニスボールを後頭部の下に当てる方法はなく、臨床でよく使われるセルフリリースです。')),
+      none(n('可直接打开的患者页面中都没有“网球垫在后脑下沿”的做法，属临床常用自我放松。', 'None of the openly reachable patient pages describe resting the skull base on tennis balls; it is a common self-release technique.', '公開の患者向けページには、テニスボールを後頭部の下に当てる方法はなく、臨床でよく使われるセルフリリースです。')),
       p('nhs-tth', 'How to ease a tension headache – Do', 'try doing activities to help you relax like exercise, yoga and massage',
         n('只支持按摩、放松的一般作用，不是这一具体手法。', 'Supports massage and relaxation in general only, not this specific technique.', 'マッサージやリラックスの一般的な効果のみを支持し、この方法そのものではありません。')),
     ],
@@ -228,8 +211,6 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
   // ======================= 胸 / 肩 / 上背 =======================
   doorwayStretch: {
     movement: [
-      tr(FIGS, 'Figure 16.5 (Chest stretch, progression), caption, part B', 'Place extended arm against an open doorway and lean forward, feeling gentle tension develop across the chest.',
-        n('书中手臂伸直贴门框；本项目用双前臂、屈肘 90 度。', 'The book uses a straight arm on the frame; this project uses both forearms with elbows bent 90°.', '本書は腕を伸ばしてドア枠に当てますが、本プロジェクトは両前腕でひじ90度です。')),
       none(n('“手肘略高于肩可拉到胸小肌”未找到原文出处。', '"Elbows a little above shoulder height stretch pectoralis minor" has no source passage found.', '「ひじを肩より少し高くすると小胸筋が伸びる」の出典は見つかりませんでした。')),
     ],
     dose: stretchDose(),
@@ -266,8 +247,7 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
   crossBody: {
     movement: [
       p('aaos-prog-shoulder', '2. Crossover Arm Stretch', 'gently pull one arm across your chest as far as possible, holding at your upper arm',
-        n('AAOS 握上臂，并提示不要压肘；本项目按 ACSM 图示握肘。', 'AAOS holds the upper arm and advises not pressing on the elbow; this project holds the elbow, as in the ACSM figure.', 'AAOSは上腕を持ち、ひじを押さないよう勧めています。本プロジェクトはACSMの図に従いひじを持ちます。')),
-      tr(FIGS, 'Figure 16.4 (Arm across the chest), caption', 'Grasp right elbow with the left hand. Apply gentle pressure with the left hand to increase tension on the right shoulder'),
+        n('AAOS 握上臂，并提示不要压肘；本项目改为握肘。', 'AAOS holds the upper arm and advises not pressing on the elbow; this project holds the elbow instead.', 'AAOSは上腕を持ち、ひじを押さないよう勧めています。本プロジェクトはひじを持つ方法にしています。')),
       d('aaos-prog-shoulder', '2. Crossover Arm Stretch', 'You should feel this stretch at the back of your shoulder'),
     ],
     dose: stretchDose(),
@@ -290,15 +270,10 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         n('CUH 用高背椅、不抱头；双手抱头、换位置练不同节段为本项目说明。', 'CUH uses a high-backed chair without the hands behind the head; clasping the head and moving to different levels are this project’s.', 'CUHは背の高いいすを使い、頭の後ろで手を組みません。手を組む点と高さを変える点は本プロジェクトの説明です。')),
     ],
     dose: ownDose('CUH 由理疗师填写次数。', 'CUH leaves the number for the physiotherapist.', 'CUHは回数を理学療法士が記入します。'),
-    caution: [
-      tr(OSTEO, OSTEO_ITEM, 'Examples of exercises to avoid include those that involve twisting, bending, or compression of the spine',
-        n('ACSM 对骨质疏松者列出应避免背伸（如眼镜蛇式）等动作；本项目写“避免用力后仰”，较温和。', 'ACSM lists back extension (such as cobra pose) among movements to avoid with osteoporosis; this project’s "avoid forceful bending backwards" is milder.', 'ACSMは骨粗しょう症で避ける動作に背中を反らす動作（コブラのポーズ等）を挙げています。本プロジェクトの「強く反らさない」はより穏やかな表現です。')),
-    ],
+    caution: [none(n('原依据为书籍，已按要求删除书籍出处；可直接打开的网页中未找到“骨质疏松者避免用力后仰”的原文，属本项目的谨慎提示。', 'The original source was a book, removed as requested; no openly reachable web page states "avoid forceful bending backwards with osteoporosis", so this is this project’s cautionary advice.', '元の出典は書籍で、指示により削除しました。「骨粗しょう症では強く反らさない」と明記した公開ウェブページは見つからず、本プロジェクトによる注意喚起です。'))],
   },
   latStretch: {
     movement: [
-      tr(FIGS, 'Figure 16.24 (Child’s pose), caption', 'Kneel in a quadruped position and sit back onto heels with arms extended.',
-        n('只支持基础姿势；双手移向一侧以拉背阔肌为本项目补充。', 'Supports the base position only; walking the hands to one side to target the latissimus is this project’s addition.', '基本姿勢のみを支持します。手を片側へ移して広背筋を伸ばすのは本プロジェクトの追加です。')),
       p('cuh-thoracic', 'Exercise 7', 'Let your arms slide along the floor as far as possible.',
         n('CUH 用于胸椎活动，不分左右。', 'CUH uses it for thoracic mobility, without a side bias.', 'CUHは胸椎の可動性のために行い、左右の偏りはありません。')),
     ],
@@ -307,23 +282,18 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
   },
   bicepsStretch: {
     movement: [
-      none(n('可直接打开的患者页面和 ACSM 私教教材中都没有扶墙转体的二头肌拉伸（事先筛查同样未找到）。', 'No openly reachable patient page or ACSM trainer figure describes the wall biceps stretch (prior screening also found none).', '壁に手をついて体をひねる上腕二頭筋ストレッチは、公開の患者向けページにもACSMの教科書にも見つかりませんでした（事前の確認でも同様）。')),
+      none(n('可直接打开的患者页面中都没有扶墙转体的二头肌拉伸。', 'No openly reachable patient page describes the wall biceps stretch.', '壁に手をついて体をひねる上腕二頭筋ストレッチは、公開の患者向けページに見つかりませんでした。')),
     ],
     dose: stretchDose(),
   },
   tricepsStretch: {
-    movement: [
-      tr(FIGS, 'Figure 16.6 (Elbow behind the head), caption', 'bring left arm up, bend from the elbow, and drop the hand behind the head'),
-      tr(FIGS, 'Figure 16.6 (Elbow behind the head), caption', 'gently pull left elbow rightward to increase tension on left arm (triceps brachii)',
-        n('书中用另一手把肘拉向对侧；本项目写“向后推肘”。', 'The book pulls the elbow towards the other side; this project says to push the elbow back.', '本書はもう一方の手でひじを反対側へ引きますが、本プロジェクトは「ひじを後ろへ押す」としています。')),
-    ],
+    movement: [none(n('原依据为书籍，已按要求删除书籍出处；可直接打开的患者页面（NHS、NHS inform、AAOS）中未找到这一过头肱三头肌拉伸的原文。', 'The original source was a book, removed as requested; no openly reachable patient page (NHS, NHS inform, AAOS) describes this overhead triceps stretch.', '元の出典は書籍で、指示により削除しました。公開の患者向けページ（NHS、NHS inform、AAOS）にこの頭上での上腕三頭筋ストレッチの記述は見つかりませんでした。'))],
     dose: stretchDose(),
     caution: [ownCaution('肩痛抬不起手臂时跳过。', 'Skipping it when shoulder pain stops the arm from rising.', '肩の痛みで腕が上がらないときは行わない。')],
   },
   wristExtensorStretch: {
-    movement: [
-      tr(FIGS, 'Figure 16.7 (Palm up/palm down), caption, part B', 'Flex wrist, so the palm faces the body. Gently pull right hand with left hand until tension develops in the forearm extension.'),
-    ],
+    movement: [p('aaos-tennis', 'Nonsurgical Treatment – Physical or occupational therapy (figure)', 'Wrist stretching exercise with elbow extended.',
+      n('原依据为书籍，已按要求删除。AAOS 网球肘页面的图示为伸肘位的手腕拉伸，文字未写具体步骤；“手背朝上、另一手把手腕向下压”的做法是本项目的描述。', 'The original source was a book, removed as requested. The AAOS tennis elbow page shows a wrist stretch with the elbow straight but gives no written steps; "palm down, press the wrist down with the other hand" is this project’s description.', '元の出典は書籍で、指示により削除しました。AAOS のテニス肘のページはひじを伸ばした手首のストレッチの図を示していますが、手順の記述はありません。「手のひらを下に、反対の手で手首を下へ」は本プロジェクトの説明です。'))],
     dose: stretchDose(),
     caution: [
       p('nhs-tennis', 'Treatments for tennis elbow', 'stretching and strengthening exercises for your wrist and forearm',
@@ -333,9 +303,8 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
     ],
   },
   wristFlexorStretch: {
-    movement: [
-      tr(FIGS, 'Figure 16.7 (Palm up/palm down), caption, part A', 'Extend wrist, so the palm faces away from the body. Gently pull right hand (fingertips) toward body until tension develops in the forearm flexors.'),
-    ],
+    movement: [p('nhsinform-ex-golfers', 'Exercises for golfers elbow', 'use your other hand to passively bend the wrist up as far as you can',
+      n('原依据为书籍，已按要求删除。NHS inform 高尔夫球肘练习是掌心朝上、前臂放在桌上，用另一手被动把手腕向上扳；本项目改为伸直手臂、扳手指的拉伸，属相近但不相同的做法。', 'The original source was a book, removed as requested. NHS inform’s golfer’s elbow exercise rests the forearm palm-up on a table and uses the other hand to bend the wrist up; this project’s version is a straight-arm finger-pull stretch — similar but not the same.', '元の出典は書籍で、指示により削除しました。NHS inform のゴルフ肘の運動は前腕を手のひら上向きで台に置き、反対の手で手首を上へ曲げるもので、本プロジェクトの腕を伸ばして指を引くストレッチとは似ていますが同じではありません。'))],
     dose: stretchDose(),
   },
   wristExtensionStrength: {
@@ -392,7 +361,7 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
   },
   ballRelease: {
     movement: [
-      none(n('可直接打开的患者页面与 ACSM 私教教材都没有球按压的具体做法与压力分级；教材只把自我筋膜放松列为恢复手段。', 'No openly reachable patient page or the ACSM trainer textbook gives a ball-pressure technique or pressure scale; the textbook only lists self-myofascial release as a recovery technique.', '公開の患者向けページにもACSMの教科書にも、ボール圧迫の具体的方法や圧の目安はなく、教科書はセルフ筋膜リリースを回復手段として挙げるのみです。')),
+      none(n('可直接打开的患者页面中都没有球按压的具体做法与压力分级。', 'No openly reachable patient page gives a ball-pressure technique or pressure scale.', '公開の患者向けページには、ボール圧迫の具体的方法や圧の目安はありません。')),
     ],
     dose: ownDose('', '', ''),
     caution: [
@@ -414,8 +383,6 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
     ],
     dose: ownDose('NHS inform 从 2–3 次开始，最多 2 组 × 15 次。', 'NHS inform starts with 2–3 repetitions, up to a maximum of 2 sets of 15.', 'NHS informは2〜3回から始め、最大15回×2セットです。'),
     caution: [
-      tr(OSTEO, OSTEO_ITEM, 'Bending forward (e.g., forward fold pose)',
-        n('ACSM 对骨质疏松者列出应避免前屈；本项目写“避免用力向前弯”。', 'ACSM lists forward bending among movements to avoid with osteoporosis; this project says to avoid forceful forward bending.', 'ACSMは骨粗しょう症で避ける動作に前屈を挙げています。本プロジェクトは「強く前に曲げない」としています。')),
       noStop('nhsinform-ex-back'),
     ],
   },
@@ -428,10 +395,7 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
     dose: stretchDose(),
     caution: [
       none(n('“腰椎间盘问题或前屈、久坐加重腿痛者先咨询”在核对过的来源中未找到原文。', '"Ask first with a disc problem or if bending or sitting worsens leg pain" has no passage in the sources checked.', '「椎間板の問題、前かがみや長座で脚の痛みが増す場合は先に相談」は確認した出典に記述がありません。')),
-      tr(OSTEO, OSTEO_ITEM, 'Bending forward (e.g., forward fold pose)',
-        n('ACSM 对骨质疏松者列出应避免前屈；本项目写“避免用力向前弯”。', 'ACSM lists forward bending among movements to avoid with osteoporosis; this project says to avoid forceful forward bending.', 'ACSMは骨粗しょう症で避ける動作に前屈を挙げています。本プロジェクトは「強く前に曲げない」としています。')),
       noStop('nhsinform-ex-back'),
-      hipReplacement(),
     ],
   },
   pelvicTilt: {
@@ -456,8 +420,6 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
   },
   sideBend: {
     movement: [
-      tr(FIGS, 'Figure 16.10 (Pillar/overhead reach), caption', 'Stretch can also involve the trunk muscles (torso) by moving in frontal plane to one side of the body and back.',
-        n('书中双臂上举；单臂上举、另一手扶腿或桌为本项目描述，“腰方肌”为本项目的目标说明。', 'The book raises both arms; one arm overhead with the other hand supported is this project’s, as is naming quadratus lumborum as the target.', '本書は両腕を上げます。片腕を上げもう一方の手で支える点と、腰方形筋を対象とする点は本プロジェクトの説明です。')),
       p('nhs-ex-flexibility', 'Sideways bend', 'Slide your left arm down your side as far as is comfortable.',
         n('NHS 手臂垂于体侧下滑、每次只保持 2 秒。', 'NHS slides the arm down the side and holds only 2 seconds.', 'NHSは腕を体側に沿って下ろし、2秒だけ保持します。')),
     ],
@@ -492,13 +454,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
     movement: [
       d('nhs-ex-cooldown', 'Buttock stretch', 'Cross your right leg over your left thigh.'),
       d('nhs-ex-cooldown', 'Buttock stretch', 'Grasp the back of your left thigh with both hands.'),
-      tr(FIGS, 'Figure 16.15 (Supine hip rotator stretch), caption', 'Cross right ankle onto bent left knee.'),
     ],
     dose: stretchDose(),
     caution: [
-      tr('Precautions for Individuals with Health Concerns › Hip Fracture or Replacement',
-        'Paragraph beginning "For individuals who have recently had a hip fracture or hip replacement", list', 'Hip adduction (crossing the legs beyond the midline)',
-        n('ACSM 建议髋部骨折或置换术后不久避免过度屈髋、内收、内旋；“未经手术医生同意不做”是本项目规则。', 'ACSM advises avoiding excessive hip flexion, adduction and internal rotation soon after hip fracture or replacement; "not unless your surgeon has cleared it" is this project’s rule.', 'ACSMは股関節骨折・置換術後まもない時期に過度な屈曲・内転・内旋を避けるよう勧めています。「執刀医の許可がなければ行わない」は本プロジェクトの規則です。')),
       leap('“疑似臀肌腱病时跳过此拉伸”为本项目的推断。', '"Skip this stretch with possible gluteal tendinopathy" is this project’s inference.', '「殿筋腱障害が疑われるときは行わない」は本プロジェクトの推論です。'),
     ],
   },
@@ -506,7 +464,6 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
     movement: [
       d('cuh-pfp', '9. Hip flexor stretch', 'In half kneeling with the leg to be stretched behind you, push your hip forward until you feel a stretch in the front of your thigh.'),
       d('cuh-pfp', '9. Hip flexor stretch', 'Rotate your pelvis backwards to increase the stretch.'),
-      tr(FIGS, 'Figure 16.16 (Kneeling hip flexors stretch), caption', 'Shift the weight forward while keeping the upper body lifted.'),
     ],
     dose: stretchDose(),
   },
@@ -548,7 +505,6 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
   butterflyStretch: {
     movement: [
       d('nhs-ex-cooldown', 'Inner thigh stretch', 'Put the soles of your feet together.'),
-      tr(FIGS, 'Figure 16.25 (Butterfly stretch), caption', 'Sit upright on the floor with the soles of the feet together.'),
       d('cuh-hip-stretches', '7. Adductor stretch – b) Cross leg sit', 'Grip the feet and press down with your elbows.'),
     ],
     dose: stretchDose(),
