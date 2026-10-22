@@ -1,0 +1,169 @@
+// 精细地图（膝部）：数据完整性、出处覆盖、ID 冻结、“不排序不诊断”的措辞与行为约束。见 docs/detail-map-design.md 5.1。
+import { describe, expect, it } from 'vitest';
+import { CONSIDERATIONS, CONSIDERATION_MAP, DETAIL_MAPS, KNEE_MAP } from '../src/data/detailMaps';
+import { DETAIL_EVIDENCE } from '../src/data/detailEvidence';
+import { DETAIL_SHAPES, mirrorAxis, mirrorFor } from '../src/model/detailShapes';
+import { REGION_MAP } from '../src/data/regions';
+import { RED_FLAG_MAP } from '../src/data/redFlags';
+import { FLAG_SHORT } from '../src/data/flagGroups';
+import { EXERCISE_MAP } from '../src/data/exercises';
+import { DETAIL_ENTRY_REGIONS, DETAIL_UI } from '../src/detail/ui';
+import { answerKeys, buildChecklist, buildDescription, checklistText, detailCitationKeys, featureMatches } from '../src/detail/logic';
+import { LANGS } from '../src/data/types';
+import { validateI18n } from './i18nCheck';
+
+const maps = Object.values(DETAIL_MAPS);
+
+describe('精细地图：三语与引用', () => {
+  it('内容和界面文字三语齐全', () => {
+    expect(validateI18n(maps, 'detailMaps', { allowEmptyLists: true })).toEqual([]);
+    expect(validateI18n(CONSIDERATIONS, 'considerations', { allowEmptyLists: true })).toEqual([]);
+    expect(validateI18n(DETAIL_UI, 'detailUi')).toEqual([]);
+  });
+
+  it('子区域引用的部位、鉴别项、危险信号都存在', () => {
+    for (const m of maps) {
+      for (const f of m.flags) {
+        expect(RED_FLAG_MAP[f], f).toBeDefined();
+        expect(FLAG_SHORT[f], f).toBeDefined();
+      }
+      for (const z of m.zones) {
+        for (const r of z.parentRegions) expect(REGION_MAP[r], `${z.id} → ${r}`).toBeDefined();
+        for (const c of z.considerations) expect(CONSIDERATION_MAP[c], `${z.id} → ${c}`).toBeDefined();
+        for (const f of z.pinnedFlags ?? []) expect(m.flags, `${z.id} 置顶的 ${f} 必须在必答清单中`).toContain(f);
+        for (const r of z.parentRegions) for (const e of REGION_MAP[r].exercises ?? []) expect(EXERCISE_MAP[e], e).toBeDefined();
+      }
+    }
+  });
+
+  it('每个鉴别项都被某个子区域使用', () => {
+    const used = new Set(maps.flatMap(m => m.zones.flatMap(z => z.considerations)));
+    for (const c of CONSIDERATIONS) expect(used.has(c.id), c.id).toBe(true);
+  });
+
+  it('特征标记只引用存在的问题和选项', () => {
+    const valid = new Set(KNEE_MAP.questions.flatMap(q => q.options.map(o => `${q.id}:${o.id}`)));
+    for (const c of CONSIDERATIONS) for (const f of c.supporting) for (const m of f.matches ?? []) expect(valid.has(m), `${c.id}: ${m}`).toBe(true);
+  });
+
+  it('分诊结果页的入口与子区域的 parentRegions 一致', () => {
+    const fromMaps = Object.fromEntries(maps.flatMap(m => m.zones.flatMap(z => z.parentRegions.map(r => [r, m.id]))));
+    expect(DETAIL_ENTRY_REGIONS).toEqual(fromMaps);
+  });
+});
+
+describe('精细地图：出处', () => {
+  it('每条医学文字都有出处，且没有“无出处”的条目', () => {
+    for (const m of maps) {
+      for (const key of detailCitationKeys(m)) {
+        const cites = DETAIL_EVIDENCE[key];
+        expect(cites?.length, `${key} 缺少出处`).toBeGreaterThan(0);
+        for (const c of cites) expect(c.support, `${key} 不能是 none`).not.toBe('none');
+      }
+    }
+  });
+
+  it('出处文件里没有多余的键', () => {
+    const keys = new Set(maps.flatMap(detailCitationKeys));
+    for (const k of Object.keys(DETAIL_EVIDENCE)) expect(keys.has(k), `${k} 未被内容使用`).toBe(true);
+  });
+});
+
+describe('精细地图：图形', () => {
+  it('每个视角都有子区域；非“说不清”的子区域至少出现在一个视角里', () => {
+    for (const m of maps) {
+      const shapes = DETAIL_SHAPES[m.id];
+      expect(Object.keys(shapes).sort()).toEqual(m.views.map(v => v.id).sort());
+      const drawn = new Set(Object.values(shapes).flatMap(v => v.zones.map(z => z.zone)));
+      for (const v of Object.values(shapes)) {
+        expect(v.zones.length).toBeGreaterThan(0);
+        for (const z of v.zones) expect(m.zones.some(x => x.id === z.zone), z.zone).toBe(true);
+      }
+      for (const z of m.zones) expect(drawn.has(z.id), z.id).toBe(!z.diffuse);
+      expect(m.zones.filter(z => z.diffuse)).toHaveLength(1);
+    }
+  });
+
+  it('同一视角内子区域不重复', () => {
+    for (const shapes of Object.values(DETAIL_SHAPES))
+      for (const [view, v] of Object.entries(shapes)) {
+        const ids = v.zones.map(z => z.zone);
+        expect(new Set(ids).size, view).toBe(ids.length);
+      }
+  });
+
+  it('正面看右腿、背面看左腿时镜像（画稿内侧在左）', () => {
+    expect(mirrorFor('front', 'right')).toBe(true);
+    expect(mirrorFor('front', 'left')).toBe(false);
+    expect(mirrorFor('back', 'left')).toBe(true);
+    expect(mirrorFor('back', 'right')).toBe(false);
+    expect(mirrorFor('medial', 'right')).toBe(false);
+    expect(mirrorAxis('30 36 140 198')).toBe(200);
+  });
+});
+
+describe('精细地图：ID 冻结', () => {
+  // 子区域 id 会写进用户数据（设计文档 5.2）。只能新增，不能改名或删除。
+  const FROZEN_ZONES = [
+    'kneeAntPatella', 'kneeInfrapatellar', 'kneeMedialLine', 'kneeMedialBelow',
+    'kneeLateralLine', 'kneeLateralUpper', 'kneePopliteal', 'kneeDiffuse',
+  ];
+  it('已发布的子区域 id 仍然存在', () => {
+    const ids = new Set(maps.flatMap(m => m.zones.map(z => z.id)));
+    for (const id of FROZEN_ZONES) expect(ids.has(id), id).toBe(true);
+  });
+});
+
+describe('精细地图：不诊断、不排序', () => {
+  const zones = ['kneeMedialLine', 'kneeAntPatella'].map(id => KNEE_MAP.zones.find(z => z.id === id)!);
+
+  it('鉴别项的顺序和数量不随回答变化', () => {
+    const a = buildChecklist(KNEE_MAP, 'right', zones, {}, [], 'zh');
+    const b = buildChecklist(KNEE_MAP, 'right', zones, { onset: 'injury', features: ['locking', 'givingWay'], age: '45plus' }, [], 'zh');
+    const c = buildChecklist(KNEE_MAP, 'right', zones, { onset: 'gradual', features: ['stairsSquat'], age: 'under18' }, [], 'zh');
+    expect(b.considerations).toEqual(a.considerations);
+    expect(c.considerations).toEqual(a.considerations);
+    expect(a.considerations).toHaveLength(4);
+  });
+
+  it('特征标记只看单条特征是否与回答一致', () => {
+    const given = answerKeys({ onset: 'injury', features: ['locking'] });
+    expect(featureMatches(['features:locking'], given)).toBe(true);
+    expect(featureMatches(['onset:gradual'], given)).toBe(false);
+    expect(featureMatches(undefined, given)).toBe(false);
+  });
+
+  it('没回答的问题不出现在描述里', () => {
+    const d = buildDescription(KNEE_MAP, 'right', zones, { onset: 'injury' }, 'zh');
+    expect(d).toContain('右膝');
+    expect(d).toContain('主要位置：内侧关节缝');
+    expect(d).toContain('起病：扭伤、撞击或跳落后');
+    expect(d).not.toContain('年龄');
+    expect(d).not.toContain('表现');
+  });
+
+  it('核实清单包含描述、检查和问题，三语都能生成', () => {
+    for (const lang of LANGS) {
+      const c = buildChecklist(KNEE_MAP, 'left', zones, { features: ['swelling'] }, ['x'], lang);
+      const text = checklistText(c, lang);
+      expect(text).toContain(c.description);
+      expect(c.tests.length).toBeGreaterThan(0);
+      expect(c.questions.length).toBeGreaterThan(0);
+      expect(text).toContain(DETAIL_UI.checklistAfter[lang]);
+    }
+  });
+
+  const texts = JSON.stringify([maps, CONSIDERATIONS, DETAIL_UI]);
+  it('不出现诊断式措辞', () => {
+    // “can be diagnosed with a thorough examination” 说的是医生怎么诊断，允许；禁止的是对用户下结论
+    for (const banned of ['你可能是', '你患有', '诊断为', '最可能', '你的节段', 'most likely', 'you probably have', 'you have been diagnosed', 'you are diagnosed', '最も可能性'])
+      expect(texts.includes(banned), banned).toBe(false);
+  });
+
+  it('查体说明只写用途，不写操作步骤', () => {
+    const purposes = JSON.stringify(CONSIDERATIONS.flatMap(c => c.clinicianTests.map(t => t.purpose)));
+    // “能否主动伸直膝盖”描述的是检查内容，不是让用户自己做
+    for (const verb of ['自己做', '自己试', '用力推', '弯曲到', 'try it yourself', 'do it yourself', 'push your', 'bend your knee to', '自分で試', '自分でやって'])
+      expect(purposes.includes(verb), verb).toBe(false);
+  });
+});

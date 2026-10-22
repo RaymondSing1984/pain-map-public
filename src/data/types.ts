@@ -148,3 +148,81 @@ export interface GuidanceGroup {
   /** 依据来源（指南名称），供审核与追溯 */
   sources: string[];
 }
+
+// ---- 精细地图（见 docs/detail-map-design.md）----
+
+export type DetailMapId = 'knee';
+
+/** 精细地图的一个视角（每张图独立坐标系） */
+export interface DetailView {
+  id: string;
+  label: L;
+}
+
+/** 子区域。id 会写进用户数据，永久冻结 */
+export interface DetailZone {
+  id: string;
+  label: L;
+  /** 怎么在自己身上找到这个位置 */
+  hint?: L;
+  /** 回落到 regions.ts 的区域（练习、AI 提示词） */
+  parentRegions: string[];
+  /** 鉴别项 id（见 CONSIDERATIONS），固定顺序，不表示可能性；不随用户输入排序或筛选 */
+  considerations: string[];
+  /** 无足够依据列出鉴别项时说明原因 */
+  considerationNote?: L;
+  /** 子区域专属的就医提示 */
+  seeDoctor?: LList;
+  /** 选中时置顶的危险信号 id */
+  pinnedFlags?: string[];
+  /** “说不清 / 整片都疼” */
+  diffuse?: boolean;
+}
+
+/** 描述问题的一个选项：用户回答与鉴别特征的对应键为 `${question}:${option}` */
+export interface DetailOption {
+  id: string;
+  label: L;
+}
+
+export interface DetailQuestion {
+  id: string;
+  label: L;
+  /** “我的描述”里用的短名 */
+  short: L;
+  multi?: boolean;
+  options: DetailOption[];
+}
+
+export interface DetailFeature {
+  text: L;
+  /** 与哪些回答一致（`${question}:${option}`），用于“与你的描述相同”标记；只标记，不汇总 */
+  matches?: string[];
+}
+
+/** 鉴别项：可跨子区域复用 */
+export interface Consideration {
+  id: string;
+  name: L;
+  supporting: DetailFeature[];
+  /** 不支持的特征 / 需要警惕的情况 */
+  against: LList;
+  /** 医生常用的检查：只写用途，不写步骤 */
+  clinicianTests: { name: L; purpose: L }[];
+  imaging?: L;
+  /** 建议问医生的问题（不需要出处，但须与有出处的内容对应） */
+  verifyQuestions: LList;
+}
+
+export interface DetailMap {
+  id: DetailMapId;
+  title: L;
+  views: DetailView[];
+  zones: DetailZone[];
+  questions: DetailQuestion[];
+  /** 必答危险信号，顺序即显示顺序 */
+  flags: string[];
+  /** 部位通用的就医提示 */
+  seeDoctor: LList;
+  guidance: GuidanceGroupId;
+}

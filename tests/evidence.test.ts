@@ -8,6 +8,7 @@ import { MUSCLE_EVIDENCE, flattenMuscleEvidence } from '../src/data/muscleEviden
 import { EMERGENCY_NUMBER_EVIDENCE, EXERCISE_RULES_EVIDENCE, NOTE_EVIDENCE } from '../src/data/uiEvidence';
 import { REGION_EVIDENCE } from '../src/data/regionEvidence';
 import { REGION_MUSCLE_EVIDENCE, REGION_EXERCISE_EVIDENCE } from '../src/data/regionMappingEvidence';
+import { DETAIL_EVIDENCE } from '../src/data/detailEvidence';
 import { REGIONS } from '../src/data/regions';
 import { UI } from '../src/data/ui';
 import { EXERCISES, EXERCISE_MAP } from '../src/data/exercises';
@@ -32,6 +33,7 @@ const allCites: [string, Citation][] = [
   ...[REGION_MUSCLE_EVIDENCE, REGION_EXERCISE_EVIDENCE].flatMap(evidence =>
     Object.entries(evidence).flatMap(([region, entries]) => Object.entries(entries).flatMap(([id, list]) =>
       list.map(c => [`region:${region}/${id}`, c] as [string, Citation])))),
+  ...Object.entries(DETAIL_EVIDENCE).flatMap(([k, list]) => list.map(c => [`detail:${k}`, c] as [string, Citation])),
 ];
 
 describe('逐条证据溯源：结构', () => {
@@ -167,6 +169,7 @@ describe('逐条证据溯源：结构', () => {
     expect(validateI18n(MUSCLE_EVIDENCE, 'muscleEvidence')).toEqual([]);
     expect(validateI18n([EXERCISE_RULES_EVIDENCE, EMERGENCY_NUMBER_EVIDENCE, NOTE_EVIDENCE, REGION_EVIDENCE], 'uiRegionEvidence')).toEqual([]);
     expect(validateI18n([REGION_MUSCLE_EVIDENCE, REGION_EXERCISE_EVIDENCE], 'regionMappingEvidence')).toEqual([]);
+    expect(validateI18n(DETAIL_EVIDENCE, 'detailEvidence')).toEqual([]);
   });
 });
 

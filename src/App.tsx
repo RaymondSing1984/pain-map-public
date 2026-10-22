@@ -1,5 +1,5 @@
 // 外壳：顶栏（语言切换）、顶层导航、页脚与离线提示。
-// 分诊流程在 triage/TriageFlow.tsx；康复模块按需加载（不拖慢分诊首屏），构建产物会被预缓存插件自动收录。
+// 分诊流程在 triage/TriageFlow.tsx；康复模块和精细地图按需加载（不拖慢分诊首屏），构建产物会被预缓存插件自动收录。
 // 两个模块切换时都保持挂载（隐藏而非卸载），分诊进行到一半切走再回来不会丢失。
 import { Suspense, lazy, useEffect, useState } from 'react';
 import { useLang } from './i18n';
@@ -7,10 +7,12 @@ import { UI } from './data/ui';
 import { LANGS, type Lang } from './data/types';
 import { TriageFlow } from './triage/TriageFlow';
 import { JOURNAL_UI } from './journal/ui';
+import { DETAIL_UI } from './detail/ui';
 import { routeHash, useHashRoute } from './route';
 import { useOfflineReady } from './useOfflineReady';
 
 const JournalApp = lazy(() => import('./journal/JournalApp'));
+const DetailApp = lazy(() => import('./detail/DetailApp'));
 
 const LANG_NAMES: Record<Lang, string> = { zh: '中文', en: 'English', ja: '日本語' };
 
@@ -19,8 +21,10 @@ export default function App() {
   const route = useHashRoute();
   const offlineReady = useOfflineReady();
   const [journalLoaded, setJournalLoaded] = useState(route.top === 'journal');
+  const [detailLoaded, setDetailLoaded] = useState(route.top === 'detail');
   useEffect(() => {
     if (route.top === 'journal') setJournalLoaded(true);
+    if (route.top === 'detail') setDetailLoaded(true);
   }, [route.top]);
 
   return (
@@ -47,6 +51,10 @@ export default function App() {
           {t(JOURNAL_UI.navJournal)}
           <span className="badge trial-badge">{t(JOURNAL_UI.trialBadge)}</span>
         </a>
+        <a href={routeHash('detail', 'knee')} className={route.top === 'detail' ? 'on' : ''} aria-current={route.top === 'detail' ? 'page' : undefined}>
+          {t(DETAIL_UI.navDetail)}
+          <span className="badge trial-badge">{t(DETAIL_UI.trialBadge)}</span>
+        </a>
       </nav>
 
       <main>
@@ -57,6 +65,13 @@ export default function App() {
           <div hidden={route.top !== 'journal'}>
             <Suspense fallback={<p className="muted">{t(JOURNAL_UI.loading)}</p>}>
               <JournalApp path={route.path} active={route.top === 'journal'} />
+            </Suspense>
+          </div>
+        )}
+        {detailLoaded && (
+          <div hidden={route.top !== 'detail'}>
+            <Suspense fallback={<p className="muted">{t(DETAIL_UI.loading)}</p>}>
+              <DetailApp path={route.path} />
             </Suspense>
           </div>
         )}

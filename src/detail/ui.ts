@@ -1,0 +1,162 @@
+// 精细地图界面文字（三语）。由 tests/detailMap.test.ts 做三语校验。
+// 措辞原则（设计文档 1.2、4.1）：不出现“你可能是”“诊断为”“最可能”；鉴别清单一律写成“需要医生核实”。
+import type { L } from '../data/types';
+
+/** 把 {key} 占位符替换为值 */
+export function fmt(s: string, vars: Record<string, string | number>): string {
+  return s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
+}
+
+export const DETAIL_UI = {
+  navDetail: { zh: '专项地图', en: 'Detail maps', ja: '詳細マップ' },
+  trialBadge: { zh: '试用版', en: 'Trial', ja: '試用版' },
+  loading: { zh: '正在加载…', en: 'Loading…', ja: '読み込み中…' },
+  mapNames: {
+    knee: { zh: '膝', en: 'knee', ja: '膝' },
+  } as Record<string, L>,
+
+  audience: {
+    zh: '本页面向对康复知识有一定了解的患者：按公开指南和临床资料，列出这个位置需要考虑的情况、医生常用的检查和建议你核实的问题。',
+    en: 'This page is for patients with some rehab knowledge. Based on public guidelines and clinical information, it lists what to consider for this location, the tests doctors commonly use and the questions worth checking with your doctor.',
+    ja: 'このページはリハビリの知識がある程度ある方向けです。公開されたガイドラインと臨床資料にもとづき、この場所で考えるべき状態、医師がよく行う検査、医師に確認するとよい質問をまとめています。',
+  },
+  declaration: {
+    zh: '这是根据公开指南和临床资料整理的参考意见，不是诊断。请带着核实清单找医生确认。',
+    en: 'This is reference information compiled from public guidelines and clinical sources, not a diagnosis. Take the checklist to your doctor to confirm.',
+    ja: 'これは公開されたガイドラインと臨床資料にもとづく参考情報で、診断ではありません。確認リストを持って医師に確認してください。',
+  },
+  notReviewed: {
+    zh: '试用版：本页内容尚未经执业医师或康复治疗师审阅。',
+    en: 'Trial: this content has not yet been reviewed by a licensed doctor or physiotherapist.',
+    ja: '試用版：この内容はまだ医師や理学療法士の確認を受けていません。',
+  },
+
+  // ---------- 步骤 ----------
+  stepLeg: { zh: '1. 哪条腿？', en: '1. Which leg?', ja: '1. どちらの脚ですか？' },
+  legs: {
+    left: { zh: '左', en: 'Left', ja: '左' },
+    right: { zh: '右', en: 'Right', ja: '右' },
+    both: { zh: '双侧', en: 'Both', ja: '両側' },
+  } as Record<'left' | 'right' | 'both', L>,
+  stepZone: { zh: '2. 点出疼痛的位置', en: '2. Tap where it hurts', ja: '2. 痛い場所をタップ' },
+  stepZoneHint: {
+    zh: '最多 2 处，第一处为主要位置。可以切换视角；说不清就选“整个膝盖 / 说不清”。',
+    en: 'Up to 2 places; the first is the main one. Switch views as needed; if unsure, choose "The whole knee / not sure".',
+    ja: '2 か所まで、最初が主な場所です。視点を切り替えられます。わからない場合は「膝全体・よくわからない」を選んでください。',
+  },
+  bothLegsNote: {
+    zh: '双侧时按右腿显示图形，描述里会写明“双侧”。',
+    en: 'For both legs the diagram shows the right leg; the description will say "both".',
+    ja: '両側の場合、図は右脚で表示し、説明には「両側」と書きます。',
+  },
+  orientation: {
+    medial: { zh: '内侧', en: 'Inner', ja: '内側' },
+    lateral: { zh: '外侧', en: 'Outer', ja: '外側' },
+    anterior: { zh: '前', en: 'Front', ja: '前' },
+    posterior: { zh: '后', en: 'Back', ja: '後' },
+  } as Record<'medial' | 'lateral' | 'anterior' | 'posterior', L>,
+  selected: { zh: '已选位置', en: 'Selected', ja: '選んだ場所' },
+  noneSelected: { zh: '还没有选择位置', en: 'Nothing selected yet', ja: 'まだ選んでいません' },
+  mainBadge: { zh: '主要', en: 'Main', ja: '主' },
+  setMain: { zh: '设为主要', en: 'Make main', ja: '主にする' },
+  remove: { zh: '移除', en: 'Remove', ja: '削除' },
+  maxZones: {
+    zh: '最多选 2 处。请先移除一处再添加。',
+    en: 'You can choose up to 2 places. Remove one first.',
+    ja: '選べるのは 2 か所までです。先に 1 か所削除してください。',
+  },
+  stepQuestions: { zh: '3. 描述（都可以跳过）', en: '3. Describe it (all optional)', ja: '3. 症状の説明（すべて省略可）' },
+  stepFlags: { zh: '4. 危险信号自查（必答）', en: '4. Warning signs (required)', ja: '4. 危険なサインの確認（必須）' },
+  stepFlagsHint: {
+    zh: '有任何一条符合就勾选；都没有就点“以上都没有”。',
+    en: 'Tick any that apply; if none do, press "None of these".',
+    ja: '当てはまるものにチェックしてください。なければ「どれも当てはまらない」を押してください。',
+  },
+  flagDetails: { zh: '详情', en: 'Details', ja: '詳細' },
+  noneApply: { zh: '以上都没有', en: 'None of these', ja: 'どれも当てはまらない' },
+  noneChosen: { zh: '已确认：以上都没有', en: 'Confirmed: none of these', ja: '確認済み：どれも当てはまらない' },
+  seeResults: { zh: '查看专业意见', en: 'See the professional view', ja: '専門的な情報を見る' },
+  needLeg: { zh: '请先选择哪条腿。', en: 'Choose which leg first.', ja: '先に脚を選んでください。' },
+  needZone: { zh: '请先在图上选择至少一个位置。', en: 'Choose at least one place on the diagram first.', ja: '先に図で少なくとも 1 か所選んでください。' },
+  needFlags: {
+    zh: '请先完成危险信号自查：勾选符合的项目，或点“以上都没有”。',
+    en: 'Please complete the warning-sign check first: tick any that apply, or press "None of these".',
+    ja: '先に危険なサインの確認を済ませてください：当てはまるものにチェックするか、「どれも当てはまらない」を押してください。',
+  },
+
+  // ---------- 结果 ----------
+  resultsTitle: { zh: '专业意见与核实清单', en: 'Professional view and checklist', ja: '専門的な情報と確認リスト' },
+  gatedNote: {
+    zh: '你勾选了需要尽快就医的危险信号。请先按上面的提示行动；下面的资料不能代替就医。',
+    en: 'You ticked a warning sign that needs prompt care. Act on the advice above first; the information below does not replace seeing a doctor.',
+    ja: '早めの受診が必要な危険なサインにチェックがあります。まず上の案内に従ってください。以下の情報は受診の代わりにはなりません。',
+  },
+  showAnyway: { zh: '我已知晓，仍要查看资料', en: 'I understand; show the information', ja: '理解しました。情報を表示する' },
+  myDescription: { zh: '我的描述', en: 'My description', ja: '私の症状' },
+  descPlace: { zh: '{leg}{map}', en: '{leg} {map}', ja: '{leg}{map}' },
+  descMain: { zh: '主要位置：{zone}', en: 'main place: {zone}', ja: '主な場所：{zone}' },
+  descAlso: { zh: '另有：{zones}', en: 'also: {zones}', ja: 'ほかに：{zones}' },
+  copy: { zh: '复制', en: 'Copy', ja: 'コピー' },
+  copied: { zh: '已复制', en: 'Copied', ja: 'コピーしました' },
+  copyFailed: { zh: '复制失败，请手动选择文字复制', en: 'Copy failed; please select the text and copy it', ja: 'コピーできませんでした。文字を選択してコピーしてください' },
+  considerTitle: { zh: '需要考虑的情况', en: 'What to consider', ja: '考えるべき状態' },
+  orderNote: {
+    zh: '顺序不代表可能性，不能据此判断病因；每一项都需要医生核实。',
+    en: 'The order does not reflect likelihood and cannot identify the cause; each item needs checking by a doctor.',
+    ja: '順番は可能性の高さを表さず、原因の判断には使えません。どの項目も医師の確認が必要です。',
+  },
+  zoneOf: { zh: '对应位置：', en: 'For: ', ja: '該当する場所：' },
+  zoneNone: {
+    zh: '这个位置目前没有核对过出处的鉴别资料，请参考下面的就医提示和部位资料。',
+    en: 'There is no source-checked information for this place yet. See the care advice and area information below.',
+    ja: 'この場所には、出典を確認した資料がまだありません。下の受診の目安と部位の情報を参照してください。',
+  },
+  supporting: { zh: '支持的特征', en: 'Features that fit', ja: '当てはまる特徴' },
+  against: { zh: '不支持 / 需要警惕', en: 'Features against / watch for', ja: '当てはまらない特徴・注意点' },
+  tests: { zh: '医生常用的检查', en: 'Tests doctors commonly use', ja: '医師がよく行う検査' },
+  testsNote: {
+    zh: '这些检查由医生操作，这里只说明它们看什么，不提供操作步骤。',
+    en: 'These are done by a doctor. Only their purpose is described here, not how to do them.',
+    ja: 'これらは医師が行う検査です。ここでは目的だけを説明し、やり方は載せていません。',
+  },
+  imaging: { zh: '影像', en: 'Imaging', ja: '画像検査' },
+  verify: { zh: '建议问医生', en: 'Ask your doctor', ja: '医師に確認したいこと' },
+  matchTag: { zh: '与你的描述相同', en: 'Same as your description', ja: 'あなたの説明と同じ' },
+  matchNote: {
+    zh: '标有“与你的描述相同”的只是单条特征与你的回答一致，不是诊断，也不代表这一项更可能。',
+    en: 'A "Same as your description" tag only means one feature matches your answer. It is not a diagnosis and does not make that item more likely.',
+    ja: '「あなたの説明と同じ」は、その特徴 1 つが回答と一致するという意味だけで、診断ではなく、その項目の可能性が高いという意味でもありません。',
+  },
+  seeDoctorTitle: { zh: '什么时候该看医生', en: 'When to see a doctor', ja: '受診の目安' },
+  exercisesTitle: { zh: '相关练习', en: 'Related exercises', ja: '関連する運動' },
+  exercisesNote: {
+    zh: '按部位列出的通用练习，不是针对某一种情况的方案；剂量和进阶请与医生或治疗师确认。',
+    en: 'General exercises for this area, not a plan for any one condition. Confirm dose and progression with your doctor or physiotherapist.',
+    ja: 'この部位の一般的な運動で、特定の状態のためのプランではありません。量と進め方は医師や理学療法士に確認してください。',
+  },
+
+  // ---------- 核实清单 ----------
+  checklistTitle: { zh: '就诊核实清单', en: 'Checklist for my appointment', ja: '受診用の確認リスト' },
+  checklistDisclaimer: {
+    zh: '（患者自选位置与回答；依据公开资料整理，不是诊断）',
+    en: '(Location and answers chosen by the patient; compiled from public sources, not a diagnosis)',
+    ja: '（場所と回答は患者自身が選択。公開資料にもとづく整理で、診断ではありません）',
+  },
+  checklistFlags: { zh: '已勾选的危险信号', en: 'Warning signs ticked', ja: 'チェックした危険なサイン' },
+  checklistConsider: { zh: '请医生排除或确认的情况', en: 'Conditions to rule out or confirm', ja: '除外・確認してほしい状態' },
+  checklistTests: { zh: '想请医生做或解释的检查', en: 'Tests to ask about', ja: '実施・説明してほしい検査' },
+  checklistQuestions: { zh: '我想问的问题', en: 'My questions', ja: '聞きたいこと' },
+  checklistAfter: { zh: '就诊后记录', en: 'After the appointment', ja: '受診後の記録' },
+  afterJudgement: { zh: '医生的判断：', en: "Doctor's assessment:", ja: '医師の判断：' },
+  afterTests: { zh: '做了哪些检查：', en: 'Tests done:', ja: '行った検査：' },
+  afterPlan: { zh: '给的方案：', en: 'Plan given:', ja: '示された方針：' },
+  copyChecklist: { zh: '复制清单', en: 'Copy checklist', ja: 'リストをコピー' },
+  print: { zh: '打印', en: 'Print', ja: '印刷' },
+
+  restart: { zh: '重新开始', en: 'Start over', ja: '最初から' },
+  backToTriage: { zh: '返回疼痛自查', en: 'Back to pain check', ja: '痛みチェックに戻る' },
+  entryFromTriage: { zh: '进入膝部精细地图（专业版）', en: 'Open the knee detail map (professional)', ja: '膝の詳細マップを開く（専門版）' },
+};
+
+/** 分诊结果页哪些部位卡片显示“进入精细地图”入口（不引入 detailMaps.ts，避免拖大主包；测试保证与 parentRegions 一致） */
+export const DETAIL_ENTRY_REGIONS: Record<string, string> = { kneeFront: 'knee', kneeBack: 'knee' };

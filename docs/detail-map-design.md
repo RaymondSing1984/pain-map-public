@@ -273,6 +273,8 @@
 
 ## 5. 数据模型
 
+> 实现说明（2026-10-22，阶段 1）：`structures` 与 `considerations` 合并，只保留鉴别项；鉴别项放在共享的 `CONSIDERATIONS` 中，子区域按 id 引用（如半月板撕裂同时用于内、外侧关节缝）。描述问题增加 `short` 字段，用于“我的描述”。出处以字符串键存放在 `detailEvidence.ts`，键由 `src/detail/logic.ts` 的 `detailCitationKeys()` 生成。类型定义见 `src/data/types.ts` 末尾。下面是设计时的草稿。
+
 新增文件，现有类型不改：
 
 ```ts
@@ -439,7 +441,7 @@ zone id 和影像术语 id 会写进康复日志，与练习 ID 一样**永远�
 | 阶段 | 内容 | 完成标准 |
 |---|---|---|
 | 0 | 提交当前分支 `feature/rehab-journal-trial` 的未提交修改；从干净的状态开 `feature/detail-map` | 工作区干净 |
-| 1 | 公共框架：数据类型、`detailShapes`、通用 `DetailMap` 组件、路由、测试骨架；**膝部**完整内容 | 膝部全部条目有出处并通过 `verify:evidence`；测试与构建通过；手机实机走通 |
+| 1 | 公共框架：数据类型、`detailShapes`、通用 `DetailMap` 组件、路由、测试骨架；**膝部**完整内容 | 膝部全部条目有出处并通过 `verify:evidence`；测试与构建通过；手机实机走通。**2026-10-22 已实现**（手机尺寸只在浏览器模拟中走通，未上真机），记录见 `audits/detail-map-2026-10-22/README.md` |
 | 2 | 腰部 + 腿部放射小图 | 同上；`caudaEquina` 置顶测试通过 |
 | 3 | 颈部 + 上肢放射小图 | 同上；`neuroDeficit` 在颈部流程中的显示位置测试通过 |
 | 3.5 | 影像报告对照（4.4）：先做膝和腰的术语，颈部随第 3 阶段补齐 | 术语全部有出处；危险发现置顶测试通过；对照组件不输出结论 |

@@ -31,6 +31,8 @@ import { mainRegion, reconcileAnswers, withMain, type Answers } from '../answerS
 import { exerciseOverview } from '../exerciseOverview';
 import { PromptPanel } from '../components/PromptPanel';
 import { FlagAlert, topLevel } from '../components/FlagAlert';
+import { DETAIL_ENTRY_REGIONS, DETAIL_UI } from '../detail/ui';
+import { routeHash } from '../route';
 
 const MAX_REGIONS = 3;
 const AGREED_KEY = 'painmap.agreed';
@@ -477,6 +479,11 @@ export function TriageFlow() {
                       ))}
                     </div>
                     {!organFirst && notMuscle}
+                    {DETAIL_ENTRY_REGIONS[id] && (
+                      <p className="detail-entry">
+                        <a className="btn" href={routeHash('detail', DETAIL_ENTRY_REGIONS[id])}>{t(DETAIL_UI.entryFromTriage)}</a>
+                      </p>
+                    )}
                   </section>
                 );
               })}
@@ -546,7 +553,7 @@ function CheckedFlagsEvidence({ flags }: { flags: RedFlag[] }) {
   );
 }
 
-function GuidanceCard({ id }: { id: GuidanceGroupId }) {
+export function GuidanceCard({ id }: { id: GuidanceGroupId }) {
   const { t, tl } = useLang();
   const gd = GUIDANCE_MAP[id];
   const ev = useEvidence();

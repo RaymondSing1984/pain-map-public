@@ -6,3 +6,4 @@ export { MUSCLE_EVIDENCE } from './muscleEvidence';
 export { EXERCISE_RULES_EVIDENCE, EMERGENCY_NUMBER_EVIDENCE, NOTE_EVIDENCE } from './uiEvidence';
 export { REGION_EVIDENCE } from './regionEvidence';
 export { REGION_MUSCLE_EVIDENCE, REGION_EXERCISE_EVIDENCE } from './regionMappingEvidence';
+export { DETAIL_EVIDENCE } from './detailEvidence';

@@ -1628,3 +1628,106 @@ a.btn.primary {
     margin: 14mm;
   }
 }
+
+/* ---- 精细地图 ---- */
+.body-map.detail-map {
+  aspect-ratio: auto;
+  max-width: 340px;
+  max-height: 60vh;
+}
+.detail-map .landmark {
+  fill: none;
+  stroke: var(--fig-far);
+  stroke-width: 1;
+  pointer-events: none;
+}
+.detail-map .landmark.outline {
+  fill: var(--surface-2);
+  stroke: var(--fig-far);
+  stroke-width: 1.2;
+}
+.detail-map .landmark.line {
+  stroke-dasharray: 3 3;
+}
+.detail-map .zone {
+  fill: var(--body);
+  fill-opacity: 0.55;
+  stroke: var(--fig-far);
+  stroke-width: 0.8;
+  cursor: pointer;
+  transition: fill 0.15s;
+}
+@media (hover: hover) {
+  .detail-map .zone:hover {
+    fill: var(--body-hover);
+  }
+}
+.detail-map .zone.on,
+.detail-map .zone.on:hover {
+  fill: var(--accent);
+  fill-opacity: 0.8;
+}
+.detail-map .zone:focus {
+  outline: none;
+}
+.detail-map .zone:focus-visible {
+  stroke: var(--text);
+  stroke-width: 2;
+}
+.detail-map .orientation {
+  fill: var(--muted);
+  font-size: 9px;
+  pointer-events: none;
+}
+.zone-hint {
+  display: block;
+}
+.detail .description {
+  font-weight: 600;
+}
+.consideration h4 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+.consideration h5 {
+  margin: 12px 0 4px;
+  font-size: 0.92rem;
+}
+.consideration ul {
+  margin: 0;
+  padding-left: 20px;
+}
+.tag.match {
+  margin-left: 6px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.verify-questions li::marker {
+  content: '? ';
+  color: var(--accent);
+  font-weight: 700;
+}
+.detail-entry {
+  margin: 12px 0 0;
+}
+.checklist .row {
+  gap: 8px;
+  margin-top: 12px;
+}
+
+@media print {
+  body.print-checklist main > div > *:not(.detail),
+  body.print-checklist .detail > *:not(.results),
+  body.print-checklist .results > *:not(.checklist) {
+    display: none !important;
+  }
+  body.print-checklist .checklist {
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    font-size: 10pt;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

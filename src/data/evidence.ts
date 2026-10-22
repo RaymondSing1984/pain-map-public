@@ -976,6 +976,34 @@ export const SOURCES: EvidenceSource[] = [
   },
   {
     "kind": "web",
+    "id": "aaos-collateral",
+    "title": "Collateral Ligament Injuries",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/"
+  },
+  {
+    "kind": "web",
+    "id": "aaos-pes-anserine",
+    "title": "Pes Anserine (Knee Tendon) Bursitis",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/"
+  },
+  {
+    "kind": "web",
+    "id": "aaos-itb",
+    "title": "Iliotibial Band (IT Band) Syndrome",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/"
+  },
+  {
+    "kind": "web",
+    "id": "aaos-knee-arthritis",
+    "title": "Arthritis of the Knee",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/"
+  },
+  {
+    "kind": "web",
     "id": "aaos-stress-foot",
     "title": "Stress Fractures of the Foot and Ankle",
     "publisher": "AAOS OrthoInfo",

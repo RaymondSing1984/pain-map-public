@@ -1,0 +1,24 @@
+[
+  {
+    "source": "nice-ng226",
+    "url": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations",
+    "checkedAt": "2026-10-22T02:48:41.399Z",
+    "checks": [
+      {
+        "id": "13f8a95909c1b6234e02883328bfd86cfb43fd66b1686bca16202d15d844a9cb",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "80595f69f37c6f1f5851e1831a92c3e40685680871c125ef89a3d438a12dbaa6",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "f0ddec61f6df4750e2aca67acba7471cdaba6e4196e099d5b572e4002a2fa5ba",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  }
+]

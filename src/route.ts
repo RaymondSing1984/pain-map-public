@@ -1,12 +1,12 @@
-// 顶层 hash 路由：#/triage、#/journal/<页面>。hash 不发给服务器，
+// 顶层 hash 路由：#/triage、#/journal/<页面>、#/detail/<部位>。hash 不发给服务器，
 // 与 Service Worker 的页面请求处理（网络优先，回退 index.html）完全兼容。
 import { useEffect, useState } from 'react';
 
-export type Top = 'triage' | 'journal';
+export type Top = 'triage' | 'journal' | 'detail';
 
 export interface Route {
   top: Top;
-  /** journal 下的路径段，例如 ['today']、['visit', 'new'] */
+  /** journal / detail 下的路径段，例如 ['today']、['visit', 'new']、['knee'] */
   path: string[];
 }
 
@@ -14,6 +14,7 @@ export function parseHash(hash: string): Route | null {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
   if (parts[0] === 'triage') return { top: 'triage', path: [] };
   if (parts[0] === 'journal') return { top: 'journal', path: parts.slice(1) };
+  if (parts[0] === 'detail') return { top: 'detail', path: parts.slice(1) };
   return null;
 }
 
@@ -43,6 +44,8 @@ export function useHashRoute(): Route {
     return () => window.removeEventListener('hashchange', onChange);
   }, []);
   useEffect(() => {
+    // 精细地图不记忆：重新打开时仍回到分诊或康复
+    if (route.top === 'detail') return;
     try {
       localStorage.setItem(lastTopKey(), route.top);
     } catch {

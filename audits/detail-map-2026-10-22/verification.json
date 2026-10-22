@@ -1,0 +1,835 @@
+{
+  "summary": {
+    "checkedAt": "2026-10-22T02:49:14.195Z",
+    "total": 102,
+    "ok": 102,
+    "fail": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "browser": 3
+  },
+  "rows": [
+    {
+      "where": "detail/map/knee/seeDoctor/0/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20locks%2C%20gives%20way%20or,painless%20clicking%20is%20normal"
+    },
+    {
+      "where": "detail/map/knee/seeDoctor/1/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=you%20cannot%20move%20your%20knee%20or%20put%20any%20weight%20on%20it"
+    },
+    {
+      "where": "detail/map/knee/seeDoctor/2/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20is%20badly%20swollen%20or%20has%20changed%20shape"
+    },
+    {
+      "where": "detail/map/knee/seeDoctor/3/1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=knee%20pain%20does%20not%20improve%20within%20a%20few%20weeks"
+    },
+    {
+      "where": "detail/zone/kneeAntPatella/hint/1",
+      "source": "aaos-pfp",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=pain%20in%20the%20front%20of%20the,the%20patella%2C%20or%20kneecap"
+    },
+    {
+      "where": "detail/zone/kneeInfrapatellar/hint/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20attaches%20the%20bottom,of%20the%20tibia%20%28shinbone%29."
+    },
+    {
+      "where": "detail/zone/kneeMedialLine/hint/1",
+      "source": "aaos-meniscus",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,where%20the%20meniscus%20sits."
+    },
+    {
+      "where": "detail/zone/kneeMedialBelow/hint/1",
+      "source": "aaos-pes-anserine",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20and%20tenderness%20on%20the%20inner%2Fmedial,of%20pes%20anserine%20bursitis."
+    },
+    {
+      "where": "detail/zone/kneeLateralLine/hint/1",
+      "source": "aaos-meniscus",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,where%20the%20meniscus%20sits."
+    },
+    {
+      "where": "detail/zone/kneeLateralUpper/hint/1",
+      "source": "aaos-itb",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=helps%20the%20IT%20band%20glide%20over,outside%20of%20the%20knee"
+    },
+    {
+      "where": "detail/zone/kneePopliteal/hint/1",
+      "source": "nhs-bakers",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=A%20Baker%27s%20cyst%20%28popliteal%20cyst%29%20is,back%20of%20the%20knee."
+    },
+    {
+      "where": "detail/zone/kneeInfrapatellar/seeDoctor/0/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Without%20this%20attachment%2C%20you%20cannot%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/zone/kneeInfrapatellar/seeDoctor/0/2",
+      "source": "aaos-patellar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=People%20who%20require%20surgery%20do%20better,soon%20after%20the%20injury."
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=pain%20or%20swelling%20in%20your%20leg%20that%20suddenly%20gets%20worse"
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/2",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=swelling%2C%20bruising%20and%20warm%20skin%20on%20your%20leg"
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/3",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=These%20could%20be%20symptoms%20of%20a,DVT%20%28deep%20vein%20thrombosis%29."
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/4",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=These%20could%20be%20symptoms%20of%20a,your%20lungs%20%28pulmonary%20embolism%29."
+    },
+    {
+      "where": "detail/consideration/pfps/name/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Patellofemoral%20pain%20syndrome%20%28PFPS%29%20is%20a,the%20patella%2C%20or%20kneecap."
+    },
+    {
+      "where": "detail/consideration/pfps/name/2",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=you%20may%20develop%20pain%20at%20the,or%20behind%20the%20kneecap"
+    },
+    {
+      "where": "detail/consideration/pfps/supporting/0/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=The%20most%20common%20symptom%20of%20PFPS,front%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/pfps/supporting/0/2",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=which%20usually%20begins%20gradually%20and%20is%20frequently%20activity%2Drelated"
+    },
+    {
+      "where": "detail/consideration/pfps/supporting/1/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Pain%20during%20exercise%20and%20activities%20that,running%2C%20jumping%2C%20or%20squatting"
+    },
+    {
+      "where": "detail/consideration/pfps/supporting/2/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Pain%20on%20the%20front%20of%20the,with%20your%20knees%20bent"
+    },
+    {
+      "where": "detail/consideration/pfps/against/0/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Unstable%2C%20gives%20way%20when%20you%20try,popping%20sound%20during%20injury"
+    },
+    {
+      "where": "detail/consideration/pfps/test/0/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=To%20determine%20the%20exact%20location%20of,your%20knees%20and%20kneecaps."
+    },
+    {
+      "where": "detail/consideration/pfps/test/0/2",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=The%20doctor%20may%20also%20ask%20you,and%20core%20body%20strength."
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/name/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Inflammation%20of%20the%20patellar%20tendon%2C%20called%20patellar%20tendinitis%2C%20weakens%20the%20tendon."
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/name/2",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Patellar%20tendinitis%20is%20most%20common%20in,require%20running%20or%20jumping."
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/supporting/0/1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Pain%20between%20your%20kneecap%20and%20shin%2C,repetitive%20running%20or%20jumping"
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/against/0/1",
+      "source": "aaos-patellar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=When%20a%20patellar%20tendon%20tears%2C%20you,tearing%20or%20popping%20sensation."
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/against/0/2",
+      "source": "aaos-patellar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/consideration/osgood/name/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Osgood%20Schlatter%27s%20disease"
+    },
+    {
+      "where": "detail/consideration/osgood/supporting/0/1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Teenagers%20and%20young%20adults%20with%20pain%20and%20swelling%20below%20kneecap"
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/name/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Patellar%20tendon%20tears%20can%20be%20either%20partial%20or%20complete."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/supporting/0/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=When%20a%20patellar%20tendon%20tears%2C%20you,tearing%20or%20popping%20sensation."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/supporting/0/2",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/supporting/1/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Direct%20impact%20to%20the%20front%20of,common%20cause%20of%20tears."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/supporting/1/2",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20may%20tear%20when,or%20when%20jumping%20up."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/test/0/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Doctors%20use%20the%20knee%20extension%20test,a%20patellar%20tendon%20tear."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/imaging/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20kneecap%20moves%20out%20of%20place%20when%20the%20patellar%20tendon%20tears."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/imaging/2",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/imaging/3",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20MRI%20can%20show%20the%20amount,location%20of%20the%20tear."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/name/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Two%20wedge%2Dshaped%20pieces%20of%20fibrocartilage%20act,the%20femur%20and%20tibia."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/0/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Acute%20meniscus%20tears%20often%20happen%20during%20sports."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/0/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=for%20example%2C%20a%20pivoting%20or%20cutting%20injury"
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/1/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Catching%20or%20locking%20of%20your%20knee"
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/2/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=The%20sensation%20of%20your%20knee%20giving%20way"
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/3/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Over%202%20to%203%20days%2C%20however%2C,stiffer%20and%20more%20swollen."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/4/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=As%20people%20age%2C%20they%20are%20more%20likely%20to%20have%20degenerative%20meniscus%20tears."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/4/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=An%20awkward%20twist%20when%20getting%20up,in%20an%20aging%20meniscus."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/test/0/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,often%20indicates%20a%20tear."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/test/1/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=This%20puts%20tension%20on%20a%20torn%20meniscus."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/test/1/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=If%20you%20have%20a%20meniscus%20tear%2C,sensation%20within%20the%20joint."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/imaging/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Although%20an%20X%2Dray%20will%20not%20show,pain%2C%20such%20as%20osteoarthritis."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/imaging/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=MRI%20is%20the%20preferred%20method%20of%20diagnosing%20acute%20meniscus%20tears"
+    },
+    {
+      "where": "detail/consideration/collateralLigament/name/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Collateral%20ligament%20injuries%20involve%20stretching%20or,sides%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/supporting/0/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=When%20you%20twist%20too%20quickly%20or,in%20the%20wrong%20direction."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/supporting/1/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=When%20you%20injure%20your%20MCL%20or,hear%20or%20feel%20a"
+    },
+    {
+      "where": "detail/consideration/collateralLigament/supporting/1/2",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=you%20may%20feel%20your%20knee%20give%20out%20from%20under%20you"
+    },
+    {
+      "where": "detail/consideration/collateralLigament/supporting/2/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=If%20there%20is%20an%20MCL%20injury%2C,outside%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/test/0/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20doctor%20will%20check%20all%20the,to%20your%20non%2Dinjured%20knee."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/test/0/2",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Most%20ligament%20injuries%20can%20be%20diagnosed,examination%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/imaging/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Although%20X%2Drays%20do%20not%20explicitly%20show,when%20it%20was%20injured."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/imaging/2",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=An%20MRI%20scan%20offers%20the%20best%20view%20of%20your%20injured%20ligaments."
+    },
+    {
+      "where": "detail/consideration/kneeOA/name/1",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Osteoarthritis%20is%20the%20most%20common%20form%20of%20arthritis%20in%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/kneeOA/supporting/0/1",
+      "source": "nice-ng226",
+      "support": "partial",
+      "result": "ok",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=are%2045%20or%20over%20and",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-22T02:48:41.399Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
+      "where": "detail/consideration/kneeOA/supporting/1/1",
+      "source": "nice-ng226",
+      "support": "partial",
+      "result": "ok",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-22T02:48:41.399Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
+      "where": "detail/consideration/kneeOA/supporting/2/1",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Osteoarthritis%20usually%20develops%20slowly%2C%20and%20the%20pain%20it%20causes%20worsens%20over%20time."
+    },
+    {
+      "where": "detail/consideration/kneeOA/against/0/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Hot%20and%20red%2C%20sudden%20attacks%20of%20very%20bad%20pain"
+    },
+    {
+      "where": "detail/consideration/kneeOA/against/0/2",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Gout%20or%20septic%20arthritis"
+    },
+    {
+      "where": "detail/consideration/kneeOA/test/0/1",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Joint%20swelling%2C%20warmth%2C%20or%20redness"
+    },
+    {
+      "where": "detail/consideration/kneeOA/test/0/2",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Pain%20when%20weight%20is%20placed%20on%20the%20knee"
+    },
+    {
+      "where": "detail/consideration/kneeOA/imaging/1",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "ok",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-22T02:48:41.399Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
+      "where": "detail/consideration/kneeOA/imaging/2",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=X%2Drays%20of%20an%20arthritic%20knee%20may,of%20bone%20spurs%20%28osteophytes%29."
+    },
+    {
+      "where": "detail/consideration/pesAnserine/name/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pes%20anserine%20bursitis%20is%20an%20inflammation,of%20the%20hamstring%20muscle"
+    },
+    {
+      "where": "detail/consideration/pesAnserine/supporting/0/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20slowly%20developing%20on%20the%20inner%2Fmedial,below%20your%20knee%20joint"
+    },
+    {
+      "where": "detail/consideration/pesAnserine/supporting/1/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20increasing%20with%20exercise%20or%20climbing%20stairs"
+    },
+    {
+      "where": "detail/consideration/pesAnserine/supporting/2/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Stiffness%20or%20pain%20after%20sitting%20with,long%20period%20of%20time"
+    },
+    {
+      "where": "detail/consideration/pesAnserine/against/0/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Symptoms%20of%20pes%20anserine%20bursitis%20may,medial%20collateral%20ligament%20sprain."
+    },
+    {
+      "where": "detail/consideration/pesAnserine/test/0/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=your%20doctor%20will%20examine%20your%20knee,you%20about%20your%20symptoms"
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/name/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20occurs%20when%20the,side%29%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/supporting/0/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20is%20an%20overuse,flexing%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/supporting/1/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20is%20often%20associated,gets%20better%20after%20rest."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/supporting/1/2",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=Stiffness%2C%20aching%2C%20and%20burning%20on%20the%20outside%20of%20the%20knee%20and%20hip"
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/supporting/2/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=Sudden%20increase%20in%20volume%20and%20intensity%20of%20training"
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/test/0/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=This%20test%2C%20called%20the%20Ober%20test%2C,in%20the%20IT%20band."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/imaging/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=Your%20doctor%20may%20order%20an%20X%2Dray,be%20causing%20similar%20symptoms."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/imaging/2",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=your%20doctor%20may%20also%20have%20you,out%20other%20soft%2Dtissue%20conditions"
+    },
+    {
+      "where": "detail/consideration/bakersCyst/name/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=A%20Baker%27s%20cyst%20%28popliteal%20cyst%29%20is,back%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/0/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=The%20main%20symptom%20of%20a%20Baker%27s,back%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/0/2",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=The%20fluid%2Dfilled%20lump%20may%20be%20more%20visible%20when%20standing%20up."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/1/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=tightness%2C%20stiffness%20or%20aching%20in%20your%20knee"
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/1/2",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=difficulty%20bending%20your%20knee"
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/1/3",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=Your%20symptoms%20may%20be%20worse%20after%20walking."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/2/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=In%20adults%20they%20usually%20happen%20when,to%20the%20knee%20joint"
+    },
+    {
+      "where": "detail/consideration/bakersCyst/test/0/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=The%20GP%20will%20examine%20your%20leg,causing%20a%20Baker%27s%20cyst."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/imaging/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=They%20may%20send%20you%20for%20an%20ultrasound%20or%20MRI%20scan"
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/name/1",
+      "source": "nhs-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=Bursitis%20is%20when%20the%20fluid%2Dfilled%20sacs,painful%20and%20swollen%20%28inflamed%29."
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/supporting/0/1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Warm%20and%20red%2C%20kneeling%20or%20bending%20makes%20pain%20and%20swelling%20worse"
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/against/0/1",
+      "source": "nhs-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=you%20have%20a%20high%20temperature%2C%20or%20you%20feel%20hot%2C%20cold%20or%20shivery"
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/test/0/1",
+      "source": "nhs-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=They%20may%20take%20a%20sample%20of,using%20a%20needle%20%28aspiration%29."
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/test/0/2",
+      "source": "nhs-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=This%20will%20be%20sent%20off%20to,conditions%20such%20as%20gout."
+    }
+  ]
+}

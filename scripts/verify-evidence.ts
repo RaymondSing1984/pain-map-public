@@ -4,6 +4,7 @@
 // 结果写入 audits/evidence-trace-2026-10-20/verification.json；有失败或访问受阻项时以非零状态退出。
 // --browser-queue 导出受阻待办；--browser-results <file> 显式导入正常浏览器的逐条 DOM 核对结果。
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname } from 'node:path';
 import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE, SOURCE_MAP } from '../src/data/evidence';
 import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
 import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
@@ -11,6 +12,7 @@ import { MUSCLE_EVIDENCE, flattenMuscleEvidence } from '../src/data/muscleEviden
 import { EMERGENCY_NUMBER_EVIDENCE, EXERCISE_RULES_EVIDENCE, NOTE_EVIDENCE } from '../src/data/uiEvidence';
 import { REGION_EVIDENCE } from '../src/data/regionEvidence';
 import { REGION_MUSCLE_EVIDENCE, REGION_EXERCISE_EVIDENCE } from '../src/data/regionMappingEvidence';
+import { DETAIL_EVIDENCE } from '../src/data/detailEvidence';
 import type { Citation, WebSource } from '../src/data/types';
 import { citationUrl } from '../src/evidenceLink';
 import { browserCheckId, browserVerdict, type BrowserPageResult } from './browser-evidence';
@@ -143,6 +145,7 @@ async function main() {
     for (const [region, entries] of Object.entries(evidence))
       for (const [id, cites] of Object.entries(entries))
         cites.forEach((c, j) => queue(`region/${region}/${part}/${id}/${j + 1}`, c));
+  for (const [key, cites] of Object.entries(DETAIL_EVIDENCE)) cites.forEach((c, j) => queue(`detail/${key}/${j + 1}`, c));
   // 使用上次报告生成浏览器待核对清单，不重复请求网站、不改写上次报告。
   if (process.argv.includes('--browser-queue')) {
     const previous: { rows: Row[] } = JSON.parse(readFileSync(`${OUT_DIR}/verification.json`, 'utf8'));
@@ -160,11 +163,17 @@ async function main() {
     console.log(`浏览器待核对：${pages.size} 页，${[...pages.values()].reduce((n, p) => n + p.checks.length, 0)} 条不同摘录/锚点。`);
     return;
   }
-  const rows = await Promise.all(jobs.map(({ where, cite }) => check(where, cite)));
+  // --only <前缀> 只核对一部分（例如 detail/），结果写到 --out 指定的文件，不覆盖完整报告
+  const only = process.argv.indexOf('--only');
+  const outArg = process.argv.indexOf('--out');
+  if (only >= 0 && outArg < 0) throw new Error('--only 需要同时指定 --out，避免覆盖完整报告');
+  const selected = only < 0 ? jobs : jobs.filter(j => j.where.startsWith(process.argv[only + 1]));
+  const outFile = outArg < 0 ? `${OUT_DIR}/verification.json` : process.argv[outArg + 1];
+  const rows = await Promise.all(selected.map(({ where, cite }) => check(where, cite)));
   const count = (r: Row['result']) => rows.filter(x => x.result === r).length;
   const summary = { checkedAt: new Date().toISOString(), total: rows.length, ok: count('ok'), fail: count('fail'), blocked: count('blocked'), skipped: count('skipped'), browser: rows.filter(r => r.method === 'browser').length };
-  mkdirSync(OUT_DIR, { recursive: true });
-  writeFileSync(`${OUT_DIR}/verification.json`, JSON.stringify({ summary, rows }, null, 2) + '\n');
+  mkdirSync(dirname(outFile), { recursive: true });
+  writeFileSync(outFile, JSON.stringify({ summary, rows }, null, 2) + '\n');
   for (const r of rows.filter(x => x.result === 'fail' || x.result === 'blocked')) console.log(`${r.result.toUpperCase()} ${r.where} [${r.source}] ${r.detail}`);
   console.log(summary);
   if (summary.fail || summary.blocked) process.exitCode = 1;
