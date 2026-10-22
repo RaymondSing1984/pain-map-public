@@ -17,6 +17,11 @@ import { clinicianLabel, exerciseName, formatDose, hasDose } from './format';
 import type { Condition, DailyLog, DailyLogItem, WeeklyRecheck } from './types';
 import { CitedList } from '../components/Evidence';
 
+// 练习须知沿用分诊页的条目，但第 4 条（“下面是一般资料，不是你的处方”）与第 7 条（“各部位就医提示见下方”）是分诊页语境：
+// 这里不显示第 4 条，第 7 条换成 J.stopRulesSeekCare（沿用第 7 条出处）
+const JOURNAL_RULES = [0, 1, 2, 4, 5];
+const SEEK_CARE_RULE = 6;
+
 export function Today({ condition }: { condition: Condition }) {
   const { data, meta, today, t, tl, now, put, updateMeta } = useJournalList();
   const view = resolveToday(data, condition, today);
@@ -133,7 +138,7 @@ export function Today({ condition }: { condition: Condition }) {
       ) : (
         <div className="today-items">
           {active.map(e => (
-            <ItemCard key={e.item.id} entry={e} logItem={log?.items.find(i => i.prescriptionId === e.item.id)} onChange={c => changeItem(e.item.id, c)} />
+            <ItemCard key={e.item.id} entry={e} logItem={log?.items.find(i => i.prescriptionId === e.item.id)} onChange={c => changeItem(e.item.id, c)} onRecheck={() => setRecheckOpen(true)} />
           ))}
           {paused.map(e => (
             <ItemCard key={e.item.id} entry={e} logItem={undefined} onChange={() => undefined} />
@@ -164,7 +169,17 @@ export function Today({ condition }: { condition: Condition }) {
       <details className="card rules">
         <summary>{t(J.stopRulesTitle)}</summary>
         <p className="muted small">{t(J.stopRulesNote)}</p>
-        <CitedList items={tl(UI.exerciseRules)} pick={ev => ev.EXERCISE_RULES_EVIDENCE} prefix="ev-journal-rules" />
+        <CitedList
+          items={[...JOURNAL_RULES.map(i => tl(UI.exerciseRules)[i]), t(J.stopRulesSeekCare)]}
+          pick={ev => [...JOURNAL_RULES.map(i => ev.EXERCISE_RULES_EVIDENCE[i]), ev.EXERCISE_RULES_EVIDENCE[SEEK_CARE_RULE]]}
+          prefix="ev-journal-rules"
+        />
+        {/* 复查到期前也能随时复查；暂停期间不提供，以免一次“以上都没有”绕过暂停 */}
+        {view.safety.kind !== 'gated' && (
+          <button className="btn" onClick={() => setRecheckOpen(true)}>
+            {t(J.recheckNow)}
+          </button>
+        )}
       </details>
 
       <RecheckDialog open={recheckOpen} condition={condition} onClose={() => setRecheckOpen(false)} />
@@ -177,7 +192,7 @@ function useJournalList() {
   return { ...api, tl: (x: Record<string, string[]>) => x[api.lang] };
 }
 
-function ItemCard({ entry, logItem, onChange }: { entry: TodayItem; logItem?: DailyLogItem; onChange: (c: (i: DailyLogItem) => DailyLogItem) => void }) {
+function ItemCard({ entry, logItem, onChange, onRecheck }: { entry: TodayItem; logItem?: DailyLogItem; onChange: (c: (i: DailyLogItem) => DailyLogItem) => void; onRecheck?: () => void }) {
   const { t } = useJournal();
   const [open, setOpen] = useState(false);
   const [askDiscomfort, setAskDiscomfort] = useState(false);
@@ -240,7 +255,19 @@ function ItemCard({ entry, logItem, onChange }: { entry: TodayItem; logItem?: Da
           {logItem?.discomfort && !askDiscomfort && (
             <p className="small muted">{fmt(t(J.discomfortMarked), { level: t(logItem.discomfort.level === 'mild' ? J.discomfortMild : J.discomfortStopped) })}</p>
           )}
-          {logItem?.discomfort?.level === 'stopped' && <p className="notice">{t(J.stoppedAdvice)}</p>}
+          {logItem?.discomfort?.level === 'stopped' && (
+            <p className="notice">
+              {t(J.stoppedAdvice)}
+              {onRecheck && (
+                <>
+                  {' '}
+                  <button className="link-btn" onClick={onRecheck}>
+                    {t(J.recheckNow)}
+                  </button>
+                </>
+              )}
+            </p>
+          )}
         </>
       )}
 

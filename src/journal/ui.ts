@@ -197,9 +197,9 @@ export const JOURNAL_UI = {
     worse: { zh: '更差', en: 'Worse', ja: '悪い' },
   } as Record<string, L>,
   safetyPaused: {
-    zh: '这周的安全复查中勾选了需要尽快就医的情况，练习已全部暂停。请先就医。',
-    en: 'This week’s safety check flagged something that needs prompt medical care, so all exercises are paused. Please get checked first.',
-    ja: '今週の安全チェックで早めの受診が必要な項目にチェックが入ったため、運動はすべて一時停止しています。まず受診してください。',
+    zh: '最近一次安全复查中勾选了需要就医的情况，练习已全部暂停。请按上面的提示就医。',
+    en: 'Your latest safety check flagged something that needs medical care, so all exercises are paused. Follow the advice above to get care.',
+    ja: '直近の安全チェックで受診が必要な項目にチェックが入ったため、運動はすべて一時停止しています。上の案内に従って受診してください。',
   },
   safetyClear: { zh: '已就医，医生允许继续', en: 'I have been seen and my clinician says I can continue', ja: '受診済みで、医師から継続してよいと言われた' },
   safetyClearConfirm: {
@@ -214,6 +214,7 @@ export const JOURNAL_UI = {
     ja: '今週、次のようなことがなかったか1分で確認しましょう。受診が必要な項目にチェックすると運動は一時停止します。',
   },
   recheckStart: { zh: '开始复查', en: 'Start check', ja: 'チェックする' },
+  recheckNow: { zh: '现在做一次安全复查', en: 'Do a safety check now', ja: '今すぐ安全チェックをする' },
   recheckFor: { zh: '每周复查', en: 'weekly check', ja: '週1回のチェック' },
   restrictionsPinned: { zh: '医生限制', en: 'Clinician’s limits', ja: '医師からの制限' },
   conflictsPinned: {
@@ -249,6 +250,12 @@ export const JOURNAL_UI = {
   painClear: { zh: '清除', en: 'Clear', ja: 'クリア' },
   stopRulesTitle: { zh: '练习须知与停止条件（通用参考）', en: 'Exercise rules and stop signs (general guide)', ja: '運動の注意と中止サイン（一般的な目安）' },
   stopRulesNote: { zh: '医生给了疼痛上限时，以医生为准。', en: 'If your clinician gave you a pain limit, follow theirs.', ja: '医師が痛みの上限を示した場合は、そちらに従ってください。' },
+  // 代替分诊页练习须知第 7 条（“各部位就医提示见下方”在这里不适用），沿用该条出处
+  stopRulesSeekCare: {
+    zh: '持续不改善、逐渐加重或令你担心的疼痛应就医，不必等到下次复诊；危险信号出现时不要等待。',
+    en: 'Seek care for persistent, worsening or concerning pain without waiting for your next appointment, and do not wait when warning signs appear.',
+    ja: '改善しない・悪化する・心配な痛みは次の受診日を待たずに受診し、危険なサインがあれば待たずに対応してください。',
+  },
   howTo: { zh: '动作说明', en: 'How to do it', ja: 'やり方' },
   fromVisit: { zh: '{who} · {date}', en: '{who} · {date}', ja: '{who}・{date}' },
   aClinician: { zh: '医生', en: 'Clinician', ja: '医師' },

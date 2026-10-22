@@ -16,6 +16,8 @@ export interface PromptInput {
   emergency?: boolean;
   /** 勾选项中是否含“当天就医”级别 */
   sameDay?: boolean;
+  /** 勾选项中是否含“尽快就医”级别 */
+  urgent?: boolean;
   muscles: string[];
 }
 
@@ -37,6 +39,7 @@ const T = {
   flagsSome: { zh: '危险信号自查：我勾选了以下几项', en: 'Warning-sign check: I ticked the following', ja: '危険なサインのチェック：次の項目にチェックした' },
   flagsEmergency: { zh: '注意：我勾选了需要立即急救的危险信号', en: 'Note: I ticked a warning sign that needs emergency care', ja: '注意：今すぐ救急が必要な危険なサインにチェックした' },
   flagsSameDay: { zh: '注意：我勾选了需要当天就医的危险信号，请优先判断是否需要当天面诊，对活动或锻炼建议保持谨慎', en: 'Note: I ticked a warning sign that needs a doctor the same day; please first judge whether I need to be seen today and be cautious about activity or exercise advice', ja: '注意：当日中の受診が必要な危険なサインにチェックした。まず今日診察が必要かを判断し、運動や活動のアドバイスは慎重に' },
+  flagsUrgent: { zh: '注意：我勾选了需要尽快（几天内）就医的危险信号，请先判断我应在多长时间内就医', en: 'Note: I ticked a warning sign that needs a doctor soon (within a few days); please first judge how soon I should be seen', ja: '注意：早め（数日以内）の受診が必要な危険なサインにチェックした。まず、どのくらいの期間内に受診すべきか判断してください' },
   flagsSkipped: { zh: '危险信号自查：未完成', en: 'Warning-sign check: not completed', ja: '危険なサインのチェック：未完了' },
   muscles: { zh: '疼痛地图按部位列出的解剖参考（并非已确定的疼痛来源，请勿据此优先诊断）', en: 'Anatomical references listed by area on a pain map (not established pain sources; do not prioritize diagnoses from this list)', ja: '痛みマップが部位に応じて示した解剖の参考（確認された痛みの原因ではなく、この一覧で診断を優先しないでください）' },
   extra: { zh: '【补充说明（请自己填写，不知道的可以删掉）】', en: '[Additional details (fill in yourself; delete what you do not know)]', ja: '【補足（自分で記入してください。わからない項目は削除してOK）】' },
@@ -52,8 +55,8 @@ const EXTRA_FIELDS: LList = {
     '什么动作或姿势会加重，什么会减轻：',
     '早上、白天、夜间哪个时候最痛：',
     '是否有麻木、无力、发热、体重下降等其他症状：',
-    '既往疾病（如糖尿病、骨质疏松、癌症）、是否怀孕：',
-    '正在服用的药物（尤其抗凝/抗血小板药、他汀类、激素）：',
+    '既往疾病（如糖尿病、骨质疏松、癌症、免疫力低下）、是否怀孕：',
+    '正在服用或最近用过的药物（尤其抗凝/抗血小板药、他汀类、激素、氟喹诺酮类抗生素如左氧氟沙星）：',
     '职业和日常活动（例如每天坐多久、做什么运动）：',
     '已经尝试过的方法及效果：',
   ],
@@ -65,8 +68,8 @@ const EXTRA_FIELDS: LList = {
     'Which movements or positions make it worse, and what eases it:',
     'When is it worst — morning, daytime or night:',
     'Any numbness, weakness, fever, weight loss or other symptoms:',
-    'Past medical conditions (e.g. diabetes, osteoporosis, cancer), pregnancy:',
-    'Current medicines (especially blood thinners/antiplatelets, statins, steroids):',
+    'Past medical conditions (e.g. diabetes, osteoporosis, cancer, a weakened immune system), pregnancy:',
+    'Current or recent medicines (especially blood thinners/antiplatelets, statins, steroids, fluoroquinolone antibiotics such as levofloxacin):',
     'Job and daily activities (e.g. hours sitting per day, sports):',
     'What I have already tried and how it worked:',
   ],
@@ -78,16 +81,17 @@ const EXTRA_FIELDS: LList = {
     '悪化する動作・姿勢、楽になること：',
     '朝・日中・夜のどの時間帯がいちばん痛いか：',
     'しびれ、脱力、発熱、体重減少などほかの症状の有無：',
-    '持病（糖尿病・骨粗しょう症・がんなど）、妊娠の有無：',
-    '服用中の薬（特に抗凝固薬・抗血小板薬、スタチン、ステロイド）：',
+    '持病（糖尿病・骨粗しょう症・がん・免疫力の低下など）、妊娠の有無：',
+    '服用中または最近使った薬（特に抗凝固薬・抗血小板薬、スタチン、ステロイド、レボフロキサシンなどのニューキノロン系抗菌薬）：',
     '仕事と日常の活動（1日に座っている時間、している運動など）：',
     'すでに試したことと、その効果：',
   ],
 };
 
+// 第 3、4 条是自我处理与练习；勾选了急救或当天就医项时换成 GATED_RULE，与站内“就医前不要做练习”的提示一致
 const ANSWER_RULES: LList = {
   zh: [
-    '先根据我的信息判断是否有需要立即就医或尽快就医的危险信号。如果信息不足，请先向我提出 3–5 个最关键的问题，等我回答后再继续。',
+    '先根据我的信息判断是否有需要立即就医或尽快就医的危险信号。只要已有信息提示可能需要急诊或当天就医，就在第一句话说明，不要等我回答问题。其余内容如果信息不足，请先向我提出 3–5 个最关键的问题，等我回答后再继续。',
     '列出最可能的几种原因（包括肌肉以外的原因，如关节、神经、内脏），说明各自支持和不支持的理由。不要给出确定诊断。',
     '给出以主流临床指南（如 NICE、JOSPT、WHO 等）为依据的自我处理方案：每个练习的动作要点、次数、频率、如何进阶，以及日常生活中的调整。',
     '告诉我应该避免什么，以及练习时如何判断强度是否合适。',
@@ -98,7 +102,7 @@ const ANSWER_RULES: LList = {
     '请用我写这段话的语言回答。',
   ],
   en: [
-    'First decide whether any of my information suggests I need emergency or prompt medical care. If you do not have enough information, ask me the 3–5 most important questions first and wait for my answers.',
+    'First decide whether any of my information suggests I need emergency or prompt medical care. If what I have already told you suggests I may need emergency or same-day care, say so in your first sentence without waiting for answers to any questions. For everything else, if you do not have enough information, ask me the 3–5 most important questions first and wait for my answers.',
     'List the most likely causes (including non-muscle causes such as joints, nerves and internal organs), with the reasons for and against each. Do not give a definite diagnosis.',
     'Give a self-care plan based on mainstream clinical guidelines (e.g. NICE, JOSPT, WHO): key points for each exercise, repetitions, frequency, how to progress, and changes to daily life.',
     'Tell me what to avoid and how to judge whether the exercise intensity is right.',
@@ -109,7 +113,7 @@ const ANSWER_RULES: LList = {
     'Please answer in the language I wrote this in.',
   ],
   ja: [
-    'まず、私の情報から、すぐに救急受診や早めの受診が必要な危険なサインがないか判断してください。情報が足りなければ、最も重要な質問を3〜5個先に聞き、私の回答を待ってから続けてください。',
+    'まず、私の情報から、すぐに救急受診や早めの受診が必要な危険なサインがないか判断してください。すでに伝えた情報から救急や当日受診が必要な可能性があれば、質問への回答を待たずに最初の一文で伝えてください。それ以外の点で情報が足りなければ、最も重要な質問を3〜5個先に聞き、私の回答を待ってから続けてください。',
     '考えられる原因を可能性の高い順に挙げ（関節、神経、内臓など筋肉以外も含む）、それぞれ支持する点・否定する点を説明してください。確定診断はしないでください。',
     '主要な診療ガイドライン（NICE、JOSPT、WHOなど）に基づくセルフケアの計画を示してください：各運動のポイント、回数、頻度、進め方、日常生活での工夫。',
     '避けるべきこと、運動の強さが適切かどうかの判断方法を教えてください。',
@@ -119,6 +123,12 @@ const ANSWER_RULES: LList = {
     '私が18歳未満または妊娠中の場合は、子どもや妊娠中向けのより慎重な基準で答えてください。',
     'この文章と同じ言語で答えてください。',
   ],
+};
+
+const GATED_RULE = {
+  zh: '因为我勾选了需要立即急救或当天就医的危险信号：在医生评估之前，不要给我练习方案或替代就医的居家处理；只说明就医前需要注意什么，以及症状加重时该怎么办。',
+  en: 'Because I ticked a warning sign that needs emergency or same-day care: do not give me an exercise plan or home care in place of being seen before a doctor has assessed me; only tell me what to watch out for before I am seen and what to do if symptoms get worse.',
+  ja: '救急または当日受診が必要な危険なサインにチェックしたため、医師の診察を受けるまでは運動の計画や受診の代わりになるセルフケアは示さず、受診までに気をつけることと、症状が悪化したときにどうするかだけを伝えてください。',
 };
 
 export function buildPrompt(p: PromptInput): string {
@@ -135,6 +145,7 @@ export function buildPrompt(p: PromptInput): string {
   lines.push(`- ${T.age[l]}${sep}${p.age ?? T.unknown[l]}`);
   if (p.emergency) lines.push(`- ${T.flagsEmergency[l]}`);
   else if (p.sameDay) lines.push(`- ${T.flagsSameDay[l]}`);
+  else if (p.urgent) lines.push(`- ${T.flagsUrgent[l]}`);
   if (p.flags === null) lines.push(`- ${T.flagsSkipped[l]}`);
   else if (p.flags.length === 0) lines.push(`- ${T.flagsNone[l]}`);
   else {
@@ -145,7 +156,8 @@ export function buildPrompt(p: PromptInput): string {
   lines.push('', T.extra[l]);
   EXTRA_FIELDS[l].forEach(f => lines.push(`- ${f}`));
   lines.push('', T.answer[l]);
-  ANSWER_RULES[l].forEach((r, i) => lines.push(`${i + 1}. ${r}`));
+  const rules = p.emergency || p.sameDay ? [...ANSWER_RULES[l].slice(0, 2), GATED_RULE[l], ...ANSWER_RULES[l].slice(4)] : ANSWER_RULES[l];
+  rules.forEach((r, i) => lines.push(`${i + 1}. ${r}`));
   return lines.join('\n');
 }
 

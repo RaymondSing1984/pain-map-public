@@ -67,6 +67,25 @@ describe('独立审核采纳项', () => {
     expect(buildPrompt(base)).not.toContain('当天就医的危险信号');
   });
 
+  it('AI 提示词：急救或当天就医项不再要练习方案；先说就医再提问；尽快就医项写入提示词', () => {
+    for (const lang of LANGS) {
+      const base = { lang, areas: ['X'], flags: ['x'], muscles: [] };
+      const plain = buildPrompt(base);
+      for (const gated of [buildPrompt({ ...base, emergency: true }), buildPrompt({ ...base, sameDay: true })]) {
+        expect(gated.split('\n').filter(l => /^\d+\. /.test(l)).length).toBe(plain.split('\n').filter(l => /^\d+\. /.test(l)).length - 1);
+      }
+      expect(buildPrompt({ ...base, urgent: true })).not.toBe(plain);
+      expect(buildPrompt({ ...base, sameDay: true, urgent: true })).toBe(buildPrompt({ ...base, sameDay: true }));
+    }
+    const zh = { lang: 'zh' as const, areas: ['X'], flags: ['x'], muscles: [] };
+    expect(buildPrompt(zh)).toContain('不要等我回答问题');
+    // 一般情况仍要练习次数和频率（产品方 2026-10-22 决定）；勾选当天就医项时不要
+    expect(buildPrompt(zh)).toContain('次数、频率');
+    expect(buildPrompt({ ...zh, sameDay: true })).toContain('在医生评估之前，不要给我练习方案');
+    expect(buildPrompt({ ...zh, sameDay: true })).not.toContain('次数、频率');
+    expect(buildPrompt({ ...zh, urgent: true })).toContain('需要尽快（几天内）就医');
+  });
+
   it('L-05 重新确认提示不再只指引不存在的按钮', () => {
     expect(UI.flagsChanged.zh).toContain('都不符合就点“以上都没有”');
     expect(UI.flagsChanged.en).toContain('if none apply');

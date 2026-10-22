@@ -66,9 +66,9 @@ export const REGIONS: Region[] = [
     "cardiacExertion"
   ],
   "notMuscle": {
-    "zh": "颈前不适可能与淋巴结肿大或甲状腺肿等有关。颈侧肿块约 2 周不消、变大、硬且不活动，或令人担心时请就医。",
-    "en": "Front-of-neck discomfort may involve swollen glands or a goitre. Seek care for a neck swelling persisting about 2 weeks, growing, hard and fixed, or otherwise concerning.",
-    "ja": "首の前の不調にはリンパ節の腫れや甲状腺腫などが関係する場合があります。首の腫れが約2週間引かない、大きくなる、硬く動かない、心配な場合は受診してください。"
+    "zh": "颈前不适可能与淋巴结肿大或甲状腺肿等有关。颈部肿块越来越大、1–2 周仍不消，摸起来硬或推不动，或令人担心时请就医。",
+    "en": "Front-of-neck discomfort may involve swollen glands or a goitre. Seek care for a neck swelling that is growing, has not gone down after 1–2 weeks, feels hard or does not move when pressed, or is otherwise concerning.",
+    "ja": "首の前の不調にはリンパ節の腫れや甲状腺腫などが関係する場合があります。首の腫れが大きくなる、1〜2週間たっても引かない、硬い・押しても動かない、心配な場合は受診してください。"
   }
 },
   {
@@ -215,8 +215,8 @@ export const REGIONS: Region[] = [
   ],
   "notMuscle": {
     "zh": "手部疼痛有多种可能原因：拇指、食指、中指麻木且夜间加重，常见于腕管综合征（夜间佩戴手腕中立位支具有帮助）；手腕拇指一侧疼痛可能是腱鞘炎；手指关节疼痛僵硬可能是关节炎；手指弯曲时卡住是“扳机指”。",
-    "en": "Hand pain is usually not a muscle problem. Numbness in the thumb, index and middle fingers that is worse at night is typical of carpal tunnel syndrome (a wrist splint worn at night helps). Pain on the thumb side of the wrist may be tendon inflammation (De Quervain's). Painful, stiff finger joints may be arthritis, and a finger that catches when bending is \"trigger finger\".",
-    "ja": "手の痛みは筋肉の問題でないことが多いです。親指・人差し指・中指のしびれが夜に悪化するのは手根管症候群の典型（夜間の手首装具が有効）。手首の親指側の痛みは腱鞘炎（ドケルバン病）、指の関節の痛みやこわばりは関節炎、指を曲げると引っかかるのは「ばね指」のことがあります。"
+    "en": "Hand pain has many possible causes. Numbness in the thumb, index and middle fingers that is worse at night is typical of carpal tunnel syndrome (a wrist splint worn at night helps). Pain on the thumb side of the wrist may be tendon inflammation (De Quervain's). Painful, stiff finger joints may be arthritis, and a finger that catches when bending is \"trigger finger\".",
+    "ja": "手の痛みにはさまざまな原因があります。親指・人差し指・中指のしびれが夜に悪化するのは手根管症候群の典型（夜間の手首装具が有効）。手首の親指側の痛みは腱鞘炎（ドケルバン病）、指の関節の痛みやこわばりは関節炎、指を曲げると引っかかるのは「ばね指」のことがあります。"
   },
   "muscleMappingNote": {
     "zh": "目前没有足够的公开网页依据，将手部痛点对应到特定肌肉。本页保留非肌肉原因和危险信号资料，不据此推荐肌肉练习。",

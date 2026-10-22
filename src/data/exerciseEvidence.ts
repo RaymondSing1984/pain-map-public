@@ -580,7 +580,7 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "support": "partial",
         "source": "cuh-shoulder-strength",
         "locator": "Exercise 1",
-        "quote": "Sit tall, gently pull your shoulder blades back and down.",
+        "quote": "Sit tall, gently pull your shoulder blades back and down. Hold for 10 seconds",
         "note": {
           "zh": "来源给出一般病症或动作资料；不据此确定疼痛组织、个人适应证或训练量。",
           "en": "The source provides general condition or exercise information, not an identification of painful tissue, individual suitability or dose.",
@@ -1198,6 +1198,12 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "support": "direct",
         "source": "aaos-prog-spine",
         "locator": "6. Bird Dog",
+        "quote": "Tighten the muscles in your buttocks and thigh, and hold this position for 15 seconds."
+      },
+      {
+        "support": "direct",
+        "source": "aaos-prog-spine",
+        "locator": "6. Bird Dog",
         "quote": "Keep your stomach muscles tight and your back flat to stay balanced."
       }
     ],
@@ -1264,6 +1270,12 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "source": "aaos-prog-spine",
         "locator": "9. Hip Bridge",
         "quote": "lift your pelvis so that your body is in a straight line from your shoulders to your knees"
+      },
+      {
+        "support": "direct",
+        "source": "aaos-prog-spine",
+        "locator": "9. Hip Bridge",
+        "quote": "Hold this position for 15 seconds."
       },
       {
         "support": "direct",
@@ -1632,6 +1644,12 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "source": "aaos-prog-knee",
         "locator": "8. Straight-Leg Raises",
         "quote": "Tighten the thigh muscle of your affected leg and slowly raise it 6 to 10 inches off the floor."
+      },
+      {
+        "support": "direct",
+        "source": "aaos-prog-knee",
+        "locator": "8. Straight-Leg Raises",
+        "quote": "Hold this position for 5 seconds and then relax and bring your leg to the floor."
       }
     ],
     "dose": [
@@ -1807,9 +1825,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "Abstract – Methods",
         "quote": "after 12 weeks of eccentric training",
         "note": {
-          "zh": "“约 12 周”来自这项针对慢性中段跟腱病离心训练的试验；15 次 × 3 组也是该方案，但摘要未写出组次。",
-          "en": "\"About 12 weeks\" comes from this trial of eccentric training for chronic midportion Achilles tendinosis; 15 × 3 sets is also its protocol, but the abstract does not state the sets.",
-          "ja": "「約12週」は慢性の中央部アキレス腱症に対する遠心性訓練の試験によります。15回×3セットも同試験の方法ですが、抄録にはセット数の記載がありません。"
+          "zh": "12 周来自这项慢性跟腱病离心训练的小型试验，只作为研究背景，不作为本页的训练量；该方案是在台阶上做离心下放，与本卡片的平地提踵不同。",
+          "en": "The 12 weeks come from this small trial of eccentric training for chronic Achilles tendinosis. It is study background, not a dose on this page; the trial used eccentric lowering, which differs from the level-ground heel raise on this card.",
+          "ja": "12週は慢性アキレス腱症に対する遠心性訓練の小規模試験によるもので、研究の背景として示すだけで、このページの運動量ではありません。試験の方法は遠心性に下ろす運動で、このカードの平地でのかかと上げとは異なります。"
         }
       }
     ],

@@ -1410,6 +1410,41 @@ export const SOURCES: EvidenceSource[] = [
   },
   {
     "kind": "web",
+    "id": "kenhub-deltoid",
+    "title": "Deltoid muscle",
+    "publisher": "Kenhub",
+    "url": "https://www.kenhub.com/en/library/anatomy/the-deltoid-muscle"
+  },
+  {
+    "kind": "web",
+    "id": "kenhub-triceps",
+    "title": "Triceps brachii muscle",
+    "publisher": "Kenhub",
+    "url": "https://www.kenhub.com/en/library/anatomy/triceps-brachii-muscle"
+  },
+  {
+    "kind": "web",
+    "id": "kenhub-latissimus",
+    "title": "Latissimus dorsi muscle",
+    "publisher": "Kenhub",
+    "url": "https://www.kenhub.com/en/library/anatomy/latissimus-dorsi-muscle"
+  },
+  {
+    "kind": "web",
+    "id": "kenhub-gastrocnemius",
+    "title": "Gastrocnemius muscle",
+    "publisher": "Kenhub",
+    "url": "https://www.kenhub.com/en/library/anatomy/gastrocnemius-muscle"
+  },
+  {
+    "kind": "web",
+    "id": "kenhub-fibularis",
+    "title": "Fibularis (peroneus) longus muscle",
+    "publisher": "Kenhub",
+    "url": "https://www.kenhub.com/en/library/anatomy/peroneus-longus-muscle"
+  },
+  {
+    "kind": "web",
     "id": "glos-fight-bite",
     "title": "Fight Bite Injury",
     "publisher": "Gloucestershire Hospitals NHS Foundation Trust",
@@ -1598,15 +1633,22 @@ export const GUIDANCE_EVIDENCE: Record<GuidanceGroupId, Citation[][]> = {
         }
       },
       {
-        "support": "partial",
+        "support": "direct",
         "source": "nhs-shoulder",
-        "locator": "Symptoms and possible causes of shoulder pain",
-        "quote": "Pain and stiffness that does not go away over months or years",
-        "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
-        }
+        "locator": "Non-urgent advice: See a GP if",
+        "quote": "it's very difficult to move your arm or shoulder"
+      },
+      {
+        "support": "direct",
+        "source": "nhs-shoulder",
+        "locator": "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if",
+        "quote": "you have sudden or very bad shoulder pain"
+      },
+      {
+        "support": "direct",
+        "source": "nhs-shoulder",
+        "locator": "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if",
+        "quote": "your arm or shoulder has changed shape or is badly swollen"
       }
     ]
   ],

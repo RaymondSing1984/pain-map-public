@@ -61,9 +61,9 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "locator": "Standard workstation setup",
           "quote": "Relax your shoulders",
           "note": {
-            "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-            "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-            "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+            "zh": "HSE 建议办公时放松肩膀；把肩膀一直绷紧列为可能的诱因是本项目据此的说法，不能据此确定疼痛来自斜方肌。",
+            "en": "HSE advises relaxing the shoulders at the workstation; listing tense shoulders as a possible cause is this project’s wording and does not identify trapezius as the source of pain.",
+            "ja": "HSE はデスク作業で肩の力を抜くよう勧めています。肩がこわばったままでいることを原因として挙げたのは本プロジェクトの表現で、僧帽筋が痛みの原因とは判断できません。"
           }
         }
       ]
@@ -234,6 +234,14 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "source": "nhs-neck",
           "locator": "What can cause neck pain",
           "quote": "an injury – for example, whiplash from a traffic accident or fall"
+        },
+        {
+          "support": "none",
+          "note": {
+            "zh": "“长期咳嗽”是本项目的补充，所引来源没有写到；咳嗽超过 3 周请按卡片上的提示就医。",
+            "en": "\"A long-lasting cough\" is this project’s addition and is not in the cited source; see a doctor about a cough lasting more than 3 weeks, as the card advises.",
+            "ja": "「長引くせき」は本プロジェクトの補足で、引用した出典には書かれていません。3週間以上続くせきはカードの案内のとおり受診してください。"
+          }
         }
       ]
     ],
@@ -261,13 +269,24 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
     "where": [
       {
         "support": "partial",
-        "source": "ostax-head-neck",
-        "locator": "Muscles That Move the Head",
-        "quote": "The scalene muscles include the anterior scalene muscle",
+        "source": "cc-neck-anatomy",
+        "locator": "Scalene muscles",
+        "quote": "Your scalene muscles move your first two ribs up and down",
         "note": {
-          "zh": "OpenStax 介绍斜角肌分前、中、后三束；“从颈椎到第 1、2 肋”未在此句写出。",
-          "en": "OpenStax describes the anterior, middle and posterior scalenes; attachment to the first and second ribs is not in this sentence.",
-          "ja": "OpenStax は前・中・後斜角筋を説明していますが、第1・2肋骨への付着はこの文にありません。"
+          "zh": "Cleveland Clinic 说明斜角肌带动第 1、2 肋，部分支持“连到第一、二肋骨”；“两侧较深处”和具体起止点未逐字写出。",
+          "en": "Cleveland Clinic says the scalenes move the first two ribs, partly supporting “to the first and second ribs”; “deep in the sides of the neck” and the exact attachments are not stated word for word.",
+          "ja": "Cleveland Clinic は斜角筋が第1・2肋骨を動かすと説明しており、「第1・第2肋骨につながる」を部分的に支持します。「首の両横の深いところ」や付着部は逐語的には示していません。"
+        }
+      },
+      {
+        "support": "partial",
+        "source": "cc-neck-anatomy",
+        "locator": "Scalene muscles",
+        "quote": "They also help move your head and stabilize the bones in your neck",
+        "note": {
+          "zh": "同段下一句说明斜角肌还帮助稳定颈椎，部分支持“从颈椎”这一端。",
+          "en": "The next sentence says the scalenes also help stabilise the neck bones, partly supporting the “from the neck bones” end.",
+          "ja": "同じ段落の次の文は斜角筋が首の骨の安定にも関わると説明しており、「首の骨から」の部分を部分的に支持します。"
         }
       }
     ],
@@ -366,9 +385,9 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
       [
         {
           "support": "direct",
-          "source": "nhs-teeth-grinding",
-          "locator": "Causes of teeth grinding",
-          "quote": "stress and anxiety – this is the most common cause of teeth grinding"
+          "source": "nhs-tth",
+          "locator": "Causes of tension headaches",
+          "quote": "stress"
         },
         {
           "support": "direct",
@@ -1023,14 +1042,6 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "locator": "How to handle and lift loads",
           "quote": "Keep the load close to your waist for as long as possible while lifting."
         }
-      ],
-      [
-        {
-          "support": "direct",
-          "source": "nhs-running-injuries",
-          "locator": "Tips for preventing injury",
-          "quote": "Do not be tempted to increase the intensity or distance of your running too quickly."
-        }
       ]
     ],
     "avoid": [
@@ -1053,13 +1064,24 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
     "where": [
       {
         "support": "partial",
+        "source": "kenhub-triceps",
+        "locator": "Introduction",
+        "quote": "It represents the only constituent of the posterior muscle group of the arm, spanning almost the entire length of the humerus.",
+        "note": {
+          "zh": "Kenhub 说明肱三头肌是上臂后群唯一的肌肉，几乎贯穿整个肱骨，支持“上臂后侧”。",
+          "en": "Kenhub says the triceps is the only muscle of the posterior group of the arm and spans almost the whole humerus, supporting “the back of the upper arm”.",
+          "ja": "Kenhub は上腕三頭筋が上腕後面の筋群の唯一の筋で、上腕骨のほぼ全長にわたると説明しており、「上腕の後ろ側」を支持します。"
+        }
+      },
+      {
+        "support": "partial",
         "source": "ostax-upper-limb",
         "locator": "Muscles That Move the Forearm",
         "quote": "The extensors are the triceps brachii and anconeus",
         "note": {
-          "zh": "OpenStax 开放教材给出起止点或位置；本项目的通俗体表描述（如“摸得到、看得见”）未逐字对应。",
-          "en": "The OpenStax open textbook gives the attachments or position; this project’s everyday surface descriptions are not word for word.",
-          "ja": "OpenStax の公開教科書は起始・停止や位置を示しています。本プロジェクトの体表の説明は逐語的ではありません。"
+          "zh": "OpenStax 说明肱三头肌是伸肘的肌肉，支持“伸直手肘时收缩”；这句没有写位置。",
+          "en": "OpenStax names the triceps as an elbow extensor, supporting “it works when you straighten the elbow”; the sentence does not give its position.",
+          "ja": "OpenStax は上腕三頭筋をひじを伸ばす筋として挙げており、「ひじを伸ばすときに働く」を支持します。この文は位置を示していません。"
         }
       }
     ],
@@ -1226,7 +1248,7 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "support": "direct",
           "source": "hse-handling",
           "locator": "How to handle and lift loads",
-          "quote": "Keep the load close to your waist for as long as possible while lifting."
+          "quote": "using both hands, lifting a load in front of and close to your body"
         }
       ]
     ],
@@ -1416,11 +1438,16 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
       ],
       [
         {
-          "support": "direct",
+          "support": "partial",
           "source": "nice-ng59",
           "locator": "Recommendation 1.2.1",
           "anchor": "ng59-1_2_1",
-          "quote": "encouragement to continue with normal activities"
+          "quote": "encouragement to continue with normal activities",
+          "note": {
+            "zh": "NICE 建议鼓励继续正常活动；“疼痛不一定代表损伤”是本项目对此的通俗说法，只适用于没有危险信号的一般腰痛。",
+            "en": "NICE recommends encouraging people to continue normal activities; \"hurt does not always mean harm\" is this project’s plain-language summary and applies only to ordinary back pain without warning signs.",
+            "ja": "NICE は普段の活動を続けるよう勧めています。「痛み＝損傷とは限らない」は本プロジェクトのわかりやすい言い換えで、危険なサインのない一般的な腰痛にのみ当てはまります。"
+          }
         }
       ],
       [
@@ -1486,10 +1513,15 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
       ],
       [
         {
-          "support": "direct",
+          "support": "partial",
           "source": "hse-handling",
           "locator": "How to handle and lift loads",
-          "quote": "Keep the load close to your waist for as long as possible while lifting."
+          "quote": "Avoid twisting your back or leaning sideways especially while your back is bent.",
+          "note": {
+            "zh": "HSE 示范用双手在身前、贴近身体搬抬，并避免身体侧倾；把单手或单侧提重物列为诱因或应避免的情况，是本项目据此的推断。",
+            "en": "HSE shows lifting with both hands, in front of and close to the body, and avoiding leaning sideways; treating one-handed or one-sided carrying as a cause or something to avoid is this project’s inference from that.",
+            "ja": "HSE は両手で体の前・近くで持ち上げ、体を横に傾けないことを示しています。片手・片側で重い物を持つことを原因や避けることとして挙げたのは、本プロジェクトの推論です。"
+          }
         }
       ]
     ],
@@ -1499,17 +1531,22 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "support": "direct",
           "source": "hse-handling",
           "locator": "How to handle and lift loads",
-          "quote": "Keep the load close to your waist for as long as possible while lifting."
+          "quote": "using both hands, lifting a load in front of and close to your body"
         }
       ]
     ],
     "avoid": [
       [
         {
-          "support": "direct",
+          "support": "partial",
           "source": "hse-handling",
           "locator": "How to handle and lift loads",
-          "quote": "Keep the load close to your waist for as long as possible while lifting."
+          "quote": "using both hands, lifting a load in front of and close to your body",
+          "note": {
+            "zh": "HSE 示范用双手在身前、贴近身体搬抬，并避免身体侧倾；把单手或单侧提重物列为诱因或应避免的情况，是本项目据此的推断。",
+            "en": "HSE shows lifting with both hands, in front of and close to the body, and avoiding leaning sideways; treating one-handed or one-sided carrying as a cause or something to avoid is this project’s inference from that.",
+            "ja": "HSE は両手で体の前・近くで持ち上げ、体を横に傾けないことを示しています。片手・片側で重い物を持つことを原因や避けることとして挙げたのは、本プロジェクトの推論です。"
+          }
         }
       ]
     ]
@@ -1652,7 +1689,7 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
         "support": "partial",
         "source": "doha-2015",
         "quote": "Iliopsoas-related groin pain Iliopsoas tenderness",
-        "locator": "Patient information",
+        "locator": "Defined clinical entities for groin pain",
         "note": {
           "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
           "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
@@ -1840,9 +1877,15 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
       [
         {
           "support": "direct",
-          "source": "nhs-running-injuries",
-          "locator": "Tips for preventing injury",
-          "quote": "Do not be tempted to increase the intensity or distance of your running too quickly."
+          "source": "aaos-itb",
+          "locator": "Risk Factors",
+          "quote": "Sudden increase in volume and intensity of training"
+        },
+        {
+          "support": "direct",
+          "source": "aaos-itb",
+          "locator": "Risk Factors",
+          "quote": "Running on training surfaces that are not flat"
         }
       ],
       [
@@ -1866,6 +1909,17 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "source": "nhs-running-injuries",
           "locator": "Tips for preventing injury",
           "quote": "Do not be tempted to increase the intensity or distance of your running too quickly."
+        },
+        {
+          "support": "partial",
+          "source": "aaos-itb",
+          "locator": "Risk Factors",
+          "quote": "Running on training surfaces that are not flat",
+          "note": {
+            "zh": "AAOS 把在不平的路面上跑列为髂胫束综合征的风险因素；“暂时避开”是本项目据此的建议。",
+            "en": "AAOS lists running on surfaces that are not flat as a risk factor for IT band syndrome; \"avoid them for a while\" is this project’s advice based on that.",
+            "ja": "AAOS は平らでない路面でのランニングを腸脛靱帯炎の危険因子に挙げています。「しばらく避ける」は本プロジェクトがそこから導いた助言です。"
+          }
         }
       ],
       [
@@ -2096,7 +2150,7 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
         "support": "partial",
         "source": "doha-2015",
         "quote": "Adductor tenderness AND pain on resisted adduction testing",
-        "locator": "Patient information",
+        "locator": "Defined clinical entities for groin pain",
         "note": {
           "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
           "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
@@ -2289,7 +2343,7 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
       {
         "support": "partial",
         "source": "ostax-lower-limb",
-        "locator": "Figure 11.33 caption",
+        "locator": "Muscles That Move the Feet and Toes",
         "quote": "a long and thick muscle on the lateral surface of the tibia",
         "note": {
           "zh": "OpenStax 开放教材给出起止点或位置；本项目的通俗体表描述（如“摸得到、看得见”）未逐字对应。",
@@ -2401,7 +2455,7 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "support": "direct",
           "source": "aaos-ankle",
           "locator": "Risk Factors",
-          "quote": "Walking, working, or exercising on an uneven surface"
+          "quote": "A previous ankle sprain, which increases the risk of a repeat sprain"
         }
       ]
     ],
@@ -2489,6 +2543,12 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "source": "nhs-plantar",
           "locator": "Common causes of plantar fasciitis",
           "quote": "wear shoes with poor cushioning or support"
+        },
+        {
+          "support": "direct",
+          "source": "aaos-plantar",
+          "locator": "Cause",
+          "quote": "Anatomy (flat feet or a high arch)"
         }
       ]
     ],

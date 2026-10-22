@@ -232,6 +232,7 @@ export function TriageFlow() {
     flags: flagAnswer.kind === 'unanswered' ? null : checkedFlags.map(f => t(f.text)),
     emergency: hasEmergency,
     sameDay: hasSameDay,
+    urgent: checkedFlags.some(f => f.level === 'urgent'),
     muscles: muscleNames,
   });
 

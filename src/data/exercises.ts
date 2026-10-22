@@ -192,15 +192,15 @@ export const EXERCISES: Exercise[] = [
   },
   "steps": {
     "zh": [
-      "坐直，轻轻把两侧肩胛骨向后靠拢。",
+      "坐直，轻轻把两侧肩胛骨向后、向下收。",
       "保持约 10 秒后放松，这是所引 CUH 讲义的动作示例。"
     ],
     "en": [
-      "Sit upright and gently draw the shoulder blades backwards together.",
+      "Sit upright and gently draw the shoulder blades back and down.",
       "Hold about 10 seconds then relax, following the cited CUH example."
     ],
     "ja": [
-      "背すじを伸ばし、肩甲骨を軽く後ろへ寄せます。",
+      "背すじを伸ばし、肩甲骨を軽く後ろ・下へ引きます。",
       "引用したCUHの例に従い、約10秒保ってから力を抜きます。"
     ]
   },
@@ -496,17 +496,17 @@ export const EXERCISES: Exercise[] = [
     "zh": [
       "前臂放在桌上，手伸出桌边，掌心朝上，手拿一个装水的瓶子。",
       "用另一只手帮忙把手腕向上卷起。",
-      "再单手用 3–4 秒慢慢放下。"
+      "再不用另一只手帮忙，单手控制着慢慢放下。"
     ],
     "en": [
       "Rest your forearm on a table with the hand over the edge, palm up, holding a water bottle.",
       "Curl the wrist up with help from the other hand.",
-      "Lower it slowly over 3–4 seconds on its own."
+      "Then lower it slowly and with control, without help from the other hand."
     ],
     "ja": [
       "前腕を机に置き、手を机の端から出して手のひらを上に向け、水入りペットボトルを持ちます。",
       "反対の手で補助して手首を巻き上げます。",
-      "3〜4秒かけて片手でゆっくり下ろします。"
+      "反対の手を離し、片手で動きを制御しながらゆっくり下ろします。"
     ]
   },
   "dose": {
@@ -706,19 +706,19 @@ export const EXERCISES: Exercise[] = [
     "zh": [
       "双手双膝撑地，背部保持平直。",
       "慢慢向前伸出右手，同时向后伸出左腿，与身体成一直线。",
-      "保持 5 秒，躯干不要晃动、腰不要下塌。",
+      "保持住（AAOS 示例为 15 秒，做不到就缩短），躯干不要晃动、腰不要下塌。",
       "回到起始位，换对侧。"
     ],
     "en": [
       "Get on your hands and knees with a flat back.",
       "Slowly reach your right arm forward and your left leg back until they are in line with your body.",
-      "Hold 5 seconds without twisting or letting your low back sag.",
+      "Hold the position (15 seconds in the AAOS example; shorten it if you cannot) without twisting or letting your low back sag.",
       "Return and switch sides."
     ],
     "ja": [
       "四つ這いになり背中をまっすぐに保ちます。",
       "右腕を前に、左脚を後ろにゆっくり伸ばし、体と一直線にします。",
-      "体をねじらず、腰を反らさずに5秒キープ。",
+      "体をねじらず、腰を反らさずにキープします（AAOSの例は15秒。難しければ短くします）。",
       "戻して反対側も行います。"
     ]
   },
@@ -774,19 +774,19 @@ export const EXERCISES: Exercise[] = [
     "zh": [
       "仰卧，双膝弯曲，双脚与髋同宽平放。",
       "收紧臀部，把臀部抬起，使肩、髋、膝成一直线。",
-      "保持 3–5 秒，慢慢放下。",
+      "保持住（AAOS 示例为 15 秒，做不到就缩短），再慢慢放下。",
       "不要过度挺腰。"
     ],
     "en": [
       "Lie on your back, knees bent, feet flat and hip-width apart.",
       "Squeeze your buttocks and lift your hips until shoulders, hips and knees are in a line.",
-      "Hold 3–5 seconds and lower slowly.",
+      "Hold the position (15 seconds in the AAOS example; shorten it if you cannot), then lower slowly.",
       "Do not over-arch your low back."
     ],
     "ja": [
       "仰向けでひざを立て、足は腰幅にします。",
       "お尻を締めて持ち上げ、肩・腰・ひざを一直線にします。",
-      "3〜5秒キープしてゆっくり下ろします。",
+      "キープしてからゆっくり下ろします（AAOSの例は15秒。難しければ短くします）。",
       "腰を反らしすぎないように。"
     ]
   },
@@ -1125,19 +1125,19 @@ export const EXERCISES: Exercise[] = [
     "zh": [
       "仰卧，一条腿弯曲踩地，另一条腿伸直。",
       "绷紧伸直腿的大腿前侧，把膝盖压直、脚尖勾起。",
-      "把这条腿抬高到与弯曲腿的膝盖同高（约 30 厘米），保持 3 秒。",
+      "把这条腿慢慢抬离地面约 15–25 厘米（AAOS 示例为 6–10 英寸），保持 5 秒。",
       "慢慢放下。"
     ],
     "en": [
       "Lie on your back with one knee bent and the other leg straight.",
       "Tighten the front of the straight thigh so the knee is fully straight, toes pulled up.",
-      "Lift that leg to the height of the bent knee (about 30 cm) and hold 3 seconds.",
+      "Slowly raise that leg about 6 to 10 inches (15–25 cm) off the floor, as in the AAOS example, and hold 5 seconds.",
       "Lower slowly."
     ],
     "ja": [
       "仰向けになり、片ひざを立て、もう一方の脚はまっすぐ伸ばします。",
       "伸ばした脚の太ももの前に力を入れてひざを伸ばし、つま先を上に向けます。",
-      "その脚を立てたひざの高さ（約30cm）まで上げて3秒キープ。",
+      "その脚を床から約15〜25cm（AAOSの例は6〜10インチ）ゆっくり上げて5秒キープ。",
       "ゆっくり下ろします。"
     ]
   },
@@ -1204,7 +1204,7 @@ export const EXERCISES: Exercise[] = [
     ],
     "ja": [
       "壁に向かって立ち、両手を壁につけ、片足を前、片足を後ろに置きます。",
-      "後ろ脚のひざを伸ばし、かかとを床につけ、つま先は前に向けます。",
+      "後ろ脚のひざを伸ばし、かかとを床につけ、つま先はAAOSの例のように少し内側に向けます。",
       "ゆっくり体を前に傾け、後ろ脚のふくらはぎが伸びるのを感じます。"
     ]
   },
@@ -1283,9 +1283,9 @@ export const EXERCISES: Exercise[] = [
     ]
   },
   "dose": {
-    "zh": "15 次 × 3 组，每天或隔天；跟腱问题通常需坚持 12 周",
-    "en": "15 repetitions × 3 sets, daily or every other day; Achilles problems usually need about 12 weeks",
-    "ja": "15回×3セット、毎日または1日おき。アキレス腱の問題は通常12週ほど続ける"
+    "zh": "本页不提供统一次数、组数或频率。一项慢性跟腱病研究采用了 12 周的离心训练，这不是所有小腿或跟腱问题的统一方案；请按医生或物理治疗师的个别建议确定训练量。",
+    "en": "No universal repetitions, sets or frequency are provided here. A study of chronic Achilles tendinopathy used 12 weeks of eccentric training; that is not a universal plan for all calf or Achilles problems. Use individual advice from your doctor or physiotherapist.",
+    "ja": "一律の回数・セット数・頻度は示していません。慢性のアキレス腱症の研究では遠心性運動を12週間行いましたが、すべてのふくらはぎやアキレス腱の問題に共通の計画ではありません。医師・理学療法士の個別の助言に従って運動量を決めてください。"
   },
   "caution": {
     "zh": "练习若使症状加重、引起新的疼痛或让你感觉不适，请停止，并按危险信号提示寻求医疗帮助。",

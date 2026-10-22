@@ -27,15 +27,15 @@ export const MUSCLES: Muscle[] = [
   "causes": {
     "zh": [
       "NHS 颈痛资料列出不良姿势，例如长时间坐在桌前。",
-      "办公时放松肩膀。"
+      "办公时肩膀一直绷紧、没有放松。"
     ],
     "en": [
       "NHS neck-pain information lists poor posture, for example sitting at a desk for a long time.",
-      "Relax your shoulders at your workstation."
+      "Keeping the shoulders tense rather than relaxed at the workstation."
     ],
     "ja": [
       "NHSの首の痛みの資料には、長時間机に向かうなどの不良姿勢が挙げられています。",
-      "デスク作業では肩の力を抜きます。"
+      "デスク作業中に肩の力が抜けず、こわばったままでいる。"
     ]
   },
   "exercises": [
@@ -408,17 +408,17 @@ export const MUSCLES: Muscle[] = [
     "zh": [
       "咬牙、磨牙",
       "精神压力",
-      "长时间张大嘴（如看牙）、嚼口香糖"
+      "经常嚼口香糖或咬笔帽"
     ],
     "en": [
       "Clenching or grinding the teeth",
       "Stress",
-      "Keeping the mouth wide open for long (e.g. dental work), chewing gum"
+      "Often chewing gum or pen tops"
     ],
     "ja": [
       "食いしばり、歯ぎしり",
       "ストレス",
-      "歯科治療などで長時間口を大きく開ける、ガムを噛む"
+      "ガムやペンのキャップをよく噛む"
     ]
   },
   "exercises": [
@@ -441,13 +441,13 @@ export const MUSCLES: Muscle[] = [
   },
   "avoid": {
     "zh": [
-      "嚼口香糖、咬指甲、用手托腮"
+      "嚼口香糖、咬笔帽、咬指甲"
     ],
     "en": [
-      "Chewing gum, biting nails, resting your chin on your hand"
+      "Chewing gum or pen tops, biting nails"
     ],
     "ja": [
-      "ガム、爪かみ、頬づえ"
+      "ガムやペンのキャップを噛む、爪かみ"
     ]
   }
 },
@@ -766,16 +766,13 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "提物时贴近身体",
-      "避免跑步的强度或距离增加过快。"
+      "提物时贴近身体"
     ],
     "en": [
-      "Carry things close to your body",
-      "Avoid increasing running intensity or distance too quickly."
+      "Carry things close to your body"
     ],
     "ja": [
-      "物は体の近くで持つ",
-      "走る強度や距離を急に増やさないでください。"
+      "物は体の近くで持つ"
     ]
   },
   "avoid": {
@@ -827,13 +824,13 @@ export const MUSCLES: Muscle[] = [
   },
   "avoid": {
     "zh": [
-      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。"
+      "运动前不热身，或肌肉疲劳时仍继续用力。"
     ],
     "en": [
-      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors."
+      "Exercising without warming up, or carrying on when the muscles are tired."
     ],
     "ja": [
-      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。"
+      "準備運動をせずに運動する、または筋肉が疲れているのに力を入れ続ける。"
     ]
   }
 },
@@ -878,15 +875,15 @@ export const MUSCLES: Muscle[] = [
   "tips": {
     "zh": [
       "可以短期使用前臂加压护带缓解疼痛",
-      "大多数人在一年内好转，循序渐进的力量训练帮助最大"
+      "通常休息后会好转，但有时持续一年以上；前臂力量训练有帮助"
     ],
     "en": [
       "A forearm counterforce strap may help pain in the short term",
-      "Most people recover within a year; gradual strengthening exercise helps most"
+      "It usually settles with rest but can sometimes last over a year; forearm strengthening exercises help"
     ],
     "ja": [
       "前腕のサポーター（テニス肘バンド）は短期的に痛みを和らげることがある",
-      "多くは1年以内に回復し、段階的な筋トレが最も役立つ"
+      "たいてい休めば良くなるが、1年以上続くこともある。前腕の筋トレが役立つ"
     ]
   },
   "avoid": {
@@ -939,13 +936,13 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "提袋子时把重量分散到两只手"
+      "搬提物品时用双手，并让物品贴近身体"
     ],
     "en": [
-      "Split heavy bags between both hands"
+      "Lift and carry with both hands, keeping the load close to your body"
     ],
     "ja": [
-      "重い荷物は両手に分けて持つ"
+      "物は両手で持ち、体の近くに寄せる"
     ]
   },
   "avoid": {
@@ -1043,13 +1040,13 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。"
+      "运动前先热身，肌肉疲劳时不要继续用力。"
     ],
     "en": [
-      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors."
+      "Warm up before exercise and do not keep pushing when the muscles are tired."
     ],
     "ja": [
-      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。"
+      "運動の前に準備運動をし、筋肉が疲れているときは力を入れ続けない。"
     ]
   },
   "avoid": {
@@ -1111,17 +1108,17 @@ export const MUSCLES: Muscle[] = [
   "tips": {
     "zh": [
       "保持日常活动比卧床恢复得更快",
-      "疼痛不等于损伤，适度活动是安全的",
+      "疼痛不一定代表损伤；没有危险信号时，适度活动是安全的",
       "如需止痛药，请按说明书或药师建议使用"
     ],
     "en": [
       "Staying active helps you recover faster than bed rest",
-      "Hurt does not equal harm — moderate activity is safe",
+      "Hurt does not always mean harm — without warning signs, moderate activity is safe",
       "If you need painkillers, follow the leaflet or a pharmacist's advice"
     ],
     "ja": [
       "普段の活動を続ける方が、寝ているより早く回復する",
-      "痛み＝損傷ではなく、適度に動くことは安全",
+      "痛み＝損傷とは限らず、危険なサインがなければ適度に動いても安全",
       "痛み止めを使うときは添付文書や薬剤師の指示に従う"
     ]
   },
@@ -1135,7 +1132,7 @@ export const MUSCLES: Muscle[] = [
       "Lifting heavy things while bent and twisted during a flare"
     ],
     "ja": [
-      "1〜2日以上寝たままでいる",
+      "長い時間寝たままでいる",
       "痛みが強い時期に前かがみ・ひねった姿勢で重い物を持つ"
     ]
   }
@@ -1165,15 +1162,15 @@ export const MUSCLES: Muscle[] = [
   "causes": {
     "zh": [
       "侧弯着搬东西",
-      "单手提重物"
+      "单手提重物、身体向一侧倾斜"
     ],
     "en": [
       "Lifting while bending sideways",
-      "Carrying heavy things in one hand"
+      "Carrying heavy things in one hand and leaning to one side"
     ],
     "ja": [
       "横に体を倒しながら物を持ち上げる",
-      "片手で重い物を持つ"
+      "片手で重い物を持ち、体が片側に傾く"
     ]
   },
   "exercises": [
@@ -1185,13 +1182,13 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "重物两手分提"
+      "搬提重物时用双手，物品贴近身体"
     ],
     "en": [
-      "Split heavy loads between both hands"
+      "Lift and carry heavy loads with both hands, close to your body"
     ],
     "ja": [
-      "重い物は両手に分けて持つ"
+      "重い物は両手で持ち、体の近くに寄せる"
     ]
   },
   "avoid": {
@@ -1302,13 +1299,13 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。"
+      "运动前先热身，肌肉疲劳时不要继续用力。"
     ],
     "en": [
-      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors."
+      "Warm up before exercise and do not keep pushing when the muscles are tired."
     ],
     "ja": [
-      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。"
+      "運動の前に準備運動をし、筋肉が疲れているときは力を入れ続けない。"
     ]
   },
   "avoid": {
@@ -1506,13 +1503,13 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "开车或久坐时每小时起身活动"
+      "开车或久坐时经常起身活动一下"
     ],
     "en": [
-      "Get up and move every hour when driving or sitting"
+      "Get up and move around regularly when driving or sitting"
     ],
     "ja": [
-      "運転や座りっぱなしのときは1時間ごとに体を動かす"
+      "運転や座りっぱなしのときは、こまめに立って体を動かす"
     ]
   },
   "avoid": {
@@ -1544,15 +1541,15 @@ export const MUSCLES: Muscle[] = [
   },
   "causes": {
     "zh": [
-      "跑量突然增加、下坡跑",
+      "训练量或强度突然增加，在倾斜或不平的路面上跑",
       "AAOS 髌股疼痛资料提及大腿前侧及髋外展、外旋肌的力量因素；这不是髂胫束疼痛的诊断标准。"
     ],
     "en": [
-      "A sudden increase in running, downhill running",
+      "A sudden increase in training volume or intensity, running on banked or uneven surfaces",
       "AAOS patellofemoral-pain information discusses quadriceps and hip abductor/external-rotator strength; this is not an IT-band-pain diagnostic criterion."
     ],
     "ja": [
-      "走行距離の急な増加、下り坂のランニング",
+      "練習量や強度の急な増加、傾いた・平らでない路面でのランニング",
       "AAOSの膝蓋大腿痛の資料は大腿四頭筋と股関節外転・外旋筋の筋力に触れていますが、腸脛靱帯の痛みの診断基準ではありません。"
     ]
   },
@@ -1563,15 +1560,15 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "暂时减少跑量、避开下坡，再逐步增加",
+      "暂时减少跑量、避开倾斜或不平的路面，再逐步增加",
       "髋部滑囊炎的医生可能安排增加髋部力量和柔韧性的练习。"
     ],
     "en": [
-      "Cut back running and avoid downhills for a while, then build back up gradually",
+      "Cut back running and avoid banked or uneven surfaces for a while, then build back up gradually",
       "A clinician treating hip bursitis may prescribe exercises to improve hip strength and flexibility."
     ],
     "ja": [
-      "しばらく走行距離を減らし下り坂を避け、少しずつ戻す",
+      "しばらく走行距離を減らし、傾いた・平らでない路面を避け、少しずつ戻す",
       "股関節滑液包炎では医師が股関節の筋力や柔軟性を高める運動を指示することがあります。"
     ]
   },
@@ -1634,15 +1631,15 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "髌股疼痛：髋部 + 大腿的力量训练是证据最充分的方法",
+      "髌股疼痛：共识推荐把髋部练习和膝部练习结合起来",
       "髌股疼痛可能在下肢负重活动时加重；活动安排应根据评估调整。"
     ],
     "en": [
-      "For kneecap pain, combined hip and thigh strengthening has the best evidence",
+      "For kneecap pain, a consensus statement recommends combining hip and knee exercises",
       "Patellofemoral pain can worsen during lower-limb loading; adapt activity after assessment."
     ],
     "ja": [
-      "膝のお皿まわりの痛みには、股関節＋太ももの筋トレが最も根拠のある方法",
+      "膝のお皿まわりの痛みには、股関節と膝の運動を組み合わせることが合意文書で勧められている",
       "膝蓋大腿痛は下肢に荷重する活動で悪化する場合があり、評価に応じて活動を調整します。"
     ]
   },
@@ -1764,13 +1761,13 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "内收肌力量训练对腹股沟痛有较好证据"
+      "一项研究支持对长期内收肌相关腹股沟痛的运动员采用主动训练；不能泛化到所有腹股沟痛"
     ],
     "en": [
-      "Adductor strengthening has good evidence for groin pain"
+      "A study supports active training for athletes with long-standing adductor-related groin pain; this does not apply to all groin pain"
     ],
     "ja": [
-      "内転筋の筋トレは足の付け根の痛みに対して根拠がある"
+      "長期の内転筋関連鼠径部痛のあるスポーツ選手には能動的トレーニングを支持する研究がある。すべての鼠径部痛には当てはまらない"
     ]
   },
   "avoid": {
@@ -1804,13 +1801,13 @@ export const MUSCLES: Muscle[] = [
   },
   "causes": {
     "zh": [
-      "跑步、爬坡"
+      "跑步强度或距离增加过快"
     ],
     "en": [
-      "Running and hills"
+      "Increasing running intensity or distance too quickly"
     ],
     "ja": [
-      "ランニング、坂道"
+      "走る強度や距離を急に増やす"
     ]
   },
   "exercises": [
@@ -1931,16 +1928,16 @@ export const MUSCLES: Muscle[] = [
   },
   "causes": {
     "zh": [
-      "跑量突然增加、在硬地面跑",
-      "下坡跑"
+      "久未运动后开始锻炼",
+      "在硬地面上跑跳"
     ],
     "en": [
-      "A sudden increase in running, running on hard surfaces",
-      "Downhill running"
+      "Starting exercise after not being active for some time",
+      "Running or jumping on hard surfaces"
     ],
     "ja": [
-      "走行距離の急な増加、硬い路面でのランニング",
-      "下り坂のランニング"
+      "しばらく運動していなかった後に運動を始める",
+      "硬い路面で走る・跳ぶ"
     ]
   },
   "exercises": [
@@ -1998,15 +1995,15 @@ export const MUSCLES: Muscle[] = [
   "causes": {
     "zh": [
       "不平地面上的行走或运动是踝扭伤的风险情境之一。",
-      "在不平路面行走跑步"
+      "以前扭伤过脚踝（再次扭伤的风险更高）"
     ],
     "en": [
       "Walking or exercising on uneven ground is one risk setting for ankle sprain.",
-      "Walking or running on uneven ground"
+      "A previous ankle sprain, which raises the risk of another"
     ],
     "ja": [
       "でこぼこの地面で歩いたり運動したりすることは、足首捻挫のリスクのある状況の一つです。",
-      "でこぼこ道での歩行やランニング"
+      "以前に足首を捻挫したことがある（再び捻挫するリスクが高まる）"
     ]
   },
   "exercises": [

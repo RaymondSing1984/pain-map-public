@@ -177,6 +177,10 @@ describe('resolveToday 优先级', () => {
     v = resolveToday(dataWith({ visits: [v1, v2], rechecks: [gated] }), condition(), today);
     expect(v.safety.kind).toBe('none');
 
+    // 复查之后才补录、但就诊日期早于复查日的旧就诊 → 不解除
+    const backfilled = visit('2026-10-10', { createdAt: ts('2026-10-19', '15') });
+    expect(resolveToday(dataWith({ visits: [v1, backfilled], rechecks: [gated] }), condition(), today).safety.kind).toBe('gated');
+
     // 用户确认“已就医，医生允许继续” → 解除；之后再次勾选 → 重新暂停
     const cleared = condition({ safetyClearedAt: ts('2026-10-19') });
     expect(resolveToday(dataWith({ visits: [v1], rechecks: [gated] }), cleared, today).safety.kind).toBe('none');

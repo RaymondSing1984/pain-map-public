@@ -122,7 +122,7 @@ export type SafetyState =
 
 /**
  * 最近一次复查的勾选结果是否仍然有效：之后记录了新就诊，或用户确认“已就医，医生允许继续”，即解除。
- * 用录入时间比较（同一天先复查、后就诊也能解除）。
+ * 用录入时间比较（同一天先复查、后就诊也能解除）；补录的、就诊日期早于复查日的旧就诊不算。
  */
 export function safetyState(data: JournalData, condition: Condition): SafetyState {
   const latest = last(
@@ -131,7 +131,7 @@ export function safetyState(data: JournalData, condition: Condition): SafetyStat
       .sort((a, b) => a.createdAt.localeCompare(b.createdAt))
   );
   if (!latest || latest.checkedFlagIds.length === 0) return { kind: 'none' };
-  const lastVisit = last(visitsOf(data, condition.id).map(v => v.createdAt).sort());
+  const lastVisit = last(visitsOf(data, condition.id).filter(v => v.date >= latest.date).map(v => v.createdAt).sort());
   const clearedAt = last([condition.safetyClearedAt, lastVisit].filter((x): x is string => !!x).sort());
   if (clearedAt && clearedAt > latest.createdAt) return { kind: 'none' };
   const ids = latest.checkedFlagIds.filter(id => RED_FLAG_MAP[id]);

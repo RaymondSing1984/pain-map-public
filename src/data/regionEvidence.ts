@@ -51,6 +51,18 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
         "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
         "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
       }
+    },
+    {
+      "support": "direct",
+      "source": "nhs-swollen-glands",
+      "locator": "See a GP if",
+      "quote": "they're getting bigger or they've not gone down within 1 week"
+    },
+    {
+      "support": "direct",
+      "source": "nhs-swollen-glands",
+      "locator": "See a GP if",
+      "quote": "they feel hard or do not move when you press them"
     }
   ],
   "chest": [
@@ -522,7 +534,7 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
     {
       "support": "partial",
       "source": "nhs-bursitis",
-      "locator": "Urgent advice",
+      "locator": "Non-urgent advice: See a GP if",
       "quote": "you have a high temperature, or you feel hot, cold or shivery",
       "note": {
         "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",

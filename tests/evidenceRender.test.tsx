@@ -77,7 +77,7 @@ describe('部位关联出处渲染', () => {
     expect(balance).toContain('kneeFront');
     expect(balance).toContain('kneeBack');
     // 两条独立的直接部位关联都显示，而非只取其中一个部位。
-    expect(html.split('该动作列在膝关节训练资料中').length - 1).toBeGreaterThanOrEqual(2);
+    expect(html.split('只把固定自行车列为正式练习前 5–10 分钟的热身').length - 1).toBeGreaterThanOrEqual(2);
     expect(html).toContain('10. Hip Abduction');
     expect(html).toContain('Lie on your side with your injured leg on top');
   });
