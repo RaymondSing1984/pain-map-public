@@ -4,7 +4,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { useLang } from '../i18n';
 import type { L, Lang } from '../data/types';
 import { routeHash } from '../route';
-import { peekPendingDetail } from '../detailHandoff';
+import { peekPendingDetail, peekPendingVisit } from '../detailHandoff';
 import { JOURNAL_UI as J, fmt } from './ui';
 import { backupAgeDays, currentCondition, localDate } from './logic';
 import { dbName, deploymentScope, emptyData, emptyMeta, idbStore, memoryStore, openIdb, type JournalStore } from './store';
@@ -148,6 +148,11 @@ export default function JournalApp({ path, active }: { path: string[]; active: b
 
   if (status === 'loading') return <p className="muted">{t(J.loading)}</p>;
 
+  const consented = (data.profile?.consent?.version ?? 0) >= CONSENT_VERSION;
+  const condition = currentCondition(data);
+  // 就诊录入页真正显示时才算到了（未同意或未建档时，地址虽是 visit 也还在设置页）
+  const onVisitEditor = consented && !!condition && path[0] === 'visit';
+
   const banners = (
     <>
       {versionChanged && (
@@ -166,11 +171,14 @@ export default function JournalApp({ path, active }: { path: string[]; active: b
           <a href={routeHash('journal', 'detail-import')}>{t(J.detailPending)}</a>
         </p>
       )}
+      {peekPendingVisit() && !onVisitEditor && (
+        <p className="notice" role="status">
+          <a href={routeHash('journal', 'visit', 'new')}>{t(J.visitPending)}</a>
+        </p>
+      )}
     </>
   );
 
-  const consented = (data.profile?.consent?.version ?? 0) >= CONSENT_VERSION;
-  const condition = currentCondition(data);
   let page: ReactNode;
   if (!consented) page = <Consent />;
   else if (!condition) page = <ConditionSetup />;

@@ -17,13 +17,13 @@ import { ExerciseItem } from '../components/Results';
 import { GuidanceCard } from '../triage/TriageFlow';
 import { PromptPanel } from '../components/PromptPanel';
 import { IMAGING_MAP, IMAGING_TERMS } from '../data/detailImaging';
-import { setPendingDetail } from '../detailHandoff';
+import { setPendingDetail, setPendingVisit } from '../detailHandoff';
 import { buildDetailPrompt } from './prompt';
 import { navigate, routeHash } from '../route';
 import { DETAIL_UI } from './ui';
 import {
   answerKeys, buildChecklist, orderFlags, cleanAnswers, comparisonRows, fillTemplate, imagingGradeKey, imagingKey, imagingLabel, newId,
-  type ImagingPick, type ReportSide, checklistText, considerationKey, considerationsFor, featureKey, featureMatches,
+  type ImagingPick, type ReportSide, type AfterVisit, afterVisitPrefill, checklistText, editChecklist, considerationKey, considerationsFor, featureKey, featureMatches,
   mapSeeDoctorKey, zoneKey, zoneNotHereKey, zoneSeeDoctorKey, type DetailAnswers, type Leg,
 } from './logic';
 
@@ -406,7 +406,7 @@ function Results({ map, leg, zones, answers, checked, picks, lang }: {
       </section>
       <PromptPanel prompt={prompt} />
 
-      <ChecklistCard text={checklistText(checklist, lang)} checklist={checklist} onSave={save} />
+      <ChecklistCard checklist={checklist} onSave={save} />
     </>
   );
 }
@@ -681,13 +681,39 @@ function CopyButton({ text, label }: { text: string; label: string }) {
   );
 }
 
-function ChecklistCard({ text, checklist, onSave }: { text: string; checklist: ReturnType<typeof buildChecklist>; onSave: () => void }) {
-  const { t } = useLang();
+const AFTER_FIELDS = [
+  ['judgement', DETAIL_UI.afterJudgement],
+  ['tests', DETAIL_UI.afterTests],
+  ['plan', DETAIL_UI.afterPlan],
+] as const;
+
+/** 核实清单（设计文档 4.3）：检查和问题可删减，问题可补充；就诊后记录可转存为一次就诊 */
+function ChecklistCard({ checklist, onSave }: { checklist: ReturnType<typeof buildChecklist>; onSave: () => void }) {
+  const { t, lang } = useLang();
+  const [dropped, setDropped] = useState<Set<string>>(new Set());
+  const [extra, setExtra] = useState<string[]>([]);
+  const [draft, setDraft] = useState('');
+  const [after, setAfter] = useState<AfterVisit>({ judgement: '', tests: '', plan: '' });
+  const [afterNotice, setAfterNotice] = useState(false);
+  const edited = editChecklist(checklist, dropped, extra);
+  const text = checklistText(edited, lang, after);
   const print = () => {
     document.body.classList.add('print-checklist');
     const done = () => { document.body.classList.remove('print-checklist'); window.removeEventListener('afterprint', done); };
     window.addEventListener('afterprint', done);
     window.print();
+  };
+  const drop = (key: string) => setDropped(s => new Set(s).add(key));
+  const addQuestion = () => {
+    if (!draft.trim()) return;
+    setExtra(x => [...x, draft.trim()]);
+    setDraft('');
+  };
+  const saveVisit = () => {
+    const prefill = afterVisitPrefill(after, lang);
+    if (!prefill) return setAfterNotice(true);
+    setPendingVisit({ ...prefill, lang });
+    navigate('journal', 'visit', 'new');
   };
   const section = (title: string, items: string[]): ReactNode =>
     items.length > 0 && (
@@ -696,28 +722,80 @@ function ChecklistCard({ text, checklist, onSave }: { text: string; checklist: R
         <ul>{items.map((s, i) => <li key={i}>{s}</li>)}</ul>
       </>
     );
+  /** 可删减的一组：删掉的条目不显示、不复制、不打印 */
+  const editable = (title: string, kind: 'test' | 'question', items: string[]): ReactNode => {
+    const kept = items.map((s, i) => ({ s, key: `${kind}:${i}` })).filter(x => !dropped.has(x.key));
+    return (
+      (kept.length > 0 || kind === 'question') && (
+        <>
+          <h4>{title}</h4>
+          <ul className="editable-list">
+            {kept.map(x => (
+              <li key={x.key}>
+                <span>{x.s}</span>
+                <button type="button" className="link-btn no-print" aria-label={`${t(DETAIL_UI.removeItem)}: ${x.s}`} onClick={() => drop(x.key)}>
+                  {t(DETAIL_UI.removeItem)}
+                </button>
+              </li>
+            ))}
+            {extra.map((s, i) => kind === 'question' && (
+              <li key={`extra:${i}`}>
+                <span>{s}</span>
+                <button type="button" className="link-btn no-print" aria-label={`${t(DETAIL_UI.removeItem)}: ${s}`}
+                  onClick={() => setExtra(xs => xs.filter((_, j) => j !== i))}>
+                  {t(DETAIL_UI.removeItem)}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    );
+  };
   return (
     <section className="card checklist">
       <h3>{t(DETAIL_UI.checklistTitle)}</h3>
       <p className="muted small">{t(DETAIL_UI.checklistDisclaimer)}</p>
+      <p className="muted small no-print">{t(DETAIL_UI.checklistEditHint)}</p>
       <h4>{t(DETAIL_UI.myDescription)}</h4>
       <p>{checklist.description}</p>
       {section(t(DETAIL_UI.checklistFlags), checklist.flags)}
       {section(t(DETAIL_UI.checklistImaging), checklist.imaging)}
       {section(t(DETAIL_UI.checklistConsider), checklist.considerations)}
-      {section(t(DETAIL_UI.checklistTests), checklist.tests)}
-      {section(t(DETAIL_UI.checklistQuestions), checklist.questions)}
+      {editable(t(DETAIL_UI.checklistTests), 'test', checklist.tests)}
+      {editable(t(DETAIL_UI.checklistQuestions), 'question', checklist.questions)}
+      <div className="row add-question no-print">
+        <label className="field">
+          <span className="muted small">{t(DETAIL_UI.addQuestion)}</span>
+          <input type="text" value={draft} maxLength={200} onChange={e => setDraft(e.target.value)}
+            onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); addQuestion(); } }} />
+        </label>
+        <button type="button" className="btn" onClick={addQuestion} disabled={!draft.trim()}>{t(DETAIL_UI.add)}</button>
+      </div>
+      {dropped.size > 0 && (
+        <button type="button" className="link-btn no-print" onClick={() => setDropped(new Set())}>{t(DETAIL_UI.restoreItems)}</button>
+      )}
       <h4>{t(DETAIL_UI.checklistAfter)}</h4>
+      <p className="muted small no-print">{t(DETAIL_UI.afterHint)}</p>
       <ul className="after-visit">
-        <li>{t(DETAIL_UI.afterJudgement)}</li>
-        <li>{t(DETAIL_UI.afterTests)}</li>
-        <li>{t(DETAIL_UI.afterPlan)}</li>
+        {AFTER_FIELDS.map(([key, label]) => (
+          <li key={key}>
+            <label className="field">
+              <span>{t(label)}</span>
+              <textarea className="no-print" rows={2} value={after[key]}
+                onChange={e => { setAfterNotice(false); setAfter(a => ({ ...a, [key]: e.target.value })); }} />
+              <span className="print-only">{after[key]}</span>
+            </label>
+          </li>
+        ))}
       </ul>
       <div className="row no-print">
         <CopyButton text={text} label={t(DETAIL_UI.copyChecklist)} />
         <button type="button" className="btn" onClick={print}>{t(DETAIL_UI.print)}</button>
         <button type="button" className="btn primary" onClick={onSave}>{t(DETAIL_UI.saveToJournal)}</button>
+        <button type="button" className="btn" onClick={saveVisit}>{t(DETAIL_UI.saveAsVisit)}</button>
       </div>
+      {afterNotice && <p className="notice no-print" role="alert">{t(DETAIL_UI.afterEmpty)}</p>}
       <p className="muted small no-print">{t(DETAIL_UI.saveToJournalHint)}</p>
     </section>
   );

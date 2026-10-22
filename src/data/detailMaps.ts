@@ -1,7 +1,7 @@
 // 精细地图内容（2026-10-22：阶段 1 膝部、阶段 2 腰部、阶段 3 颈部）。设计见 docs/detail-map-design.md。
 // 每条医学文字的出处在 detailEvidence.ts，键由 detailCitationKeys() 生成，测试保证不遗漏。
 // 鉴别项顺序固定（数据顺序），不表示可能性；页面不随用户回答排序、筛选或汇总。
-import type { Consideration, DetailMap } from './types';
+import type { Consideration, DetailMap, L, RetiredDetailZone } from './types';
 
 const KNEE_CONSIDERATIONS: Consideration[] = [
   {
@@ -1834,3 +1834,12 @@ export const DETAIL_MAPS = { knee: KNEE_MAP, lowBack: LOW_BACK_MAP, neck: NECK_M
 export const ZONE_MAP = Object.fromEntries(
   Object.values(DETAIL_MAPS).flatMap(m => m.zones.map(z => [z.id, z]))
 ) as Record<string, DetailMap['zones'][number]>;
+
+/**
+ * 已下线的子区域（设计文档 5.2，做法同 retiredExercises.ts）：子区域 id 会写进康复日志，永远不能改名或删除。
+ * 下线时把子区域从地图里移到这里，只保留 id 和名称，供旧记录的“我的描述”使用；不再出现在图上和结果页。
+ */
+export const RETIRED_DETAIL_ZONES: RetiredDetailZone[] = [];
+
+/** 旧记录里的子区域：先找现有子区域，再找已下线的 */
+export const zoneLabelFor = (id: string): L | undefined => ZONE_MAP[id]?.label ?? RETIRED_DETAIL_ZONES.find(z => z.id === id)?.label;

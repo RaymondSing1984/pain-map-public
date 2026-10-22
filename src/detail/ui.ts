@@ -137,6 +137,22 @@ export const DETAIL_UI = {
   afterJudgement: { zh: '医生的判断：', en: "Doctor's assessment:", ja: '医師の判断：' },
   afterTests: { zh: '做了哪些检查：', en: 'Tests done:', ja: '行った検査：' },
   afterPlan: { zh: '给的方案：', en: 'Plan given:', ja: '示された方針：' },
+  checklistEditHint: {
+    zh: '可以删掉不想问的检查和问题，也可以补充自己的问题；复制和打印的是改过的清单。',
+    en: 'You can remove tests and questions you do not want to ask, and add your own questions; copying and printing use the edited list.',
+    ja: '聞かなくてよい検査や質問は削除でき、自分の質問も追加できます。コピーと印刷には編集後のリストが使われます。',
+  },
+  removeItem: { zh: '删掉', en: 'Remove', ja: '削除' },
+  restoreItems: { zh: '恢复删掉的条目', en: 'Restore removed items', ja: '削除した項目を戻す' },
+  addQuestion: { zh: '补充我的问题', en: 'Add my own question', ja: '自分の質問を追加' },
+  add: { zh: '添加', en: 'Add', ja: '追加' },
+  afterHint: {
+    zh: '看完医生后在这里记下医生怎么说（只存在这个页面，离开或重新开始就会清空）；可以转存为“我的康复”里的一次就诊。',
+    en: 'After the appointment, note what the doctor said here (kept only on this page; leaving or starting over clears it). You can save it as a visit in My rehab.',
+    ja: '受診後、医師の説明をここに記録できます（このページにだけ保持され、離れるかやり直すと消えます）。「マイリハビリ」の受診記録として保存できます。',
+  },
+  saveAsVisit: { zh: '转存为一次就诊', en: 'Save as a visit', ja: '受診記録として保存' },
+  afterEmpty: { zh: '请先填写至少一项就诊后记录。', en: 'Fill in at least one after-appointment field first.', ja: '受診後の記録を少なくとも 1 つ入力してください。' },
   copyChecklist: { zh: '复制清单', en: 'Copy checklist', ja: 'リストをコピー' },
   print: { zh: '打印', en: 'Print', ja: '印刷' },
 

@@ -1,6 +1,8 @@
 // 精细地图（膝部）：数据完整性、出处覆盖、ID 冻结、“不排序不诊断”的措辞与行为约束。见 docs/detail-map-design.md 5.1。
 import { describe, expect, it } from 'vitest';
-import { CONSIDERATIONS, CONSIDERATION_MAP, DETAIL_MAPS, KNEE_MAP, LOW_BACK_MAP, NECK_MAP } from '../src/data/detailMaps';
+import {
+  CONSIDERATIONS, CONSIDERATION_MAP, DETAIL_MAPS, KNEE_MAP, LOW_BACK_MAP, NECK_MAP, RETIRED_DETAIL_ZONES, ZONE_MAP, zoneLabelFor,
+} from '../src/data/detailMaps';
 import { DETAIL_EVIDENCE } from '../src/data/detailEvidence';
 import { DETAIL_SHAPES, RADIATION_FIGURES, mirrorAxis, mirrorFor } from '../src/model/detailShapes';
 import { REGION_MAP } from '../src/data/regions';
@@ -9,8 +11,8 @@ import { FLAG_SHORT } from '../src/data/flagGroups';
 import { EXERCISE_MAP } from '../src/data/exercises';
 import { DETAIL_ENTRY_REGIONS, DETAIL_UI } from '../src/detail/ui';
 import {
-  answerKeys, buildChecklist, buildDescription, checklistText, comparisonRows, detailCitationKeys, featureMatches, fillTemplate,
-  imagingCitationKeys, orderFlags,
+  afterVisitPrefill, answerKeys, buildChecklist, buildDescription, checklistText, comparisonRows, detailCitationKeys, editChecklist,
+  featureMatches, fillTemplate, imagingCitationKeys, orderFlags,
 } from '../src/detail/logic';
 import { IMAGING_MAP, IMAGING_TERMS } from '../src/data/detailImaging';
 import { buildDetailPrompt } from '../src/detail/prompt';
@@ -58,6 +60,43 @@ function flattenPath(d: string): [number, number][] {
     } else throw new Error(`unsupported path command ${cmd} in ${d}`);
   }
   return pts;
+}
+
+function insidePoly([x, y]: [number, number], poly: [number, number][]): boolean {
+  let hit = false;
+  for (let a = 0, b = poly.length - 1; a < poly.length; b = a++) {
+    const [xa, ya] = poly[a], [xb, yb] = poly[b];
+    if (ya > y !== yb > y && x < ((xb - xa) * (y - ya)) / (yb - ya) + xa) hit = !hit;
+  }
+  return hit;
+}
+
+const bbox = (poly: [number, number][]) => {
+  const xs = poly.map(p => p[0]), ys = poly.map(p => p[1]);
+  return { minX: Math.min(...xs), maxX: Math.max(...xs), minY: Math.min(...ys), maxY: Math.max(...ys) };
+};
+
+/** 图形里能否完整放下一个边长 side（画稿单位）的正方形：方块边上 5×5 个采样点都在图形内 */
+function squareFits(d: string, side: number): boolean {
+  const poly = flattenPath(d);
+  const { minX, maxX, minY, maxY } = bbox(poly);
+  for (let x = minX; x + side <= maxX; x += 0.25)
+    for (let y = minY; y + side <= maxY; y += 0.25) {
+      let ok = true;
+      for (let a = 0; a <= 4 && ok; a++) for (let b = 0; b <= 4 && ok; b++) ok = insidePoly([x + (side * a) / 4, y + (side * b) / 4], poly);
+      if (ok) return true;
+    }
+  return false;
+}
+
+/** 两个图形重叠处的一个点（重叠宽度不到约 1.5 个单位的不算，允许共用边）；不重叠时返回 undefined */
+function overlapPoint(p: [number, number][], q: [number, number][]): [number, number] | undefined {
+  const a = bbox(p), b = bbox(q);
+  const both = (x: number, y: number) => insidePoly([x, y], p) && insidePoly([x, y], q);
+  for (let x = Math.max(a.minX, b.minX); x <= Math.min(a.maxX, b.maxX); x += 0.5)
+    for (let y = Math.max(a.minY, b.minY); y <= Math.min(a.maxY, b.maxY); y += 0.5)
+      if (both(x, y) && both(x - 0.75, y) && both(x + 0.75, y) && both(x, y - 0.75) && both(x, y + 0.75)) return [x, y];
+  return undefined;
 }
 
 describe('精细地图：三语与引用', () => {
@@ -176,16 +215,18 @@ describe('精细地图：图形', () => {
       }
   });
 
-  it('375px 宽手机上每块点击区域宽、高都不小于 44px（设计文档 5.1）', () => {
+  it('375px 宽手机上每块点击区域里都能放下 44×44px 的方块（设计文档 5.1）', () => {
+    for (const [m, views] of Object.entries(DETAIL_SHAPES))
+      for (const [view, v] of Object.entries(views))
+        for (const z of v.zones) expect(squareFits(z.d, 44 / phoneScale(v.viewBox)), `${m}/${view}/${z.zone}`).toBe(true);
+  });
+
+  it('同一视角内不同子区域的图形互不重叠', () => {
     for (const [m, views] of Object.entries(DETAIL_SHAPES))
       for (const [view, v] of Object.entries(views)) {
-        const k = phoneScale(v.viewBox);
-        for (const z of v.zones) {
-          const pts = flattenPath(z.d);
-          const w = Math.max(...pts.map(p => p[0])) - Math.min(...pts.map(p => p[0]));
-          const h = Math.max(...pts.map(p => p[1])) - Math.min(...pts.map(p => p[1]));
-          expect(Math.min(w, h) * k, `${m}/${view}/${z.zone}`).toBeGreaterThanOrEqual(44);
-        }
+        const polys = v.zones.map(z => ({ zone: z.zone, poly: flattenPath(z.d) }));
+        polys.forEach((a, i) =>
+          polys.slice(i + 1).forEach(b => expect(overlapPoint(a.poly, b.poly), `${m}/${view}: ${a.zone} 与 ${b.zone} 重叠`).toBeUndefined()));
       }
   });
 
@@ -207,9 +248,24 @@ describe('精细地图：ID 冻结', () => {
     'lbMidline', 'lbParaspinal', 'lbSide', 'lbSacroiliac', 'lbButtock', 'lbDiffuse',
     'neckSuboccipital', 'neckMidline', 'neckUpperTrap', 'neckInterscapular', 'neckAnterolateral', 'neckDiffuse',
   ];
-  it('已发布的子区域 id 仍然存在', () => {
-    const ids = new Set(maps.flatMap(m => m.zones.map(z => z.id)));
-    for (const id of FROZEN_ZONES) expect(ids.has(id), id).toBe(true);
+  it('已发布的子区域 id 仍然存在（在地图里，或已移到 RETIRED_DETAIL_ZONES）', () => {
+    const active = new Set(maps.flatMap(m => m.zones.map(z => z.id)));
+    const retired = new Set(RETIRED_DETAIL_ZONES.map(z => z.id));
+    for (const id of FROZEN_ZONES) expect(active.has(id) || retired.has(id), id).toBe(true);
+    for (const id of retired) expect(active.has(id), `${id} 已下线但仍在地图里`).toBe(false);
+    for (const z of RETIRED_DETAIL_ZONES) {
+      expect(DETAIL_MAPS[z.map], z.id).toBeDefined();
+      for (const l of LANGS) expect(z.label[l], `${z.id}/${l}`).toBeTruthy();
+      expect(z.reason, z.id).toBeTruthy();
+    }
+  });
+
+  it('旧记录里的子区域：现有的和已下线的都能写出名称，未知 id 跳过', () => {
+    expect(zoneLabelFor('kneeMedialLine')).toBe(ZONE_MAP.kneeMedialLine.label);
+    expect(zoneLabelFor('noSuchZone')).toBeUndefined();
+    for (const z of RETIRED_DETAIL_ZONES) expect(zoneLabelFor(z.id)).toBe(z.label);
+    const desc = snapshotDescription({ id: 'x', at: '', map: 'knee', side: 'right', zoneIds: ['noSuchZone', 'kneeMedialLine'], answers: {} }, 'en');
+    expect(desc).toContain(ZONE_MAP.kneeMedialLine.label.en);
   });
 });
 
@@ -257,6 +313,28 @@ describe('精细地图：不诊断、不排序', () => {
       expect(c.questions.length).toBeGreaterThan(0);
       expect(text).toContain(DETAIL_UI.checklistAfter[lang]);
     }
+  });
+
+  it('核实清单可删减检查和问题、补充自己的问题，复制的文字随之变化', () => {
+    const c = buildChecklist(KNEE_MAP, 'left', zones, {}, [], 'zh');
+    const e = editChecklist(c, new Set(['test:0', 'question:1']), ['  我的问题  ', ' ']);
+    expect(e.tests).toEqual(c.tests.slice(1));
+    expect(e.questions).toEqual([c.questions[0], ...c.questions.slice(2), '我的问题']);
+    expect(e.considerations).toEqual(c.considerations);
+    const text = checklistText(e, 'zh');
+    expect(text).not.toContain(c.tests[0]);
+    expect(text).toContain('- 我的问题');
+  });
+
+  it('就诊后记录写进复制的清单，并转存为一次就诊（判断 → 诊断原话，检查和方案 → 其他医嘱）', () => {
+    const c = buildChecklist(KNEE_MAP, 'left', zones, {}, [], 'en');
+    const after = { judgement: 'Meniscus irritation', tests: '', plan: 'Physio 6 weeks' };
+    const text = checklistText(c, 'en', after);
+    expect(text).toContain(`- ${DETAIL_UI.afterJudgement.en} Meniscus irritation`);
+    expect(text).toContain(`- ${DETAIL_UI.afterTests.en}\n`);
+    expect(afterVisitPrefill(after, 'en')).toEqual({ diagnosis: 'Meniscus irritation', otherAdvice: `${DETAIL_UI.afterPlan.en}Physio 6 weeks` });
+    expect(afterVisitPrefill({ judgement: ' ', tests: '', plan: '' }, 'zh')).toBeUndefined();
+    expect(afterVisitPrefill({ judgement: '', tests: 'X 线', plan: '' }, 'zh')).toEqual({ diagnosis: undefined, otherAdvice: `${DETAIL_UI.afterTests.zh}X 线` });
   });
 
   const texts = JSON.stringify([maps, CONSIDERATIONS, DETAIL_UI]);

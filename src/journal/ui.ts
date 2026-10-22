@@ -439,6 +439,16 @@ export const JOURNAL_UI = {
   detailImportCancel: { zh: '不保存', en: "Don't save", ja: '保存しない' },
   detailPending: { zh: '有一份精细地图结果等待保存，点这里查看', en: 'A detail map result is waiting to be saved: tap to review', ja: '保存待ちの詳細マップの結果があります。ここをタップして確認' },
   detailBackToMap: { zh: '去专项地图', en: 'Go to detail maps', ja: '詳細マップへ' },
+  visitPending: {
+    zh: '核实清单里有一份就诊后记录等待转存为就诊，设置好后点这里继续',
+    en: 'After-appointment notes from the checklist are waiting to be saved as a visit: tap here once set up',
+    ja: '確認リストの受診後の記録が受診記録としての保存を待っています。設定後ここをタップして続けてください',
+  },
+  visitFromDetail: {
+    zh: '已从核实清单的“就诊后记录”带入医生的判断和其他医嘱，请核对、补全后保存。',
+    en: 'The doctor\'s assessment and other advice were filled in from the checklist\'s after-appointment notes. Check and complete them, then save.',
+    ja: '確認リストの「受診後の記録」から医師の判断とその他の指示を入力しました。確認・補足してから保存してください。',
+  },
   caseDetailTitle: { zh: '精细地图记录（患者自选位置）', en: 'Detail map records (location chosen by the patient)', ja: '詳細マップの記録（患者が選んだ場所）' },
   hDetail: { zh: '精细地图描述（患者自选，非诊断）', en: 'Detail map description (chosen by the patient, not a diagnosis)', ja: '詳細マップでの症状（患者が選択。診断ではない）' },
   hDetailImaging: { zh: '患者勾选的影像报告用语', en: 'Imaging report terms ticked by the patient', ja: '患者がチェックした画像検査の報告書の言葉' },

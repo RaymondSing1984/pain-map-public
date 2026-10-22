@@ -103,7 +103,7 @@ function optionLabel(map: DetailMap, q: string, o: string, lang: Lang): string |
 }
 
 /** 一句话复述：部位、子区域、回答。没回答的问题不写，不把“没回答”当成“没有” */
-export function buildDescription(map: DetailMap, leg: Leg, zones: DetailZone[], answers: DetailAnswers, lang: Lang): string {
+export function buildDescription(map: DetailMap, leg: Leg, zones: Pick<DetailZone, 'label'>[], answers: DetailAnswers, lang: Lang): string {
   const parts: string[] = [];
   const side = map.sides.find(s => s.id === leg);
   if (side) parts.push(side.place[lang]);
@@ -219,10 +219,35 @@ export function buildChecklist(
   };
 }
 
-/** 纯文本版核实清单（复制用） */
-export function checklistText(c: Checklist, lang: Lang): string {
+/** 用户删减和补充后的清单（设计文档 4.3）：dropped 为删掉的条目（`test:序号` / `question:序号`），extra 为自己补充的问题 */
+export function editChecklist(c: Checklist, dropped: ReadonlySet<string>, extra: string[]): Checklist {
+  return {
+    ...c,
+    tests: c.tests.filter((_, i) => !dropped.has(`test:${i}`)),
+    questions: [...c.questions.filter((_, i) => !dropped.has(`question:${i}`)), ...extra.map(s => s.trim()).filter(Boolean)],
+  };
+}
+
+/** 就诊后记录：用户自己填写，原文保留，不做任何解读 */
+export interface AfterVisit {
+  judgement: string;
+  tests: string;
+  plan: string;
+}
+
+/** 就诊后记录转存为一次就诊时的内容：医生的判断 → 诊断原话；检查和方案 → 其他医嘱 */
+export function afterVisitPrefill(after: AfterVisit, lang: Lang): { diagnosis?: string; otherAdvice?: string } | undefined {
+  const [judgement, tests, plan] = [after.judgement.trim(), after.tests.trim(), after.plan.trim()];
+  const other = [tests && `${DETAIL_UI.afterTests[lang]}${tests}`, plan && `${DETAIL_UI.afterPlan[lang]}${plan}`].filter(Boolean).join('\n');
+  if (!judgement && !other) return undefined;
+  return { diagnosis: judgement || undefined, otherAdvice: other || undefined };
+}
+
+/** 纯文本版核实清单（复制用）；填写了就诊后记录时一并写出 */
+export function checklistText(c: Checklist, lang: Lang, after?: AfterVisit): string {
   const T = (x: L) => x[lang];
   const section = (title: L, items: string[]) => (items.length ? [`${T(title)}`, ...items.map(s => `- ${s}`), ''] : []);
+  const filled = (label: L, value?: string) => `- ${T(label)}${value?.trim() ? (lang === 'en' ? ' ' : '') + value.trim() : ''}`;
   return [
     T(DETAIL_UI.checklistTitle),
     T(DETAIL_UI.checklistDisclaimer),
@@ -236,8 +261,8 @@ export function checklistText(c: Checklist, lang: Lang): string {
     ...section(DETAIL_UI.checklistTests, c.tests),
     ...section(DETAIL_UI.checklistQuestions, c.questions),
     T(DETAIL_UI.checklistAfter),
-    `- ${T(DETAIL_UI.afterJudgement)}`,
-    `- ${T(DETAIL_UI.afterTests)}`,
-    `- ${T(DETAIL_UI.afterPlan)}`,
+    filled(DETAIL_UI.afterJudgement, after?.judgement),
+    filled(DETAIL_UI.afterTests, after?.tests),
+    filled(DETAIL_UI.afterPlan, after?.plan),
   ].join('\n');
 }

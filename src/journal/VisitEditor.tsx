@@ -1,6 +1,7 @@
 // 就诊录入：诊断原话、逐条确认之前的指示（继续 / 改了 / 停了 / 没提到）、新处方与限制、其他医嘱。
 // 什么都不是必填；可存为草稿（草稿中的处方和限制照常生效）。系统不从自由文本推断任何限制。
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { clearPendingVisit, peekPendingVisit } from '../detailHandoff';
 import { EXERCISES, EXERCISE_MAP } from '../data/exercises';
 import { MUSCLE_MAP } from '../data/muscles';
 import { REGION_MAP } from '../data/regions';
@@ -18,10 +19,17 @@ const SHOWN: HandoffShown[] = ['shown', 'notShown', 'notBrought', 'noHandoff'];
 export function VisitEditor({ condition, visitId }: { condition: Condition; visitId?: string }) {
   const { data, today, t, lang, now, put, updateMeta } = useJournal();
   const existing = visitId ? alive(data.visits).find(v => v.id === visitId) : undefined;
+  // 从精细地图核实清单的“就诊后记录”带入（只用于新建）；带入后清除，用户核对后自己保存
+  const [prefill] = useState(() => (existing ? undefined : peekPendingVisit()));
+  useEffect(() => { if (prefill) clearPendingVisit(); }, [prefill]);
   const [v, setV] = useState<Visit>(() =>
     existing
       ? structuredClone(existing)
-      : { ...newBase(now()), conditionIds: [condition.id], date: today, clinician: {}, diagnoses: [], restrictions: [], prescriptions: [], draft: false }
+      : {
+          ...newBase(now()), conditionIds: [condition.id], date: today, clinician: {}, restrictions: [], prescriptions: [], draft: false,
+          diagnoses: prefill?.diagnosis ? [{ text: text(prefill.diagnosis, prefill.lang), provenance: 'patientTranscribed' }] : [],
+          otherAdvice: prefill?.otherAdvice ? text(prefill.otherAdvice, prefill.lang) : undefined,
+        }
   );
   const [picking, setPicking] = useState(false);
   const ut = (s: string): UserText | undefined => (s.trim() ? text(s, lang) : undefined);
@@ -122,6 +130,7 @@ export function VisitEditor({ condition, visitId }: { condition: Condition; visi
     <section className="card visit-editor">
       <h2>{t(existing ? J.visitEdit : J.visitNew)}</h2>
       <p className="muted small">{t(J.transcribedNote)}</p>
+      {prefill && <p className="note">{t(J.visitFromDetail)}</p>}
 
       <div className="grid2">
         <label className="field">

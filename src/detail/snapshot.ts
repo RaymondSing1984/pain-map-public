@@ -1,7 +1,7 @@
 // 保存到康复日志的精细地图结果：按需要的语言重新生成文字（交接单输出语言可能与界面语言不同）。
-import { DETAIL_MAPS, ZONE_MAP } from '../data/detailMaps';
+import { DETAIL_MAPS, zoneLabelFor } from '../data/detailMaps';
 import { IMAGING_MAP } from '../data/detailImaging';
-import type { DetailMapId, Lang } from '../data/types';
+import type { DetailMapId, L, Lang } from '../data/types';
 import type { DetailSnapshot } from '../detailHandoff';
 import { buildDescription, imagingLabel, type Leg } from './logic';
 
@@ -9,7 +9,8 @@ import { buildDescription, imagingLabel, type Leg } from './logic';
 export function snapshotDescription(s: DetailSnapshot, lang: Lang): string | undefined {
   const map = DETAIL_MAPS[s.map as DetailMapId];
   if (!map) return undefined;
-  const zones = s.zoneIds.map(id => ZONE_MAP[id]).filter(Boolean);
+  // 已下线的子区域仍按名称写出（RETIRED_DETAIL_ZONES）
+  const zones = s.zoneIds.map(zoneLabelFor).filter((l): l is L => !!l).map(label => ({ label }));
   return buildDescription(map, s.side as Leg, zones, s.answers, lang);
 }
 

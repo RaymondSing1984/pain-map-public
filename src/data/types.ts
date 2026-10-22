@@ -191,6 +191,16 @@ export interface DetailZone {
   diffuse?: boolean;
 }
 
+/** 已下线的子区域：只留 id 和名称，供康复日志里的旧记录显示 */
+export interface RetiredDetailZone {
+  id: string;
+  map: DetailMapId;
+  label: L;
+  /** 下线日期与原因，供审核追溯 */
+  retiredAt: string;
+  reason: string;
+}
+
 /** 描述问题的一个选项：用户回答与鉴别特征的对应键为 `${question}:${option}` */
 export interface DetailOption {
   id: string;
