@@ -1,8 +1,8 @@
 // 精细地图（膝部）：数据完整性、出处覆盖、ID 冻结、“不排序不诊断”的措辞与行为约束。见 docs/detail-map-design.md 5.1。
 import { describe, expect, it } from 'vitest';
-import { CONSIDERATIONS, CONSIDERATION_MAP, DETAIL_MAPS, KNEE_MAP, LOW_BACK_MAP } from '../src/data/detailMaps';
+import { CONSIDERATIONS, CONSIDERATION_MAP, DETAIL_MAPS, KNEE_MAP, LOW_BACK_MAP, NECK_MAP } from '../src/data/detailMaps';
 import { DETAIL_EVIDENCE } from '../src/data/detailEvidence';
-import { DETAIL_SHAPES, RADIATION_BANDS, mirrorAxis, mirrorFor } from '../src/model/detailShapes';
+import { DETAIL_SHAPES, RADIATION_FIGURES, mirrorAxis, mirrorFor } from '../src/model/detailShapes';
 import { REGION_MAP } from '../src/data/regions';
 import { RED_FLAG_MAP } from '../src/data/redFlags';
 import { FLAG_SHORT } from '../src/data/flagGroups';
@@ -63,9 +63,24 @@ describe('精细地图：三语与引用', () => {
     expect(orderFlags(LOW_BACK_MAP, side)).toHaveLength(LOW_BACK_MAP.flags.length);
   });
 
-  it('腿部放射示意图的分段与“放射”问题的选项一致', () => {
-    const q = LOW_BACK_MAP.questions.find(x => x.figure === 'legRadiation')!;
-    expect(q.options.map(o => o.id).filter(id => id !== 'none')).toEqual(RADIATION_BANDS.map(b => b.id));
+  it('颈部：神经功能受损信号（手笨、走路不稳）对每个子区域都在前四条', () => {
+    for (const z of NECK_MAP.zones) expect(orderFlags(NECK_MAP, [z]).indexOf('neuroDeficit'), z.id).toBeLessThan(4);
+    const inter = NECK_MAP.zones.filter(z => z.id === 'neckInterscapular');
+    expect(orderFlags(NECK_MAP, inter)[1]).toBe('cardiacExertion');
+  });
+
+  it('没有鉴别项的子区域必须有说明，且有就医提示或“也可能不是这里”', () => {
+    for (const m of maps)
+      for (const z of m.zones.filter(x => x.considerations.length === 0)) {
+        expect(z.considerationNote, z.id).toBeDefined();
+        expect(!!z.seeDoctor || !!z.notHere, z.id).toBe(true);
+      }
+  });
+
+  it('放射示意图的分段与对应问题的选项一致（除“不往下”外）', () => {
+    for (const m of maps)
+      for (const q of m.questions.filter(x => x.figure))
+        expect(q.options.map(o => o.id).filter(id => id !== 'none'), `${m.id}/${q.id}`).toEqual(RADIATION_FIGURES[q.figure!].map(b => b.id));
   });
 
   it('分诊结果页的入口与子区域的 parentRegions 一致', () => {
@@ -131,6 +146,7 @@ describe('精细地图：ID 冻结', () => {
     'kneeAntPatella', 'kneeInfrapatellar', 'kneeMedialLine', 'kneeMedialBelow',
     'kneeLateralLine', 'kneeLateralUpper', 'kneePopliteal', 'kneeDiffuse',
     'lbMidline', 'lbParaspinal', 'lbSide', 'lbSacroiliac', 'lbButtock', 'lbDiffuse',
+    'neckSuboccipital', 'neckMidline', 'neckUpperTrap', 'neckInterscapular', 'neckAnterolateral', 'neckDiffuse',
   ];
   it('已发布的子区域 id 仍然存在', () => {
     const ids = new Set(maps.flatMap(m => m.zones.map(z => z.id)));

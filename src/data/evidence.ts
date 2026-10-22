@@ -997,6 +997,20 @@ export const SOURCES: EvidenceSource[] = [
   },
   {
     "kind": "web",
+    "id": "aaos-cervical-myelopathy",
+    "title": "Cervical Spondylotic Myelopathy: Spinal Cord Compression",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/"
+  },
+  {
+    "kind": "web",
+    "id": "nhs-whiplash",
+    "title": "Whiplash",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/whiplash/"
+  },
+  {
+    "kind": "web",
     "id": "aaos-hnp-low-back",
     "title": "Herniated Disk in the Lower Back",
     "publisher": "AAOS OrthoInfo",

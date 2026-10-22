@@ -40,6 +40,13 @@ const KNEE_FRONT_OUTLINE =
 const KNEE_SIDE_OUTLINE =
   'M126 40 C131 70 136 92 141 106 C144 118 141 130 133 142 C129 162 127 200 126 230 L80 230 C70 205 63 186 69 166 C75 152 80 141 78 129 C74 104 71 70 72 40 Z';
 
+/** 颈肩背面轮廓：颈部 → 斜方肌 → 肩 → 上背部（头部另画） */
+const NECK_BACK_OUTLINE =
+  'M80 52 L120 52 L124 90 C150 96 172 104 178 122 L180 198 L20 198 L22 122 C28 104 50 96 76 90 Z';
+/** 头颈侧面轮廓：面朝右（前），后脑与颈后在左 */
+const NECK_SIDE_OUTLINE =
+  'M70 4 C100 -4 132 10 136 36 C138 46 144 52 140 58 L132 60 C130 70 124 74 116 74 L118 100 C140 106 160 116 168 140 L170 198 L40 198 L42 130 C46 112 54 104 62 100 L64 72 C54 62 52 40 56 24 C58 14 64 8 70 4 Z';
+
 /** 腰背部背面轮廓：下胸廓 → 腰 → 骨盆 → 臀部 */
 const LOW_BACK_OUTLINE =
   'M52 0 L148 0 C150 30 154 60 152 85 C160 105 166 125 164 150 C166 180 160 205 150 222 L104 222 L100 212 L96 222 L50 222 C40 205 34 180 36 150 C34 125 40 105 48 85 C46 60 50 30 52 0 Z';
@@ -126,6 +133,55 @@ export const DETAIL_SHAPES: Record<DetailMapId, Record<string, ViewShapes>> = {
       zones: [{ zone: 'kneePopliteal', d: 'M100 102 L130 134 L100 166 L70 134 Z' }],
     },
   },
+  neck: {
+    back: {
+      viewBox: '20 0 160 200',
+      mirrorable: false,
+      labels: [
+        { key: 'left', x: 30, y: 14 },
+        { key: 'right', x: 170, y: 14 },
+      ],
+      landmarks: [
+        { kind: 'outline', d: ellipse(100, 28, 32, 30) },
+        { kind: 'outline', d: NECK_BACK_OUTLINE },
+        // 颅底（枕骨下缘）
+        { kind: 'bone', d: 'M72 46 C86 56 114 56 128 46' },
+        // 颈椎棘突（第 7 颈椎较突出）与胸椎中线
+        { kind: 'line', d: 'M100 60 L100 196' },
+        ...[72, 84].map(y => ({ kind: 'bone' as const, d: ellipse(100, y, 2.5, 2.5) })),
+        { kind: 'bone', d: ellipse(100, 98, 3.5, 3.5) },
+        // 肩胛骨
+        { kind: 'bone', d: 'M80 116 L52 120 L74 184 Z M120 116 L148 120 L126 184 Z' },
+      ],
+      zones: [
+        { zone: 'neckSuboccipital', d: 'M72 44 C86 54 114 54 128 44 L124 64 L76 64 Z' },
+        { zone: 'neckMidline', d: 'M90 66 L110 66 L110 104 L90 104 Z' },
+        { zone: 'neckUpperTrap', d: 'M88 66 L88 104 L40 118 L32 104 L76 88 L76 66 Z' },
+        { zone: 'neckUpperTrap', d: 'M112 66 L112 104 L160 118 L168 104 L124 88 L124 66 Z' },
+        { zone: 'neckInterscapular', d: 'M84 112 L116 112 L116 174 L84 174 Z' },
+      ],
+    },
+    side: {
+      viewBox: '20 0 160 200',
+      mirrorable: false,
+      labels: [
+        { key: 'posterior', x: 32, y: 14 },
+        { key: 'anterior', x: 168, y: 14 },
+      ],
+      landmarks: [
+        { kind: 'outline', d: NECK_SIDE_OUTLINE },
+        { kind: 'bone', d: 'M60 52 C66 56 72 58 78 58' },
+        // 下颌角
+        { kind: 'bone', d: 'M112 60 L118 66 L132 62' },
+      ],
+      zones: [
+        { zone: 'neckSuboccipital', d: 'M54 44 L80 52 L78 70 L56 66 Z' },
+        { zone: 'neckMidline', d: 'M58 72 L82 72 L82 100 L60 104 Z' },
+        { zone: 'neckUpperTrap', d: 'M64 108 L100 104 L146 114 L140 132 L62 126 Z' },
+        { zone: 'neckAnterolateral', d: 'M90 70 L118 72 L122 102 L94 100 Z' },
+      ],
+    },
+  },
   lowBack: {
     back: {
       viewBox: '20 0 160 230',
@@ -180,10 +236,20 @@ export function mirrorAxis(viewBox: string): number {
   return 2 * x + w;
 }
 
-/** 腿部放射范围示意图的分段（从背后看一条腿）；id 与腰部“放射”问题的选项一致（测试保证） */
-export const RADIATION_BANDS: { id: string; d: string }[] = [
-  { id: 'buttock', d: 'M18 4 C30 0 50 0 62 4 L64 30 L16 30 Z' },
-  { id: 'thigh', d: 'M16 32 L64 32 L58 88 L24 88 Z' },
-  { id: 'belowKnee', d: 'M24 90 L58 90 L54 150 L30 150 Z' },
-  { id: 'foot', d: 'M30 152 L54 152 L58 166 L66 172 L28 172 Z' },
-];
+/** 放射范围示意图的分段，自上而下；id 与对应“放射”问题的选项一致（测试保证） */
+export const RADIATION_FIGURES: Record<'legRadiation' | 'armRadiation', { id: string; d: string }[]> = {
+  // 从背后看一条腿：臀部 → 大腿 → 小腿 → 脚
+  legRadiation: [
+    { id: 'buttock', d: 'M18 4 C30 0 50 0 62 4 L64 30 L16 30 Z' },
+    { id: 'thigh', d: 'M16 32 L64 32 L58 88 L24 88 Z' },
+    { id: 'belowKnee', d: 'M24 90 L58 90 L54 150 L30 150 Z' },
+    { id: 'foot', d: 'M30 152 L54 152 L58 166 L66 172 L28 172 Z' },
+  ],
+  // 一条手臂：肩 → 上臂 → 前臂 → 手和手指
+  armRadiation: [
+    { id: 'shoulder', d: 'M14 6 C26 -2 54 -2 66 6 L62 30 L18 30 Z' },
+    { id: 'upperArm', d: 'M22 32 L58 32 L54 88 L26 88 Z' },
+    { id: 'forearm', d: 'M26 90 L54 90 L50 140 L30 140 Z' },
+    { id: 'fingers', d: 'M28 142 L52 142 L56 158 L58 172 L22 172 L24 158 Z' },
+  ],
+};

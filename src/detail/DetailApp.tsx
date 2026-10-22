@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNod
 import { useLang } from '../i18n';
 import { UI } from '../data/ui';
 import { DETAIL_MAPS, ZONE_MAP } from '../data/detailMaps';
-import { DETAIL_SHAPES, RADIATION_BANDS, mirrorAxis, mirrorFor } from '../model/detailShapes';
+import { DETAIL_SHAPES, RADIATION_FIGURES, mirrorAxis, mirrorFor } from '../model/detailShapes';
 import { RED_FLAG_MAP } from '../data/redFlags';
 import { FLAG_SHORT } from '../data/flagGroups';
 import { REGION_MAP } from '../data/regions';
@@ -195,7 +195,7 @@ function DetailFlow({ map }: { map: DetailMap }) {
             {map.questions.map(q => (
               <fieldset className="question" key={q.id}>
                 <legend>{t(q.label)}</legend>
-                {q.figure === 'legRadiation' && <LegRadiationFigure selected={answers[q.id] as string | undefined} />}
+                {q.figure && <RadiationFigure figure={q.figure} selected={answers[q.id] as string | undefined} />}
                 <div className="chips">
                   {q.options.map(o => {
                     const a = answers[q.id];
@@ -343,7 +343,7 @@ function Results({ map, leg, zones, answers, checked, lang }: {
         <p className="muted small">{t(DETAIL_UI.orderNote)}</p>
         <p className="muted small">{t(DETAIL_UI.matchNote)}</p>
         {zones.filter(z => z.considerations.length === 0).map(z => (
-          <p key={z.id} className="muted">{t(z.label)}{t(UI.colon)}{t(DETAIL_UI.zoneNone)}</p>
+          <p key={z.id} className="muted">{t(z.label)}{t(UI.colon)}{t(z.considerationNote ?? DETAIL_UI.zoneNone)}</p>
         ))}
       </section>
       {considerations.map(c => (
@@ -458,14 +458,15 @@ function NotHereCard({ zones }: { zones: DetailZone[] }) {
   );
 }
 
-/** 腿部放射范围示意：从臀部向下逐段点亮到所选范围；只表示延伸到哪里，不对应神经节段 */
-function LegRadiationFigure({ selected }: { selected?: string }) {
+/** 放射范围示意：自上而下逐段点亮到所选范围；只表示延伸到哪里，不对应神经节段 */
+function RadiationFigure({ figure, selected }: { figure: keyof typeof RADIATION_FIGURES; selected?: string }) {
   const { t } = useLang();
-  const reach = RADIATION_BANDS.findIndex(b => b.id === selected);
+  const bands = RADIATION_FIGURES[figure];
+  const reach = bands.findIndex(b => b.id === selected);
   return (
     <figure className="radiation-figure">
       <svg viewBox="0 0 80 176" role="img" aria-label={t(DETAIL_UI.radiationFigure)}>
-        {RADIATION_BANDS.map((b, i) => <path key={b.id} d={b.d} className={i <= reach ? 'on' : ''} />)}
+        {bands.map((b, i) => <path key={b.id} d={b.d} className={i <= reach ? 'on' : ''} />)}
       </svg>
       <figcaption className="muted small">{t(DETAIL_UI.radiationFigure)}</figcaption>
     </figure>

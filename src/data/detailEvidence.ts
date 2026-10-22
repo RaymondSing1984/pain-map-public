@@ -1,4 +1,4 @@
-// 精细地图逐条出处（2026-10-22，膝部、腰部）。键见 src/detail/logic.ts 的 detailCitationKeys()。
+// 精细地图逐条出处（2026-10-22，膝部、腰部、颈部）。键见 src/detail/logic.ts 的 detailCitationKeys()。
 // 只用公开网页；摘录均从原页面逐字复制，由 npm run verify:evidence 联网核对。
 // NICE 页面对脚本返回 403；NG226 的 3 条摘录于 2026-10-22 用浏览器核对（audits/detail-map-2026-10-22/browser-verification.json）。
 import type { Citation, L } from './types';
@@ -28,6 +28,12 @@ const BACK_URGENT_NOTE: L = {
   zh: 'NHS 建议出现这些情况时尽快预约全科医生或联系 NHS 111；本项目写作“尽快就医”。',
   en: 'NHS advises asking for an urgent GP appointment or getting help from NHS 111 for these; this project says "get urgent advice".',
   ja: 'NHS はこれらの場合、かかりつけ医の緊急予約か NHS 111 への連絡を勧めています。本プロジェクトでは「早めに受診」と表記しています。',
+};
+/** 来源说明“很多人有退变而无症状”，“影像需与症状对照”是本项目据此给出的提示 */
+const IMAGING_MATCH_NOTE: L = {
+  zh: '来源说明很多中老年人有椎间盘磨损和神经受压却没有疼痛；“影像需要与症状对照”是本项目据此给出的提示。',
+  en: 'The source says many middle-aged and older people have worn discs and pinched nerves without pain; "imaging needs to be matched to symptoms" is this project’s conclusion from that.',
+  ja: '出典は、中高年の多くが椎間板のすり減りや神経の圧迫があっても痛みがないと述べています。「画像は症状と照らし合わせる必要がある」は本プロジェクトがそこから導いた注意点です。',
 };
 const NG226_NOTE: L = {
   zh: 'NICE NG226 第 1.1.1 条把“45 岁及以上”、与活动相关的关节痛、没有晨僵或晨僵不超过 30 分钟一起，作为不需要影像即可临床诊断骨关节炎的条件；单独一项不能说明问题。',
@@ -407,4 +413,141 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
     d('aaos-low-back', 'Cause', 'can cause bones in the spine to break, resulting in a compression fracture'),
   ],
   'consideration/vertebralFracture/imaging': [d('aaos-low-back', 'Imaging Tests', 'They will show broken bones, aging changes, curves, or deformities.')],
+
+  // ================= 颈部 =================
+
+  // ---------- 颈部通用就医提示 ----------
+  'map/neck/seeDoctor/0': [d('nhs-neck', 'Non-urgent advice: See a GP', 'neck pain or stiffness does not go away after a few weeks')],
+  'map/neck/seeDoctor/1': [d('nhs-neck', 'Non-urgent advice: See a GP', 'painkillers like paracetamol or ibuprofen have not worked')],
+  'map/neck/seeDoctor/2': [d('nhs-neck', 'Non-urgent advice: See a GP', 'you have other symptoms, like pins and needles or a cold arm')],
+  'map/neck/seeDoctor/3': [
+    p('nhs-cervical-spondylosis', 'Urgent advice', 'you have severe neck pain that starts suddenly, or pain that is getting worse quickly', BACK_URGENT_NOTE),
+    p('nhs-cervical-spondylosis', 'Urgent advice', 'heaviness or weakness in your arms or legs', BACK_URGENT_NOTE),
+    p('nhs-cervical-spondylosis', 'Urgent advice', 'pins and needles in an arm, as well as pain in your neck or arm', BACK_URGENT_NOTE),
+  ],
+
+  // ---------- 子区域 ----------
+  'zone/neckInterscapular/seeDoctor/0': [p('nhs-cervical-spondylosis', 'Urgent advice', 'pain between your shoulder blades', BACK_URGENT_NOTE)],
+  'zone/neckInterscapular/notHere/0': [d('nhs-chest', 'Immediate action required: Call 999', 'you get pain that spreads to your left or right arm, or your neck, jaw, stomach or back')],
+  'zone/neckAnterolateral/notHere/0': [
+    d('nhs-swollen-glands', 'Page summary', 'Swollen glands are usually a sign the body is fighting an infection.'),
+    d('nhs-swollen-glands', 'Symptoms', 'on each side of the neck'),
+    d('nhs-swollen-glands', 'Symptoms', 'Swollen glands should go down within 1 to 2 weeks, depending on the cause.'),
+    d('nhs-swollen-glands', 'See a GP if', 'they feel hard or do not move when you press them'),
+  ],
+  'zone/neckAnterolateral/notHere/1': [
+    d('nhs-goitre', 'Page summary', 'A goitre is a lump or swelling at the front of the neck caused by a swollen thyroid.'),
+    d('nhs-goitre', 'Page summary', 'Goitres are not usually serious but should be checked by a GP.'),
+  ],
+
+  // ---------- 姿势性 / 劳损性颈痛 ----------
+  'consideration/nonspecificNeckPain/name': [p('nhs-neck', 'What can cause neck pain', 'The most common causes of neck pain are:', {
+    zh: 'NHS 列出颈痛最常见的原因（睡姿、不良姿势、神经受压、外伤）；“姿势性 / 劳损性颈痛”是本项目对其中前两类的归纳名称。',
+    en: 'NHS lists the most common causes of neck pain (sleeping position, bad posture, a pinched nerve, injury); "postural or strain-related neck pain" is this project’s name for the first two.',
+    ja: 'NHS は首の痛みの最も多い原因（寝姿勢・悪い姿勢・神経の圧迫・けが）を挙げています。「姿勢・負担による首の痛み」は前の 2 つを本プロジェクトがまとめた名称です。',
+  })],
+  'consideration/nonspecificNeckPain/supporting/0': [d('nhs-neck', 'What can cause neck pain', 'the neck becoming locked in an awkward position while sleeping')],
+  'consideration/nonspecificNeckPain/supporting/1': [d('nhs-neck', 'What can cause neck pain', 'when sitting at a desk for a long time')],
+  'consideration/nonspecificNeckPain/supporting/2': [d('nhs-neck', 'Page summary', 'Most neck pain only lasts a few weeks.')],
+  'consideration/nonspecificNeckPain/against/0': [
+    d('nhs-neck', 'Non-urgent advice: See a GP', 'you have other symptoms, like pins and needles or a cold arm'),
+    d('nhs-neck', 'Non-urgent advice: See a GP', 'this could be something more serious'),
+  ],
+
+  // ---------- 颈椎病 ----------
+  'consideration/cervicalSpondylosis/name': [d('nhs-cervical-spondylosis', 'Page summary', 'Cervical spondylosis is a common condition that can cause neck and shoulder pain, often in people over 40.')],
+  'consideration/cervicalSpondylosis/supporting/0': [d('nhs-cervical-spondylosis', 'Page summary', 'Cervical spondylosis is a common condition that can cause neck and shoulder pain, often in people over 40.')],
+  'consideration/cervicalSpondylosis/supporting/1': [d('nhs-cervical-spondylosis', 'Symptoms', 'neck and shoulder pain or stiffness that can come and go')],
+  'consideration/cervicalSpondylosis/supporting/2': [d('nhs-cervical-spondylosis', 'Symptoms', 'headaches that often start at the back of the neck')],
+  'consideration/cervicalSpondylosis/test/0': [
+    d('nhs-cervical-spondylosis', 'What happens at your appointment', 'A health professional will examine your neck and shoulders if they think you may have cervical spondylosis.'),
+    d('nhs-cervical-spondylosis', 'What happens at your appointment', 'They may also test your reflexes and watch you walk.'),
+  ],
+  'consideration/cervicalSpondylosis/imaging': [
+    d('nhs-cervical-spondylosis', 'What happens at your appointment', 'Depending on your symptoms you may be sent for other tests such as X-rays or scans.'),
+    d('nhs-cervical-spondylosis', 'Symptoms', 'Cervical spondylosis is a normal part of ageing and many people do not have any symptoms.'),
+    p('aaos-cervical-radiculopathy', 'Cause', 'Nearly half of all people middle-aged and older have worn disks and pinched nerves that do not cause painful symptoms.', IMAGING_MATCH_NOTE),
+  ],
+
+  // ---------- 颈神经根病 ----------
+  'consideration/cervicalRadiculopathy/name': [d('aaos-cervical-radiculopathy', 'Overview', 'occurs when a nerve in the neck is compressed or irritated where it branches away from the spinal cord')],
+  'consideration/cervicalRadiculopathy/supporting/0': [
+    d('aaos-cervical-radiculopathy', 'Symptoms', 'In most cases, the pain of cervical radiculopathy starts at the neck and travels down the arm in the area served by the damaged nerve.'),
+    d('aaos-cervical-radiculopathy', 'Symptoms', 'This pain is usually described as burning or sharp'),
+  ],
+  'consideration/cervicalRadiculopathy/supporting/1': [d('aaos-cervical-radiculopathy', 'Symptoms', 'in the fingers or hand, also known as paresthesia')],
+  'consideration/cervicalRadiculopathy/supporting/2': [
+    d('aaos-cervical-radiculopathy', 'Symptoms', 'Weakness in the muscles of the arm, shoulder, or hand'),
+    d('aaos-cervical-radiculopathy', 'Symptoms', 'Loss of sensation or numbness'),
+  ],
+  'consideration/cervicalRadiculopathy/supporting/3': [
+    d('aaos-cervical-radiculopathy', 'Symptoms', 'like extending or straining the neck or turning the head'),
+    d('aaos-cervical-radiculopathy', 'Symptoms', 'may increase the pain'),
+  ],
+  'consideration/cervicalRadiculopathy/supporting/4': [d('aaos-cervical-radiculopathy', 'Symptoms', 'Some patients report that pain decreases when they place their hands on top of their head')],
+  'consideration/cervicalRadiculopathy/test/0': [
+    d('aaos-cervical-radiculopathy', 'Physical Examination', 'looking for muscle weakness, loss of sensation, or any change in your reflexes'),
+    d('aaos-cervical-radiculopathy', 'Physical Examination', 'Possibly ask you to perform certain neck and arm movements to try to re-create and/or relieve your symptoms'),
+  ],
+  'consideration/cervicalRadiculopathy/test/1': [
+    d('aaos-cervical-radiculopathy', 'Electrodiagnostic Testing', 'Together, these electrodiagnostic tests can help your doctor determine whether your symptoms are caused by pressure on spinal nerve roots.'),
+    d('aaos-cervical-radiculopathy', 'Electrodiagnostic Testing', 'Nerve roots can also be compressed elsewhere (such as around the elbow or wrist) or damaged for other reasons.'),
+    d('aaos-cervical-radiculopathy', 'Electrodiagnostic Testing', 'These studies help distinguish between cervical radiculopathy and other common diseases.'),
+  ],
+  'consideration/cervicalRadiculopathy/imaging': [
+    d('aaos-cervical-radiculopathy', 'Imaging Tests', 'An MRI of the neck can show if your nerve compression is caused by damage to soft tissues'),
+    p('aaos-cervical-radiculopathy', 'Cause', 'Nearly half of all people middle-aged and older have worn disks and pinched nerves that do not cause painful symptoms.', IMAGING_MATCH_NOTE),
+  ],
+
+  // ---------- 脊髓型颈椎病 ----------
+  'consideration/cervicalMyelopathy/name': [d('aaos-cervical-myelopathy', 'Overview', 'Cervical spondylotic myelopathy (CSM) is a neck condition that arises when the spinal cord becomes compressed')],
+  'consideration/cervicalMyelopathy/supporting/0': [d('aaos-cervical-myelopathy', 'Overview', 'The condition commonly occurs in patients over the age of 40')],
+  'consideration/cervicalMyelopathy/supporting/1': [d('aaos-cervical-myelopathy', 'Symptoms', 'Tingling or numbness in the arms, fingers, or hands.')],
+  'consideration/cervicalMyelopathy/supporting/2': [d('aaos-cervical-myelopathy', 'Symptoms', 'You may have trouble with tasks that require precise control over hand movements, such as handwriting, buttoning your clothes, or feeding yourself.')],
+  'consideration/cervicalMyelopathy/supporting/3': [
+    d('aaos-cervical-myelopathy', 'Symptoms', 'You may have trouble walking, or you may fall down.'),
+    d('aaos-cervical-myelopathy', 'Symptoms', 'With myelopathy, there is no sensation of spinning, or vertigo.'),
+  ],
+  'consideration/cervicalMyelopathy/against/0': [
+    d('nhs-cervical-spondylosis', 'Immediate action required', 'new problems walking'),
+    d('nhs-cervical-spondylosis', 'Immediate action required', 'loss of bladder or bowel control'),
+    d('nhs-cervical-spondylosis', 'Immediate action required', 'sudden lack of co-ordination'),
+    d('nhs-cervical-spondylosis', 'Immediate action required', 'These can be signs of a medical emergency.'),
+  ],
+  'consideration/cervicalMyelopathy/test/0': [
+    d('aaos-cervical-myelopathy', 'Physical Examination', 'including the presence of hyper-reflexia, a condition in which reflexes are exaggerated or overactive'),
+    d('aaos-cervical-myelopathy', 'Physical Examination', 'Numbness and weakness in the arms, hands, and fingers'),
+    d('aaos-cervical-myelopathy', 'Physical Examination', 'Trouble walking, loss of balance, or weakness in the legs'),
+  ],
+  'consideration/cervicalMyelopathy/imaging': [d('aaos-cervical-myelopathy', 'Imaging Tests', 'An MRI scan can show spinal cord compression and help determine whether your symptoms are caused by damage to soft tissues')],
+
+  // ---------- 挥鞭样损伤 ----------
+  'consideration/whiplash/name': [d('nhs-whiplash', 'Page summary', 'Whiplash is a neck injury caused by sudden movement of the head.')],
+  'consideration/whiplash/supporting/0': [d('nhs-whiplash', 'Symptoms of whiplash', 'Whiplash most often happens after a traffic accident or a slip or fall.')],
+  'consideration/whiplash/supporting/1': [
+    d('nhs-whiplash', 'Symptoms of whiplash', 'neck stiffness and difficulty moving your head'),
+    d('nhs-whiplash', 'Symptoms of whiplash', 'pain and muscle spasms in the shoulders and arms'),
+  ],
+  'consideration/whiplash/supporting/2': [d('nhs-whiplash', 'Symptoms of whiplash', 'It can take several hours for the symptoms to start after you injure your neck.')],
+  'consideration/whiplash/supporting/3': [d('nhs-whiplash', 'Page summary', 'It usually gets better within 2 to 3 months, but some people may have symptoms for longer.')],
+  'consideration/whiplash/against/0': [
+    p('nhs-whiplash', 'Urgent advice', 'you have tingling or pins and needles on 1 or both sides of your body', BACK_URGENT_NOTE),
+    p('nhs-whiplash', 'Urgent advice', 'you have problems with walking or sitting upright', BACK_URGENT_NOTE),
+    p('nhs-whiplash', 'Urgent advice', 'your hands, arms or legs feel weak', BACK_URGENT_NOTE),
+    d('nhs-whiplash', 'Urgent advice', 'These symptoms could be caused by damage to the nerves in your neck or back.'),
+  ],
+
+  // ---------- 紧张型头痛 ----------
+  'consideration/tensionHeadache/name': [d('nhs-tth', 'Page summary', 'Tension headaches are very common and many people get them.')],
+  'consideration/tensionHeadache/supporting/0': [d('nhs-tth', 'Symptoms of a tension headache', 'pain on both sides of your head, face or neck')],
+  'consideration/tensionHeadache/supporting/1': [d('nhs-tth', 'Symptoms of a tension headache', 'feeling like something is pressing on your head or being tightened around it')],
+  'consideration/tensionHeadache/supporting/2': [
+    d('nhs-tth', 'Causes of tension headaches', 'Common causes of tension headaches include:'),
+    d('nhs-tth', 'Causes of tension headaches', 'sleep problems'),
+    d('nhs-tth', 'Causes of tension headaches', 'caffeine'),
+  ],
+  'consideration/tensionHeadache/against/0': [
+    d('nhs-tth', 'Causes of tension headaches', 'Taking painkillers for headaches too often or for a long time can also cause headaches.'),
+    d('nhs-tth', 'Causes of tension headaches', 'These are known as overuse or rebound headaches.'),
+  ],
 };

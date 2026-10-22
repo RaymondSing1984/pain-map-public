@@ -145,6 +145,7 @@ export const DETAIL_UI = {
   entryFromTriage: {
     knee: { zh: '进入膝部精细地图（专业版）', en: 'Open the knee detail map (professional)', ja: '膝の詳細マップを開く（専門版）' },
     lowBack: { zh: '进入腰部精细地图（专业版）', en: 'Open the low back detail map (professional)', ja: '腰の詳細マップを開く（専門版）' },
+    neck: { zh: '进入颈部精细地图（专业版）', en: 'Open the neck detail map (professional)', ja: '首の詳細マップを開く（専門版）' },
   } as Record<string, L>,
   notHereTitle: { zh: '也可能不是这里的问题', en: 'It may not be coming from here', ja: 'ここが原因ではないこともあります' },
   radiationFigure: {
@@ -155,4 +156,4 @@ export const DETAIL_UI = {
 };
 
 /** 分诊结果页哪些部位卡片显示“进入精细地图”入口（不引入 detailMaps.ts，避免拖大主包；测试保证与 parentRegions 一致） */
-export const DETAIL_ENTRY_REGIONS: Record<string, string> = { kneeFront: 'knee', kneeBack: 'knee', lowerBack: 'lowBack', buttock: 'lowBack' };
+export const DETAIL_ENTRY_REGIONS: Record<string, string> = { kneeFront: 'knee', kneeBack: 'knee', lowerBack: 'lowBack', buttock: 'lowBack', neckBack: 'neck', neckFront: 'neck' };

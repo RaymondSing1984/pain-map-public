@@ -151,7 +151,7 @@ export interface GuidanceGroup {
 
 // ---- 精细地图（见 docs/detail-map-design.md）----
 
-export type DetailMapId = 'knee' | 'lowBack';
+export type DetailMapId = 'knee' | 'lowBack' | 'neck';
 
 /** 左右侧选择：膝部为哪条腿，腰部另有“正中” */
 export type DetailSideId = 'left' | 'right' | 'both' | 'center';
@@ -203,8 +203,8 @@ export interface DetailQuestion {
   /** “我的描述”里用的短名 */
   short: L;
   multi?: boolean;
-  /** 配图：腿部放射范围示意（不对应神经节段） */
-  figure?: 'legRadiation';
+  /** 配图：腿部 / 手臂放射范围示意（不对应神经节段） */
+  figure?: 'legRadiation' | 'armRadiation';
   options: DetailOption[];
 }
 

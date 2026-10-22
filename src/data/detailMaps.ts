@@ -1,4 +1,4 @@
-// 精细地图内容（2026-10-22，阶段 1：膝部）。设计见 docs/detail-map-design.md。
+// 精细地图内容（2026-10-22：阶段 1 膝部、阶段 2 腰部、阶段 3 颈部）。设计见 docs/detail-map-design.md。
 // 每条医学文字的出处在 detailEvidence.ts，键由 detailCitationKeys() 生成，测试保证不遗漏。
 // 鉴别项顺序固定（数据顺序），不表示可能性；页面不随用户回答排序、筛选或汇总。
 import type { Consideration, DetailMap } from './types';
@@ -970,7 +970,340 @@ const LOW_BACK_CONSIDERATIONS: Consideration[] = [
   },
 ];
 
-export const CONSIDERATIONS: Consideration[] = [...KNEE_CONSIDERATIONS, ...LOW_BACK_CONSIDERATIONS];
+const NECK_CONSIDERATIONS: Consideration[] = [
+  {
+    id: 'nonspecificNeckPain',
+    name: {
+      zh: '常见的姿势性 / 劳损性颈痛（睡姿、伏案等）',
+      en: 'Common postural or strain-related neck pain (sleeping position, desk work and similar)',
+      ja: 'よくある姿勢・負担による首の痛み（寝姿勢・デスクワークなど）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '睡觉时颈部卡在别扭的姿势',
+          en: 'The neck becoming locked in an awkward position while sleeping',
+          ja: '寝ている間に首が不自然な姿勢で固まる',
+        },
+        matches: ['onset:sleep'],
+      },
+      {
+        text: {
+          zh: '不良姿势，例如长时间坐在桌前',
+          en: 'Bad posture, for example sitting at a desk for a long time',
+          ja: '悪い姿勢、たとえば長時間机に向かっていること',
+        },
+        matches: ['features:desk'],
+      },
+      {
+        text: {
+          zh: '大多数颈痛只持续几周',
+          en: 'Most neck pain only lasts a few weeks',
+          ja: '首の痛みの多くは数週間でおさまる',
+        },
+        matches: ['duration:lt6w'],
+      },
+    ],
+    against: {
+      zh: ['伴有针刺感或手臂发凉等其他症状：可能是更严重的问题，需要就医'],
+      en: ['Other symptoms such as pins and needles or a cold arm could mean something more serious and need a doctor'],
+      ja: ['ピリピリ感や腕の冷えなど他の症状がある場合は、より重い問題の可能性があり受診が必要'],
+    },
+    clinicianTests: [],
+    verifyQuestions: {
+      zh: ['我的颈痛属于常见的姿势或劳损问题吗？', '针对我的情况，颈部活动练习和工作姿势怎么调整？'],
+      en: ['Is my neck pain a common postural or strain problem?', 'How should neck exercises and my working posture be adjusted for me?'],
+      ja: ['私の首の痛みはよくある姿勢や負担の問題ですか？', '私の場合、首の運動と仕事中の姿勢をどう調整すればよいですか？'],
+    },
+  },
+  {
+    id: 'cervicalSpondylosis',
+    name: {
+      zh: '颈椎病（颈椎退行性改变）',
+      en: 'Cervical spondylosis (age-related changes in the neck)',
+      ja: '頸椎症（首の骨の加齢による変化）',
+    },
+    supporting: [
+      {
+        text: { zh: '多见于 40 岁以上', en: 'Often in people over 40', ja: '40 歳以上に多い' },
+        matches: ['age:40to59', 'age:60plus'],
+      },
+      {
+        text: {
+          zh: '颈肩痛或僵硬，时好时坏',
+          en: 'Neck and shoulder pain or stiffness that can come and go',
+          ja: '首と肩の痛みやこわばりで、良くなったり悪くなったりする',
+        },
+      },
+      {
+        text: {
+          zh: '头痛常从颈后开始',
+          en: 'Headaches that often start at the back of the neck',
+          ja: '首の後ろから始まることが多い頭痛',
+        },
+        matches: ['features:headache'],
+      },
+    ],
+    against: { zh: [], en: [], ja: [] },
+    clinicianTests: [
+      {
+        name: { zh: '颈肩检查、反射和步态', en: 'Neck and shoulder examination, reflexes and walking', ja: '首と肩の診察・反射・歩き方' },
+        purpose: {
+          zh: '检查颈部和肩部，也可能检查反射并观察走路',
+          en: 'Examines the neck and shoulders, and may test reflexes and watch you walk',
+          ja: '首と肩を診察し、反射を調べたり歩き方を見たりすることもある',
+        },
+      },
+    ],
+    imaging: {
+      zh: '可根据症状安排 X 线或其他检查。颈椎退变是正常老化的一部分，很多人没有症状；中老年人近半数有椎间盘磨损和神经受压却没有疼痛，影像改变需要与症状对照',
+      en: 'X-rays or scans may be arranged depending on symptoms. Spondylosis is a normal part of ageing and many people have no symptoms; nearly half of middle-aged and older people have worn discs and pinched nerves without pain, so imaging changes need to be matched to symptoms',
+      ja: '症状に応じて X 線などの検査を行うことがある。頸椎症は加齢の一部で、症状のない人も多い。中高年の約半数は椎間板のすり減りや神経の圧迫があっても痛みがなく、画像の変化は症状と照らし合わせる必要がある',
+    },
+    verifyQuestions: {
+      zh: ['我的症状和颈椎退变有关吗？', '影像上的退变改变需要处理吗，还是只是常见的老化？'],
+      en: ['Are my symptoms related to spondylosis?', 'Do the age-related changes on imaging need treatment, or are they just common ageing?'],
+      ja: ['私の症状は頸椎症と関係していますか？', '画像の加齢変化は治療が必要ですか、それとも一般的な老化ですか？'],
+    },
+  },
+  {
+    id: 'cervicalRadiculopathy',
+    name: {
+      zh: '颈神经根病（颈部神经根受压或受刺激）',
+      en: 'Cervical radiculopathy (a compressed or irritated nerve root in the neck)',
+      ja: '頸部神経根症（首の神経根の圧迫・刺激）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '疼痛从颈部开始，沿受损神经支配的区域往手臂下传，常为烧灼痛或锐痛',
+          en: 'Pain starts at the neck and travels down the arm in the area served by the damaged nerve; it is usually burning or sharp',
+          ja: '痛みは首から始まり、傷ついた神経が受け持つ範囲に沿って腕に下りる。焼けるような痛みや鋭い痛みが多い',
+        },
+        matches: ['radiation:upperArm', 'radiation:forearm', 'radiation:fingers'],
+      },
+      {
+        text: {
+          zh: '手指或手刺痛、针刺感',
+          en: 'Tingling or pins and needles in the fingers or hand',
+          ja: '指や手のピリピリ感・チクチク感',
+        },
+        matches: ['features:numbness'],
+      },
+      {
+        text: {
+          zh: '手臂、肩或手的肌肉无力；感觉减退或麻木',
+          en: 'Weakness in the muscles of the arm, shoulder or hand; loss of sensation or numbness',
+          ja: '腕・肩・手の筋力低下、感覚の低下やしびれ',
+        },
+        matches: ['features:weakness'],
+      },
+      {
+        text: {
+          zh: '颈部后仰、用力或转头时可能加重',
+          en: 'Extending or straining the neck or turning the head may increase the pain',
+          ja: '首を反らす・力む・頭を回すと痛みが強くなることがある',
+        },
+        matches: ['features:turnWorse'],
+      },
+      {
+        text: {
+          zh: '把手放在头顶时疼痛可能减轻',
+          en: 'Some people find the pain eases when they place their hand on top of their head',
+          ja: '手を頭の上に置くと痛みが和らぐ人もいる',
+        },
+        matches: ['features:handOnHead'],
+      },
+    ],
+    against: { zh: [], en: [], ja: [] },
+    clinicianTests: [
+      {
+        name: { zh: '颈、肩、手臂和手的检查', en: 'Examination of the neck, shoulder, arms and hands', ja: '首・肩・腕・手の診察' },
+        purpose: {
+          zh: '查找肌力减弱、感觉减退或反射变化；可能做一些颈部和手臂动作来诱发或缓解症状',
+          en: 'Looks for muscle weakness, loss of sensation or reflex changes; certain neck and arm movements may be used to re-create or relieve symptoms',
+          ja: '筋力低下・感覚の低下・反射の変化を調べる。首や腕の動きで症状を再現したり和らげたりすることがある',
+        },
+      },
+      {
+        name: { zh: '肌电图和神经传导检查', en: 'Electromyography and nerve conduction studies', ja: '筋電図・神経伝導検査' },
+        purpose: {
+          zh: '判断症状是否由脊神经根受压引起，并与肘、腕等处的神经受压等其他常见病区分',
+          en: 'Helps determine whether symptoms come from pressure on spinal nerve roots, and distinguishes radiculopathy from other common conditions such as nerve compression at the elbow or wrist',
+          ja: '症状が脊髄神経根の圧迫によるものかを判断し、肘や手首での神経の圧迫など他のよくある病気と区別する',
+        },
+      },
+    ],
+    imaging: {
+      zh: 'MRI 可显示神经受压是否由椎间盘膨出或突出等软组织损伤引起；但中老年人近半数有椎间盘磨损和神经受压却没有疼痛，影像需与症状对照',
+      en: 'MRI can show whether nerve compression is caused by soft-tissue damage such as a bulging or herniated disc; but nearly half of middle-aged and older people have worn discs and pinched nerves without pain, so imaging needs to be matched to symptoms',
+      ja: 'MRI で神経の圧迫が椎間板の膨隆やヘルニアなど軟部組織の損傷によるものかがわかる。ただし中高年の約半数は椎間板のすり減りや神経の圧迫があっても痛みがなく、画像は症状と照らし合わせる必要がある',
+    },
+    verifyQuestions: {
+      zh: ['检查发现哪条神经受影响？需要做 MRI 或肌电图吗？', '影像上的改变和我的手臂症状对得上吗？'],
+      en: ['Which nerve seems to be affected, and do I need an MRI or nerve tests?', 'Do the imaging changes match my arm symptoms?'],
+      ja: ['どの神経が影響を受けていると考えられますか？MRI や筋電図は必要ですか？', '画像の変化は腕の症状と合っていますか？'],
+    },
+  },
+  {
+    id: 'cervicalMyelopathy',
+    name: {
+      zh: '脊髓型颈椎病（颈部脊髓受压）',
+      en: 'Cervical spondylotic myelopathy (compression of the spinal cord in the neck)',
+      ja: '頸椎症性脊髄症（首の脊髄の圧迫）',
+    },
+    supporting: [
+      {
+        text: { zh: '多见于 40 岁以上', en: 'Commonly occurs over the age of 40', ja: '40 歳以上に多い' },
+        matches: ['age:40to59', 'age:60plus'],
+      },
+      {
+        text: {
+          zh: '手臂、手指或手刺痛、麻木',
+          en: 'Tingling or numbness in the arms, fingers or hands',
+          ja: '腕・指・手のピリピリ感やしびれ',
+        },
+        matches: ['features:numbness'],
+      },
+      {
+        text: {
+          zh: '手部精细动作变差，如写字、扣扣子、吃饭困难',
+          en: 'Trouble with precise hand movements such as handwriting, buttoning clothes or feeding yourself',
+          ja: '字を書く・ボタンをとめる・食事をするなど、手の細かい動作が難しくなる',
+        },
+        matches: ['features:clumsy'],
+      },
+      {
+        text: {
+          zh: '走路困难或容易摔倒；不是天旋地转的眩晕',
+          en: 'Trouble walking or falling; there is no spinning sensation or vertigo',
+          ja: '歩きにくい、転びやすい。ぐるぐる回るめまいはない',
+        },
+        matches: ['features:unsteady'],
+      },
+    ],
+    against: {
+      zh: ['突然出现走路困难、动作协调丧失（如扣扣子）或大小便失控：需要立即急救'],
+      en: ['New problems walking, a sudden lack of co-ordination (such as buttoning a shirt) or loss of bladder or bowel control need emergency help'],
+      ja: ['新たな歩行の問題、急な協調運動の障害（ボタンをとめられないなど）、排尿・排便のコントロールの喪失は、すぐに救急が必要'],
+    },
+    clinicianTests: [
+      {
+        name: { zh: '神经系统查体', en: 'Neurological examination', ja: '神経学的診察' },
+        purpose: {
+          zh: '检查颈、肩、手臂、手和腿：反射有无亢进，手臂和手指有无麻木无力，走路、平衡和腿部力量',
+          en: 'Examines the neck, shoulders, arms, hands and legs for overactive reflexes, numbness and weakness in the arms and hands, and trouble walking, balance or leg weakness',
+          ja: '首・肩・腕・手・脚を診察し、反射の亢進、腕や手指のしびれ・脱力、歩行・バランス・脚の筋力を調べる',
+        },
+      },
+    ],
+    imaging: {
+      zh: 'MRI 可显示脊髓受压，并判断是否由椎间盘膨出或突出等软组织损伤引起',
+      en: 'MRI can show spinal cord compression and whether it is caused by soft-tissue damage such as a bulging or herniated disc',
+      ja: 'MRI で脊髄の圧迫と、それが椎間板の膨隆やヘルニアなど軟部組織の損傷によるものかがわかる',
+    },
+    verifyQuestions: {
+      zh: ['查体有没有反射亢进或步态异常？', '需要尽快做颈椎 MRI 吗？'],
+      en: ['Did the examination show overactive reflexes or problems walking?', 'Do I need a neck MRI soon?'],
+      ja: ['診察で反射の亢進や歩き方の異常はありましたか？', '早めに首の MRI を撮る必要がありますか？'],
+    },
+  },
+  {
+    id: 'whiplash',
+    name: {
+      zh: '挥鞭样损伤（头部突然甩动造成的颈部损伤）',
+      en: 'Whiplash (a neck injury from sudden movement of the head)',
+      ja: 'むち打ち損傷（頭が急に振られて起こる首のけが）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '最常发生在交通事故或滑倒、摔倒之后',
+          en: 'Most often happens after a traffic accident or a slip or fall',
+          ja: '交通事故や滑って転んだ後に起こることが最も多い',
+        },
+        matches: ['onset:injury'],
+      },
+      {
+        text: {
+          zh: '颈部僵硬、转头困难；肩和手臂疼痛、肌肉痉挛',
+          en: 'Neck stiffness and difficulty moving the head; pain and muscle spasms in the shoulders and arms',
+          ja: '首のこわばりと頭の動かしにくさ。肩や腕の痛みと筋肉のけいれん',
+        },
+      },
+      {
+        text: {
+          zh: '受伤后可能要几个小时才出现症状',
+          en: 'It can take several hours for symptoms to start after the injury',
+          ja: 'けがの後、症状が出るまで数時間かかることがある',
+        },
+      },
+      {
+        text: {
+          zh: '通常 2–3 个月内好转，但有些人症状持续更久',
+          en: 'It usually gets better within 2 to 3 months, but some people have symptoms for longer',
+          ja: 'たいてい 2〜3 か月で良くなるが、症状が長引く人もいる',
+        },
+      },
+    ],
+    against: {
+      zh: ['受伤后身体单侧或双侧刺痛、走路或坐直困难、手臂或腿无力：可能是颈部或背部神经受损，需要尽快就医'],
+      en: ['After a neck injury, tingling on one or both sides of the body, problems walking or sitting upright, or weak hands, arms or legs could mean nerve damage and need urgent advice'],
+      ja: ['首のけがの後に体の片側または両側のピリピリ感、歩く・まっすぐ座ることの困難、手・腕・脚の脱力がある場合は神経の損傷の可能性があり、早めの受診が必要'],
+    },
+    clinicianTests: [],
+    verifyQuestions: {
+      zh: ['复查时需要检查神经吗？', '症状多久没有好转需要转诊理疗？'],
+      en: ['Should my nerves be checked at follow-up?', 'How long before I should be referred to physiotherapy if it does not improve?'],
+      ja: ['再診で神経を調べる必要はありますか？', 'どのくらい良くならなければ理学療法に紹介されますか？'],
+    },
+  },
+  {
+    id: 'tensionHeadache',
+    name: {
+      zh: '紧张型头痛',
+      en: 'Tension-type headache',
+      ja: '緊張型頭痛',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '头、面部或颈部两侧疼痛',
+          en: 'Pain on both sides of the head, face or neck',
+          ja: '頭・顔・首の両側の痛み',
+        },
+      },
+      {
+        text: {
+          zh: '感觉像有东西压在头上或箍紧',
+          en: 'Feeling like something is pressing on the head or being tightened around it',
+          ja: '頭が押さえつけられる、締めつけられるような感じ',
+        },
+        matches: ['features:headache'],
+      },
+      {
+        text: {
+          zh: '常见诱因包括压力、睡眠问题和咖啡因',
+          en: 'Common causes include stress, sleep problems and caffeine',
+          ja: 'よくある原因はストレス・睡眠の問題・カフェイン',
+        },
+      },
+    ],
+    against: {
+      zh: ['止痛药吃得太频繁或太久也会引起头痛（药物过度使用性头痛）'],
+      en: ['Taking painkillers for headaches too often or for a long time can itself cause headaches (medication overuse headache)'],
+      ja: ['頭痛薬を頻繁に、または長く飲みすぎると、それ自体が頭痛の原因になる（薬物乱用頭痛）'],
+    },
+    clinicianTests: [],
+    verifyQuestions: {
+      zh: ['我的头痛和颈部有关吗？', '我现在的止痛药用法合适吗？'],
+      en: ['Is my headache related to my neck?', 'Is the way I am using painkillers appropriate?'],
+      ja: ['私の頭痛は首と関係していますか？', '今の痛み止めの使い方は適切ですか？'],
+    },
+  },
+];
+
+export const CONSIDERATIONS: Consideration[] = [...KNEE_CONSIDERATIONS, ...LOW_BACK_CONSIDERATIONS, ...NECK_CONSIDERATIONS];
 
 export const CONSIDERATION_MAP = Object.fromEntries(CONSIDERATIONS.map(c => [c.id, c])) as Record<string, Consideration>;
 
@@ -1325,7 +1658,178 @@ export const LOW_BACK_MAP: DetailMap = {
   guidance: 'back',
 };
 
-export const DETAIL_MAPS = { knee: KNEE_MAP, lowBack: LOW_BACK_MAP } as const;
+export const NECK_MAP: DetailMap = {
+  id: 'neck',
+  title: { zh: '颈部精细地图', en: 'Neck detail map', ja: '首の詳細マップ' },
+  sideLabel: { zh: '1. 哪一侧？', en: '1. Which side?', ja: '1. どちら側ですか？' },
+  sides: [
+    { id: 'left', label: { zh: '左侧', en: 'Left', ja: '左' }, place: { zh: '颈部左侧', en: 'Neck, left side', ja: '首の左側' } },
+    { id: 'right', label: { zh: '右侧', en: 'Right', ja: '右' }, place: { zh: '颈部右侧', en: 'Neck, right side', ja: '首の右側' } },
+    { id: 'both', label: { zh: '两侧', en: 'Both sides', ja: '両側' }, place: { zh: '颈部两侧', en: 'Neck, both sides', ja: '首の両側' } },
+    { id: 'center', label: { zh: '正中', en: 'Middle', ja: '中央' }, place: { zh: '颈部正中', en: 'Neck, middle', ja: '首の中央' } },
+  ],
+  views: [
+    { id: 'back', label: { zh: '背面', en: 'From behind', ja: '背面' } },
+    { id: 'side', label: { zh: '侧面', en: 'From the side', ja: '側面' } },
+  ],
+  zones: [
+    {
+      id: 'neckSuboccipital',
+      label: { zh: '后脑勺下缘（颅底）', en: 'Base of the skull', ja: '後頭部の下（頭蓋骨の付け根）' },
+      parentRegions: ['neckBack'],
+      considerations: ['tensionHeadache', 'cervicalSpondylosis'],
+    },
+    {
+      id: 'neckMidline',
+      label: { zh: '颈后正中', en: 'Middle of the back of the neck', ja: '首の後ろの中央' },
+      parentRegions: ['neckBack'],
+      considerations: ['nonspecificNeckPain', 'cervicalSpondylosis', 'whiplash', 'cervicalMyelopathy'],
+    },
+    {
+      id: 'neckUpperTrap',
+      label: { zh: '颈后两侧到肩上', en: 'Sides of the back of the neck to the top of the shoulders', ja: '首の後ろの両側から肩の上' },
+      parentRegions: ['neckBack'],
+      considerations: ['nonspecificNeckPain', 'cervicalRadiculopathy', 'whiplash'],
+    },
+    {
+      id: 'neckInterscapular',
+      label: { zh: '两块肩胛骨之间', en: 'Between the shoulder blades', ja: '左右の肩甲骨の間' },
+      parentRegions: ['neckBack'],
+      considerations: [],
+      considerationNote: {
+        zh: '这个位置目前没有核对过出处的鉴别资料。请先看下面的“也可能不是这里的问题”和“什么时候该看医生”。',
+        en: 'There is no source-checked differential information for this place yet. Please see "It may not be coming from here" and "When to see a doctor" below.',
+        ja: 'この場所には出典を確認した鑑別の資料がまだありません。下の「ここが原因ではないこともあります」と「受診の目安」をご覧ください。',
+      },
+      pinnedFlags: ['cardiacExertion'],
+      seeDoctor: {
+        zh: ['颈部问题伴两肩胛骨之间疼痛：尽快就医'],
+        en: ['Neck problems with pain between the shoulder blades: get urgent advice'],
+        ja: ['首の症状に肩甲骨の間の痛みを伴う：早めに受診'],
+      },
+      notHere: {
+        zh: ['胸痛并放射到左臂或右臂、颈部、下颌、上腹或背部：可能是心脏问题，需要立即急救'],
+        en: ['Chest pain that spreads to the left or right arm, neck, jaw, stomach or back may be a heart problem and needs emergency help'],
+        ja: ['胸の痛みが左右の腕・首・あご・みぞおち・背中に広がる場合は心臓の問題の可能性があり、すぐに救急が必要'],
+      },
+    },
+    {
+      id: 'neckAnterolateral',
+      label: { zh: '颈前和侧面', en: 'Front and side of the neck', ja: '首の前と横' },
+      parentRegions: ['neckFront'],
+      considerations: ['nonspecificNeckPain'],
+      pinnedFlags: ['neckInfection'],
+      notHere: {
+        zh: [
+          '颈部两侧淋巴结肿大：常是身体在对抗感染，一般 1–2 周内消退；摸起来硬或推不动时需要就医',
+          '颈前下方的肿块或肿胀：可能是甲状腺肿，通常不严重，但应请医生检查',
+        ],
+        en: [
+          'Swollen glands on each side of the neck: usually a sign of fighting an infection and should go down within 1 to 2 weeks; see a doctor if they feel hard or do not move when pressed',
+          'A lump or swelling at the front of the neck may be a goitre (swollen thyroid); usually not serious but it should be checked by a doctor',
+        ],
+        ja: [
+          '首の両側のリンパ節の腫れ：たいてい感染と闘っているサインで、1〜2 週間で引くことが多い。硬い、押しても動かない場合は受診',
+          '首の前の下の方のしこりや腫れ：甲状腺腫の可能性がある。たいてい重くはないが、医師に確認してもらう',
+        ],
+      },
+    },
+    {
+      id: 'neckDiffuse',
+      label: { zh: '整个颈部 / 说不清', en: 'The whole neck / not sure', ja: '首全体・よくわからない' },
+      parentRegions: ['neckBack', 'neckFront'],
+      considerations: ['nonspecificNeckPain', 'cervicalSpondylosis', 'cervicalRadiculopathy'],
+      diffuse: true,
+    },
+  ],
+  questions: [
+    {
+      id: 'onset',
+      label: { zh: '怎么开始的？', en: 'How did it start?', ja: 'どのように始まりましたか？' },
+      short: { zh: '起病', en: 'Onset', ja: '発症' },
+      options: [
+        { id: 'injury', label: { zh: '交通事故、摔倒或运动中受伤后', en: 'After a traffic accident, fall or sports injury', ja: '交通事故・転倒・スポーツでのけがの後' } },
+        { id: 'sleep', label: { zh: '睡醒后出现', en: 'On waking up', ja: '朝起きたら' } },
+        { id: 'gradual', label: { zh: '慢慢出现', en: 'Came on gradually', ja: '徐々に' } },
+        { id: 'unsure', label: { zh: '说不清', en: 'Not sure', ja: 'わからない' } },
+      ],
+    },
+    {
+      id: 'duration',
+      label: { zh: '多久了？', en: 'How long has it lasted?', ja: 'どのくらい続いていますか？' },
+      short: { zh: '病程', en: 'Duration', ja: '期間' },
+      options: [
+        { id: 'lt6w', label: { zh: '不到 6 周', en: 'Under 6 weeks', ja: '6 週間未満' } },
+        { id: '6to12w', label: { zh: '6–12 周', en: '6–12 weeks', ja: '6〜12 週間' } },
+        { id: 'gt12w', label: { zh: '12 周以上', en: 'Over 12 weeks', ja: '12 週間以上' } },
+      ],
+    },
+    {
+      id: 'radiation',
+      label: { zh: '疼痛往手臂延伸到哪里？', en: 'How far down the arm does the pain go?', ja: '痛みは腕のどこまで広がりますか？' },
+      short: { zh: '放射', en: 'Spread', ja: '広がり' },
+      figure: 'armRadiation',
+      options: [
+        { id: 'none', label: { zh: '不往手臂', en: 'Not into the arm', ja: '腕には広がらない' } },
+        { id: 'shoulder', label: { zh: '只到肩', en: 'Shoulder only', ja: '肩まで' } },
+        { id: 'upperArm', label: { zh: '到上臂', en: 'Upper arm', ja: '二の腕まで' } },
+        { id: 'forearm', label: { zh: '过肘到前臂', en: 'Past the elbow to the forearm', ja: '肘を越えて前腕まで' } },
+        { id: 'fingers', label: { zh: '到手和手指', en: 'To the hand and fingers', ja: '手と指まで' } },
+      ],
+    },
+    {
+      id: 'features',
+      label: { zh: '有哪些表现？（可多选）', en: 'What do you notice? (choose any)', ja: 'どんな症状がありますか？（複数選択可）' },
+      short: { zh: '表现', en: 'Features', ja: '症状' },
+      multi: true,
+      options: [
+        { id: 'numbness', label: { zh: '手臂或手指麻木、刺痛', en: 'Numbness or tingling in the arm or fingers', ja: '腕や指のしびれ・ピリピリ感' } },
+        { id: 'weakness', label: { zh: '手臂或手无力', en: 'Weakness in the arm or hand', ja: '腕や手の脱力' } },
+        { id: 'clumsy', label: { zh: '手变笨：写字、扣扣子困难', en: 'Clumsy hands: trouble writing or buttoning', ja: '手が不器用に：字を書く・ボタンをとめるのが難しい' } },
+        { id: 'unsteady', label: { zh: '走路不稳', en: 'Unsteady walking', ja: '歩くとふらつく' } },
+        { id: 'turnWorse', label: { zh: '转头或仰头时加重', en: 'Worse turning the head or looking up', ja: '頭を回す・上を向くと悪化' } },
+        { id: 'handOnHead', label: { zh: '手放头顶时手臂痛减轻', en: 'Arm pain eases with the hand on top of the head', ja: '手を頭の上に置くと腕の痛みが和らぐ' } },
+        { id: 'headache', label: { zh: '伴有头痛', en: 'With headache', ja: '頭痛を伴う' } },
+        { id: 'desk', label: { zh: '长时间伏案或低头后加重', en: 'Worse after long desk work or looking down', ja: '長時間のデスクワークや下を向いた後に悪化' } },
+      ],
+    },
+    {
+      id: 'age',
+      label: { zh: '年龄', en: 'Age', ja: '年齢' },
+      short: { zh: '年龄', en: 'Age', ja: '年齢' },
+      options: [
+        { id: 'lt40', label: { zh: '40 岁以下', en: 'Under 40', ja: '40 歳未満' } },
+        { id: '40to59', label: { zh: '40–59 岁', en: '40–59', ja: '40〜59 歳' } },
+        { id: '60plus', label: { zh: '60 岁及以上', en: '60 or over', ja: '60 歳以上' } },
+      ],
+    },
+  ],
+  // 颈部外伤排第一；神经功能受损（手笨、走路不稳等）不论选哪里都在前四条（设计文档 3.3，测试保证）
+  flags: ['neckTrauma', 'neckArtery', 'neuroDeficit', 'rapidWeakness', 'feverStiffNeck', 'cardiacExertion', 'neckInfection', 'spinalInfection', 'spinalMets', 'cancerHistory', 'nightPain'],
+  seeDoctor: {
+    zh: [
+      '颈痛或僵硬几周后仍不消失',
+      '扑热息痛、布洛芬等止痛药无效',
+      '伴有针刺感或手臂发凉等其他症状',
+      '突然剧烈颈痛或迅速加重，手臂或腿沉重、无力，或手臂针刺感伴颈或手臂痛：尽快就医',
+    ],
+    en: [
+      'Neck pain or stiffness does not go away after a few weeks',
+      'Painkillers like paracetamol or ibuprofen have not worked',
+      'You have other symptoms, like pins and needles or a cold arm',
+      'Severe neck pain that starts suddenly or gets worse quickly, heaviness or weakness in the arms or legs, or pins and needles in an arm with neck or arm pain: get urgent advice',
+    ],
+    ja: [
+      '首の痛みやこわばりが数週間たっても消えない',
+      'パラセタモール（アセトアミノフェン）やイブプロフェンなどの痛み止めが効かない',
+      'ピリピリ感や腕の冷えなど他の症状がある',
+      '突然の激しい首の痛みや急な悪化、腕や脚の重さ・脱力、首や腕の痛みを伴う腕のピリピリ感：早めに受診',
+    ],
+  },
+  guidance: 'headNeck',
+};
+
+export const DETAIL_MAPS = { knee: KNEE_MAP, lowBack: LOW_BACK_MAP, neck: NECK_MAP } as const;
 
 export const ZONE_MAP = Object.fromEntries(
   Object.values(DETAIL_MAPS).flatMap(m => m.zones.map(z => [z.id, z]))

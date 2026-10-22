@@ -1,8 +1,8 @@
 {
   "summary": {
-    "checkedAt": "2026-10-22T03:11:28.969Z",
-    "total": 198,
-    "ok": 198,
+    "checkedAt": "2026-10-22T03:36:42.598Z",
+    "total": 275,
+    "ok": 275,
     "fail": 0,
     "blocked": 0,
     "skipped": 0,
@@ -1600,6 +1600,622 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=They%20will%20show%20broken%20bones%2C%20aging%20changes%2C%20curves%2C%20or%20deformities."
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/0/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=neck%20pain%20or%20stiffness%20does%20not%20go%20away%20after%20a%20few%20weeks"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/1/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=painkillers%20like%20paracetamol%20or%20ibuprofen%20have%20not%20worked"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/2/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=you%20have%20other%20symptoms%2C%20like%20pins%20and%20needles%20or%20a%20cold%20arm"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/3/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=you%20have%20severe%20neck%20pain%20that,is%20getting%20worse%20quickly"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/3/2",
+      "source": "nhs-cervical-spondylosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=heaviness%20or%20weakness%20in%20your%20arms%20or%20legs"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/3/3",
+      "source": "nhs-cervical-spondylosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=pins%20and%20needles%20in%20an%20arm%2C,your%20neck%20or%20arm"
+    },
+    {
+      "where": "detail/zone/neckInterscapular/seeDoctor/0/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=pain%20between%20your%20shoulder%20blades"
+    },
+    {
+      "where": "detail/zone/neckInterscapular/notHere/0/1",
+      "source": "nhs-chest",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=you%20get%20pain%20that%20spreads%20to,jaw%2C%20stomach%20or%20back"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/1",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=Swollen%20glands%20are%20usually%20a%20sign%20the%20body%20is%20fighting%20an%20infection."
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/2",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=on%20each%20side%20of%20the%20neck"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/3",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=Swollen%20glands%20should%20go%20down%20within,depending%20on%20the%20cause."
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/4",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=they%20feel%20hard%20or%20do%20not%20move%20when%20you%20press%20them"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/1/1",
+      "source": "nhs-goitre",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/goitre/#:~:text=A%20goitre%20is%20a%20lump%20or,by%20a%20swollen%20thyroid."
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/1/2",
+      "source": "nhs-goitre",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/goitre/#:~:text=Goitres%20are%20not%20usually%20serious%20but%20should%20be%20checked%20by%20a%20GP."
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/name/1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=The%20most%20common%20causes%20of%20neck%20pain%20are%3A"
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/supporting/0/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=the%20neck%20becoming%20locked%20in%20an%20awkward%20position%20while%20sleeping"
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/supporting/1/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=when%20sitting%20at%20a%20desk%20for%20a%20long%20time"
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/supporting/2/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=Most%20neck%20pain%20only%20lasts%20a%20few%20weeks."
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/against/0/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=you%20have%20other%20symptoms%2C%20like%20pins%20and%20needles%20or%20a%20cold%20arm"
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/against/0/2",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=this%20could%20be%20something%20more%20serious"
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/name/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Cervical%20spondylosis%20is%20a%20common%20condition,in%20people%20over%2040."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/supporting/0/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Cervical%20spondylosis%20is%20a%20common%20condition,in%20people%20over%2040."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/supporting/1/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=neck%20and%20shoulder%20pain%20or%20stiffness%20that%20can%20come%20and%20go"
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/supporting/2/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=headaches%20that%20often%20start%20at%20the%20back%20of%20the%20neck"
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/test/0/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=A%20health%20professional%20will%20examine%20your,may%20have%20cervical%20spondylosis."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/test/0/2",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=They%20may%20also%20test%20your%20reflexes%20and%20watch%20you%20walk."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/imaging/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Depending%20on%20your%20symptoms%20you%20may,as%20X%2Drays%20or%20scans."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/imaging/2",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Cervical%20spondylosis%20is%20a%20normal%20part,not%20have%20any%20symptoms."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/imaging/3",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/name/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=occurs%20when%20a%20nerve%20in%20the,from%20the%20spinal%20cord"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/0/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=In%20most%20cases%2C%20the%20pain%20of,by%20the%20damaged%20nerve."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/0/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=This%20pain%20is%20usually%20described%20as%20burning%20or%20sharp"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/1/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=in%20the%20fingers%20or%20hand%2C%20also%20known%20as%20paresthesia"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/2/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Weakness%20in%20the%20muscles%20of%20the%20arm%2C%20shoulder%2C%20or%20hand"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/2/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Loss%20of%20sensation%20or%20numbness"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/3/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=like%20extending%20or%20straining%20the%20neck%20or%20turning%20the%20head"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/3/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=may%20increase%20the%20pain"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/4/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Some%20patients%20report%20that%20pain%20decreases,top%20of%20their%20head"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/0/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=looking%20for%20muscle%20weakness%2C%20loss%20of,change%20in%20your%20reflexes"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/0/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Possibly%20ask%20you%20to%20perform%20certain,and%2For%20relieve%20your%20symptoms"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/1/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Together%2C%20these%20electrodiagnostic%20tests%20can%20help,on%20spinal%20nerve%20roots."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/1/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nerve%20roots%20can%20also%20be%20compressed,damaged%20for%20other%20reasons."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/1/3",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=These%20studies%20help%20distinguish%20between%20cervical%20radiculopathy%20and%20other%20common%20diseases."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/imaging/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=An%20MRI%20of%20the%20neck%20can,damage%20to%20soft%20tissues"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/imaging/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/name/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Cervical%20spondylotic%20myelopathy%20%28CSM%29%20is%20a,spinal%20cord%20becomes%20compressed"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/0/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=The%20condition%20commonly%20occurs%20in%20patients%20over%20the%20age%20of%2040"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/1/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Tingling%20or%20numbness%20in%20the%20arms%2C%20fingers%2C%20or%20hands."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/2/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=You%20may%20have%20trouble%20with%20tasks,clothes%2C%20or%20feeding%20yourself."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/3/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=You%20may%20have%20trouble%20walking%2C%20or%20you%20may%20fall%20down."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/3/2",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=With%20myelopathy%2C%20there%20is%20no%20sensation%20of%20spinning%2C%20or%20vertigo."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/against/0/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=new%20problems%20walking"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/against/0/2",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=loss%20of%20bladder%20or%20bowel%20control"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/against/0/3",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=sudden%20lack%20of%20co%2Dordination"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/against/0/4",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=These%20can%20be%20signs%20of%20a%20medical%20emergency."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/test/0/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=including%20the%20presence%20of%20hyper%2Dreflexia%2C%20a,are%20exaggerated%20or%20overactive"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/test/0/2",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Numbness%20and%20weakness%20in%20the%20arms%2C%20hands%2C%20and%20fingers"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/test/0/3",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Trouble%20walking%2C%20loss%20of%20balance%2C%20or%20weakness%20in%20the%20legs"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/imaging/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=An%20MRI%20scan%20can%20show%20spinal,damage%20to%20soft%20tissues"
+    },
+    {
+      "where": "detail/consideration/whiplash/name/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=Whiplash%20is%20a%20neck%20injury%20caused%20by%20sudden%20movement%20of%20the%20head."
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/0/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=Whiplash%20most%20often%20happens%20after%20a,a%20slip%20or%20fall."
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/1/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=neck%20stiffness%20and%20difficulty%20moving%20your%20head"
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/1/2",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=pain%20and%20muscle%20spasms%20in%20the%20shoulders%20and%20arms"
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/2/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=It%20can%20take%20several%20hours%20for,you%20injure%20your%20neck."
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/3/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=It%20usually%20gets%20better%20within%202,have%20symptoms%20for%20longer."
+    },
+    {
+      "where": "detail/consideration/whiplash/against/0/1",
+      "source": "nhs-whiplash",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=you%20have%20tingling%20or%20pins%20and,sides%20of%20your%20body"
+    },
+    {
+      "where": "detail/consideration/whiplash/against/0/2",
+      "source": "nhs-whiplash",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=you%20have%20problems%20with%20walking%20or%20sitting%20upright"
+    },
+    {
+      "where": "detail/consideration/whiplash/against/0/3",
+      "source": "nhs-whiplash",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=your%20hands%2C%20arms%20or%20legs%20feel%20weak"
+    },
+    {
+      "where": "detail/consideration/whiplash/against/0/4",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=These%20symptoms%20could%20be%20caused%20by,your%20neck%20or%20back."
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/name/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=Tension%20headaches%20are%20very%20common%20and%20many%20people%20get%20them."
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/0/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=pain%20on%20both%20sides%20of%20your%20head%2C%20face%20or%20neck"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/1/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=feeling%20like%20something%20is%20pressing%20on,being%20tightened%20around%20it"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/2/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=Common%20causes%20of%20tension%20headaches%20include%3A"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/2/2",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=sleep%20problems"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/2/3",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=caffeine"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/against/0/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=Taking%20painkillers%20for%20headaches%20too%20often,can%20also%20cause%20headaches."
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/against/0/2",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=These%20are%20known%20as%20overuse%20or%20rebound%20headaches."
     }
   ]
 }
