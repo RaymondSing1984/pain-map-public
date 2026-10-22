@@ -154,10 +154,11 @@ export const DETAIL_SHAPES: Record<DetailMapId, Record<string, ViewShapes>> = {
         { kind: 'bone', d: 'M80 116 L52 120 L74 184 Z M120 116 L148 120 L126 184 Z' },
       ],
       zones: [
-        { zone: 'neckSuboccipital', d: 'M72 44 C86 54 114 54 128 44 L124 64 L76 64 Z' },
-        { zone: 'neckMidline', d: 'M90 66 L110 66 L110 104 L90 104 Z' },
-        { zone: 'neckUpperTrap', d: 'M88 66 L88 104 L40 118 L32 104 L76 88 L76 66 Z' },
-        { zone: 'neckUpperTrap', d: 'M112 66 L112 104 L160 118 L168 104 L124 88 L124 66 Z' },
+        // 颅底和颈后正中都较窄，点击区域向上、向两侧放宽到 375px 手机上约 47px
+        { zone: 'neckSuboccipital', d: 'M72 40 C86 44 114 44 128 40 L124 68 L76 68 Z' },
+        { zone: 'neckMidline', d: 'M87 70 L113 70 L113 108 L87 108 Z' },
+        { zone: 'neckUpperTrap', d: 'M87 70 L87 104 L40 118 L32 104 L76 88 L76 70 Z' },
+        { zone: 'neckUpperTrap', d: 'M113 70 L113 104 L160 118 L168 104 L124 88 L124 70 Z' },
         { zone: 'neckInterscapular', d: 'M84 112 L116 112 L116 174 L84 174 Z' },
       ],
     },

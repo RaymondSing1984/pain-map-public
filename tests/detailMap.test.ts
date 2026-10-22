@@ -23,6 +23,43 @@ import { validateI18n } from './i18nCheck';
 
 const maps = Object.values(DETAIL_MAPS);
 
+/** 375px 宽手机上局部图的缩放：实测图宽 306px，高度上限 60vh（812px 高时约 487px），按 viewBox 等比缩放 */
+function phoneScale(viewBox: string): number {
+  const [, , w, h] = viewBox.split(/\s+/).map(Number);
+  return Math.min(306 / w, (0.6 * 812) / h);
+}
+
+/** 把子区域路径展平成点列（只用到绝对坐标的 M / L / C / A / Z；A 只出现在 ellipse()，两端点为直径两端） */
+function flattenPath(d: string): [number, number][] {
+  const tokens = d.match(/[MLCAZ]|-?\d*\.?\d+/g) ?? [];
+  const pts: [number, number][] = [];
+  let i = 0;
+  let cmd = '';
+  const num = () => Number(tokens[i++]);
+  while (i < tokens.length) {
+    if (/[MLCAZ]/.test(tokens[i])) cmd = tokens[i++];
+    if (cmd === 'Z') continue;
+    if (cmd === 'M' || cmd === 'L') pts.push([num(), num()]);
+    else if (cmd === 'C') {
+      const [x0, y0] = pts[pts.length - 1];
+      const [x1, y1, x2, y2, x3, y3] = [num(), num(), num(), num(), num(), num()];
+      for (let s = 1; s <= 16; s++) {
+        const t = s / 16, u = 1 - t;
+        pts.push([u ** 3 * x0 + 3 * u * u * t * x1 + 3 * u * t * t * x2 + t ** 3 * x3, u ** 3 * y0 + 3 * u * u * t * y1 + 3 * u * t * t * y2 + t ** 3 * y3]);
+      }
+    } else if (cmd === 'A') {
+      const [x0, y0] = pts[pts.length - 1];
+      const [rx, ry] = [num(), num()];
+      i += 3;
+      const [x, y] = [num(), num()];
+      const [cx, cy] = [(x0 + x) / 2, (y0 + y) / 2];
+      const a0 = Math.atan2((y0 - cy) / ry, (x0 - cx) / rx);
+      for (let s = 1; s <= 32; s++) pts.push([cx + rx * Math.cos(a0 + (Math.PI * s) / 32), cy + ry * Math.sin(a0 + (Math.PI * s) / 32)]);
+    } else throw new Error(`unsupported path command ${cmd} in ${d}`);
+  }
+  return pts;
+}
+
 describe('精细地图：三语与引用', () => {
   it('内容和界面文字三语齐全', () => {
     expect(validateI18n(maps, 'detailMaps', { allowEmptyLists: true })).toEqual([]);
@@ -136,6 +173,19 @@ describe('精细地图：图形', () => {
         const ds = v.zones.map(z => z.d);
         expect(new Set(ds).size, view).toBe(ds.length);
         for (const id of new Set(v.zones.map(z => z.zone))) expect(v.zones.filter(z => z.zone === id).length, `${view}/${id}`).toBeLessThanOrEqual(2);
+      }
+  });
+
+  it('375px 宽手机上每块点击区域宽、高都不小于 44px（设计文档 5.1）', () => {
+    for (const [m, views] of Object.entries(DETAIL_SHAPES))
+      for (const [view, v] of Object.entries(views)) {
+        const k = phoneScale(v.viewBox);
+        for (const z of v.zones) {
+          const pts = flattenPath(z.d);
+          const w = Math.max(...pts.map(p => p[0])) - Math.min(...pts.map(p => p[0]));
+          const h = Math.max(...pts.map(p => p[1])) - Math.min(...pts.map(p => p[1]));
+          expect(Math.min(w, h) * k, `${m}/${view}/${z.zone}`).toBeGreaterThanOrEqual(44);
+        }
       }
   });
 
