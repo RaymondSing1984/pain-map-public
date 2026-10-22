@@ -91,6 +91,7 @@ for (const m of Object.values(DETAIL_MAPS)) {
   out.push(`### ${m.id} · ${m.title.zh} / ${m.title.en} / ${m.title.ja}`);
   out.push(`- 左右侧选项：${m.sides.map(s => s.label.zh).join('、')}`, `- 视角：${m.views.map(v => v.label.zh).join('、')}`);
   out.push(`- 必答危险信号（顺序即显示顺序）：${m.flags.join(', ')}`, fieldList('就医提示', m.seeDoctor));
+  if (m.notHere) out.push(fieldList('也可能不是这里的问题（部位通用）', m.notHere));
   for (const q of m.questions) out.push(`- 描述问题 ${q.id}${q.multi ? '（多选）' : ''}${q.figure ? `（配图 ${q.figure}）` : ''}：${q.label.zh} → ${q.options.map(o => `${o.id}=${o.label.zh}`).join('；')}`);
   out.push('');
   for (const z of m.zones) {

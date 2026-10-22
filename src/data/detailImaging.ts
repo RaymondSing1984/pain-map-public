@@ -147,6 +147,69 @@ export const IMAGING_TERMS: ImagingTerm[] = [
       ja: ['部分断裂ですか、完全断裂ですか？手術が必要なら、いつまでに行うべきですか？'],
     },
   },
+  {
+    id: 'kQuadTendonTear',
+    map: 'knee',
+    modality: ['xray', 'mri'],
+    name: { zh: '股四头肌腱撕裂', en: 'Quadriceps tendon tear', ja: '大腿四頭筋腱断裂' },
+    meaning: {
+      zh: '连接大腿前侧股四头肌和膝盖骨上缘的肌腱撕裂',
+      en: 'A tear of the tendon that connects the quadriceps muscle at the front of the thigh to the top of the kneecap',
+      ja: '太ももの前の大腿四頭筋とお皿の上端をつなぐ腱の断裂',
+    },
+    grades: [
+      {
+        label: { zh: '部分撕裂', en: 'Partial tear', ja: '部分断裂' },
+        meaning: { zh: '肌腱没有完全断开', en: 'The tendon is not completely disrupted', ja: '腱は完全には切れていない' },
+      },
+      {
+        label: { zh: '完全撕裂', en: 'Complete tear', ja: '完全断裂' },
+        meaning: { zh: '软组织断成两段，或肌腱完全从骨头上脱离', en: 'The soft tissue is split into two pieces, or the tendon completely separates from the bone', ja: '軟部組織が 2 つに分かれるか、腱が骨から完全に離れる' },
+      },
+    ],
+    typicalZones: ['kneeSuprapatellar'],
+    verifyQuestions: {
+      zh: ['报告上是部分撕裂还是完全撕裂？需要手术吗，多快需要做？'],
+      en: ['Is it a partial or complete tear, and if surgery is needed, how soon?'],
+      ja: ['部分断裂ですか、完全断裂ですか？手術が必要なら、いつまでに行うべきですか？'],
+    },
+  },
+  {
+    id: 'kACL',
+    map: 'knee',
+    modality: ['mri'],
+    name: { zh: '前交叉韧带损伤（ACL）', en: 'Anterior cruciate ligament (ACL) injury', ja: '前十字靱帯（ACL）損傷' },
+    meaning: {
+      zh: '前交叉韧带在膝关节中间斜行，防止胫骨相对股骨向前滑出，并提供旋转稳定',
+      en: 'The ACL runs diagonally in the middle of the knee; it stops the shinbone sliding out in front of the thighbone and gives the knee rotational stability',
+      ja: 'ACL は膝の中央を斜めに走り、すねの骨が太ももの骨より前にずれるのを防ぎ、回旋の安定を保つ',
+    },
+    typical: {
+      zh: '受伤时可能听到“啪”的一声、感觉膝盖一软，24 小时内肿胀',
+      en: 'A popping noise and the knee giving out at the time of injury, with swelling within 24 hours',
+      ja: 'けがの時に「ポン」という音や膝がガクッと崩れる感じがあり、24 時間以内に腫れる',
+    },
+    grades: [
+      {
+        label: { zh: '1 级', en: 'Grade 1', ja: 'グレード 1' },
+        meaning: { zh: '轻度损伤，韧带被轻微拉伸，仍能维持膝关节稳定', en: 'Mildly damaged and slightly stretched, but still helps keep the knee stable', ja: '軽い損傷で少し伸びているが、膝の安定は保たれている' },
+      },
+      {
+        label: { zh: '2 级', en: 'Grade 2', ja: 'グレード 2' },
+        meaning: { zh: '韧带被拉伸到松弛，常称为部分撕裂', en: 'Stretched to the point of becoming loose; often called a partial tear', ja: '緩むほど伸びた状態で、部分断裂と呼ばれることが多い' },
+      },
+      {
+        label: { zh: '3 级', en: 'Grade 3', ja: 'グレード 3' },
+        meaning: { zh: '完全撕裂：韧带断成两半或从骨头上拉脱，膝关节不稳定', en: 'A complete tear: the ligament is torn in half or pulled off the bone, and the knee is unstable', ja: '完全断裂：靱帯が 2 つに切れるか骨からはがれ、膝が不安定' },
+      },
+    ],
+    typicalZones: ['kneeDiffuse'],
+    verifyQuestions: {
+      zh: ['报告上{side}的前交叉韧带损伤是几级？膝关节稳定吗？', '有没有合并半月板、软骨或侧副韧带损伤？'],
+      en: ['What grade is the {side} ACL injury, and is my knee stable?', 'Is there related meniscus, cartilage or collateral ligament damage?'],
+      ja: ['報告書の{side}ACL 損傷はグレードいくつですか？膝は安定していますか？', '半月板・軟骨・側副靱帯の損傷を合併していますか？'],
+    },
+  },
 
   // ================= 腰部 =================
   {
@@ -160,9 +223,9 @@ export const IMAGING_TERMS: ImagingTerm[] = [
       ja: '椎間板の中心のゼリー状の部分が外側の丈夫な輪を押し出す状態。神経を圧迫すると痛む',
     },
     asymptomatic: {
-      zh: '并非所有椎间盘突出都会引起症状，很多人一辈子都不知道自己有椎间盘突出',
-      en: 'Not all slipped discs cause symptoms; many people will never know they have slipped a disc',
-      ja: '椎間板ヘルニアがすべて症状を起こすわけではなく、気づかないまま過ごす人も多い',
+      zh: '并非所有椎间盘突出都会引起症状，很多人一辈子都不知道自己有椎间盘突出。一篇系统综述估计，无症状人群中椎间盘突出（protrusion）的比例从 20 岁约 29% 升到 80 岁约 43%',
+      en: 'Not all slipped discs cause symptoms; many people will never know they have slipped a disc. A systematic review estimated disc protrusion in people without symptoms rising from about 29% at age 20 to 43% at 80',
+      ja: '椎間板ヘルニアがすべて症状を起こすわけではなく、気づかないまま過ごす人も多い。システマティックレビューでは、症状のない人の椎間板突出（protrusion）は 20 歳の約 29% から 80 歳の約 43% へ増えると推定されている',
     },
     typical: {
       zh: '坐骨神经痛：从臀部沿一侧腿后方往下的锐痛或放射痛；腿或脚麻木、刺痛、无力',
@@ -182,16 +245,16 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     id: 'lbDegeneration',
     map: 'lowBack',
     modality: ['xray', 'mri'],
-    name: { zh: '退行性改变 / 椎间盘退变', en: 'Degenerative changes / disc degeneration', ja: '変性・椎間板の変性' },
+    name: { zh: '退行性改变 / 椎间盘退变、膨出', en: 'Degenerative changes / disc degeneration or bulge', ja: '変性・椎間板の変性や膨隆' },
     meaning: {
       zh: '随年龄增长出现的脊柱退变，可从 30 多岁甚至更早开始',
       en: 'Ageing causes degenerative changes in the spine, which can start in our 30s or even younger',
       ja: '加齢による背骨の変化で、30 代、あるいはもっと早くから始まることがある',
     },
     asymptomatic: {
-      zh: '50 岁时多达 95% 的人脊柱有一定退变；这些改变并不妨碍大多数人正常、基本无痛地生活',
-      en: 'By age 50, up to 95% of people have some wear and tear in the spine; these changes do not keep most people from leading productive, generally pain-free lives',
-      ja: '50 歳までに最大 95% の人に背骨の加齢変化がある。多くの人はこの変化があっても、ほぼ痛みなく普通に生活している',
+      zh: '50 岁时多达 95% 的人脊柱有一定退变；这些改变并不妨碍大多数人正常、基本无痛地生活。一篇汇总无症状人群脊柱影像研究的系统综述估计：椎间盘退变从 20 岁约 37% 升到 80 岁约 96%，椎间盘膨出从 20 岁约 30% 升到 80 岁约 84%',
+      en: 'By age 50, up to 95% of people have some wear and tear in the spine; these changes do not keep most people from leading productive, generally pain-free lives. A systematic review of spine imaging in people without symptoms estimated disc degeneration rising from about 37% at age 20 to 96% at 80, and disc bulge from about 30% at 20 to 84% at 80',
+      ja: '50 歳までに最大 95% の人に背骨の加齢変化がある。多くの人はこの変化があっても、ほぼ痛みなく普通に生活している。症状のない人の背骨の画像研究をまとめたシステマティックレビューでは、椎間板の変性は 20 歳の約 37% から 80 歳の約 96% へ、椎間板の膨隆は 20 歳の約 30% から 80 歳の約 84% へ増えると推定されている',
     },
     hasLevel: true,
     verifyQuestions: {
@@ -211,9 +274,9 @@ export const IMAGING_TERMS: ImagingTerm[] = [
       ja: '椎間板の外側（線維輪）の小さな裂け目で、加齢とともに生じることがある',
     },
     asymptomatic: {
-      zh: '有些人有纤维环撕裂却完全不痛，有些人则疼痛持续数周、数月甚至更久',
-      en: 'Some people with disc tears have no pain at all; others have pain that lasts weeks, months or longer',
-      ja: '線維輪断裂があってもまったく痛まない人もいれば、数週間〜数か月以上痛みが続く人もいる',
+      zh: '有些人有纤维环撕裂却完全不痛，有些人则疼痛持续数周、数月甚至更久。一篇系统综述估计，无症状人群中纤维环撕裂的比例从 20 岁约 19% 升到 80 岁约 29%',
+      en: 'Some people with disc tears have no pain at all; others have pain that lasts weeks, months or longer. A systematic review estimated annular fissures in people without symptoms rising from about 19% at age 20 to 29% at 80',
+      ja: '線維輪断裂があってもまったく痛まない人もいれば、数週間〜数か月以上痛みが続く人もいる。システマティックレビューでは、症状のない人の線維輪断裂は 20 歳の約 19% から 80 歳の約 29% へ増えると推定されている',
     },
     hasLevel: true,
     verifyQuestions: {

@@ -35,6 +35,12 @@ const IMAGING_MATCH_NOTE: L = {
   en: 'The source says many middle-aged and older people have worn discs and pinched nerves without pain; "imaging needs to be matched to symptoms" is this project’s conclusion from that.',
   ja: '出典は、中高年の多くが椎間板のすり減りや神経の圧迫があっても痛みがないと述べています。「画像は症状と照らし合わせる必要がある」は本プロジェクトがそこから導いた注意点です。',
 };
+/** Brinjikji 2015 系统综述（只用 PubMed 摘要）：按年龄的模型估计，汇总的是各部位脊柱 CT / MRI 研究 */
+const BRINJIKJI_NOTE: L = {
+  zh: '数字来自系统综述摘要，是按年龄的模型估计，汇总了无症状人群的脊柱 CT / MRI 研究，并非只针对腰椎；不同研究对“膨出 / 突出”的定义可能不同。',
+  en: 'Figures come from the abstract of a systematic review: age-based model estimates pooling CT/MRI studies of the spine in people without symptoms, not only the lower back. Studies may define "bulge" and "protrusion" differently.',
+  ja: '数値はシステマティックレビューの要旨によるもので、症状のない人の背骨の CT・MRI 研究をまとめた年齢別のモデル推定です。腰椎だけを対象にしたものではなく、「膨隆・突出」の定義は研究によって異なることがあります。',
+};
 const NG226_NOTE: L = {
   zh: 'NICE NG226 第 1.1.1 条把“45 岁及以上”、与活动相关的关节痛、没有晨僵或晨僵不超过 30 分钟一起，作为不需要影像即可临床诊断骨关节炎的条件；单独一项不能说明问题。',
   en: 'NICE NG226 recommendation 1.1.1 uses age 45 or over together with activity-related joint pain and no or brief (up to 30 minutes) morning stiffness to diagnose osteoarthritis clinically without imaging; no single item is enough on its own.',
@@ -47,9 +53,18 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'map/knee/seeDoctor/1': [p('nhs-knee', 'Urgent advice', 'you cannot move your knee or put any weight on it', NHS111_NOTE)],
   'map/knee/seeDoctor/2': [p('nhs-knee', 'Urgent advice', 'your knee is badly swollen or has changed shape', NHS111_NOTE)],
   'map/knee/seeDoctor/3': [d('nhs-knee', 'Non-urgent advice: See a GP', 'knee pain does not improve within a few weeks')],
+  'map/knee/notHere/0': [
+    p('aaos-hip-oa', 'Symptoms', 'Pain in your groin (most common) or thigh that radiates (spreads out) to your buttocks or your knee', {
+      zh: '来源说明髋骨关节炎的疼痛可放射到膝部；“请医生一并检查髋部”是本项目据此给出的提示。',
+      en: 'The source says hip osteoarthritis pain can spread to the knee; "ask the doctor to check the hip too" is this project’s advice based on that.',
+      ja: '出典は変形性股関節症の痛みが膝に広がることがあると述べています。「股関節も診てもらう」は本プロジェクトがそこから導いた助言です。',
+    }),
+    d('aaos-hip-oa', 'Symptoms', 'Stiffness in the hip joint that makes it difficult to walk or bend'),
+  ],
 
   // ---------- 子区域位置说明 ----------
   'zone/kneeAntPatella/hint': [p('aaos-pfp', 'Overview', 'pain in the front of the knee and around the patella, or kneecap', HINT_NOTE)],
+  'zone/kneeSuprapatellar/hint': [d('aaos-quad', 'Anatomy', 'The four quadriceps muscles meet just above the patella (kneecap) to form the quadriceps tendon.')],
   'zone/kneeInfrapatellar/hint': [d('aaos-patellar', 'Anatomy', 'The patellar tendon attaches the bottom of the patella (kneecap) to the top of the tibia (shinbone).')],
   'zone/kneeMedialLine/hint': [p('aaos-meniscus', 'Physical Examination', 'They will check for tenderness along the joint line where the meniscus sits.', HINT_NOTE)],
   'zone/kneeMedialBelow/hint': [p('aaos-pes-anserine', 'Overview', 'Pain and tenderness on the inner/medial side of your knee, about 2 to 3 inches below the joint, are common symptoms of pes anserine bursitis.', HINT_NOTE)],
@@ -65,6 +80,14 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'zone/kneeInfrapatellar/seeDoctor/0': [
     d('aaos-patellar', 'Complete tears', 'Without this attachment, you cannot straighten your knee.'),
     p('aaos-patellar', 'Surgical Treatment', 'People who require surgery do better if the repair is performed soon after the injury.', {
+      zh: '来源说明尽早修复效果更好；“当天就医”的时限沿用本项目 kneeInjury 危险信号。',
+      en: 'The source says early repair gives better results; the "same day" time frame follows this project’s kneeInjury warning sign.',
+      ja: '出典は早期の修復のほうが結果が良いと述べています。「当日中」という目安は本プロジェクトの危険なサイン kneeInjury に合わせています。',
+    }),
+  ],
+  'zone/kneeSuprapatellar/seeDoctor/0': [
+    d('aaos-quad', 'Description', 'Without this attachment, the knee cannot straighten when the quadriceps muscles contract.'),
+    p('aaos-quad', 'Surgical Treatment', 'People who require surgery do better if the repair is performed soon after the injury.', {
       zh: '来源说明尽早修复效果更好；“当天就医”的时限沿用本项目 kneeInjury 危险信号。',
       en: 'The source says early repair gives better results; the "same day" time frame follows this project’s kneeInjury warning sign.',
       ja: '出典は早期の修復のほうが結果が良いと述べています。「当日中」という目安は本プロジェクトの危険なサイン kneeInjury に合わせています。',
@@ -128,6 +151,77 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
     d('aaos-patellar', 'Imaging Tests', 'The kneecap moves out of place when the patellar tendon tears.'),
     d('aaos-patellar', 'Imaging Tests', 'Complete tears can often be identified with these X-rays alone.'),
     d('aaos-patellar', 'Imaging Tests', 'The MRI can show the amount of tendon torn and the location of the tear.'),
+  ],
+
+  // ---------- 股四头肌腱撕裂 / 肌腱炎（2026-10-22 补：AAOS 页面恢复可访问） ----------
+  'consideration/quadTendonTear/name': [d('aaos-quad', 'Description', 'Quadriceps tendon tears can be either partial or complete.')],
+  'consideration/quadTendonTear/supporting/0': [
+    d('aaos-quad', 'Symptoms', 'When a quadriceps tendon tears, there is often a tearing or popping sensation.'),
+    d('aaos-quad', 'Symptoms', 'Pain and swelling typically follow, and you may not be able to straighten your knee.'),
+  ],
+  'consideration/quadTendonTear/supporting/1': [
+    d('aaos-quad', 'Cause – Injury', 'A quadriceps tear often occurs when there is a heavy load on the leg with the foot planted and the knee partially bent.'),
+    d('aaos-quad', 'Cause – Injury', 'Tears can also be caused by falls, direct force to the front of the knee, and lacerations (cuts).'),
+  ],
+  'consideration/quadTendonTear/supporting/2': [
+    d('aaos-quad', 'Symptoms', 'An indentation at the top of your kneecap where the tendon tore'),
+    d('aaos-quad', 'Symptoms', 'Your kneecap may sag or droop because the tendon is torn'),
+  ],
+  'consideration/quadTendonTear/supporting/3': [d('aaos-quad', 'Symptoms', 'Difficulty walking due to the knee buckling or giving way')],
+  'consideration/quadTendonTear/supporting/4': [d('aaos-quad', 'Overview', 'They most often occur among middle-aged people who play running or jumping sports.')],
+  'consideration/quadTendonTear/supporting/5': [
+    d('aaos-quad', 'Cause – Tendon Weakness', 'Inflammation of the quadriceps tendon, called quadriceps tendinitis, weakens the tendon.'),
+    d('aaos-quad', 'Cause – Tendon Weakness', 'Using corticosteroids has been linked to increased muscle and tendon weakness.'),
+    d('aaos-quad', 'Cause – Tendon Weakness', 'This special type of antibiotic has been associated with quadriceps tendon tears.'),
+    p('aaos-quad', 'Cause – Tendon Weakness', 'Chronic diseases that may weaken the tendon include:', {
+      zh: '来源列出的慢性病还包括白血病、系统性红斑狼疮、甲状旁腺功能亢进、感染、代谢病等；本项目只举了其中几种。',
+      en: 'The source lists more chronic diseases, including leukaemia, lupus, hyperparathyroidism, infection and metabolic disease; this project names only a few.',
+      ja: '出典にはほかに白血病・全身性エリテマトーデス・副甲状腺機能亢進症・感染症・代謝性疾患なども挙げられています。本プロジェクトはその一部だけを挙げています。',
+    }),
+  ],
+  'consideration/quadTendonTear/against/0': [
+    p('aaos-quad', 'Anatomy', 'The patella is attached to the tibia (shinbone) by the patellar tendon.', CONTRAST_NOTE),
+  ],
+  'consideration/quadTendonTear/test/0': [d('aaos-quad', 'Medical History and Physical Examination', 'Doctors use the knee extension test to help diagnose a quadriceps tendon tear.')],
+  'consideration/quadTendonTear/imaging': [
+    d('aaos-quad', 'Imaging Tests', 'The kneecap moves out of place and sits lower than usual when the quadriceps tendon tears.'),
+    d('aaos-quad', 'Imaging Tests', 'Complete tears can often be identified with these X-rays alone.'),
+    d('aaos-quad', 'Imaging Tests', 'An MRI is not typically necessary after this injury, as the physical examination is usually telling.'),
+    d('aaos-quad', 'Imaging Tests', 'Sometimes, an MRI is required to rule out a different injury that has similar symptoms or to distinguish a partial tear from a complete tear.'),
+  ],
+  'consideration/quadTendinitis/name': [
+    d('aaos-quad', 'Cause – Tendon Weakness', 'Inflammation of the quadriceps tendon, called quadriceps tendinitis, weakens the tendon.'),
+    d('aaos-quad', 'Cause – Tendon Weakness', 'It may also cause small tears.'),
+  ],
+  'consideration/quadTendinitis/supporting/0': [d('aaos-quad', 'Cause – Tendon Weakness', 'Quadriceps tendinitis is most common in people who run and participate in sports that involve jumping.')],
+  'consideration/quadTendinitis/against/0': [
+    p('aaos-quad', 'Symptoms', 'When a quadriceps tendon tears, there is often a tearing or popping sensation.', CONTRAST_NOTE),
+    p('aaos-quad', 'Symptoms', 'Pain and swelling typically follow, and you may not be able to straighten your knee.', CONTRAST_NOTE),
+  ],
+
+  // ---------- 前交叉韧带损伤 ----------
+  'consideration/aclTear/name': [d('aaos-acl', 'Anatomy – Ligaments', 'The ACL runs diagonally in the middle of the knee. It prevents the tibia from sliding out in front of the femur and provides rotational stability to the knee.')],
+  'consideration/aclTear/supporting/0': [
+    d('aaos-acl', 'Causes of ACL Tears', 'Changing direction rapidly'),
+    d('aaos-acl', 'Causes of ACL Tears', 'Stopping suddenly'),
+    d('aaos-acl', 'Causes of ACL Tears', 'Landing from a jump incorrectly'),
+    d('aaos-acl', 'Causes of ACL Tears', 'Direct contact or collision, such as a football tackle'),
+    d('aaos-acl', 'Overview', 'Interestingly, most ACL injuries happen without direct impact to the knee.'),
+  ],
+  'consideration/aclTear/supporting/1': [d('aaos-acl', 'Symptoms of an ACL Tear', 'When you injure your anterior cruciate ligament, you might hear a popping noise, and you may feel your knee give out from under you.')],
+  'consideration/aclTear/supporting/2': [d('aaos-acl', 'Symptoms of an ACL Tear', 'Within 24 hours, your knee will swell.')],
+  'consideration/aclTear/supporting/3': [d('aaos-acl', 'Symptoms of an ACL Tear', 'returning to normal activities often worsens the feeling of instability')],
+  'consideration/aclTear/against/0': [d('aaos-acl', 'Description', 'Injuries to the ACL often occur along with damage to other structures in the knee, such as the MCL, lateral meniscus, and medial meniscus.')],
+  'consideration/aclTear/test/0': [
+    d('aaos-acl', 'Physical Examination and Patient History', 'the physician will check all the structures of your injured knee and compare them to your non-injured knee'),
+    d('aaos-acl', 'Physical Examination and Patient History', 'Often, this will be enough to diagnose your injury'),
+  ],
+  'consideration/aclTear/imaging': [
+    d('aaos-acl', 'Imaging Tests', 'X-rays do not specifically show ligament injuries.'),
+    d('aaos-acl', 'Imaging Tests', 'When an ACL tears at the spot where it attaches to bone, it sometimes pulls away a small piece of bone.'),
+    d('aaos-acl', 'Imaging Tests', 'An MRI is not required to make the diagnosis of a torn ACL'),
+    d('aaos-acl', 'Imaging Tests', 'it allows your doctor to look for injuries to other soft tissue structures in the knee (e.g., meniscus, cartilage)'),
+    d('aaos-acl', 'Imaging Tests', 'It also offers better insight into the severity of the ACL injury.'),
   ],
 
   // ---------- 半月板撕裂 ----------
@@ -600,6 +694,23 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
     d('aaos-patellar', 'Types of Tears', 'Without this attachment, you cannot straighten your knee.'),
   ],
 
+  'imaging/kQuadTendonTear/meaning': [d('aaos-quad', 'Overview', 'It connects the quadriceps muscle to the top of the kneecap.')],
+  'imaging/kQuadTendonTear/grade/0': [d('aaos-quad', 'Description', 'Many tears do not completely disrupt the tendon.')],
+  'imaging/kQuadTendonTear/grade/1': [d('aaos-quad', 'Description', 'A complete tear will split the soft tissue into two pieces, or the tendon will completely separate from the bone.')],
+  'imaging/kACL/meaning': [d('aaos-acl', 'Anatomy – Ligaments', 'The ACL runs diagonally in the middle of the knee. It prevents the tibia from sliding out in front of the femur and provides rotational stability to the knee.')],
+  'imaging/kACL/typical': [
+    d('aaos-acl', 'Symptoms of an ACL Tear', 'When you injure your anterior cruciate ligament, you might hear a popping noise, and you may feel your knee give out from under you.'),
+    d('aaos-acl', 'Symptoms of an ACL Tear', 'Within 24 hours, your knee will swell.'),
+  ],
+  'imaging/kACL/grade/0': [
+    d('aaos-acl', 'Description', 'Your doctor will use a magnetic resonance imaging (MRI) scan to see how much ligament damage there is.'),
+    d('aaos-acl', 'Description', 'The ligament is mildly damaged. It has been slightly stretched but is still able to help keep the knee joint stable.'),
+  ],
+  'imaging/kACL/grade/1': [d('aaos-acl', 'Description', 'A Grade 2 sprain stretches the ligament to the point where it becomes loose. This is often referred to as a partial tear of the ligament.')],
+  'imaging/kACL/grade/2': [
+    d('aaos-acl', 'Description', 'This type of sprain is most commonly called a complete tear of the ligament.'),
+    d('aaos-acl', 'Description', 'The ligament has been torn in half or pulled directly off the bone. The knee joint is unstable.'),
+  ],
   'imaging/lbDiscHerniation/meaning': [
     d('aaos-hnp-low-back', 'Description', 'A herniated disk happens when the soft, jelly-like center of the disk pushes through the tough outer ring.'),
     d('nhs-slipped-disc', 'Page summary', "It's painful if it presses on nerves."),
@@ -607,6 +718,7 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'imaging/lbDiscHerniation/asymptomatic': [
     d('nhs-slipped-disc', 'Symptoms of a slipped disc', 'Not all slipped discs cause symptoms.'),
     d('nhs-slipped-disc', 'Symptoms of a slipped disc', 'Many people will never know they have slipped a disc.'),
+    p('pubmed-brinjikji-2015', 'Abstract – Results', 'Disk protrusion prevalence increased from 29% of those 20 years of age to 43% of those 80 years of age.', BRINJIKJI_NOTE),
   ],
   'imaging/lbDiscHerniation/typical': [
     d('aaos-hnp-low-back', 'Symptoms', 'This is a sharp, often shooting pain that travels from the buttock down the back of one leg.'),
@@ -620,11 +732,14 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'imaging/lbDegeneration/asymptomatic': [
     d('aaos-lumbar-stenosis', 'Cause', 'By age 50, up to 95% of people have some wear and tear'),
     d('aaos-low-back', 'Cause', 'These aging-related changes do not keep most people from leading productive and generally pain-free lives.'),
+    p('pubmed-brinjikji-2015', 'Abstract – Results', 'The prevalence of disk degeneration in asymptomatic individuals increased from 37% of 20-year-old individuals to 96% of 80-year-old individuals.', BRINJIKJI_NOTE),
+    p('pubmed-brinjikji-2015', 'Abstract – Results', 'Disk bulge prevalence increased from 30% of those 20 years of age to 84% of those 80 years of age.', BRINJIKJI_NOTE),
   ],
   'imaging/lbAnnularTear/meaning': [d('aaos-low-back', 'Cause', 'Small tears to the outer part of the disk (annulus) sometimes occur with aging.')],
   'imaging/lbAnnularTear/asymptomatic': [
     d('aaos-low-back', 'Cause', 'Some people with disk tears have no pain at all.'),
     d('aaos-low-back', 'Cause', 'Others can have pain that lasts for weeks, months, or even longer.'),
+    p('pubmed-brinjikji-2015', 'Abstract – Results', 'The prevalence of annular fissure increased from 19% of those 20 years of age to 29% of those 80 years of age.', BRINJIKJI_NOTE),
   ],
   'imaging/lbFacetArthritis/meaning': [
     d('aaos-low-back', 'Cause', 'With age, intervertebral disks begin to wear away and shrink.'),

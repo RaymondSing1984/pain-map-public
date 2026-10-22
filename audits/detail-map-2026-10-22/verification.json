@@ -1,8 +1,8 @@
 {
   "summary": {
-    "checkedAt": "2026-10-22T05:27:19.853Z",
-    "total": 347,
-    "ok": 347,
+    "checkedAt": "2026-10-22T13:16:34.976Z",
+    "total": 408,
+    "ok": 408,
     "fail": 0,
     "blocked": 0,
     "skipped": 0,
@@ -42,12 +42,36 @@
       "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=knee%20pain%20does%20not%20improve%20within%20a%20few%20weeks"
     },
     {
+      "where": "detail/map/knee/notHere/0/1",
+      "source": "aaos-hip-oa",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/#:~:text=Pain%20in%20your%20groin%20%28most%20common%29,buttocks%20or%20your%20knee"
+    },
+    {
+      "where": "detail/map/knee/notHere/0/2",
+      "source": "aaos-hip-oa",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/#:~:text=Stiffness%20in%20the%20hip%20joint%20that,to%20walk%20or%20bend"
+    },
+    {
       "where": "detail/zone/kneeAntPatella/hint/1",
       "source": "aaos-pfp",
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=pain%20in%20the%20front%20of%20the,the%20patella%2C%20or%20kneecap"
+    },
+    {
+      "where": "detail/zone/kneeSuprapatellar/hint/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=The%20four%20quadriceps%20muscles%20meet%20just,form%20the%20quadriceps%20tendon."
     },
     {
       "where": "detail/zone/kneeInfrapatellar/hint/1",
@@ -112,6 +136,22 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=People%20who%20require%20surgery%20do%20better,soon%20after%20the%20injury."
+    },
+    {
+      "where": "detail/zone/kneeSuprapatellar/seeDoctor/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Without%20this%20attachment%2C%20the%20knee%20cannot%20straighten%20when%20the%20quadriceps%20muscles%20contract."
+    },
+    {
+      "where": "detail/zone/kneeSuprapatellar/seeDoctor/0/2",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=People%20who%20require%20surgery%20do%20better,soon%20after%20the%20injury."
     },
     {
       "where": "detail/zone/kneePopliteal/seeDoctor/0/1",
@@ -344,6 +384,334 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20MRI%20can%20show%20the%20amount,location%20of%20the%20tear."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/name/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Quadriceps%20tendon%20tears%20can%20be%20either%20partial%20or%20complete."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=When%20a%20quadriceps%20tendon%20tears%2C%20there,tearing%20or%20popping%20sensation."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/0/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/1/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=A%20quadriceps%20tear%20often%20occurs%20when,the%20knee%20partially%20bent."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/1/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Tears%20can%20also%20be%20caused%20by,knee%2C%20and%20lacerations%20%28cuts%29."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/2/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20indentation%20at%20the%20top%20of%20your%20kneecap%20where%20the%20tendon%20tore"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/2/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Your%20kneecap%20may%20sag%20or%20droop%20because%20the%20tendon%20is%20torn"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/3/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Difficulty%20walking%20due%20to%20the%20knee%20buckling%20or%20giving%20way"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/4/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=They%20most%20often%20occur%20among%20middle%2Daged,running%20or%20jumping%20sports."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/5/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Inflammation%20of%20the%20quadriceps%20tendon%2C%20called%20quadriceps%20tendinitis%2C%20weakens%20the%20tendon."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/5/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Using%20corticosteroids%20has%20been%20linked%20to%20increased%20muscle%20and%20tendon%20weakness."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/5/3",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=This%20special%20type%20of%20antibiotic%20has%20been%20associated%20with%20quadriceps%20tendon%20tears."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/5/4",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Chronic%20diseases%20that%20may%20weaken%20the%20tendon%20include%3A"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/against/0/1",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=The%20patella%20is%20attached%20to%20the%20tibia%20%28shinbone%29%20by%20the%20patellar%20tendon."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/test/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Doctors%20use%20the%20knee%20extension%20test,a%20quadriceps%20tendon%20tear."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=The%20kneecap%20moves%20out%20of%20place,the%20quadriceps%20tendon%20tears."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/3",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20MRI%20is%20not%20typically%20necessary,examination%20is%20usually%20telling."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/4",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Sometimes%2C%20an%20MRI%20is%20required%20to,from%20a%20complete%20tear."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/name/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Inflammation%20of%20the%20quadriceps%20tendon%2C%20called%20quadriceps%20tendinitis%2C%20weakens%20the%20tendon."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/name/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=It%20may%20also%20cause%20small%20tears."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/supporting/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Quadriceps%20tendinitis%20is%20most%20common%20in,sports%20that%20involve%20jumping."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/against/0/1",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=When%20a%20quadriceps%20tendon%20tears%2C%20there,tearing%20or%20popping%20sensation."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/against/0/2",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/consideration/aclTear/name/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ACL%20runs%20diagonally%20in%20the,stability%20to%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Changing%20direction%20rapidly"
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Stopping%20suddenly"
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/3",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Landing%20from%20a%20jump%20incorrectly"
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/4",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Direct%20contact%20or%20collision%2C%20such%20as%20a%20football%20tackle"
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/5",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Interestingly%2C%20most%20ACL%20injuries%20happen%20without%20direct%20impact%20to%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/1/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20you%20injure%20your%20anterior%20cruciate,out%20from%20under%20you."
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/2/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Within%2024%20hours%2C%20your%20knee%20will%20swell."
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/3/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=returning%20to%20normal%20activities%20often%20worsens%20the%20feeling%20of%20instability"
+    },
+    {
+      "where": "detail/consideration/aclTear/against/0/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Injuries%20to%20the%20ACL%20often%20occur,meniscus%2C%20and%20medial%20meniscus."
+    },
+    {
+      "where": "detail/consideration/aclTear/test/0/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=the%20physician%20will%20check%20all%20the,to%20your%20non%2Dinjured%20knee"
+    },
+    {
+      "where": "detail/consideration/aclTear/test/0/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Often%2C%20this%20will%20be%20enough%20to%20diagnose%20your%20injury"
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=X%2Drays%20do%20not%20specifically%20show%20ligament%20injuries."
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20an%20ACL%20tears%20at%20the,small%20piece%20of%20bone."
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/3",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=An%20MRI%20is%20not%20required%20to,of%20a%20torn%20ACL"
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/4",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=it%20allows%20your%20doctor%20to%20look,knee%20%28e.g.%2C%20meniscus%2C%20cartilage%29"
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/5",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=It%20also%20offers%20better%20insight%20into%20the%20severity%20of%20the%20ACL%20injury."
     },
     {
       "where": "detail/consideration/meniscusTear/name/1",
@@ -2452,6 +2820,94 @@
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Without%20this%20attachment%2C%20you%20cannot%20straighten%20your%20knee."
     },
     {
+      "where": "detail/imaging/kQuadTendonTear/meaning/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=It%20connects%20the%20quadriceps%20muscle%20to%20the%20top%20of%20the%20kneecap."
+    },
+    {
+      "where": "detail/imaging/kQuadTendonTear/grade/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Many%20tears%20do%20not%20completely%20disrupt%20the%20tendon."
+    },
+    {
+      "where": "detail/imaging/kQuadTendonTear/grade/1/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=A%20complete%20tear%20will%20split%20the,separate%20from%20the%20bone."
+    },
+    {
+      "where": "detail/imaging/kACL/meaning/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ACL%20runs%20diagonally%20in%20the,stability%20to%20the%20knee."
+    },
+    {
+      "where": "detail/imaging/kACL/typical/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20you%20injure%20your%20anterior%20cruciate,out%20from%20under%20you."
+    },
+    {
+      "where": "detail/imaging/kACL/typical/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Within%2024%20hours%2C%20your%20knee%20will%20swell."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/0/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Your%20doctor%20will%20use%20a%20magnetic,ligament%20damage%20there%20is."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/0/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ligament%20is%20mildly%20damaged.%20It,the%20knee%20joint%20stable."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/1/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=A%20Grade%202%20sprain%20stretches%20the,tear%20of%20the%20ligament."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/2/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=This%20type%20of%20sprain%20is%20most,tear%20of%20the%20ligament."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/2/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ligament%20has%20been%20torn%20in,knee%20joint%20is%20unstable."
+    },
+    {
       "where": "detail/imaging/lbDiscHerniation/meaning/1",
       "source": "aaos-hnp-low-back",
       "support": "direct",
@@ -2482,6 +2938,14 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.nhs.uk/conditions/slipped-disc/#:~:text=Many%20people%20will%20never%20know%20they%20have%20slipped%20a%20disc."
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/asymptomatic/3",
+      "source": "pubmed-brinjikji-2015",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/25430861/#:~:text=Disk%20protrusion%20prevalence%20increased%20from%2029%25,80%20years%20of%20age."
     },
     {
       "where": "detail/imaging/lbDiscHerniation/typical/1",
@@ -2540,6 +3004,22 @@
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=These%20aging%2Drelated%20changes%20do%20not%20keep,and%20generally%20pain%2Dfree%20lives."
     },
     {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/3",
+      "source": "pubmed-brinjikji-2015",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/25430861/#:~:text=The%20prevalence%20of%20disk%20degeneration%20in,96%25%20of%2080%2Dyear%2Dold%20individuals."
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/4",
+      "source": "pubmed-brinjikji-2015",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/25430861/#:~:text=Disk%20bulge%20prevalence%20increased%20from%2030%25,80%20years%20of%20age."
+    },
+    {
       "where": "detail/imaging/lbAnnularTear/meaning/1",
       "source": "aaos-low-back",
       "support": "direct",
@@ -2562,6 +3042,14 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Others%20can%20have%20pain%20that%20lasts%20for%20weeks%2C%20months%2C%20or%20even%20longer."
+    },
+    {
+      "where": "detail/imaging/lbAnnularTear/asymptomatic/3",
+      "source": "pubmed-brinjikji-2015",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/25430861/#:~:text=The%20prevalence%20of%20annular%20fissure%20increased,80%20years%20of%20age."
     },
     {
       "where": "detail/imaging/lbFacetArthritis/meaning/1",

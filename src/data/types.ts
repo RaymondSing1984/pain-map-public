@@ -252,6 +252,8 @@ export interface DetailMap {
   flags: string[];
   /** 部位通用的就医提示 */
   seeDoctor: LList;
+  /** 部位通用的“也可能不是这里的问题”（如髋部问题引起膝痛），不论选哪个子区域都显示 */
+  notHere?: LList;
   guidance: GuidanceGroupId;
 }
 

@@ -243,7 +243,7 @@ describe('精细地图：图形', () => {
 describe('精细地图：ID 冻结', () => {
   // 子区域 id 会写进用户数据（设计文档 5.2）。只能新增，不能改名或删除。
   const FROZEN_ZONES = [
-    'kneeAntPatella', 'kneeInfrapatellar', 'kneeMedialLine', 'kneeMedialBelow',
+    'kneeAntPatella', 'kneeSuprapatellar', 'kneeInfrapatellar', 'kneeMedialLine', 'kneeMedialBelow',
     'kneeLateralLine', 'kneeLateralUpper', 'kneePopliteal', 'kneeDiffuse',
     'lbMidline', 'lbParaspinal', 'lbSide', 'lbSacroiliac', 'lbButtock', 'lbDiffuse',
     'neckSuboccipital', 'neckMidline', 'neckUpperTrap', 'neckInterscapular', 'neckAnterolateral', 'neckDiffuse',
@@ -374,7 +374,7 @@ describe('影像报告对照（阶段 3.5）', () => {
   });
 
   it('已发布的影像术语 id 仍然存在（会写进用户数据）', () => {
-    for (const id of ['kMeniscusTear', 'kCollateral', 'kOsteoarthritis', 'kBakersCyst', 'kPatellarTendonTear',
+    for (const id of ['kMeniscusTear', 'kCollateral', 'kOsteoarthritis', 'kBakersCyst', 'kPatellarTendonTear', 'kQuadTendonTear', 'kACL',
       'lbDiscHerniation', 'lbDegeneration', 'lbAnnularTear', 'lbFacetArthritis', 'lbStenosis', 'lbSpondylolisthesis',
       'lbCompressionFracture', 'lbCaudaCompression', 'nDegeneration', 'nDiscHerniation', 'nForaminalStenosis', 'nCordCompression'])
       expect(IMAGING_MAP[id], id).toBeDefined();

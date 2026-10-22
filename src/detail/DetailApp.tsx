@@ -24,7 +24,7 @@ import { DETAIL_UI } from './ui';
 import {
   answerKeys, buildChecklist, orderFlags, cleanAnswers, comparisonRows, fillTemplate, imagingGradeKey, imagingKey, imagingLabel, newId,
   type ImagingPick, type ReportSide, type AfterVisit, afterVisitPrefill, checklistText, editChecklist, considerationKey, considerationsFor, featureKey, featureMatches,
-  mapSeeDoctorKey, zoneKey, zoneNotHereKey, zoneSeeDoctorKey, type DetailAnswers, type Leg,
+  mapNotHereKey, mapSeeDoctorKey, zoneKey, zoneNotHereKey, zoneSeeDoctorKey, type DetailAnswers, type Leg,
 } from './logic';
 
 const MAX_ZONES = 2;
@@ -376,7 +376,7 @@ function Results({ map, leg, zones, answers, checked, picks, lang }: {
           zones={zones.filter(z => z.considerations.includes(c.id)).map(z => t(z.label))} />
       ))}
 
-      <NotHereCard zones={zones} />
+      <NotHereCard map={map} zones={zones} />
 
       <SeeDoctorCard map={map} zones={zones} />
 
@@ -473,9 +473,12 @@ function ConsiderationCard({ c, given, zones }: { c: Consideration; given: Set<s
   );
 }
 
-function NotHereCard({ zones }: { zones: DetailZone[] }) {
+function NotHereCard({ map, zones }: { map: DetailMap; zones: DetailZone[] }) {
   const { t, tl } = useLang();
-  const items = zones.flatMap(z => (z.notHere ? tl(z.notHere).map((s, i) => ({ text: s, key: zoneNotHereKey(z.id, i) })) : []));
+  const items = [
+    ...zones.flatMap(z => (z.notHere ? tl(z.notHere).map((s, i) => ({ text: s, key: zoneNotHereKey(z.id, i) })) : [])),
+    ...(map.notHere ? tl(map.notHere).map((s, i) => ({ text: s, key: mapNotHereKey(map.id, i) })) : []),
+  ];
   const { ev, panel, cites, marks } = useCited(items.map(x => x.key));
   if (items.length === 0) return null;
   const prefix = 'ev-detail-nothere';

@@ -71,6 +71,7 @@ export const DETAIL_SHAPES: Record<DetailMapId, Record<string, ViewShapes>> = {
       ],
       zones: [
         { zone: 'kneeAntPatella', d: ellipse(100, 112, 27, 31) },
+        { zone: 'kneeSuprapatellar', d: 'M74 50 L126 50 L126 79 L74 79 Z' },
         { zone: 'kneeInfrapatellar', d: 'M84 145 L116 145 L113 180 L87 180 Z' },
         { zone: 'kneeMedialLine', d: 'M42 124 L71 126 L73 151 L44 155 Z' },
         { zone: 'kneeMedialBelow', d: 'M47 160 L75 155 L84 184 L55 192 Z' },

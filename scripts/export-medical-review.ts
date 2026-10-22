@@ -17,7 +17,7 @@ import { CONSIDERATIONS, DETAIL_MAPS } from '../src/data/detailMaps';
 import { IMAGING_TERMS } from '../src/data/detailImaging';
 import { DETAIL_EVIDENCE } from '../src/data/detailEvidence';
 import {
-  considerationKey, featureKey, imagingGradeKey, imagingKey, mapSeeDoctorKey, zoneKey, zoneNotHereKey, zoneSeeDoctorKey,
+  considerationKey, featureKey, imagingGradeKey, imagingKey, mapNotHereKey, mapSeeDoctorKey, zoneKey, zoneNotHereKey, zoneSeeDoctorKey,
 } from '../src/detail/logic';
 import type { Citation, L, LList } from '../src/data/types';
 
@@ -46,6 +46,7 @@ const join = (a: L, b: L): L => ({ zh: `${a.zh}：${b.zh}`, en: `${a.en}: ${b.en
 const detail = (key: string, text: L) => add(`detail/${key}`, text, DETAIL_EVIDENCE[key] ?? []);
 for (const m of Object.values(DETAIL_MAPS)) {
   m.seeDoctor.zh.forEach((_, i) => detail(mapSeeDoctorKey(m.id, i), at(m.seeDoctor, i)));
+  m.notHere?.zh.forEach((_, i) => detail(mapNotHereKey(m.id, i), at(m.notHere!, i)));
   for (const z of m.zones) {
     if (z.hint) detail(zoneKey(z.id, 'hint'), z.hint);
     z.seeDoctor?.zh.forEach((_, i) => detail(zoneSeeDoctorKey(z.id, i), at(z.seeDoctor!, i)));

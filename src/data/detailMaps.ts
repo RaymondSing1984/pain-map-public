@@ -160,6 +160,182 @@ const KNEE_CONSIDERATIONS: Consideration[] = [
     },
   },
   {
+    id: 'quadTendonTear',
+    name: {
+      zh: '股四头肌腱撕裂（膝盖骨上缘的肌腱部分或完全撕裂）',
+      en: 'Quadriceps tendon tear (a partial or complete tear of the tendon at the top of the kneecap)',
+      ja: '大腿四頭筋腱断裂（お皿の上端につながる腱の部分断裂または完全断裂）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '撕裂时常有撕裂感或“啪”的一声，随后疼痛、肿胀，可能伸不直膝盖',
+          en: 'A tearing or popping sensation, followed by pain and swelling; you may not be able to straighten the knee',
+          ja: '断裂時に裂ける感じや「ポン」という感覚があり、その後痛みと腫れが出て、膝を伸ばせないことがある',
+        },
+        matches: ['onset:injury', 'features:pop'],
+      },
+      {
+        text: {
+          zh: '脚着地、膝半屈时腿部承受很大负荷（如跳起后落地不稳），或摔倒、膝前方受到直接撞击',
+          en: 'A heavy load on the leg with the foot planted and the knee partly bent (such as an awkward landing from a jump), or a fall or direct blow to the front of the knee',
+          ja: '足を着いて膝を少し曲げた状態で脚に大きな負荷がかかった時（ジャンプ後の着地の失敗など）、または転倒や膝の前への直接の衝撃',
+        },
+        matches: ['onset:injury'],
+      },
+      {
+        text: {
+          zh: '膝盖骨上缘出现凹陷，膝盖骨可能下垂',
+          en: 'A dent at the top of the kneecap where the tendon tore; the kneecap may sag or droop',
+          ja: '腱が切れたお皿の上端にくぼみができ、お皿が下がることがある',
+        },
+      },
+      {
+        text: {
+          zh: '膝盖打软，走路困难',
+          en: 'Difficulty walking because the knee buckles or gives way',
+          ja: '膝がガクッと崩れて歩きにくい',
+        },
+        matches: ['features:givingWay'],
+      },
+      {
+        text: {
+          zh: '多见于参加跑步或跳跃运动的中年人',
+          en: 'Most often in middle-aged people who play running or jumping sports',
+          ja: '走る・跳ぶスポーツをする中年の人に多い',
+        },
+      },
+      {
+        text: {
+          zh: '肌腱变弱的因素：股四头肌腱炎、长期使用糖皮质激素、氟喹诺酮类抗生素，以及慢性肾衰竭、痛风、类风湿关节炎、糖尿病等慢性病',
+          en: 'Things that weaken the tendon: quadriceps tendinitis, corticosteroid use, fluoroquinolone antibiotics, and chronic diseases such as kidney failure, gout, rheumatoid arthritis and diabetes',
+          ja: '腱を弱める要因：大腿四頭筋腱炎、副腎皮質ステロイドの使用、フルオロキノロン系抗菌薬、慢性腎不全・痛風・関節リウマチ・糖尿病などの慢性疾患',
+        },
+      },
+    ],
+    against: {
+      zh: ['疼痛在膝盖骨下方（膝盖骨和小腿骨之间）时，更要考虑髌腱的问题'],
+      en: ['Pain below the kneecap (between the kneecap and the shinbone) points more towards the patellar tendon'],
+      ja: ['痛みがお皿の下（お皿とすねの骨の間）にある場合は、膝蓋腱の問題をより考える'],
+    },
+    clinicianTests: [
+      {
+        name: { zh: '伸膝检查', en: 'Knee extension test', ja: '膝伸展テスト' },
+        purpose: {
+          zh: '检查能否主动伸直膝盖，用于判断股四头肌腱是否撕裂',
+          en: 'Checks whether you can straighten the knee, to help diagnose a quadriceps tendon tear',
+          ja: '膝を自分で伸ばせるかを調べ、大腿四頭筋腱断裂の診断に役立てる',
+        },
+      },
+    ],
+    imaging: {
+      zh: '撕裂后膝盖骨移位、位置变低，侧位 X 线常能看出，完全撕裂常凭 X 线即可发现；查体通常已能判断，MRI 一般不必做，需要时用来看撕裂范围，或区分部分与完全撕裂',
+      en: 'After a tear the kneecap moves out of place and sits lower, which a side-view X-ray often shows; complete tears can often be identified on X-ray alone. The examination is usually telling, so MRI is not typically needed, but it can show how much is torn or tell a partial from a complete tear',
+      ja: '断裂するとお皿の位置がずれて低くなり、側面からの X 線でわかることが多く、完全断裂は X 線だけでわかることが多い。診察でたいてい判断できるため MRI は通常不要だが、断裂の範囲や部分断裂か完全断裂かを見分けるのに使われる',
+    },
+    verifyQuestions: {
+      zh: ['查体时我能自己把膝盖伸直吗？', '我需要拍侧位 X 线吗？什么情况下需要 MRI？', '如果是完全撕裂，多快需要手术？'],
+      en: ['On examination, can I straighten my knee by myself?', 'Do I need a side-view X-ray, and when would MRI be needed?', 'If it is a complete tear, how soon is surgery needed?'],
+      ja: ['診察で自分で膝を伸ばせていますか？', '側面からの X 線は必要ですか？どんな場合に MRI が必要ですか？', '完全断裂の場合、どのくらい早く手術が必要ですか？'],
+    },
+  },
+  {
+    id: 'quadTendinitis',
+    name: {
+      zh: '股四头肌腱炎（膝盖骨上缘肌腱的炎症；会使肌腱变弱，也可能引起小撕裂）',
+      en: 'Quadriceps tendinitis (inflammation of the tendon at the top of the kneecap; it weakens the tendon and may cause small tears)',
+      ja: '大腿四頭筋腱炎（お皿の上端の腱の炎症。腱を弱め、小さな断裂を起こすこともある）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '多见于跑步和做跳跃运动的人',
+          en: 'Most common in people who run and play sports that involve jumping',
+          ja: '走る人やジャンプを伴うスポーツをする人に多い',
+        },
+        matches: ['features:runJump'],
+      },
+    ],
+    against: {
+      zh: ['受伤时有撕裂感或“啪”的一声，之后伸不直膝盖：需要考虑股四头肌腱撕裂'],
+      en: ['A tearing or popping sensation followed by being unable to straighten the knee points towards a quadriceps tendon tear'],
+      ja: ['けがの時に裂ける感じや「ポン」という音があり、その後膝を伸ばせない場合は大腿四頭筋腱断裂を考える必要がある'],
+    },
+    clinicianTests: [],
+    verifyQuestions: {
+      zh: ['我的疼痛是在膝盖骨上缘的肌腱上吗？需要排除肌腱撕裂吗？', '跑跳训练量需要怎样调整？'],
+      en: ['Is my pain on the tendon at the top of the kneecap, and does a tear need to be ruled out?', 'How should my running and jumping load be adjusted?'],
+      ja: ['痛みはお皿の上端の腱にありますか？腱の断裂を除外する必要がありますか？', '走る・跳ぶ運動の量をどう調整すればよいですか？'],
+    },
+  },
+  {
+    id: 'aclTear',
+    name: {
+      zh: '前交叉韧带损伤（膝关节内部斜行的韧带，防止小腿骨向前滑出）',
+      en: 'Anterior cruciate ligament (ACL) injury (the ligament running diagonally inside the knee that stops the shinbone sliding forwards)',
+      ja: '前十字靱帯（ACL）損傷（膝の中を斜めに走り、すねの骨が前にずれるのを防ぐ靱帯）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '急转、急停、跳起后落地不当或碰撞时受伤；多数没有直接撞到膝盖',
+          en: 'Injured when changing direction rapidly, stopping suddenly, landing from a jump incorrectly or in a collision; most happen without a direct blow to the knee',
+          ja: '急な方向転換・急停止・ジャンプの着地の失敗・衝突でけがをする。多くは膝を直接打たずに起こる',
+        },
+        matches: ['onset:injury'],
+      },
+      {
+        text: {
+          zh: '受伤时可能听到“啪”的一声，感觉膝盖一软',
+          en: 'You might hear a popping noise and feel the knee give out from under you',
+          ja: 'けがの時に「ポン」という音がして、膝がガクッと崩れる感じがすることがある',
+        },
+        matches: ['features:pop', 'features:givingWay'],
+      },
+      {
+        text: {
+          zh: '24 小时内膝盖肿起来',
+          en: 'The knee swells within 24 hours',
+          ja: '24 時間以内に膝が腫れる',
+        },
+        matches: ['features:swelling'],
+      },
+      {
+        text: {
+          zh: '肿痛消退后恢复日常活动，常会觉得膝盖更不稳',
+          en: 'Returning to normal activities after the pain and swelling settle often makes the knee feel more unstable',
+          ja: '痛みと腫れが引いた後に普段の活動に戻ると、膝の不安定感が強くなることが多い',
+        },
+        matches: ['features:givingWay'],
+      },
+    ],
+    against: {
+      zh: ['需要警惕：前交叉韧带损伤常同时伤到内侧副韧带和内、外侧半月板'],
+      en: ['Watch for: ACL injuries often come with damage to the MCL and the inner and outer menisci'],
+      ja: ['注意：ACL 損傷は内側側副靱帯や内側・外側半月板の損傷を伴うことが多い'],
+    },
+    clinicianTests: [
+      {
+        name: { zh: '与健侧对比的膝关节查体', en: 'Knee examination compared with the other knee', ja: '健側と比べる膝の診察' },
+        purpose: {
+          zh: '检查受伤膝关节的各个结构，并与没受伤的一侧比较；常能据此判断损伤',
+          en: 'Checks all the structures of the injured knee and compares them with the uninjured knee; this is often enough to diagnose the injury',
+          ja: 'けがをした膝のすべての構造を調べ、けがのない側と比べる。これで診断できることが多い',
+        },
+      },
+    ],
+    imaging: {
+      zh: 'X 线不能直接显示韧带，但能发现韧带从骨头上拉下的小块骨片（撕脱骨折）；MRI 不是诊断前交叉韧带撕裂所必需，但能查看半月板、软骨等合并损伤和损伤程度',
+      en: 'X-rays do not show ligament injuries but can show a small piece of bone pulled away where the ligament attaches (an avulsion fracture); MRI is not required to diagnose an ACL tear, but shows related injuries such as to the meniscus or cartilage, and how severe the injury is',
+      ja: 'X 線では靱帯の損傷は直接見えないが、靱帯の付着部で骨のかけらがはがれたもの（裂離骨折）は見える。MRI は ACL 断裂の診断に必須ではないが、半月板や軟骨など合併する損傷と損傷の程度がわかる',
+    },
+    verifyQuestions: {
+      zh: ['查体时我的膝关节稳定吗？和没受伤的一侧比怎样？', '有没有合并半月板或侧副韧带损伤？需要 MRI 吗？', '按我的活动需求，非手术治疗和手术应该怎么选？'],
+      en: ['On examination, is my knee stable compared with the other side?', 'Is there related meniscus or collateral ligament damage, and do I need an MRI?', 'Given what I want to get back to, how should I choose between non-surgical treatment and surgery?'],
+      ja: ['診察で膝は安定していますか？けがのない側と比べてどうですか？', '半月板や側副靱帯の損傷を合併していますか？MRI は必要ですか？', '私の目標とする活動を考えると、手術しない治療と手術をどう選べばよいですか？'],
+    },
+  },
+  {
     id: 'meniscusTear',
     name: {
       zh: '半月板撕裂（关节内的“软骨垫”）',
@@ -1342,6 +1518,22 @@ export const KNEE_MAP: DetailMap = {
       considerations: ['pfps'],
     },
     {
+      id: 'kneeSuprapatellar',
+      label: { zh: '膝盖骨正上方', en: 'Just above the kneecap', ja: 'お皿のすぐ上' },
+      hint: {
+        zh: '膝盖骨上缘，大腿前侧四块肌肉汇合成肌腱（股四头肌腱）的地方',
+        en: 'Just above the kneecap, where the four thigh muscles at the front join to form a tendon (the quadriceps tendon)',
+        ja: 'お皿のすぐ上、太ももの前の 4 つの筋肉が合わさって腱（大腿四頭筋腱）になるところ',
+      },
+      parentRegions: ['kneeFront'],
+      considerations: ['quadTendonTear', 'quadTendinitis'],
+      seeDoctor: {
+        zh: ['受伤后伸不直膝盖：完全撕裂时股四头肌与膝盖骨失去连接，膝盖无法伸直，请当天就医'],
+        en: ['Being unable to straighten the knee after an injury: with a complete tear the thigh muscle is no longer attached to the kneecap and the knee cannot be straightened. Seek care the same day'],
+        ja: ['けがの後に膝を伸ばせない：完全断裂では太ももの筋肉がお皿とつながらなくなり、膝を伸ばせなくなる。当日中に受診してください'],
+      },
+    },
+    {
       id: 'kneeInfrapatellar',
       label: { zh: '膝盖骨正下方', en: 'Just below the kneecap', ja: 'お皿のすぐ下' },
       hint: {
@@ -1422,7 +1614,7 @@ export const KNEE_MAP: DetailMap = {
       id: 'kneeDiffuse',
       label: { zh: '整个膝盖 / 说不清', en: 'The whole knee / not sure', ja: '膝全体・よくわからない' },
       parentRegions: ['kneeFront', 'kneeBack'],
-      considerations: ['kneeOA', 'kneeBursitis'],
+      considerations: ['kneeOA', 'kneeBursitis', 'aclTear'],
       diffuse: true,
     },
   ],
@@ -1493,6 +1685,11 @@ export const KNEE_MAP: DetailMap = {
       '膝がひどく腫れている、または形が変わった',
       '膝の痛みが数週間たっても良くならない',
     ],
+  },
+  notHere: {
+    zh: ['髋部问题也可能表现为膝痛：髋骨关节炎的疼痛常在腹股沟或大腿，可放射到臀部或膝部；同时有腹股沟痛、髋部僵硬时，请医生一并检查髋部'],
+    en: ['Hip problems can show up as knee pain: hip osteoarthritis pain is felt in the groin or thigh and can spread to the buttocks or the knee. If you also have groin pain or a stiff hip, ask the doctor to check the hip too'],
+    ja: ['股関節の問題が膝の痛みとして出ることもある：変形性股関節症の痛みは鼠径部や太ももに出て、お尻や膝に広がることがある。鼠径部の痛みや股関節のこわばりもある場合は、股関節も診てもらってください'],
   },
   guidance: 'knee',
 };

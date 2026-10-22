@@ -14,6 +14,7 @@ export const zoneKey = (zone: string, part: 'hint') => `zone/${zone}/${part}`;
 export const zoneSeeDoctorKey = (zone: string, i: number) => `zone/${zone}/seeDoctor/${i}`;
 export const zoneNotHereKey = (zone: string, i: number) => `zone/${zone}/notHere/${i}`;
 export const mapSeeDoctorKey = (map: string, i: number) => `map/${map}/seeDoctor/${i}`;
+export const mapNotHereKey = (map: string, i: number) => `map/${map}/notHere/${i}`;
 export const considerationKey = (id: string, part: 'name' | 'imaging') => `consideration/${id}/${part}`;
 export const featureKey = (id: string, part: 'supporting' | 'against' | 'test', i: number) => `consideration/${id}/${part}/${i}`;
 
@@ -21,6 +22,7 @@ export const featureKey = (id: string, part: 'supporting' | 'against' | 'test', 
 export function detailCitationKeys(map: DetailMap): string[] {
   const keys: string[] = [];
   map.seeDoctor.en.forEach((_, i) => keys.push(mapSeeDoctorKey(map.id, i)));
+  map.notHere?.en.forEach((_, i) => keys.push(mapNotHereKey(map.id, i)));
   const seen = new Set<string>();
   for (const z of map.zones) {
     if (z.hint) keys.push(zoneKey(z.id, 'hint'));

@@ -997,6 +997,34 @@ export const SOURCES: EvidenceSource[] = [
   },
   {
     "kind": "web",
+    "id": "aaos-quad",
+    "title": "Quadriceps Tendon Tear",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/"
+  },
+  {
+    "kind": "web",
+    "id": "aaos-acl",
+    "title": "Anterior Cruciate Ligament (ACL) Injuries",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/"
+  },
+  {
+    "kind": "web",
+    "id": "pubmed-brinjikji-2015",
+    "title": "Brinjikji W, et al. Systematic literature review of imaging features of spinal degeneration in asymptomatic populations. AJNR Am J Neuroradiol. 2015;36(4):811-6",
+    "publisher": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25430861/"
+  },
+  {
+    "kind": "web",
+    "id": "aaos-hip-oa",
+    "title": "Osteoarthritis of the Hip",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+  },
+  {
+    "kind": "web",
     "id": "aaos-cervical-myelopathy",
     "title": "Cervical Spondylotic Myelopathy: Spinal Cord Compression",
     "publisher": "AAOS OrthoInfo",
