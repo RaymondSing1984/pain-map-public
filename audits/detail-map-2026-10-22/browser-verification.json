@@ -20,5 +20,17 @@
         "anchorFound": true
       }
     ]
+  },
+  {
+    "source": "nice-ng59",
+    "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations",
+    "checkedAt": "2026-10-22T03:11:03.345Z",
+    "checks": [
+      {
+        "id": "b039e1c7b5bf6952a386bb67f1046689b5ff999970ab8856845f9dd6ef9f6f55",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
   }
 ]

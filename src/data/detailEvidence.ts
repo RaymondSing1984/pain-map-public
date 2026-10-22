@@ -1,4 +1,4 @@
-// 精细地图逐条出处（2026-10-22，膝部）。键见 src/detail/logic.ts 的 detailCitationKeys()。
+// 精细地图逐条出处（2026-10-22，膝部、腰部）。键见 src/detail/logic.ts 的 detailCitationKeys()。
 // 只用公开网页；摘录均从原页面逐字复制，由 npm run verify:evidence 联网核对。
 // NICE 页面对脚本返回 403；NG226 的 3 条摘录于 2026-10-22 用浏览器核对（audits/detail-map-2026-10-22/browser-verification.json）。
 import type { Citation, L } from './types';
@@ -23,6 +23,11 @@ const NHS111_NOTE: L = {
   zh: 'NHS 建议出现这些情况时立即联系 NHS 111（英国的医疗咨询热线）；本项目统一列为就医提示。',
   en: 'NHS advises getting help from NHS 111 (the UK medical advice line) now for these; this project lists them as reasons to see a doctor.',
   ja: 'NHS はこれらの場合すぐに NHS 111（英国の医療相談窓口）に連絡するよう勧めています。本プロジェクトでは受診の目安としてまとめています。',
+};
+const BACK_URGENT_NOTE: L = {
+  zh: 'NHS 建议出现这些情况时尽快预约全科医生或联系 NHS 111；本项目写作“尽快就医”。',
+  en: 'NHS advises asking for an urgent GP appointment or getting help from NHS 111 for these; this project says "get urgent advice".',
+  ja: 'NHS はこれらの場合、かかりつけ医の緊急予約か NHS 111 への連絡を勧めています。本プロジェクトでは「早めに受診」と表記しています。',
 };
 const NG226_NOTE: L = {
   zh: 'NICE NG226 第 1.1.1 条把“45 岁及以上”、与活动相关的关节痛、没有晨僵或晨僵不超过 30 分钟一起，作为不需要影像即可临床诊断骨关节炎的条件；单独一项不能说明问题。',
@@ -222,4 +227,184 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
     d('nhs-bursitis', 'Tests for bursitis', 'They may take a sample of fluid from the joint using a needle (aspiration).'),
     d('nhs-bursitis', 'Tests for bursitis', 'This will be sent off to test for an infection and conditions such as gout.'),
   ],
+
+  // ================= 腰部 =================
+
+  // ---------- 腰部通用就医提示 ----------
+  'map/lowBack/seeDoctor/0': [d('nhs-back', 'Non-urgent advice: See a GP', 'it does not improve after treating it at home for a few weeks')],
+  'map/lowBack/seeDoctor/1': [d('nhs-back', 'Non-urgent advice: See a GP', "it's stopping you doing your day-to-day activities")],
+  'map/lowBack/seeDoctor/2': [d('nhs-back', 'Non-urgent advice: See a GP', 'it does not improve after resting or is worse at night')],
+  'map/lowBack/seeDoctor/3': [d('nhs-back', 'Non-urgent advice: See a GP', "it's worse when sneezing, coughing or pooing")],
+  'map/lowBack/seeDoctor/4': [
+    d('nhs-back', 'Non-urgent advice: See a GP', "you've lost weight without trying to"),
+    d('nhs-back', 'Non-urgent advice: See a GP', "there's a lump or swelling in your back, or your back has changed shape"),
+  ],
+  'map/lowBack/seeDoctor/5': [
+    p('nhs-back', 'Urgent advice', 'you feel hot, cold, shivery or generally unwell', BACK_URGENT_NOTE),
+    p('nhs-back', 'Urgent advice', "it's severe pain that starts suddenly, or it's getting worse quickly", BACK_URGENT_NOTE),
+  ],
+
+  // ---------- 子区域 ----------
+  'zone/lbSacroiliac/hint': [
+    d('medline-sij', 'Overview', 'The sacrum is located at the base of your spine.'),
+    d('medline-sij', 'Overview', 'The sacrum sits between the iliac bones.'),
+  ],
+  'zone/lbSide/notHere/0': [
+    d('nhs-kidney-stones', 'Symptoms', 'usually starts in the side of your tummy (abdomen) or lower back'),
+    d('nhs-kidney-stones', 'Symptoms', 'may spread to the area at the top of your inner thigh (groin)'),
+  ],
+  'zone/lbSide/notHere/1': [
+    d('nhs-kidney-infection', 'Symptoms', 'pain in your lower back or side'),
+    d('nhs-kidney-infection', 'Symptoms', 'a high temperature'),
+  ],
+
+  // ---------- 非特异性腰痛 ----------
+  'consideration/nonspecificLBP/name': [
+    d('aaos-low-back', 'Cause', 'One of the more common causes of low back pain is muscle soreness from activity.'),
+    d('nhs-back', 'Causes of back pain', "It's not always obvious what causes it, and it often gets better on its own."),
+  ],
+  'consideration/nonspecificLBP/supporting/0': [d('aaos-low-back', 'Cause', 'It sometimes occurs after a specific movement such as lifting or bending.')],
+  'consideration/nonspecificLBP/supporting/1': [
+    d('aaos-low-back', 'Cause', 'One of the more common causes of low back pain is muscle soreness from activity.'),
+    d('aaos-low-back', 'Cause', 'Muscles and ligament fibers can be overstretched or injured.'),
+  ],
+  'consideration/nonspecificLBP/supporting/2': [
+    d('aaos-low-back', 'Symptoms', 'Back pain that comes and goes, and often follows an up and down course, with good days and bad days.'),
+    d('aaos-low-back', 'Symptoms', 'Pain that extends from the back into the buttock or outer hip area, but not down the leg.'),
+  ],
+  'consideration/nonspecificLBP/supporting/3': [d('nhs-back', 'Page summary', 'It usually improves within a few weeks but can sometimes last longer or keep coming back.')],
+  'consideration/nonspecificLBP/against/0': [p('aaos-low-back', 'Symptoms', 'This is pain that includes buttock and leg pain, and even numbness, tingling, or weakness that extends down to the foot.', CONTRAST_NOTE)],
+  'consideration/nonspecificLBP/against/1': [
+    d('nhs-back', 'Non-urgent advice: See a GP', 'it does not improve after resting or is worse at night'),
+    d('nhs-back', 'Non-urgent advice: See a GP', "you've lost weight without trying to"),
+  ],
+  'consideration/nonspecificLBP/test/0': [
+    d('aaos-low-back', 'Medical History and Physical Examination', 'Looking at your back and pushing on different areas to see if it hurts.'),
+    d('aaos-low-back', 'Medical History and Physical Examination', 'Having you bend forward, backward, and side to side to look for limitations or pain.'),
+    d('aaos-low-back', 'Medical History and Physical Examination', 'Measuring the nerve function in your legs by checking your reflexes at your knees and ankles, as well as testing strength and sensation.'),
+  ],
+  'consideration/nonspecificLBP/imaging': [
+    { support: 'direct', source: 'nice-ng59', locator: 'Recommendation 1.1.4', anchor: 'ng59-1_1_4', quote: 'Do not routinely offer imaging in a non-specialist setting' },
+    d('aaos-low-back', 'Imaging Tests', 'They will show broken bones, aging changes, curves, or deformities. X-rays do not show disks, muscles, or nerves.'),
+    d('aaos-low-back', 'Imaging Tests', 'Conditions such as a herniated disk or an infection are more visible on an MRI scan.'),
+  ],
+
+  // ---------- 坐骨神经痛 ----------
+  'consideration/sciatica/name': [
+    d('nhs-sciatica', 'Page summary', 'Sciatica happens when the sciatic nerve, which runs from your lower back to your feet, is irritated or compressed.'),
+    d('aaos-hnp-low-back', 'Overview', 'Disk herniation is a common cause of lower back pain and leg pain, also called sciatica.'),
+  ],
+  'consideration/sciatica/supporting/0': [d('nhs-sciatica', 'Symptoms of sciatica', 'The symptoms of sciatica usually affect your bottom and the back of one leg, often including your foot and toes.')],
+  'consideration/sciatica/supporting/1': [
+    d('nhs-sciatica', 'Symptoms of sciatica', 'a sharp, burning pain down the back of the leg'),
+    d('aaos-hnp-low-back', 'Symptoms', 'Numbness or a tingling sensation in the leg and/or foot.'),
+  ],
+  'consideration/sciatica/supporting/2': [d('nhs-sciatica', 'Symptoms of sciatica', 'The pain may be worse when moving, sneezing or coughing.')],
+  'consideration/sciatica/supporting/3': [d('nhs-sciatica', 'Symptoms of sciatica', "You may also have back pain, but it's not usually as bad as the pain in your leg.")],
+  'consideration/sciatica/supporting/4': [d('aaos-low-back', 'Cause', 'A herniated disk may occur after lifting, pulling, bending, or twisting activities.')],
+  'consideration/sciatica/against/0': [d('nhs-sciatica', 'Symptoms of sciatica', 'You probably do not have sciatica if you only have back pain.')],
+  'consideration/sciatica/against/1': [
+    d('nhs-sciatica', 'Immediate action required', 'have sciatica on both sides'),
+    d('nhs-sciatica', 'Immediate action required', 'have numbness around or under your genitals, or around your bottom (anus)'),
+    d('nhs-sciatica', 'Immediate action required', 'find it hard to start peeing, cannot pee or cannot control when you pee'),
+    d('nhs-sciatica', 'Immediate action required', 'These could be symptoms of a serious back problem that needs to be treated in hospital as soon as possible.'),
+  ],
+  'consideration/sciatica/test/0': [
+    d('aaos-hnp-low-back', 'Physical Examination', 'A neurological examination will help your doctor determine if you have any muscle weakness or loss of sensation (numbness).'),
+    d('aaos-hnp-low-back', 'Physical Examination', 'Test your reflexes at the knee and ankle.'),
+    d('aaos-hnp-low-back', 'Physical Examination', 'These may sometimes be absent if there is a compressed nerve root in your spine.'),
+  ],
+  'consideration/sciatica/test/1': [
+    d('aaos-hnp-low-back', 'Physical Examination', 'This is a specialized test to predict if there is a disk herniation, especially in younger patients.'),
+    d('aaos-hnp-low-back', 'Physical Examination', 'If you feel pain in your leg that travels below the knee, it is a strong sign that you have a herniated disk.'),
+  ],
+  'consideration/sciatica/imaging': [
+    d('aaos-hnp-low-back', 'Imaging Tests', 'Your doctor may order an MRI scan to help confirm the diagnosis and to learn more about which spinal nerves are affected.'),
+    p('nhs-slipped-disc', 'Symptoms of a slipped disc', 'Not all slipped discs cause symptoms.', {
+      zh: '来源说明并非所有椎间盘突出都会引起症状；“影像结果需要与症状对照”是本项目据此给出的提示。',
+      en: 'The source says not all slipped discs cause symptoms; "scan findings need to be matched to symptoms" is this project’s conclusion from that.',
+      ja: '出典は椎間板ヘルニアがすべて症状を起こすわけではないと述べています。「画像所見は症状と照らし合わせる必要がある」は本プロジェクトがそこから導いた注意点です。',
+    }),
+  ],
+
+  // ---------- 腰椎管狭窄 ----------
+  'consideration/spinalStenosis/name': [d('aaos-lumbar-stenosis', 'Overview', 'Lumbar spinal stenosis is a common cause of low back and leg pain, or sciatica.')],
+  'consideration/spinalStenosis/supporting/0': [d('aaos-lumbar-stenosis', 'Cause', 'Spinal stenosis happens most often in adults over 60 and affects men and women equally.')],
+  'consideration/spinalStenosis/supporting/1': [
+    d('aaos-lumbar-stenosis', 'Symptoms', 'People with spinal stenosis often feel better when they lean forward or sit down.'),
+    d('aaos-lumbar-stenosis', 'Symptoms', 'Standing up straight or walking usually make the pain worse.'),
+  ],
+  'consideration/spinalStenosis/supporting/2': [
+    d('aaos-lumbar-stenosis', 'Symptoms', 'Numbness or tingling in buttocks or legs.'),
+    d('aaos-lumbar-stenosis', 'Symptoms', 'The pain may be described as an ache or a burning feeling.'),
+  ],
+  'consideration/spinalStenosis/test/0': [
+    d('aaos-lumbar-stenosis', 'Medical History and Physical Examination', 'This will include looking at your back and pushing on different areas to see if it hurts.'),
+    d('aaos-lumbar-stenosis', 'Medical History and Physical Examination', 'Your doctor may have you bend forward, backward, and side-to-side to look for limitations or pain.'),
+  ],
+  'consideration/spinalStenosis/imaging': [
+    d('aaos-lumbar-stenosis', 'Cause', 'By age 50, up to 95% of people have some wear and tear'),
+    d('aaos-lumbar-stenosis', 'Imaging Tests', 'They will show aging-related changes, like loss of disk height or bone spurs.'),
+    d('aaos-lumbar-stenosis', 'Imaging Tests', 'An MRI helps doctors visualize soft tissues, such as muscles, disks, nerves, and the spinal cord.'),
+  ],
+
+  // ---------- 中轴型脊柱关节炎 ----------
+  'consideration/axialSpA/name': [
+    d('nhs-as', 'Overview', 'Ankylosing spondylitis (AS) is a long-term condition in which the spine and other areas of the body become inflamed.'),
+    d('nhs-as', 'Overview', "It's a type of axial spondyloarthritis."),
+  ],
+  'consideration/axialSpA/supporting/0': [d('nhs-as', 'Overview', 'AS and non-radiographic axial spondyloarthritis tend to first develop in teenagers and young adults.')],
+  'consideration/axialSpA/supporting/1': [d('nhs-as-symptoms', 'Back pain and stiffness', 'the pain gets better with exercise, but does not improve or gets worse with rest')],
+  'consideration/axialSpA/supporting/2': [
+    d('nhs-as-symptoms', 'Back pain and stiffness', 'the pain and stiffness is worse in the morning and at night'),
+    d('nhs-as-symptoms', 'Back pain and stiffness', 'you may wake up regularly during the night because of the pain'),
+  ],
+  'consideration/axialSpA/supporting/3': [d('nhs-as-symptoms', 'Back pain and stiffness', 'you have pain in the area around your buttocks')],
+  'consideration/axialSpA/supporting/4': [d('nhs-as', 'Overview', 'These symptoms tend to develop gradually, usually over several months or years, and may come and go over time.')],
+  'consideration/axialSpA/test/0': [
+    d('nhs-as', 'When to seek medical advice', 'they should refer you to a specialist in conditions affecting muscles and joints (rheumatologist) for further tests and any necessary treatment.'),
+    d('nhs-as', 'When to seek medical advice', 'Further tests may include blood tests and imaging tests.'),
+  ],
+  'consideration/axialSpA/imaging': [
+    d('nhs-as', 'Overview', 'In AS changes to the spine can be seen on an X-ray.'),
+    d('nhs-as', 'Overview', 'where changes to the spine cannot be seen on an X-ray, but can sometimes be seen on an MRI scan'),
+  ],
+
+  // ---------- 骶髂关节疼痛 ----------
+  'consideration/sijPain/name': [d('medline-sij', 'Overview', 'The sacroiliac joint (SIJ) is a term used to describe the place where the sacrum and the iliac bones join.')],
+  'consideration/sijPain/supporting/0': [d('medline-sij', 'Symptoms of SIJ dysfunction', 'Pain in the lower back, usually only on one side')],
+  'consideration/sijPain/supporting/1': [d('medline-sij', 'Symptoms of SIJ dysfunction', 'Hip or more commonly buttock pain')],
+  'consideration/sijPain/supporting/2': [
+    d('medline-sij', 'Symptoms of SIJ dysfunction', 'Discomfort with bending over or standing after sitting for long periods'),
+    d('medline-sij', 'Symptoms of SIJ dysfunction', 'Improvement in pain when lying down'),
+  ],
+  'consideration/sijPain/supporting/3': [d('medline-sij', 'More About Your Problem', 'Although SIJ pain can be caused by trauma, this type of injury more often develops over a long period.')],
+  'consideration/sijPain/test/0': [
+    d('medline-sij', 'More About Your Problem', 'your health care provider may move your legs and hips around in different positions'),
+    d('medline-sij', 'More About Your Problem', 'Your provider may want you to have an injection to the SIJ to accurately locate your pain.'),
+  ],
+  'consideration/sijPain/imaging': [d('medline-sij', 'More About Your Problem', 'You may also need to have x-rays or a CT scan.')],
+
+  // ---------- 腰椎滑脱 ----------
+  'consideration/spondylolisthesis/name': [d('nhs-spondylolisthesis', 'Page summary', 'Spondylolisthesis is where 1 of the bones in your spine, called a vertebra, slips forward.')],
+  'consideration/spondylolisthesis/supporting/0': [d('nhs-spondylolisthesis', 'Symptoms', 'pain in your lower back, often worse when standing or walking and relieved when sitting or bending forward')],
+  'consideration/spondylolisthesis/supporting/1': [d('nhs-spondylolisthesis', 'Symptoms', 'pain spreading to your bottom or thighs')],
+  'consideration/spondylolisthesis/supporting/2': [d('nhs-spondylolisthesis', 'Symptoms', 'tight hamstrings (the muscles in the back of your thighs)')],
+  'consideration/spondylolisthesis/test/0': [
+    d('nhs-spondylolisthesis', 'What happens at your GP appointment', 'If you have symptoms of spondylolisthesis, the GP may examine your back.'),
+    d('nhs-spondylolisthesis', 'What happens at your GP appointment', 'This is painful if you have tight hamstrings or sciatica caused by spondylolisthesis.'),
+  ],
+  'consideration/spondylolisthesis/imaging': [
+    d('nhs-spondylolisthesis', 'What happens at your GP appointment', 'The GP may arrange an X-ray to see if a bone in your spine has slipped forward.'),
+    d('nhs-spondylolisthesis', 'What happens at your GP appointment', 'You may have other scans, such as an MRI scan, if you have pain, numbness or weakness in your legs.'),
+  ],
+
+  // ---------- 椎体压缩性骨折 ----------
+  'consideration/vertebralFracture/name': [d('aaos-low-back', 'Cause', 'Vertebral compression fractures are a common cause of back pain in the elderly.')],
+  'consideration/vertebralFracture/supporting/0': [d('aaos-low-back', 'Cause', 'Vertebral compression fractures are a common cause of back pain in the elderly.')],
+  'consideration/vertebralFracture/supporting/1': [
+    d('aaos-low-back', 'Cause', 'In people with osteoporosis, minor trauma'),
+    d('aaos-low-back', 'Cause', 'can cause bones in the spine to break, resulting in a compression fracture'),
+  ],
+  'consideration/vertebralFracture/imaging': [d('aaos-low-back', 'Imaging Tests', 'They will show broken bones, aging changes, curves, or deformities.')],
 };

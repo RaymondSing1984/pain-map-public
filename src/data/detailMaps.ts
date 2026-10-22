@@ -3,7 +3,7 @@
 // 鉴别项顺序固定（数据顺序），不表示可能性；页面不随用户回答排序、筛选或汇总。
 import type { Consideration, DetailMap } from './types';
 
-export const CONSIDERATIONS: Consideration[] = [
+const KNEE_CONSIDERATIONS: Consideration[] = [
   {
     id: 'pfps',
     name: {
@@ -537,11 +537,459 @@ export const CONSIDERATIONS: Consideration[] = [
   },
 ];
 
+const LOW_BACK_CONSIDERATIONS: Consideration[] = [
+  {
+    id: 'nonspecificLBP',
+    name: {
+      zh: '非特异性腰痛（肌肉、韧带劳损等，常找不到单一明确原因）',
+      en: 'Non-specific low back pain (muscle or ligament strain and similar; often no single clear cause)',
+      ja: '非特異的腰痛（筋肉・靱帯の負担など。はっきりした単一の原因が見つからないことが多い）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '常在弯腰、搬重物等特定动作后出现',
+          en: 'It sometimes starts after a specific movement such as lifting or bending',
+          ja: '持ち上げる・かがむなど特定の動作の後に始まることがある',
+        },
+        matches: ['onset:injury'],
+      },
+      {
+        text: {
+          zh: '活动引起的肌肉酸痛；肌肉和韧带纤维可能被过度拉伸或损伤',
+          en: 'Muscle soreness from activity; muscle and ligament fibres can be overstretched or injured',
+          ja: '活動による筋肉痛。筋肉や靱帯の線維が伸ばされすぎたり傷ついたりすることがある',
+        },
+      },
+      {
+        text: {
+          zh: '疼痛时好时坏；可从腰延伸到臀部或髋外侧，但不往下到腿',
+          en: 'Pain that comes and goes, with good and bad days; it may extend into the buttock or outer hip but not down the leg',
+          ja: '良い日と悪い日がある波のある痛み。お尻や股関節の外側まで広がることはあるが、脚には下りない',
+        },
+        matches: ['radiation:buttock'],
+      },
+      {
+        text: {
+          zh: '通常几周内好转，但有时持续更久或反复',
+          en: 'It usually improves within a few weeks but can last longer or keep coming back',
+          ja: 'たいてい数週間で良くなるが、長引いたり繰り返したりすることもある',
+        },
+        matches: ['duration:lt6w'],
+      },
+    ],
+    against: {
+      zh: [
+        '疼痛沿腿往下，甚至伴有麻木、刺痛或无力到脚：需要考虑坐骨神经痛',
+        '休息后不缓解或夜间加重，或不明原因体重下降：需要就医排查',
+      ],
+      en: [
+        'Pain down the leg, even with numbness, tingling or weakness reaching the foot, points towards sciatica',
+        'Pain that does not improve with rest or is worse at night, or unexplained weight loss, needs a doctor',
+      ],
+      ja: [
+        '痛みが脚に下り、しびれ・ピリピリ感・脱力が足まで及ぶ場合は坐骨神経痛を考える必要がある',
+        '休んでも良くならない・夜に悪化する、または原因不明の体重減少がある場合は受診が必要',
+      ],
+    },
+    clinicianTests: [
+      {
+        name: { zh: '背部和神经检查', en: 'Back and nerve examination', ja: '背中と神経の診察' },
+        purpose: {
+          zh: '按压背部检查压痛，观察前屈、后伸、侧弯是否受限或疼痛，并检查膝和踝反射、肌力和感觉，判断神经是否明显受影响',
+          en: 'Checks for tender areas and limited or painful bending, and tests knee and ankle reflexes, strength and sensation to see whether nerves are seriously affected',
+          ja: '押して痛む場所や、前後左右に曲げた時の制限・痛みを確認し、膝と足首の反射・筋力・感覚で神経が強く影響されていないかを調べる',
+        },
+      },
+    ],
+    imaging: {
+      zh: 'NICE 指南：非专科门诊不常规做影像。X 线能看到骨折、退变、侧弯或畸形，但看不到椎间盘、肌肉或神经；MRI 能显示软组织、椎间盘突出或感染',
+      en: 'NICE: do not routinely offer imaging in a non-specialist setting. X-rays show broken bones, ageing changes, curves or deformities but not discs, muscles or nerves; MRI shows soft tissues, disc herniation or infection',
+      ja: 'NICE：専門外来以外では画像検査をルーチンで行わない。X 線は骨折・加齢変化・弯曲・変形を写すが、椎間板・筋肉・神経は写らない。MRI は軟部組織や椎間板ヘルニア・感染を写す',
+    },
+    verifyQuestions: {
+      zh: ['我的情况属于非特异性腰痛吗？现在需要拍片吗？', '针对我的情况，运动和日常活动怎么安排？'],
+      en: ['Is this non-specific low back pain, and do I need imaging now?', 'How should exercise and daily activity be arranged for me?'],
+      ja: ['私の状態は非特異的腰痛ですか？今、画像検査は必要ですか？', '私の場合、運動と日常の活動をどう進めればよいですか？'],
+    },
+  },
+  {
+    id: 'sciatica',
+    name: {
+      zh: '坐骨神经痛（腰骶神经根受压或受刺激，常见原因为椎间盘突出）',
+      en: 'Sciatica (an irritated or compressed nerve from the lower back; disc herniation is a common cause)',
+      ja: '坐骨神経痛（腰から出る神経の圧迫・刺激。椎間板ヘルニアがよくある原因）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '通常影响臀部和一侧腿的后方，常到脚和脚趾',
+          en: 'Usually affects the bottom and the back of one leg, often including the foot and toes',
+          ja: 'たいていお尻と片脚の裏側に出て、足や足の指まで及ぶことが多い',
+        },
+        matches: ['radiation:thigh', 'radiation:belowKnee', 'radiation:foot'],
+      },
+      {
+        text: {
+          zh: '腿后侧锐痛或烧灼痛；腿或脚麻木、刺痛',
+          en: 'A sharp, burning pain down the back of the leg; numbness or tingling in the leg or foot',
+          ja: '脚の裏側の鋭い痛みや焼ける痛み。脚や足のしびれ・ピリピリ感',
+        },
+        matches: ['features:numbness'],
+      },
+      {
+        text: {
+          zh: '活动、打喷嚏或咳嗽时加重',
+          en: 'Pain may be worse when moving, sneezing or coughing',
+          ja: '動く・くしゃみ・せきで痛みが強くなることがある',
+        },
+        matches: ['features:cough'],
+      },
+      {
+        text: {
+          zh: '可能也有腰痛，但通常没有腿痛严重',
+          en: 'There may be back pain too, but it is usually not as bad as the leg pain',
+          ja: '腰痛もあることがあるが、たいてい脚の痛みほど強くない',
+        },
+      },
+      {
+        text: {
+          zh: '椎间盘突出可在搬、拉、弯腰或扭转后出现',
+          en: 'A herniated disc may occur after lifting, pulling, bending or twisting',
+          ja: '椎間板ヘルニアは持ち上げる・引く・かがむ・ひねる動作の後に起こることがある',
+        },
+        matches: ['onset:injury'],
+      },
+    ],
+    against: {
+      zh: [
+        '只有腰痛、没有腿部症状时，通常不是坐骨神经痛',
+        '双侧坐骨神经痛、生殖器或肛门周围麻木、大小便控制异常：可能是严重的腰椎问题，需要立即急诊',
+      ],
+      en: [
+        'With back pain only and no leg symptoms, it is probably not sciatica',
+        'Sciatica on both sides, numbness around the genitals or anus, or problems controlling the bladder or bowels may be a serious back problem needing emergency care',
+      ],
+      ja: [
+        '腰痛だけで脚の症状がなければ、たいてい坐骨神経痛ではない',
+        '両側の坐骨神経痛、陰部や肛門のまわりのしびれ、排尿・排便のコントロールの異常は重い腰の病気の可能性があり、すぐに救急受診が必要',
+      ],
+    },
+    clinicianTests: [
+      {
+        name: { zh: '神经系统检查', en: 'Neurological examination', ja: '神経学的診察' },
+        purpose: {
+          zh: '检查有无肌力减弱或感觉减退，并检查膝、踝反射；神经根受压时反射可能消失',
+          en: 'Looks for muscle weakness or loss of sensation and tests knee and ankle reflexes, which may be absent if a nerve root is compressed',
+          ja: '筋力低下や感覚の低下がないかを調べ、膝と足首の反射を確認する。神経根が圧迫されていると反射が消えることがある',
+        },
+      },
+      {
+        name: { zh: '直腿抬高试验', en: 'Straight leg raise test', ja: '下肢伸展挙上テスト（SLR）' },
+        purpose: {
+          zh: '用于判断是否有椎间盘突出（尤其年轻患者）；腿痛延伸到膝以下是较强的提示',
+          en: 'Helps predict a disc herniation, especially in younger patients; leg pain travelling below the knee is a strong sign',
+          ja: '特に若い人で椎間板ヘルニアの有無を判断するのに役立つ。膝より下に響く脚の痛みは強い手がかりになる',
+        },
+      },
+    ],
+    imaging: {
+      zh: 'MRI 可帮助确认诊断并了解哪条神经受影响；但并非所有椎间盘突出都会引起症状，影像结果需要与症状对照',
+      en: 'MRI can help confirm the diagnosis and show which nerves are affected; but not all slipped discs cause symptoms, so scan findings need to be matched to symptoms',
+      ja: 'MRI は診断の確認やどの神経が影響を受けているかを知るのに役立つ。ただし椎間板ヘルニアがすべて症状を起こすわけではなく、画像所見は症状と照らし合わせる必要がある',
+    },
+    verifyQuestions: {
+      zh: ['神经检查和直腿抬高试验的结果怎样？', '我的情况需要做 MRI 吗？如果做了，结果和我的症状对得上吗？', '多久没有好转需要进一步处理？'],
+      en: ['What did the nerve examination and straight leg raise show?', 'Do I need an MRI, and if I have one, do the findings match my symptoms?', 'How long before further treatment should be considered if it does not improve?'],
+      ja: ['神経学的診察と SLR テストの結果はどうでしたか？', 'MRI は必要ですか？撮った場合、結果は私の症状と合っていますか？', 'どのくらい良くならなければ次の治療を考えますか？'],
+    },
+  },
+  {
+    id: 'spinalStenosis',
+    name: {
+      zh: '腰椎管狭窄',
+      en: 'Lumbar spinal stenosis',
+      ja: '腰部脊柱管狭窄症',
+    },
+    supporting: [
+      {
+        text: { zh: '多见于 60 岁以上', en: 'Most common in adults over 60', ja: '60 歳以上に多い' },
+        matches: ['age:60plus'],
+      },
+      {
+        text: {
+          zh: '向前弯腰或坐下时感觉好些，站直或走路时通常加重',
+          en: 'Often feels better when leaning forward or sitting down; standing up straight or walking usually makes the pain worse',
+          ja: '前かがみや座ると楽になり、まっすぐ立つ・歩くと悪化することが多い',
+        },
+        matches: ['features:walkLeg'],
+      },
+      {
+        text: {
+          zh: '臀部或腿部麻木、刺痛，可伴烧灼痛',
+          en: 'Numbness or tingling in the buttocks or legs, which may come with burning pain',
+          ja: 'お尻や脚のしびれ・ピリピリ感があり、焼けるような痛みを伴うことがある',
+        },
+        matches: ['features:numbness'],
+      },
+    ],
+    against: { zh: [], en: [], ja: [] },
+    clinicianTests: [
+      {
+        name: { zh: '背部检查', en: 'Back examination', ja: '背中の診察' },
+        purpose: {
+          zh: '查看并按压背部检查压痛，观察前屈、后伸、侧弯时是否受限或疼痛',
+          en: 'Looks at and presses on the back for tenderness, and checks bending forward, backward and to the sides for limitation or pain',
+          ja: '背中を見て押し、痛む場所を確認する。前後左右に曲げた時の制限や痛みを調べる',
+        },
+      },
+    ],
+    imaging: {
+      zh: '50 岁时多达 95% 的人脊柱有一定退变；X 线可见椎间隙变窄、骨刺等退变改变，MRI 可显示椎间盘、神经和脊髓',
+      en: 'By age 50, up to 95% of people have some wear and tear in the spine. X-rays show ageing changes such as loss of disc height or bone spurs; MRI shows discs, nerves and the spinal cord',
+      ja: '50 歳までに最大 95% の人に背骨の加齢変化がある。X 線では椎間板の高さの減少や骨のとげなどの変化が、MRI では椎間板・神経・脊髄が見える',
+    },
+    verifyQuestions: {
+      zh: ['我的腿部症状和走路距离有关吗？需要做 MRI 吗？', '影像上的退变改变和我现在的症状有关系吗？'],
+      en: ['Are my leg symptoms related to how far I walk, and do I need an MRI?', 'Are the wear-and-tear changes on imaging related to my current symptoms?'],
+      ja: ['脚の症状は歩く距離と関係していますか？MRI は必要ですか？', '画像の加齢変化は今の症状と関係していますか？'],
+    },
+  },
+  {
+    id: 'axialSpA',
+    name: {
+      zh: '中轴型脊柱关节炎（包括强直性脊柱炎，炎症性背痛）',
+      en: 'Axial spondyloarthritis (including ankylosing spondylitis; inflammatory back pain)',
+      ja: '体軸性脊椎関節炎（強直性脊椎炎を含む。炎症性の腰痛）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '多在青少年和年轻成人时开始',
+          en: 'Tends to first develop in teenagers and young adults',
+          ja: '10 代〜若年成人で始まることが多い',
+        },
+        matches: ['age:lt45'],
+      },
+      {
+        text: {
+          zh: '运动后好转，休息时不改善甚至加重',
+          en: 'The pain gets better with exercise but does not improve, or gets worse, with rest',
+          ja: '運動で痛みが軽くなり、休んでも良くならない、またはかえって悪化する',
+        },
+        matches: ['features:betterExercise'],
+      },
+      {
+        text: {
+          zh: '早上和夜间疼痛、僵硬更重，可能夜里反复痛醒',
+          en: 'Pain and stiffness are worse in the morning and at night; you may wake regularly at night because of the pain',
+          ja: '朝と夜に痛みとこわばりが強く、痛みで夜中に何度も目が覚めることがある',
+        },
+        matches: ['features:morningStiff'],
+      },
+      {
+        text: { zh: '臀部周围疼痛', en: 'Pain around the buttocks', ja: 'お尻のまわりの痛み' },
+        matches: ['radiation:buttock'],
+      },
+      {
+        text: {
+          zh: '症状逐渐出现，常经过数月或数年，可时好时坏',
+          en: 'Symptoms develop gradually, usually over several months or years, and may come and go',
+          ja: '症状は数か月〜数年かけて徐々に現れ、良くなったり悪くなったりすることがある',
+        },
+        matches: ['onset:gradual', 'duration:gt12w'],
+      },
+    ],
+    against: { zh: [], en: [], ja: [] },
+    clinicianTests: [
+      {
+        name: { zh: '风湿科评估', en: 'Rheumatology assessment', ja: 'リウマチ科での評価' },
+        purpose: {
+          zh: '全科医生怀疑时应转诊风湿科，进一步检查可包括血液和影像检查',
+          en: 'If a GP suspects it, they should refer you to a rheumatologist; further tests may include blood tests and imaging',
+          ja: 'かかりつけ医が疑った場合はリウマチ専門医へ紹介する。追加の検査には血液検査や画像検査が含まれることがある',
+        },
+      },
+    ],
+    imaging: {
+      zh: 'X 线能看到脊柱改变时称为强直性脊柱炎；X 线看不到、但有时 MRI 能看到时，称为非放射学中轴型脊柱关节炎',
+      en: 'When spinal changes can be seen on X-ray it is called ankylosing spondylitis; when they cannot be seen on X-ray but sometimes can on MRI, it is non-radiographic axial spondyloarthritis',
+      ja: '背骨の変化が X 線で見える場合は強直性脊椎炎、X 線では見えず MRI で見えることがある場合は X 線基準を満たさない体軸性脊椎関節炎と呼ぶ',
+    },
+    verifyQuestions: {
+      zh: ['我的背痛特点像炎症性背痛吗？需要转风湿科吗？', '需要查血或做 MRI 吗？'],
+      en: ['Does my back pain fit an inflammatory pattern, and should I see a rheumatologist?', 'Do I need blood tests or an MRI?'],
+      ja: ['私の腰痛は炎症性のパターンに当てはまりますか？リウマチ科を受診すべきですか？', '血液検査や MRI は必要ですか？'],
+    },
+  },
+  {
+    id: 'sijPain',
+    name: {
+      zh: '骶髂关节疼痛（脊柱底部骶骨与骨盆相接处）',
+      en: 'Sacroiliac joint pain (where the base of the spine meets the pelvis)',
+      ja: '仙腸関節痛（背骨の下端の仙骨と骨盤がつながる所）',
+    },
+    supporting: [
+      {
+        text: { zh: '下腰痛，通常只在一侧', en: 'Pain in the lower back, usually on one side only', ja: '腰の下の方の痛みで、たいてい片側だけ' },
+      },
+      {
+        text: { zh: '髋部或更常见的臀部疼痛', en: 'Hip or, more commonly, buttock pain', ja: '股関節、より多くはお尻の痛み' },
+        matches: ['radiation:buttock'],
+      },
+      {
+        text: {
+          zh: '弯腰或久坐后站起时不适；躺下时疼痛改善',
+          en: 'Discomfort when bending over or standing after sitting for a long time; pain improves when lying down',
+          ja: 'かがむ時や長く座った後に立つ時の不快感。横になると痛みが和らぐ',
+        },
+        matches: ['features:afterSitting'],
+      },
+      {
+        text: {
+          zh: '可由外伤引起，但更多是长期逐渐形成',
+          en: 'It can follow an injury, but more often develops over a long period',
+          ja: 'けがで起こることもあるが、長い期間をかけて生じることのほうが多い',
+        },
+        matches: ['onset:gradual'],
+      },
+    ],
+    against: { zh: [], en: [], ja: [] },
+    clinicianTests: [
+      {
+        name: { zh: '腿和髋的体位检查；骶髂关节注射', en: 'Moving the legs and hips; sacroiliac joint injection', ja: '脚と股関節を動かす診察・仙腸関節への注射' },
+        purpose: {
+          zh: '医生可能在不同体位活动你的腿和髋；也可能通过骶髂关节注射来准确定位疼痛来源',
+          en: 'The doctor may move your legs and hips into different positions, and may use an injection into the joint to locate the pain accurately',
+          ja: '医師が脚と股関節をさまざまな位置に動かして調べる。痛みの場所を正確に確かめるため関節に注射することもある',
+        },
+      },
+    ],
+    imaging: {
+      zh: '可能需要拍 X 线或做 CT',
+      en: 'You may need X-rays or a CT scan',
+      ja: 'X 線や CT が必要になることがある',
+    },
+    verifyQuestions: {
+      zh: ['疼痛来自骶髂关节还是腰椎？需要什么检查来区分？'],
+      en: ['Is the pain coming from the sacroiliac joint or the lumbar spine, and what tests would tell them apart?'],
+      ja: ['痛みは仙腸関節からですか、それとも腰椎からですか？区別するにはどんな検査が必要ですか？'],
+    },
+  },
+  {
+    id: 'spondylolisthesis',
+    name: {
+      zh: '腰椎滑脱（一节椎骨向前滑移）',
+      en: 'Spondylolisthesis (a vertebra slipping forward)',
+      ja: '腰椎すべり症（椎骨が前にずれる）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '下腰痛，站立或行走时常加重，坐下或向前弯腰时缓解',
+          en: 'Lower back pain, often worse when standing or walking and relieved when sitting or bending forward',
+          ja: '腰の下の方の痛みで、立つ・歩くと悪化し、座る・前かがみで和らぐことが多い',
+        },
+        matches: ['features:walkLeg'],
+      },
+      {
+        text: {
+          zh: '疼痛扩散到臀部或大腿',
+          en: 'Pain spreading to the bottom or thighs',
+          ja: '痛みがお尻や太ももに広がる',
+        },
+        matches: ['radiation:buttock', 'radiation:thigh'],
+      },
+      {
+        text: {
+          zh: '大腿后侧肌肉（腘绳肌）紧张',
+          en: 'Tight hamstrings (the muscles at the back of the thighs)',
+          ja: '太もも裏の筋肉（ハムストリングス）の張り',
+        },
+      },
+    ],
+    against: { zh: [], en: [], ja: [] },
+    clinicianTests: [
+      {
+        name: { zh: '背部检查和直腿抬高', en: 'Back examination and straight leg raise', ja: '背中の診察と下肢伸展挙上' },
+        purpose: {
+          zh: '检查背部；直腿抬高时，腘绳肌紧张或滑脱引起的坐骨神经痛会感到疼痛',
+          en: 'Examines the back; raising the straight leg is painful with tight hamstrings or sciatica caused by spondylolisthesis',
+          ja: '背中を診察する。脚を伸ばして上げると、ハムストリングスの張りやすべり症による坐骨神経痛がある場合に痛む',
+        },
+      },
+    ],
+    imaging: {
+      zh: '可安排 X 线查看椎骨是否向前滑移；腿部疼痛、麻木或无力时可能做 MRI 等检查',
+      en: 'An X-ray can show whether a vertebra has slipped forward; an MRI or other scans may be done if there is leg pain, numbness or weakness',
+      ja: 'X 線で椎骨が前にずれているかを確認する。脚の痛み・しびれ・脱力がある場合は MRI などを行うことがある',
+    },
+    verifyQuestions: {
+      zh: ['需要拍 X 线看椎骨有没有滑移吗？', '哪些活动需要暂时避免？'],
+      en: ['Do I need an X-ray to check for a slipped vertebra?', 'Which activities should I avoid for now?'],
+      ja: ['椎骨のずれを確認するために X 線は必要ですか？', '当面避けるべき活動はどれですか？'],
+    },
+  },
+  {
+    id: 'vertebralFracture',
+    name: {
+      zh: '椎体压缩性骨折（骨质疏松时）',
+      en: 'Vertebral compression fracture (with osteoporosis)',
+      ja: '椎体圧迫骨折（骨粗しょう症がある場合）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '老年人腰背痛的常见原因',
+          en: 'A common cause of back pain in older people',
+          ja: '高齢者の腰背部痛のよくある原因',
+        },
+        matches: ['age:60plus'],
+      },
+      {
+        text: {
+          zh: '骨质疏松时，轻微外伤（如重重坐到硬椅子或马桶上、平地摔倒）就可能导致脊椎骨折',
+          en: 'With osteoporosis, minor trauma such as sitting down hard on a chair or toilet, or a fall from standing, can break bones in the spine',
+          ja: '骨粗しょう症があると、硬い椅子やトイレに強く座る・立った高さからの転倒などの軽いけがで背骨が折れることがある',
+        },
+        matches: ['onset:injury'],
+      },
+    ],
+    against: { zh: [], en: [], ja: [] },
+    clinicianTests: [],
+    imaging: {
+      zh: 'X 线可显示骨折、退变、侧弯或畸形',
+      en: 'X-rays show broken bones, ageing changes, curves or deformities',
+      ja: 'X 線で骨折・加齢変化・弯曲・変形がわかる',
+    },
+    verifyQuestions: {
+      zh: ['需要拍 X 线排除骨折吗？', '需要检查骨密度吗？'],
+      en: ['Do I need an X-ray to rule out a fracture?', 'Should my bone density be checked?'],
+      ja: ['骨折を除外するために X 線は必要ですか？', '骨密度を調べる必要はありますか？'],
+    },
+  },
+];
+
+export const CONSIDERATIONS: Consideration[] = [...KNEE_CONSIDERATIONS, ...LOW_BACK_CONSIDERATIONS];
+
 export const CONSIDERATION_MAP = Object.fromEntries(CONSIDERATIONS.map(c => [c.id, c])) as Record<string, Consideration>;
 
 export const KNEE_MAP: DetailMap = {
   id: 'knee',
   title: { zh: '膝部精细地图', en: 'Knee detail map', ja: '膝の詳細マップ' },
+  sideLabel: { zh: '1. 哪条腿？', en: '1. Which leg?', ja: '1. どちらの脚ですか？' },
+  sides: [
+    { id: 'left', label: { zh: '左', en: 'Left', ja: '左' }, place: { zh: '左膝', en: 'Left knee', ja: '左膝' } },
+    { id: 'right', label: { zh: '右', en: 'Right', ja: '右' }, place: { zh: '右膝', en: 'Right knee', ja: '右膝' } },
+    { id: 'both', label: { zh: '双侧', en: 'Both', ja: '両側' }, place: { zh: '双膝', en: 'Both knees', ja: '両膝' } },
+  ],
+  sideNote: {
+    both: {
+      zh: '双侧时按右腿显示图形，描述里会写明“双膝”。',
+      en: 'For both legs the diagram shows the right leg; the description will say "both knees".',
+      ja: '両側の場合、図は右脚で表示し、説明には「両膝」と書きます。',
+    },
+  },
   views: [
     { id: 'front', label: { zh: '正面', en: 'Front', ja: '正面' } },
     { id: 'medial', label: { zh: '内侧', en: 'Inner side', ja: '内側' } },
@@ -716,7 +1164,168 @@ export const KNEE_MAP: DetailMap = {
   guidance: 'knee',
 };
 
-export const DETAIL_MAPS = { knee: KNEE_MAP } as const;
+export const LOW_BACK_MAP: DetailMap = {
+  id: 'lowBack',
+  title: { zh: '腰部精细地图', en: 'Low back detail map', ja: '腰の詳細マップ' },
+  sideLabel: { zh: '1. 哪一侧？', en: '1. Which side?', ja: '1. どちら側ですか？' },
+  sides: [
+    { id: 'left', label: { zh: '左侧', en: 'Left', ja: '左' }, place: { zh: '腰部左侧', en: 'Lower back, left side', ja: '腰の左側' } },
+    { id: 'right', label: { zh: '右侧', en: 'Right', ja: '右' }, place: { zh: '腰部右侧', en: 'Lower back, right side', ja: '腰の右側' } },
+    { id: 'both', label: { zh: '两侧', en: 'Both sides', ja: '両側' }, place: { zh: '腰部两侧', en: 'Lower back, both sides', ja: '腰の両側' } },
+    { id: 'center', label: { zh: '正中', en: 'Middle', ja: '中央' }, place: { zh: '腰部正中', en: 'Lower back, middle', ja: '腰の中央' } },
+  ],
+  views: [{ id: 'back', label: { zh: '背面', en: 'From behind', ja: '背面' } }],
+  zones: [
+    {
+      id: 'lbMidline',
+      label: { zh: '腰部正中（脊柱上）', en: 'Middle of the lower back (on the spine)', ja: '腰の中央（背骨の上）' },
+      parentRegions: ['lowerBack'],
+      considerations: ['nonspecificLBP', 'spondylolisthesis', 'spinalStenosis', 'vertebralFracture'],
+      pinnedFlags: ['fragility'],
+    },
+    {
+      id: 'lbParaspinal',
+      label: { zh: '脊柱两旁', en: 'Either side of the spine', ja: '背骨の両わき' },
+      parentRegions: ['lowerBack'],
+      considerations: ['nonspecificLBP', 'sciatica'],
+    },
+    {
+      id: 'lbSide',
+      label: { zh: '腰的侧面、肋骨下方', en: 'Side of the lower back, below the ribs', ja: '腰の横、肋骨の下' },
+      parentRegions: ['lowerBack'],
+      considerations: ['nonspecificLBP'],
+      pinnedFlags: ['kidney'],
+      notHere: {
+        zh: [
+          '肾结石：疼痛常从腹部侧面或下背部开始，可放射到大腿根部（腹股沟）',
+          '肾脏感染：可引起下背部或侧腰疼痛，常伴发热',
+        ],
+        en: [
+          'Kidney stones: pain usually starts in the side of the tummy or lower back and may spread to the groin',
+          'Kidney infection: can cause pain in the lower back or side, often with a high temperature',
+        ],
+        ja: [
+          '腎結石：痛みはわき腹や腰から始まることが多く、足のつけ根（鼠径部）に広がることがある',
+          '腎臓の感染症：腰やわき腹の痛みを起こし、発熱を伴うことが多い',
+        ],
+      },
+    },
+    {
+      id: 'lbSacroiliac',
+      label: { zh: '腰带下方两侧（骶髂关节区）', en: 'Just below the belt line on either side (sacroiliac area)', ja: 'ベルトの少し下の両側（仙腸関節のあたり）' },
+      hint: {
+        zh: '脊柱最下端的骶骨与两侧骨盆相接的地方',
+        en: 'Where the sacrum at the base of the spine meets the pelvic bones on each side',
+        ja: '背骨の下端にある仙骨と、両側の骨盤がつながる所',
+      },
+      parentRegions: ['lowerBack'],
+      considerations: ['sijPain', 'axialSpA'],
+    },
+    {
+      id: 'lbButtock',
+      label: { zh: '臀部', en: 'Buttock', ja: 'お尻' },
+      parentRegions: ['buttock'],
+      considerations: ['sciatica', 'sijPain', 'nonspecificLBP', 'axialSpA'],
+    },
+    {
+      id: 'lbDiffuse',
+      label: { zh: '整片腰 / 说不清', en: 'The whole lower back / not sure', ja: '腰全体・よくわからない' },
+      parentRegions: ['lowerBack'],
+      considerations: ['nonspecificLBP', 'sciatica', 'spinalStenosis'],
+      diffuse: true,
+    },
+  ],
+  questions: [
+    {
+      id: 'onset',
+      label: { zh: '怎么开始的？', en: 'How did it start?', ja: 'どのように始まりましたか？' },
+      short: { zh: '起病', en: 'Onset', ja: '発症' },
+      options: [
+        { id: 'injury', label: { zh: '搬东西、弯腰、扭转或轻微摔倒后', en: 'After lifting, bending, twisting or a minor fall', ja: '持ち上げ・前かがみ・ひねり・軽い転倒の後' } },
+        { id: 'gradual', label: { zh: '慢慢出现', en: 'Came on gradually', ja: '徐々に' } },
+        { id: 'unsure', label: { zh: '说不清', en: 'Not sure', ja: 'わからない' } },
+      ],
+    },
+    {
+      id: 'duration',
+      label: { zh: '多久了？', en: 'How long has it lasted?', ja: 'どのくらい続いていますか？' },
+      short: { zh: '病程', en: 'Duration', ja: '期間' },
+      options: [
+        { id: 'lt6w', label: { zh: '不到 6 周', en: 'Under 6 weeks', ja: '6 週間未満' } },
+        { id: '6to12w', label: { zh: '6–12 周', en: '6–12 weeks', ja: '6〜12 週間' } },
+        { id: 'gt12w', label: { zh: '12 周以上', en: 'Over 12 weeks', ja: '12 週間以上' } },
+      ],
+    },
+    {
+      id: 'radiation',
+      label: { zh: '疼痛往下延伸到哪里？', en: 'How far down does the pain go?', ja: '痛みはどこまで下に広がりますか？' },
+      short: { zh: '放射', en: 'Spread', ja: '広がり' },
+      figure: 'legRadiation',
+      options: [
+        { id: 'none', label: { zh: '不往下', en: 'Not down at all', ja: '広がらない' } },
+        { id: 'buttock', label: { zh: '只到臀部', en: 'Buttock only', ja: 'お尻まで' } },
+        { id: 'thigh', label: { zh: '到大腿后侧', en: 'Back of the thigh', ja: '太ももの裏まで' } },
+        { id: 'belowKnee', label: { zh: '过了膝盖到小腿', en: 'Past the knee to the calf', ja: '膝を越えてふくらはぎまで' } },
+        { id: 'foot', label: { zh: '到脚', en: 'To the foot', ja: '足まで' } },
+      ],
+    },
+    {
+      id: 'features',
+      label: { zh: '有哪些表现？（可多选）', en: 'What do you notice? (choose any)', ja: 'どんな症状がありますか？（複数選択可）' },
+      short: { zh: '表现', en: 'Features', ja: '症状' },
+      multi: true,
+      options: [
+        { id: 'numbness', label: { zh: '腿或脚麻木、刺痛', en: 'Numbness or tingling in the leg or foot', ja: '脚や足のしびれ・ピリピリ感' } },
+        { id: 'cough', label: { zh: '打喷嚏、咳嗽时加重', en: 'Worse when sneezing or coughing', ja: 'くしゃみ・せきで悪化' } },
+        { id: 'walkLeg', label: { zh: '站立、走路加重，坐下或前倾缓解', en: 'Worse standing or walking, eased by sitting or leaning forward', ja: '立つ・歩くと悪化し、座る・前かがみで楽になる' } },
+        { id: 'afterSitting', label: { zh: '久坐后起身时加重', en: 'Worse standing up after sitting a long time', ja: '長く座った後に立つと悪化' } },
+        { id: 'betterExercise', label: { zh: '活动后好转，休息不缓解', en: 'Better with exercise, not eased by rest', ja: '動くと楽になり、休んでも良くならない' } },
+        { id: 'morningStiff', label: { zh: '早上或夜间疼痛、僵硬更重', en: 'Pain and stiffness worse in the morning or at night', ja: '朝や夜に痛み・こわばりが強い' } },
+      ],
+    },
+    {
+      id: 'age',
+      label: { zh: '年龄', en: 'Age', ja: '年齢' },
+      short: { zh: '年龄', en: 'Age', ja: '年齢' },
+      options: [
+        { id: 'lt45', label: { zh: '45 岁以下', en: 'Under 45', ja: '45 歳未満' } },
+        { id: '45to59', label: { zh: '45–59 岁', en: '45–59', ja: '45〜59 歳' } },
+        { id: '60plus', label: { zh: '60 岁及以上', en: '60 or over', ja: '60 歳以上' } },
+      ],
+    },
+  ],
+  // 马尾综合征不论选哪个子区域都放在第一条（设计文档 3.2）
+  flags: ['caudaEquina', 'rapidWeakness', 'neuroDeficit', 'aorta', 'kidney', 'fragility', 'spinalInfection', 'spinalMets', 'cancerHistory', 'nightPain', 'majorTrauma', 'pregnancy', 'shingles'],
+  seeDoctor: {
+    zh: [
+      '在家处理几周后仍没有好转',
+      '疼痛影响日常活动',
+      '休息后不缓解或夜间加重',
+      '打喷嚏、咳嗽或排便时加重',
+      '不明原因体重下降，或背部有肿块、肿胀或形状改变',
+      '感到发热、发冷、寒战或全身不适，或突然剧痛、迅速加重：尽快就医',
+    ],
+    en: [
+      'It does not improve after treating it at home for a few weeks',
+      'It is stopping you doing your day-to-day activities',
+      'It does not improve after resting or is worse at night',
+      'It is worse when sneezing, coughing or pooing',
+      'You have lost weight without trying, or there is a lump or swelling in your back or it has changed shape',
+      'You feel hot, cold, shivery or generally unwell, or severe pain starts suddenly or gets worse quickly: get urgent advice',
+    ],
+    ja: [
+      '自宅で数週間対処しても良くならない',
+      '日常の活動ができなくなっている',
+      '休んでも良くならない、または夜に悪化する',
+      'くしゃみ・せき・排便で悪化する',
+      '意図しない体重減少がある、または背中にしこり・腫れや形の変化がある',
+      '熱っぽい・寒気・震え・全身の不調がある、または激しい痛みが突然始まる・急に悪化する：早めに受診',
+    ],
+  },
+  guidance: 'back',
+};
+
+export const DETAIL_MAPS = { knee: KNEE_MAP, lowBack: LOW_BACK_MAP } as const;
 
 export const ZONE_MAP = Object.fromEntries(
   Object.values(DETAIL_MAPS).flatMap(m => m.zones.map(z => [z.id, z]))

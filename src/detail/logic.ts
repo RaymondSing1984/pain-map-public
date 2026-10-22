@@ -1,9 +1,9 @@
 // 精细地图的纯逻辑：出处键、特征标记、“我的描述”和核实清单文本。不依赖 React，便于测试。
 import { CONSIDERATION_MAP } from '../data/detailMaps';
-import type { Consideration, DetailMap, DetailZone, L, Lang, LList } from '../data/types';
+import type { Consideration, DetailMap, DetailSideId, DetailZone, L, Lang, LList } from '../data/types';
 import { DETAIL_UI, fmt } from './ui';
 
-export type Leg = 'left' | 'right' | 'both';
+export type Leg = DetailSideId;
 
 /** 描述问题的回答：单选为一个选项 id，多选为数组 */
 export type DetailAnswers = Record<string, string | string[] | undefined>;
@@ -12,6 +12,7 @@ export type DetailAnswers = Record<string, string | string[] | undefined>;
 
 export const zoneKey = (zone: string, part: 'hint') => `zone/${zone}/${part}`;
 export const zoneSeeDoctorKey = (zone: string, i: number) => `zone/${zone}/seeDoctor/${i}`;
+export const zoneNotHereKey = (zone: string, i: number) => `zone/${zone}/notHere/${i}`;
 export const mapSeeDoctorKey = (map: string, i: number) => `map/${map}/seeDoctor/${i}`;
 export const considerationKey = (id: string, part: 'name' | 'imaging') => `consideration/${id}/${part}`;
 export const featureKey = (id: string, part: 'supporting' | 'against' | 'test', i: number) => `consideration/${id}/${part}/${i}`;
@@ -24,6 +25,7 @@ export function detailCitationKeys(map: DetailMap): string[] {
   for (const z of map.zones) {
     if (z.hint) keys.push(zoneKey(z.id, 'hint'));
     z.seeDoctor?.en.forEach((_, i) => keys.push(zoneSeeDoctorKey(z.id, i)));
+    z.notHere?.en.forEach((_, i) => keys.push(zoneNotHereKey(z.id, i)));
     for (const id of z.considerations) {
       if (seen.has(id)) continue;
       seen.add(id);
@@ -52,6 +54,14 @@ export function answerKeys(answers: DetailAnswers): Set<string> {
 export const featureMatches = (matches: string[] | undefined, given: Set<string>) =>
   !!matches && matches.some(m => given.has(m));
 
+// ---- 危险信号顺序：地图第一条（腰部为马尾综合征）始终第一，选中子区域相关的紧随其后，其余按数据顺序 ----
+
+export function orderFlags(map: DetailMap, zones: DetailZone[]): string[] {
+  const [first, ...rest] = map.flags;
+  const pinned = zones.flatMap(z => z.pinnedFlags ?? []).filter(f => rest.includes(f));
+  return [...new Set([first, ...pinned, ...rest])];
+}
+
 // ---- 选中子区域对应的鉴别项、检查、问题（按出现顺序去重，不排序） ----
 
 export function considerationsFor(zones: DetailZone[]): Consideration[] {
@@ -72,8 +82,8 @@ function optionLabel(map: DetailMap, q: string, o: string, lang: Lang): string |
 /** 一句话复述：部位、子区域、回答。没回答的问题不写，不把“没回答”当成“没有” */
 export function buildDescription(map: DetailMap, leg: Leg, zones: DetailZone[], answers: DetailAnswers, lang: Lang): string {
   const parts: string[] = [];
-  const legLabel: L = DETAIL_UI.legs[leg];
-  parts.push(fmt(DETAIL_UI.descPlace[lang], { leg: legLabel[lang], map: DETAIL_UI.mapNames[map.id][lang] }));
+  const side = map.sides.find(s => s.id === leg);
+  if (side) parts.push(side.place[lang]);
   if (zones.length) {
     const [main, ...rest] = zones;
     parts.push(fmt(DETAIL_UI.descMain[lang], { zone: main.label[lang] }) +

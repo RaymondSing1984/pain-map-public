@@ -11,10 +11,6 @@ export const DETAIL_UI = {
   navDetail: { zh: '专项地图', en: 'Detail maps', ja: '詳細マップ' },
   trialBadge: { zh: '试用版', en: 'Trial', ja: '試用版' },
   loading: { zh: '正在加载…', en: 'Loading…', ja: '読み込み中…' },
-  mapNames: {
-    knee: { zh: '膝', en: 'knee', ja: '膝' },
-  } as Record<string, L>,
-
   audience: {
     zh: '本页面向对康复知识有一定了解的患者：按公开指南和临床资料，列出这个位置需要考虑的情况、医生常用的检查和建议你核实的问题。',
     en: 'This page is for patients with some rehab knowledge. Based on public guidelines and clinical information, it lists what to consider for this location, the tests doctors commonly use and the questions worth checking with your doctor.',
@@ -32,29 +28,21 @@ export const DETAIL_UI = {
   },
 
   // ---------- 步骤 ----------
-  stepLeg: { zh: '1. 哪条腿？', en: '1. Which leg?', ja: '1. どちらの脚ですか？' },
-  legs: {
-    left: { zh: '左', en: 'Left', ja: '左' },
-    right: { zh: '右', en: 'Right', ja: '右' },
-    both: { zh: '双侧', en: 'Both', ja: '両側' },
-  } as Record<'left' | 'right' | 'both', L>,
   stepZone: { zh: '2. 点出疼痛的位置', en: '2. Tap where it hurts', ja: '2. 痛い場所をタップ' },
   stepZoneHint: {
-    zh: '最多 2 处，第一处为主要位置。可以切换视角；说不清就选“整个膝盖 / 说不清”。',
-    en: 'Up to 2 places; the first is the main one. Switch views as needed; if unsure, choose "The whole knee / not sure".',
-    ja: '2 か所まで、最初が主な場所です。視点を切り替えられます。わからない場合は「膝全体・よくわからない」を選んでください。',
+    zh: '最多 2 处，第一处为主要位置。有多个视角时可以切换；说不清就点图下方的“说不清”按钮。',
+    en: 'Up to 2 places; the first is the main one. Switch views if there are several; if unsure, use the "not sure" button below the diagram.',
+    ja: '2 か所まで、最初が主な場所です。視点が複数ある場合は切り替えられます。わからない場合は図の下の「よくわからない」ボタンを押してください。',
   },
-  bothLegsNote: {
-    zh: '双侧时按右腿显示图形，描述里会写明“双侧”。',
-    en: 'For both legs the diagram shows the right leg; the description will say "both".',
-    ja: '両側の場合、図は右脚で表示し、説明には「両側」と書きます。',
-  },
+
   orientation: {
     medial: { zh: '内侧', en: 'Inner', ja: '内側' },
     lateral: { zh: '外侧', en: 'Outer', ja: '外側' },
     anterior: { zh: '前', en: 'Front', ja: '前' },
     posterior: { zh: '后', en: 'Back', ja: '後' },
-  } as Record<'medial' | 'lateral' | 'anterior' | 'posterior', L>,
+    left: { zh: '左', en: 'Left', ja: '左' },
+    right: { zh: '右', en: 'Right', ja: '右' },
+  } as Record<'medial' | 'lateral' | 'anterior' | 'posterior' | 'left' | 'right', L>,
   selected: { zh: '已选位置', en: 'Selected', ja: '選んだ場所' },
   noneSelected: { zh: '还没有选择位置', en: 'Nothing selected yet', ja: 'まだ選んでいません' },
   mainBadge: { zh: '主要', en: 'Main', ja: '主' },
@@ -76,7 +64,7 @@ export const DETAIL_UI = {
   noneApply: { zh: '以上都没有', en: 'None of these', ja: 'どれも当てはまらない' },
   noneChosen: { zh: '已确认：以上都没有', en: 'Confirmed: none of these', ja: '確認済み：どれも当てはまらない' },
   seeResults: { zh: '查看专业意见', en: 'See the professional view', ja: '専門的な情報を見る' },
-  needLeg: { zh: '请先选择哪条腿。', en: 'Choose which leg first.', ja: '先に脚を選んでください。' },
+  needSide: { zh: '请先选择左右侧。', en: 'Choose the side first.', ja: '先に左右を選んでください。' },
   needZone: { zh: '请先在图上选择至少一个位置。', en: 'Choose at least one place on the diagram first.', ja: '先に図で少なくとも 1 か所選んでください。' },
   needFlags: {
     zh: '请先完成危险信号自查：勾选符合的项目，或点“以上都没有”。',
@@ -93,7 +81,6 @@ export const DETAIL_UI = {
   },
   showAnyway: { zh: '我已知晓，仍要查看资料', en: 'I understand; show the information', ja: '理解しました。情報を表示する' },
   myDescription: { zh: '我的描述', en: 'My description', ja: '私の症状' },
-  descPlace: { zh: '{leg}{map}', en: '{leg} {map}', ja: '{leg}{map}' },
   descMain: { zh: '主要位置：{zone}', en: 'main place: {zone}', ja: '主な場所：{zone}' },
   descAlso: { zh: '另有：{zones}', en: 'also: {zones}', ja: 'ほかに：{zones}' },
   copy: { zh: '复制', en: 'Copy', ja: 'コピー' },
@@ -155,8 +142,17 @@ export const DETAIL_UI = {
 
   restart: { zh: '重新开始', en: 'Start over', ja: '最初から' },
   backToTriage: { zh: '返回疼痛自查', en: 'Back to pain check', ja: '痛みチェックに戻る' },
-  entryFromTriage: { zh: '进入膝部精细地图（专业版）', en: 'Open the knee detail map (professional)', ja: '膝の詳細マップを開く（専門版）' },
+  entryFromTriage: {
+    knee: { zh: '进入膝部精细地图（专业版）', en: 'Open the knee detail map (professional)', ja: '膝の詳細マップを開く（専門版）' },
+    lowBack: { zh: '进入腰部精细地图（专业版）', en: 'Open the low back detail map (professional)', ja: '腰の詳細マップを開く（専門版）' },
+  } as Record<string, L>,
+  notHereTitle: { zh: '也可能不是这里的问题', en: 'It may not be coming from here', ja: 'ここが原因ではないこともあります' },
+  radiationFigure: {
+    zh: '示意图：只表示疼痛向下延伸到哪里，不对应具体神经。',
+    en: 'Illustration only: shows how far down the pain reaches, not which nerve is involved.',
+    ja: '説明図：痛みがどこまで下に広がるかを示すだけで、特定の神経を示すものではありません。',
+  },
 };
 
 /** 分诊结果页哪些部位卡片显示“进入精细地图”入口（不引入 detailMaps.ts，避免拖大主包；测试保证与 parentRegions 一致） */
-export const DETAIL_ENTRY_REGIONS: Record<string, string> = { kneeFront: 'knee', kneeBack: 'knee' };
+export const DETAIL_ENTRY_REGIONS: Record<string, string> = { kneeFront: 'knee', kneeBack: 'knee', lowerBack: 'lowBack', buttock: 'lowBack' };

@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNod
 import { useLang } from '../i18n';
 import { UI } from '../data/ui';
 import { DETAIL_MAPS, ZONE_MAP } from '../data/detailMaps';
-import { DETAIL_SHAPES, mirrorAxis, mirrorFor } from '../model/detailShapes';
+import { DETAIL_SHAPES, RADIATION_BANDS, mirrorAxis, mirrorFor } from '../model/detailShapes';
 import { RED_FLAG_MAP } from '../data/redFlags';
 import { FLAG_SHORT } from '../data/flagGroups';
 import { REGION_MAP } from '../data/regions';
@@ -15,11 +15,11 @@ import { CitedParagraph, CiteMarks, EvidenceList, numberCitations, useEvidencePa
 import { FlagAlert, topLevel } from '../components/FlagAlert';
 import { ExerciseItem } from '../components/Results';
 import { GuidanceCard } from '../triage/TriageFlow';
-import { navigate } from '../route';
+import { navigate, routeHash } from '../route';
 import { DETAIL_UI } from './ui';
 import {
-  answerKeys, buildChecklist, checklistText, considerationKey, considerationsFor, featureKey, featureMatches,
-  mapSeeDoctorKey, zoneKey, zoneSeeDoctorKey, type DetailAnswers, type Leg,
+  answerKeys, buildChecklist, orderFlags, checklistText, considerationKey, considerationsFor, featureKey, featureMatches,
+  mapSeeDoctorKey, zoneKey, zoneNotHereKey, zoneSeeDoctorKey, type DetailAnswers, type Leg,
 } from './logic';
 
 const MAX_ZONES = 2;
@@ -28,7 +28,25 @@ const LEVEL_LABEL = { emergency: UI.levelEmergency, sameDay: UI.levelSameDay, ur
 export default function DetailApp({ path }: { path: string[] }) {
   const mapId = (path[0] in DETAIL_MAPS ? path[0] : 'knee') as DetailMapId;
   // 换部位时整个流程重新开始
-  return <DetailFlow key={mapId} map={DETAIL_MAPS[mapId]} />;
+  return (
+    <>
+      <MapSwitch current={mapId} />
+      <DetailFlow key={mapId} map={DETAIL_MAPS[mapId]} />
+    </>
+  );
+}
+
+function MapSwitch({ current }: { current: DetailMapId }) {
+  const { t } = useLang();
+  return (
+    <nav className="view-toggle map-switch" aria-label={t(DETAIL_UI.navDetail)}>
+      {(Object.keys(DETAIL_MAPS) as DetailMapId[]).map(id => (
+        <a key={id} href={routeHash('detail', id)} className={id === current ? 'on' : ''} aria-current={id === current ? 'page' : undefined}>
+          {t(DETAIL_MAPS[id].title)}
+        </a>
+      ))}
+    </nav>
+  );
 }
 
 function DetailFlow({ map }: { map: DetailMap }) {
@@ -45,11 +63,7 @@ function DetailFlow({ map }: { map: DetailMap }) {
   const resultsRef = useRef<HTMLDivElement>(null);
 
   const selectedZones = zones.map(id => ZONE_MAP[id]);
-  // 选中子区域相关的危险信号置顶，其余保持数据顺序
-  const flagOrder = useMemo(() => {
-    const pinned = selectedZones.flatMap(z => z.pinnedFlags ?? []).filter(f => map.flags.includes(f));
-    return [...new Set([...pinned, ...map.flags])];
-  }, [zones, map]);
+  const flagOrder = useMemo(() => orderFlags(map, selectedZones), [zones, map]);
   const flagsAnswered = none || checked.length > 0;
   const level = topLevel(checked.map(id => RED_FLAG_MAP[id].level));
   const gated = (level === 'emergency' || level === 'sameDay') && !showGated;
@@ -85,7 +99,7 @@ function DetailFlow({ map }: { map: DetailMap }) {
   };
 
   const seeResults = () => {
-    if (!leg) return setNotice(t(DETAIL_UI.needLeg));
+    if (!leg) return setNotice(t(DETAIL_UI.needSide));
     if (!zones.length) return setNotice(t(DETAIL_UI.needZone));
     if (!flagsAnswered) return setNotice(t(DETAIL_UI.needFlags));
     setNotice(undefined);
@@ -118,26 +132,26 @@ function DetailFlow({ map }: { map: DetailMap }) {
 
       <div className="layout">
         <section className="card map-card">
-          <h3>{t(DETAIL_UI.stepLeg)}</h3>
-          <div className="chips" role="group" aria-label={t(DETAIL_UI.stepLeg)}>
-            {(['left', 'right', 'both'] as Leg[]).map(l => (
-              <button key={l} type="button" className={`chip ${leg === l ? 'on' : ''}`} aria-pressed={leg === l}
-                onClick={() => { changed(); setLeg(l); }}>
-                {t(DETAIL_UI.legs[l])}
+          <h3>{t(map.sideLabel)}</h3>
+          <div className="chips" role="group" aria-label={t(map.sideLabel)}>
+            {map.sides.map(sd => (
+              <button key={sd.id} type="button" className={`chip ${leg === sd.id ? 'on' : ''}`} aria-pressed={leg === sd.id}
+                onClick={() => { changed(); setLeg(sd.id); }}>
+                {t(sd.label)}
               </button>
             ))}
           </div>
-          {leg === 'both' && <p className="muted small">{t(DETAIL_UI.bothLegsNote)}</p>}
+          {leg && map.sideNote?.[leg] && <p className="muted small">{t(map.sideNote[leg]!)}</p>}
 
           <h3>{t(DETAIL_UI.stepZone)}</h3>
           <p className="muted small">{t(DETAIL_UI.stepZoneHint)}</p>
-          <div className="view-toggle" role="tablist">
+          {map.views.length > 1 && <div className="view-toggle" role="tablist">
             {map.views.map(v => (
               <button key={v.id} role="tab" aria-selected={view === v.id} className={view === v.id ? 'on' : ''} onClick={() => setView(v.id)}>
                 {t(v.label)}
               </button>
             ))}
-          </div>
+          </div>}
           <div className="map-wrap">
             <ZoneMap mapId={map.id} view={view} leg={leg === 'left' ? 'left' : 'right'} selected={zones} onPick={pick}
               label={`${t(map.title)} – ${t(map.views.find(v => v.id === view)!.label)}`} />
@@ -181,6 +195,7 @@ function DetailFlow({ map }: { map: DetailMap }) {
             {map.questions.map(q => (
               <fieldset className="question" key={q.id}>
                 <legend>{t(q.label)}</legend>
+                {q.figure === 'legRadiation' && <LegRadiationFigure selected={answers[q.id] as string | undefined} />}
                 <div className="chips">
                   {q.options.map(o => {
                     const a = answers[q.id];
@@ -251,11 +266,11 @@ function ZoneMap({ mapId, view, leg, selected, onPick, label }: {
     <svg className="body-map detail-map is-interactive" viewBox={shapes.viewBox} role="group" aria-label={label}>
       <g transform={mirrored ? `translate(${axis} 0) scale(-1 1)` : undefined}>
         {shapes.landmarks.map((l, i) => <path key={i} className={`landmark ${l.kind}`} d={l.d} />)}
-        {shapes.zones.map(z => {
+        {shapes.zones.map((z, i) => {
           const on = selected.includes(z.zone);
           const name = t(ZONE_MAP[z.zone].label);
           return (
-            <path key={z.zone} d={z.d} className={`zone ${on ? 'on' : ''}`} role="button" tabIndex={0}
+            <path key={i} d={z.d} className={`zone ${on ? 'on' : ''}`} role="button" tabIndex={0}
               aria-pressed={on} aria-label={name} onClick={() => onPick(z.zone)} onKeyDown={onKey(z.zone)}>
               <title>{name}</title>
             </path>
@@ -335,6 +350,8 @@ function Results({ map, leg, zones, answers, checked, lang }: {
         <ConsiderationCard key={c.id} c={c} given={given}
           zones={zones.filter(z => z.considerations.includes(c.id)).map(z => t(z.label))} />
       ))}
+
+      <NotHereCard zones={zones} />
 
       <SeeDoctorCard map={map} zones={zones} />
 
@@ -419,6 +436,39 @@ function ConsiderationCard({ c, given, zones }: { c: Consideration; given: Set<s
       <ul className="verify-questions">{questions.map((q, i) => <li key={i}>{q}</li>)}</ul>
       {ev && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
     </section>
+  );
+}
+
+function NotHereCard({ zones }: { zones: DetailZone[] }) {
+  const { t, tl } = useLang();
+  const items = zones.flatMap(z => (z.notHere ? tl(z.notHere).map((s, i) => ({ text: s, key: zoneNotHereKey(z.id, i) })) : []));
+  const { ev, panel, cites, marks } = useCited(items.map(x => x.key));
+  if (items.length === 0) return null;
+  const prefix = 'ev-detail-nothere';
+  return (
+    <aside className="card not-muscle">
+      <h3>{t(DETAIL_UI.notHereTitle)}</h3>
+      <ul>
+        {items.map((x, i) => (
+          <li key={x.key}>{x.text}{ev && marks[i]?.length > 0 && <CiteMarks nums={marks[i]} prefix={prefix} onJump={panel.jump} />}</li>
+        ))}
+      </ul>
+      {ev && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
+    </aside>
+  );
+}
+
+/** 腿部放射范围示意：从臀部向下逐段点亮到所选范围；只表示延伸到哪里，不对应神经节段 */
+function LegRadiationFigure({ selected }: { selected?: string }) {
+  const { t } = useLang();
+  const reach = RADIATION_BANDS.findIndex(b => b.id === selected);
+  return (
+    <figure className="radiation-figure">
+      <svg viewBox="0 0 80 176" role="img" aria-label={t(DETAIL_UI.radiationFigure)}>
+        {RADIATION_BANDS.map((b, i) => <path key={b.id} d={b.d} className={i <= reach ? 'on' : ''} />)}
+      </svg>
+      <figcaption className="muted small">{t(DETAIL_UI.radiationFigure)}</figcaption>
+    </figure>
   );
 }
 

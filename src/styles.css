@@ -1731,3 +1731,39 @@ a.btn.primary {
     display: none !important;
   }
 }
+.map-switch {
+  margin-bottom: 12px;
+}
+.map-switch a {
+  flex: 1;
+  text-align: center;
+  padding: 8px 6px;
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+.map-switch a.on {
+  background: var(--surface);
+  font-weight: 700;
+}
+.radiation-figure {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 4px 0 8px;
+}
+.radiation-figure svg {
+  width: 56px;
+  flex: none;
+}
+.radiation-figure path {
+  fill: var(--body);
+  stroke: var(--fig-far);
+  stroke-width: 0.8;
+}
+.radiation-figure path.on {
+  fill: var(--accent);
+}
+.radiation-figure figcaption {
+  margin: 0;
+}

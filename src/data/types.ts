@@ -151,7 +151,17 @@ export interface GuidanceGroup {
 
 // ---- 精细地图（见 docs/detail-map-design.md）----
 
-export type DetailMapId = 'knee';
+export type DetailMapId = 'knee' | 'lowBack';
+
+/** 左右侧选择：膝部为哪条腿，腰部另有“正中” */
+export type DetailSideId = 'left' | 'right' | 'both' | 'center';
+
+export interface DetailSide {
+  id: DetailSideId;
+  label: L;
+  /** “我的描述”开头，如“右膝”“腰部左侧” */
+  place: L;
+}
 
 /** 精细地图的一个视角（每张图独立坐标系） */
 export interface DetailView {
@@ -173,6 +183,8 @@ export interface DetailZone {
   considerationNote?: L;
   /** 子区域专属的就医提示 */
   seeDoctor?: LList;
+  /** “也可能不是这里的问题”：牵涉痛、内脏等 */
+  notHere?: LList;
   /** 选中时置顶的危险信号 id */
   pinnedFlags?: string[];
   /** “说不清 / 整片都疼” */
@@ -191,6 +203,8 @@ export interface DetailQuestion {
   /** “我的描述”里用的短名 */
   short: L;
   multi?: boolean;
+  /** 配图：腿部放射范围示意（不对应神经节段） */
+  figure?: 'legRadiation';
   options: DetailOption[];
 }
 
@@ -217,6 +231,10 @@ export interface Consideration {
 export interface DetailMap {
   id: DetailMapId;
   title: L;
+  sideLabel: L;
+  sides: DetailSide[];
+  /** 选择左右侧后的补充说明 */
+  sideNote?: Partial<Record<DetailSideId, L>>;
   views: DetailView[];
   zones: DetailZone[];
   questions: DetailQuestion[];

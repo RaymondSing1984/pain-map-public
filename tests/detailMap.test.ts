@@ -1,14 +1,14 @@
 // 精细地图（膝部）：数据完整性、出处覆盖、ID 冻结、“不排序不诊断”的措辞与行为约束。见 docs/detail-map-design.md 5.1。
 import { describe, expect, it } from 'vitest';
-import { CONSIDERATIONS, CONSIDERATION_MAP, DETAIL_MAPS, KNEE_MAP } from '../src/data/detailMaps';
+import { CONSIDERATIONS, CONSIDERATION_MAP, DETAIL_MAPS, KNEE_MAP, LOW_BACK_MAP } from '../src/data/detailMaps';
 import { DETAIL_EVIDENCE } from '../src/data/detailEvidence';
-import { DETAIL_SHAPES, mirrorAxis, mirrorFor } from '../src/model/detailShapes';
+import { DETAIL_SHAPES, RADIATION_BANDS, mirrorAxis, mirrorFor } from '../src/model/detailShapes';
 import { REGION_MAP } from '../src/data/regions';
 import { RED_FLAG_MAP } from '../src/data/redFlags';
 import { FLAG_SHORT } from '../src/data/flagGroups';
 import { EXERCISE_MAP } from '../src/data/exercises';
 import { DETAIL_ENTRY_REGIONS, DETAIL_UI } from '../src/detail/ui';
-import { answerKeys, buildChecklist, buildDescription, checklistText, detailCitationKeys, featureMatches } from '../src/detail/logic';
+import { answerKeys, buildChecklist, buildDescription, checklistText, detailCitationKeys, featureMatches, orderFlags } from '../src/detail/logic';
 import { LANGS } from '../src/data/types';
 import { validateI18n } from './i18nCheck';
 
@@ -41,9 +41,31 @@ describe('精细地图：三语与引用', () => {
     for (const c of CONSIDERATIONS) expect(used.has(c.id), c.id).toBe(true);
   });
 
-  it('特征标记只引用存在的问题和选项', () => {
-    const valid = new Set(KNEE_MAP.questions.flatMap(q => q.options.map(o => `${q.id}:${o.id}`)));
-    for (const c of CONSIDERATIONS) for (const f of c.supporting) for (const m of f.matches ?? []) expect(valid.has(m), `${c.id}: ${m}`).toBe(true);
+  it('特征标记只引用使用该鉴别项的地图里存在的问题和选项', () => {
+    for (const m of maps) {
+      const valid = new Set(m.questions.flatMap(q => q.options.map(o => `${q.id}:${o.id}`)));
+      const used = new Set(m.zones.flatMap(z => z.considerations));
+      for (const c of CONSIDERATIONS.filter(x => used.has(x.id)))
+        for (const f of c.supporting) for (const k of f.matches ?? []) expect(valid.has(k), `${m.id}/${c.id}: ${k}`).toBe(true);
+    }
+  });
+
+  it('左右侧选项不重复；腰部有“正中”', () => {
+    for (const m of maps) expect(new Set(m.sides.map(s => s.id)).size, m.id).toBe(m.sides.length);
+    expect(LOW_BACK_MAP.sides.map(s => s.id)).toContain('center');
+  });
+
+  it('腰部危险信号第一条始终是马尾综合征，置顶项紧随其后', () => {
+    expect(LOW_BACK_MAP.flags[0]).toBe('caudaEquina');
+    for (const z of LOW_BACK_MAP.zones) expect(orderFlags(LOW_BACK_MAP, [z])[0], z.id).toBe('caudaEquina');
+    const side = LOW_BACK_MAP.zones.filter(z => z.id === 'lbSide');
+    expect(orderFlags(LOW_BACK_MAP, side).slice(0, 2)).toEqual(['caudaEquina', 'kidney']);
+    expect(orderFlags(LOW_BACK_MAP, side)).toHaveLength(LOW_BACK_MAP.flags.length);
+  });
+
+  it('腿部放射示意图的分段与“放射”问题的选项一致', () => {
+    const q = LOW_BACK_MAP.questions.find(x => x.figure === 'legRadiation')!;
+    expect(q.options.map(o => o.id).filter(id => id !== 'none')).toEqual(RADIATION_BANDS.map(b => b.id));
   });
 
   it('分诊结果页的入口与子区域的 parentRegions 一致', () => {
@@ -84,11 +106,12 @@ describe('精细地图：图形', () => {
     }
   });
 
-  it('同一视角内子区域不重复', () => {
+  it('同一视角内图形不重复；同一子区域最多两块（左右对称）', () => {
     for (const shapes of Object.values(DETAIL_SHAPES))
       for (const [view, v] of Object.entries(shapes)) {
-        const ids = v.zones.map(z => z.zone);
-        expect(new Set(ids).size, view).toBe(ids.length);
+        const ds = v.zones.map(z => z.d);
+        expect(new Set(ds).size, view).toBe(ds.length);
+        for (const id of new Set(v.zones.map(z => z.zone))) expect(v.zones.filter(z => z.zone === id).length, `${view}/${id}`).toBeLessThanOrEqual(2);
       }
   });
 
@@ -107,6 +130,7 @@ describe('精细地图：ID 冻结', () => {
   const FROZEN_ZONES = [
     'kneeAntPatella', 'kneeInfrapatellar', 'kneeMedialLine', 'kneeMedialBelow',
     'kneeLateralLine', 'kneeLateralUpper', 'kneePopliteal', 'kneeDiffuse',
+    'lbMidline', 'lbParaspinal', 'lbSide', 'lbSacroiliac', 'lbButtock', 'lbDiffuse',
   ];
   it('已发布的子区域 id 仍然存在', () => {
     const ids = new Set(maps.flatMap(m => m.zones.map(z => z.id)));
@@ -140,6 +164,13 @@ describe('精细地图：不诊断、不排序', () => {
     expect(d).toContain('起病：扭伤、撞击或跳落后');
     expect(d).not.toContain('年龄');
     expect(d).not.toContain('表现');
+  });
+
+  it('腰部描述写明左右侧和放射范围', () => {
+    const z = LOW_BACK_MAP.zones.filter(x => x.id === 'lbButtock');
+    const d = buildDescription(LOW_BACK_MAP, 'center', z, { radiation: 'belowKnee' }, 'zh');
+    expect(d).toContain('腰部正中');
+    expect(d).toContain('放射：过了膝盖到小腿');
   });
 
   it('核实清单包含描述、检查和问题，三语都能生成', () => {

@@ -1,8 +1,8 @@
-# 膝部精细地图 · 出处与核对记录（2026-10-22，阶段 1）
+# 精细地图 · 出处与核对记录（2026-10-22，阶段 1 膝部 + 阶段 2 腰部）
 
-设计见 [docs/detail-map-design.md](../../docs/detail-map-design.md)。本记录只覆盖膝部精细地图（`#/detail/knee`）的医学文字。**内容尚未经执业医师或康复治疗师审阅**；按产品方决定 D3，审阅是公开发布前的门槛，审阅前只在朋友家人范围内试用。
+设计见 [docs/detail-map-design.md](../../docs/detail-map-design.md)。本记录覆盖膝部（`#/detail/knee`）和腰部（`#/detail/lowBack`）精细地图的医学文字。**内容尚未经执业医师或康复治疗师审阅**；按产品方决定 D3，审阅是公开发布前的门槛，审阅前只在朋友家人范围内试用。
 
-## 范围
+## 阶段 1：膝部
 
 | 项目 | 数量 |
 |---|---:|
@@ -14,10 +14,26 @@
 
 复用的已有来源：NHS Knee pain、NHS Baker's cyst、NHS Bursitis、NHS 跑步损伤、AAOS Meniscus Tears、AAOS Patellofemoral Pain Syndrome、AAOS Patellar Tendon Tear、NICE NG226。
 
+## 阶段 2：腰部
+
+| 项目 | 数量 |
+|---|---:|
+| 子区域 | 6（正中、脊柱两旁、侧腰、骶髂区、臀部、说不清） |
+| 鉴别项 | 7：非特异性腰痛、坐骨神经痛、腰椎管狭窄、中轴型脊柱关节炎、骶髂关节疼痛、腰椎滑脱、椎体压缩性骨折 |
+| 必须有出处的条目 | 60 |
+| 出处 | 96 |
+| 新增来源 | 6：AAOS Herniated Disk in the Lower Back、Lumbar Spinal Stenosis；NHS Slipped disc、Spondylolisthesis、Ankylosing spondylitis – Symptoms；MedlinePlus Sacroiliac joint pain |
+
+复用的已有来源：NHS Back pain、Sciatica、Ankylosing spondylitis、Kidney stones、Kidney infection，AAOS Low Back Pain，NICE NG59。
+
+- 必答危险信号 13 条，马尾综合征（`caudaEquina`）不论选哪个子区域都排第一（`orderFlags()`，测试覆盖）；选子区域“腰的侧面”时肾脏相关信号紧随其后，选子区域“腰部正中”时骨质疏松骨折信号紧随其后。
+- “侧腰”显示“也可能不是这里的问题”：肾结石、肾脏感染。
+- “疼痛往下延伸到哪里”配腿部示意图，只表示延伸范围，不对应神经节段。
+
 ## 核对结果
 
 - 联网核对：`npm run verify:evidence -- --only detail/ --out audits/detail-map-2026-10-22/verification.json --browser-results audits/detail-map-2026-10-22/browser-verification.json`
-- 2026-10-22 02:49 UTC：102 条全部匹配，0 失败、0 受阻、0 跳过。其中 99 条由脚本逐字匹配；NICE 页面对脚本返回 HTTP 403，3 条 NG226 摘录及锚点（1.1.1 两条、1.1.2 一条）在内置浏览器中核对（[browser-verification.json](browser-verification.json)，按脚本规则 24 小时内有效）。
+- 2026-10-22 03:11 UTC（膝部 + 腰部）：198 条全部匹配，0 失败、0 受阻、0 跳过。其中 194 条由脚本逐字匹配；NICE 页面对脚本返回 HTTP 403，4 条摘录及锚点在内置浏览器中核对：NG226 1.1.1 两条、1.1.2 一条（02:48），NG59 1.1.4 一条（03:11）（[browser-verification.json](browser-verification.json)，按脚本规则 24 小时内有效）。
 - 原始结果：[verification.json](verification.json)。
 
 ## 支持程度说明
@@ -39,6 +55,9 @@
 | “卡住 / 打软腿”无外伤时单独成条的危险信号 | 未新增 | 仍无来源；无外伤的卡住、打软腿已列入 NHS 的就医提示（膝部通用“什么时候该看医生”） |
 | “髋部问题也可引起膝痛” | 未上线 | 仍待补来源 |
 | 子区域层面的专属练习 | 未上线 | 无直接出处；练习沿用部位 `kneeFront` / `kneeBack` 已有出处的关联 |
+| 腰部：L4 / L5 / S1 典型分布知识图（设计稿 3.2） | 未上线 | 仍无可直接打开的已核对来源；放射范围只用示意图，不对应节段 |
+| 腰部：坐骨神经痛只在臀部 / 大腿后侧时与牵涉痛的区别要点 | 未上线 | 仍无来源 |
+| 腰部：小关节源性疼痛作为单独鉴别项 | 未上线 | 只有 AAOS 一句提及，暂不单列 |
 
 ## 需要临床审阅时重点看的地方
 
@@ -46,3 +65,4 @@
 2. 每个子区域列出的鉴别项是否有明显遗漏（例如内侧关节缝未列软骨损伤，外侧关节缝未列骨关节炎）。
 3. 支持特征与描述问题的对应（`matches`），以及“与你的描述相同”标记是否会被误读。
 4. 核实问题的措辞是否合适。
+5. 腰部：各子区域的鉴别项是否完整（例如“脊柱两旁”是否应列出腰椎管狭窄，“臀部”是否应列出梨状肌等）；“正中”的椎体骨折与危险信号 `fragility` 是否重复。

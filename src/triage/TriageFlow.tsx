@@ -481,7 +481,7 @@ export function TriageFlow() {
                     {!organFirst && notMuscle}
                     {DETAIL_ENTRY_REGIONS[id] && (
                       <p className="detail-entry">
-                        <a className="btn" href={routeHash('detail', DETAIL_ENTRY_REGIONS[id])}>{t(DETAIL_UI.entryFromTriage)}</a>
+                        <a className="btn" href={routeHash('detail', DETAIL_ENTRY_REGIONS[id])}>{t(DETAIL_UI.entryFromTriage[DETAIL_ENTRY_REGIONS[id]])}</a>
                       </p>
                     )}
                   </section>

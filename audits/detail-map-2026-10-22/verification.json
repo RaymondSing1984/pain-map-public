@@ -1,12 +1,12 @@
 {
   "summary": {
-    "checkedAt": "2026-10-22T02:49:14.195Z",
-    "total": 102,
-    "ok": 102,
+    "checkedAt": "2026-10-22T03:11:28.969Z",
+    "total": 198,
+    "ok": 198,
     "fail": 0,
     "blocked": 0,
     "skipped": 0,
-    "browser": 3
+    "browser": 4
   },
   "rows": [
     {
@@ -830,6 +830,776 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=This%20will%20be%20sent%20off%20to,conditions%20such%20as%20gout."
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/0/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%20does%20not%20improve%20after%20treating,for%20a%20few%20weeks"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/1/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%27s%20stopping%20you%20doing%20your%20day%2Dto%2Dday%20activities"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/2/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%20does%20not%20improve%20after%20resting%20or%20is%20worse%20at%20night"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/3/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%27s%20worse%20when%20sneezing%2C%20coughing%20or%20pooing"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/4/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=you%27ve%20lost%20weight%20without%20trying%20to"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/4/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=there%27s%20a%20lump%20or%20swelling%20in,back%20has%20changed%20shape"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/5/1",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=you%20feel%20hot%2C%20cold%2C%20shivery%20or%20generally%20unwell"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/5/2",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%27s%20severe%20pain%20that%20starts%20suddenly%2C%20or%20it%27s%20getting%20worse%20quickly"
+    },
+    {
+      "where": "detail/zone/lbSacroiliac/hint/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=The%20sacrum%20is%20located%20at%20the%20base%20of%20your%20spine."
+    },
+    {
+      "where": "detail/zone/lbSacroiliac/hint/2",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=The%20sacrum%20sits%20between%20the%20iliac%20bones."
+    },
+    {
+      "where": "detail/zone/lbSide/notHere/0/1",
+      "source": "nhs-kidney-stones",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-stones/#:~:text=usually%20starts%20in%20the%20side%20of%20your%20tummy%20%28abdomen%29%20or%20lower%20back"
+    },
+    {
+      "where": "detail/zone/lbSide/notHere/0/2",
+      "source": "nhs-kidney-stones",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-stones/#:~:text=may%20spread%20to%20the%20area%20at,your%20inner%20thigh%20%28groin%29"
+    },
+    {
+      "where": "detail/zone/lbSide/notHere/1/1",
+      "source": "nhs-kidney-infection",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-infection/#:~:text=pain%20in%20your%20lower%20back%20or%20side"
+    },
+    {
+      "where": "detail/zone/lbSide/notHere/1/2",
+      "source": "nhs-kidney-infection",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-infection/#:~:text=a%20high%20temperature"
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/name/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=One%20of%20the%20more%20common%20causes,muscle%20soreness%20from%20activity."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/name/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=It%27s%20not%20always%20obvious%20what%20causes,better%20on%20its%20own."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/0/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=It%20sometimes%20occurs%20after%20a%20specific%20movement%20such%20as%20lifting%20or%20bending."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/1/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=One%20of%20the%20more%20common%20causes,muscle%20soreness%20from%20activity."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/1/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Muscles%20and%20ligament%20fibers%20can%20be%20overstretched%20or%20injured."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/2/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Back%20pain%20that%20comes%20and%20goes%2C,days%20and%20bad%20days."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/2/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Pain%20that%20extends%20from%20the%20back,not%20down%20the%20leg."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/3/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=It%20usually%20improves%20within%20a%20few,or%20keep%20coming%20back."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/against/0/1",
+      "source": "aaos-low-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=This%20is%20pain%20that%20includes%20buttock,down%20to%20the%20foot."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/against/1/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%20does%20not%20improve%20after%20resting%20or%20is%20worse%20at%20night"
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/against/1/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=you%27ve%20lost%20weight%20without%20trying%20to"
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/test/0/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Looking%20at%20your%20back%20and%20pushing,see%20if%20it%20hurts."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/test/0/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Having%20you%20bend%20forward%2C%20backward%2C%20and,for%20limitations%20or%20pain."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/test/0/3",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Measuring%20the%20nerve%20function%20in%20your,testing%20strength%20and%20sensation."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/imaging/1",
+      "source": "nice-ng59",
+      "support": "direct",
+      "result": "ok",
+      "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_1_4:~:text=Do%20not%20routinely%20offer%20imaging%20in%20a%20non%2Dspecialist%20setting",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-22T03:11:03.345Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/imaging/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=They%20will%20show%20broken%20bones%2C%20aging,disks%2C%20muscles%2C%20or%20nerves."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/imaging/3",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Conditions%20such%20as%20a%20herniated%20disk,on%20an%20MRI%20scan."
+    },
+    {
+      "where": "detail/consideration/sciatica/name/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=Sciatica%20happens%20when%20the%20sciatic%20nerve%2C,is%20irritated%20or%20compressed."
+    },
+    {
+      "where": "detail/consideration/sciatica/name/2",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Disk%20herniation%20is%20a%20common%20cause,pain%2C%20also%20called%20sciatica."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/0/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=The%20symptoms%20of%20sciatica%20usually%20affect,your%20foot%20and%20toes."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/1/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=a%20sharp%2C%20burning%20pain%20down%20the%20back%20of%20the%20leg"
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/1/2",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Numbness%20or%20a%20tingling%20sensation%20in%20the%20leg%20and%2For%20foot."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/2/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=The%20pain%20may%20be%20worse%20when%20moving%2C%20sneezing%20or%20coughing."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/3/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=You%20may%20also%20have%20back%20pain%2C,pain%20in%20your%20leg."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/4/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=A%20herniated%20disk%20may%20occur%20after%20lifting%2C%20pulling%2C%20bending%2C%20or%20twisting%20activities."
+    },
+    {
+      "where": "detail/consideration/sciatica/against/0/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=You%20probably%20do%20not%20have%20sciatica%20if%20you%20only%20have%20back%20pain."
+    },
+    {
+      "where": "detail/consideration/sciatica/against/1/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=have%20sciatica%20on%20both%20sides"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/1/2",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=have%20numbness%20around%20or%20under%20your%20genitals%2C%20or%20around%20your%20bottom%20%28anus%29"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/1/3",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=find%20it%20hard%20to%20start%20peeing%2C,control%20when%20you%20pee"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/1/4",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=These%20could%20be%20symptoms%20of%20a,as%20soon%20as%20possible."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/0/1",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=A%20neurological%20examination%20will%20help%20your,loss%20of%20sensation%20%28numbness%29."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/0/2",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Test%20your%20reflexes%20at%20the%20knee%20and%20ankle."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/0/3",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=These%20may%20sometimes%20be%20absent%20if,root%20in%20your%20spine."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/1/1",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=This%20is%20a%20specialized%20test%20to,especially%20in%20younger%20patients."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/1/2",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=If%20you%20feel%20pain%20in%20your,have%20a%20herniated%20disk."
+    },
+    {
+      "where": "detail/consideration/sciatica/imaging/1",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Your%20doctor%20may%20order%20an%20MRI,spinal%20nerves%20are%20affected."
+    },
+    {
+      "where": "detail/consideration/sciatica/imaging/2",
+      "source": "nhs-slipped-disc",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/slipped-disc/#:~:text=Not%20all%20slipped%20discs%20cause%20symptoms."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/name/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Lumbar%20spinal%20stenosis%20is%20a%20common,leg%20pain%2C%20or%20sciatica."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/0/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Spinal%20stenosis%20happens%20most%20often%20in,men%20and%20women%20equally."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/1/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=People%20with%20spinal%20stenosis%20often%20feel,forward%20or%20sit%20down."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/1/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Standing%20up%20straight%20or%20walking%20usually%20make%20the%20pain%20worse."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/2/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Numbness%20or%20tingling%20in%20buttocks%20or%20legs."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/2/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=The%20pain%20may%20be%20described%20as%20an%20ache%20or%20a%20burning%20feeling."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/test/0/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=This%20will%20include%20looking%20at%20your,see%20if%20it%20hurts."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/test/0/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Your%20doctor%20may%20have%20you%20bend,for%20limitations%20or%20pain."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/imaging/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=By%20age%2050%2C%20up%20to%2095%25,some%20wear%20and%20tear"
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/imaging/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=They%20will%20show%20aging%2Drelated%20changes%2C%20like,height%20or%20bone%20spurs."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/imaging/3",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=An%20MRI%20helps%20doctors%20visualize%20soft,and%20the%20spinal%20cord."
+    },
+    {
+      "where": "detail/consideration/axialSpA/name/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=Ankylosing%20spondylitis%20%28AS%29%20is%20a%20long%2Dterm,the%20body%20become%20inflamed."
+    },
+    {
+      "where": "detail/consideration/axialSpA/name/2",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=It%27s%20a%20type%20of%20axial%20spondyloarthritis."
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/0/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=AS%20and%20non%2Dradiographic%20axial%20spondyloarthritis%20tend,teenagers%20and%20young%20adults."
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/1/1",
+      "source": "nhs-as-symptoms",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/#:~:text=the%20pain%20gets%20better%20with%20exercise%2C,gets%20worse%20with%20rest"
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/2/1",
+      "source": "nhs-as-symptoms",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/#:~:text=the%20pain%20and%20stiffness%20is%20worse%20in%20the%20morning%20and%20at%20night"
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/2/2",
+      "source": "nhs-as-symptoms",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/#:~:text=you%20may%20wake%20up%20regularly%20during%20the%20night%20because%20of%20the%20pain"
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/3/1",
+      "source": "nhs-as-symptoms",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/#:~:text=you%20have%20pain%20in%20the%20area%20around%20your%20buttocks"
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/4/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=These%20symptoms%20tend%20to%20develop%20gradually%2C,and%20go%20over%20time."
+    },
+    {
+      "where": "detail/consideration/axialSpA/test/0/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=they%20should%20refer%20you%20to%20a,and%20any%20necessary%20treatment."
+    },
+    {
+      "where": "detail/consideration/axialSpA/test/0/2",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=Further%20tests%20may%20include%20blood%20tests%20and%20imaging%20tests."
+    },
+    {
+      "where": "detail/consideration/axialSpA/imaging/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=In%20AS%20changes%20to%20the%20spine%20can%20be%20seen%20on%20an%20X%2Dray."
+    },
+    {
+      "where": "detail/consideration/axialSpA/imaging/2",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=where%20changes%20to%20the%20spine%20cannot,on%20an%20MRI%20scan"
+    },
+    {
+      "where": "detail/consideration/sijPain/name/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=The%20sacroiliac%20joint%20%28SIJ%29%20is%20a,the%20iliac%20bones%20join."
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/0/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Pain%20in%20the%20lower%20back%2C%20usually%20only%20on%20one%20side"
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/1/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Hip%20or%20more%20commonly%20buttock%20pain"
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/2/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Discomfort%20with%20bending%20over%20or%20standing%20after%20sitting%20for%20long%20periods"
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/2/2",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Improvement%20in%20pain%20when%20lying%20down"
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/3/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Although%20SIJ%20pain%20can%20be%20caused,over%20a%20long%20period."
+    },
+    {
+      "where": "detail/consideration/sijPain/test/0/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=your%20health%20care%20provider%20may%20move,around%20in%20different%20positions"
+    },
+    {
+      "where": "detail/consideration/sijPain/test/0/2",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Your%20provider%20may%20want%20you%20to,accurately%20locate%20your%20pain."
+    },
+    {
+      "where": "detail/consideration/sijPain/imaging/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=You%20may%20also%20need%20to%20have%20x%2Drays%20or%20a%20CT%20scan."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/name/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=Spondylolisthesis%20is%20where%201%20of%20the,a%20vertebra%2C%20slips%20forward."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/supporting/0/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=pain%20in%20your%20lower%20back%2C%20often,sitting%20or%20bending%20forward"
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/supporting/1/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=pain%20spreading%20to%20your%20bottom%20or%20thighs"
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/supporting/2/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=tight%20hamstrings%20%28the%20muscles%20in%20the%20back%20of%20your%20thighs%29"
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/test/0/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=If%20you%20have%20symptoms%20of%20spondylolisthesis%2C%20the%20GP%20may%20examine%20your%20back."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/test/0/2",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=This%20is%20painful%20if%20you%20have,sciatica%20caused%20by%20spondylolisthesis."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/imaging/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=The%20GP%20may%20arrange%20an%20X%2Dray,spine%20has%20slipped%20forward."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/imaging/2",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=You%20may%20have%20other%20scans%2C%20such,weakness%20in%20your%20legs."
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/name/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/supporting/0/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/supporting/1/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=In%20people%20with%20osteoporosis%2C%20minor%20trauma"
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/supporting/1/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=can%20cause%20bones%20in%20the%20spine,in%20a%20compression%20fracture"
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/imaging/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=They%20will%20show%20broken%20bones%2C%20aging%20changes%2C%20curves%2C%20or%20deformities."
     }
   ]
 }

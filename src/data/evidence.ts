@@ -997,6 +997,48 @@ export const SOURCES: EvidenceSource[] = [
   },
   {
     "kind": "web",
+    "id": "aaos-hnp-low-back",
+    "title": "Herniated Disk in the Lower Back",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/"
+  },
+  {
+    "kind": "web",
+    "id": "aaos-lumbar-stenosis",
+    "title": "Lumbar Spinal Stenosis",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/"
+  },
+  {
+    "kind": "web",
+    "id": "nhs-slipped-disc",
+    "title": "Slipped disc",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/slipped-disc/"
+  },
+  {
+    "kind": "web",
+    "id": "nhs-spondylolisthesis",
+    "title": "Spondylolisthesis",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/spondylolisthesis/"
+  },
+  {
+    "kind": "web",
+    "id": "nhs-as-symptoms",
+    "title": "Ankylosing spondylitis – Symptoms",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/"
+  },
+  {
+    "kind": "web",
+    "id": "medline-sij",
+    "title": "Sacroiliac joint pain - aftercare",
+    "publisher": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://medlineplus.gov/ency/patientinstructions/000610.htm"
+  },
+  {
+    "kind": "web",
     "id": "aaos-knee-arthritis",
     "title": "Arthritis of the Knee",
     "publisher": "AAOS OrthoInfo",
