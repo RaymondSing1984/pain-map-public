@@ -37,7 +37,7 @@
 - 884 条中，825 条摘录/锚点匹配、0 条失败、0 条受阻待核对、59 条跳过。
 - 匹配项中 705 条由脚本直接核对，120 条使用同页面、同内容指纹且当时未过期的正常浏览器实测结果补核。
 
-原始结果见 [verification.json](evidence-trace-2026-10-20/verification.json)；浏览器实测结果和有效期规则见 [浏览器补核记录](evidence-trace-2026-10-20/browser-verification.md)。上述结果是当时的快照，不代表网页始终可访问或旧浏览器结果始终可复用。
+2026-10-22 已重新核对一次，结果见 [全站出处复核](verification-recheck-2026-10-22.md)，`verification.json` 已更新为该次结果。原始结果见 [verification.json](evidence-trace-2026-10-20/verification.json)；浏览器实测结果和有效期规则见 [浏览器补核记录](evidence-trace-2026-10-20/browser-verification.md)。上述结果是当时的快照，不代表网页始终可访问或旧浏览器结果始终可复用。
 
 ## 剩余限制及交接状态
 

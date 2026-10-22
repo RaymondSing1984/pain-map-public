@@ -2,7 +2,8 @@
 // 对每条网页引用下载原文页，确认 quote 逐字出现（忽略空白与行内标签），并检查锚点 id 存在。
 // PubMed 页面用 NCBI E-utilities 取摘要文本，PMC 全文用 Europe PMC；有机器人验证的页面只记录、不核对。
 // 结果写入 audits/evidence-trace-2026-10-20/verification.json；有失败或访问受阻项时以非零状态退出。
-// --browser-queue 导出受阻待办；--browser-results <file> 显式导入正常浏览器的逐条 DOM 核对结果。
+// --browser-queue 导出受阻待办；--browser-results <file> 显式导入正常浏览器的逐条 DOM 核对结果；
+// --only / --skip <前缀> 选择范围（全站报告用 --skip detail/，精细地图用 --only detail/ --out ...）。
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE, SOURCE_MAP } from '../src/data/evidence';
@@ -146,12 +147,21 @@ async function main() {
       for (const [id, cites] of Object.entries(entries))
         cites.forEach((c, j) => queue(`region/${region}/${part}/${id}/${j + 1}`, c));
   for (const [key, cites] of Object.entries(DETAIL_EVIDENCE)) cites.forEach((c, j) => queue(`detail/${key}/${j + 1}`, c));
+  // --only <前缀> 只核对一部分（例如 detail/），--skip <前缀> 排除一部分（例如全站报告不含精细地图：--skip detail/）。
+  // 用了 --only 必须同时给 --out，避免覆盖完整报告；--browser-queue 读取同一份报告。
+  const arg = (name: string) => { const i = process.argv.indexOf(name); return i < 0 ? undefined : process.argv[i + 1]; };
+  const only = arg('--only');
+  const skip = arg('--skip');
+  const out = arg('--out');
+  if (only && !out) throw new Error('--only 需要同时指定 --out，避免覆盖完整报告');
+  const selected = jobs.filter(j => (!only || j.where.startsWith(only)) && (!skip || !j.where.startsWith(skip)));
+  const outFile = out ?? `${OUT_DIR}/verification.json`;
   // 使用上次报告生成浏览器待核对清单，不重复请求网站、不改写上次报告。
   if (process.argv.includes('--browser-queue')) {
-    const previous: { rows: Row[] } = JSON.parse(readFileSync(`${OUT_DIR}/verification.json`, 'utf8'));
+    const previous: { rows: Row[] } = JSON.parse(readFileSync(outFile, 'utf8'));
     const blockedRows = new Set(previous.rows.filter(r => r.result === 'blocked' || /^HTTP (401|403|429)$/.test(r.detail)).map(r => r.where));
     const pages = new Map<string, { source: string; url: string; checks: { id: string; quote?: string; anchor?: string }[] }>();
-    for (const { where, cite } of jobs) {
+    for (const { where, cite } of selected) {
       if (!blockedRows.has(where) || !cite.source) continue;
       const src = SOURCE_MAP[cite.source];
       let page = pages.get(src.id);
@@ -159,16 +169,10 @@ async function main() {
       const id = browserCheckId(src, cite);
       if (!page.checks.some(check => check.id === id)) page.checks.push({ id, quote: cite.quote, anchor: cite.anchor });
     }
-    writeFileSync(`${OUT_DIR}/browser-queue.json`, JSON.stringify([...pages.values()], null, 2) + '\n');
+    writeFileSync(`${dirname(outFile)}/browser-queue.json`, JSON.stringify([...pages.values()], null, 2) + '\n');
     console.log(`浏览器待核对：${pages.size} 页，${[...pages.values()].reduce((n, p) => n + p.checks.length, 0)} 条不同摘录/锚点。`);
     return;
   }
-  // --only <前缀> 只核对一部分（例如 detail/），结果写到 --out 指定的文件，不覆盖完整报告
-  const only = process.argv.indexOf('--only');
-  const outArg = process.argv.indexOf('--out');
-  if (only >= 0 && outArg < 0) throw new Error('--only 需要同时指定 --out，避免覆盖完整报告');
-  const selected = only < 0 ? jobs : jobs.filter(j => j.where.startsWith(process.argv[only + 1]));
-  const outFile = outArg < 0 ? `${OUT_DIR}/verification.json` : process.argv[outArg + 1];
   const rows = await Promise.all(selected.map(({ where, cite }) => check(where, cite)));
   const count = (r: Row['result']) => rows.filter(x => x.result === r).length;
   const summary = { checkedAt: new Date().toISOString(), total: rows.length, ok: count('ok'), fail: count('fail'), blocked: count('blocked'), skipped: count('skipped'), browser: rows.filter(r => r.method === 'browser').length };
