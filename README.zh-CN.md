@@ -31,7 +31,7 @@ npm run export:content   # 导出全部医疗内容为一个 Markdown 文件，�
 
 `dist/` 是纯静态文件，可放到任意静态托管（GitHub Pages、Cloudflare Pages、Netlify、OSS/COS 等）。
 
-- **GitHub Pages**：仓库已包含 `.github/workflows/deploy.yml`，推送到 `main` 后自动测试、构建、发布（首次需在 Settings → Pages 把 Source 设为 GitHub Actions）。
+- **GitHub Pages**：仓库已包含 `.github/workflows/deploy.yml`，推送到 `master` 后自动测试、构建、发布；指向 `master` 的 PR 只测试和构建，不发布（首次需在 Settings → Pages 把 Source 设为 GitHub Actions；私有仓库需要支持 Pages 的付费方案）。
 
 ## 文档
 

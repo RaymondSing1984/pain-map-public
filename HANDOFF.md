@@ -50,7 +50,7 @@ npm run verify:evidence  # 联网逐句核对 evidence.ts 的原文摘录与锚�
 
 - 需要 Node 18+（开发时用的是 Node 24）。
 - 构建产物是纯静态文件（`dist/`），`vite.config.ts` 中 `base: './'`，可直接放到 GitHub Pages、Cloudflare Pages、Netlify、对象存储（OSS/COS/S3）等任意静态托管。**无后端、无数据库、不收集任何用户数据。**
-- **GitHub Pages**：已提供 `.github/workflows/deploy.yml`，推送到 `main` 后自动测试、构建、发布（首次需在仓库 Settings → Pages 把 Source 设为 GitHub Actions）。
+- **GitHub Pages**：已提供 `.github/workflows/deploy.yml`，推送到 `master` 后自动测试、构建、发布；指向 `master` 的 PR 只测试和构建，不发布（首次需在仓库 Settings → Pages 把 Source 设为 GitHub Actions；私有仓库需要支持 Pages 的付费方案）。
 - **离线**：Service Worker 由 `src/sw/sw.ts`（入口）与 `src/sw/logic.ts`（可测试的核心逻辑）组成，构建时由 `vite.config.ts` 中的 `pain-map-sw` 插件生成 `dist/sw.js`：
   - **预缓存清单**在构建时自动生成（本次构建的全部 JS/CSS/HTML + `public/` 文件），并记录**每个文件内容的 SHA-256**；版本号是全部摘要的哈希。首次在线访问即完整缓存，无需第二次刷新。
   - **内容校验**：安装、补齐、运行时缓存清单内文件时，下载内容必须与构建时摘要一致才会保存。HTTP 200 的维护页、空页面、服务器已发布的新版本文件、被代理改写的文件都会被拒绝。安装时全部文件校验通过才写入，任何一个失败则安装失败、下次访问重试。⚠️ 托管服务若会改写文件内容（例如自动压缩 HTML、注入脚本），校验将始终失败、离线功能不可用——需关闭这类改写（GitHub Pages、对象存储默认不会改写）。

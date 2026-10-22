@@ -1,19 +1,20 @@
-# 推送到 main 分支后自动测试、构建并发布到 GitHub Pages。
-# 首次使用：仓库 Settings → Pages → Source 选择 “GitHub Actions”。
+# 推送到 master 分支后自动测试、构建并发布到 GitHub Pages；指向 master 的 PR 只测试和构建，不发布。
+# 首次使用：仓库 Settings → Pages → Source 选择 “GitHub Actions”（私有仓库需要支持 Pages 的付费方案）。
 name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [master]
+  pull_request:
+    branches: [master]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
+# 同一分支 / PR 的新提交取消旧的测试；发布另有自己的并发组，不会被 PR 打断
 concurrency:
-  group: pages
+  group: ci-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -28,13 +29,21 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

@@ -31,7 +31,7 @@ Open `/gallery.html` during development to view all pictograms and body maps.
 
 `dist/` contains only static files and can be hosted anywhere static files are served (GitHub Pages, Cloudflare Pages, Netlify, OSS/COS, etc.).
 
-- **GitHub Pages**: `.github/workflows/deploy.yml` tests, builds, and publishes on every push to `main`. On first use, set Settings → Pages → Source to “GitHub Actions”.
+- **GitHub Pages**: `.github/workflows/deploy.yml` tests, builds, and publishes on every push to `master`; pull requests into `master` are tested and built but not published. On first use, set Settings → Pages → Source to “GitHub Actions” (a private repository needs a plan that supports Pages).
 
 ## Documentation
 
