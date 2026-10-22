@@ -137,6 +137,35 @@ tests/authorityAudit.test.ts 权威来源核查后的分级与关键措辞回归
 ### 新增一个体表区域
 在 `bodyModel.ts` 添加多边形（viewBox `-4 -2 108 232`，正面图画面左侧 = 用户右侧），再在 `regions.ts` 添加同 id 区域。
 
+### 精细地图（颈 / 腰 / 膝，试用）
+
+面向“专业患者”的专项地图，路由 `#/detail/<knee|lowBack|neck>`，按需加载。设计、产品决定（D1–D10）和分阶段记录见 [docs/detail-map-design.md](docs/detail-map-design.md)，出处与核对见 [audits/detail-map-2026-10-22/README.md](audits/detail-map-2026-10-22/README.md)。
+
+**流程**：选左右侧 → 在自绘局部图上点子区域（最多 2 处）→ 可跳过的描述问题（腰、颈有放射范围示意图）→ 可选的影像报告用语 → 必答危险信号 → 结果：我的描述、鉴别清单、影像报告并排对照、就医提示、“也可能不是这里”、练习、指南、专业版 AI 提示词、可打印的核实清单、保存到“我的康复”。
+
+| 文件 | 内容 |
+|---|---|
+| `src/data/detailMaps.ts` | 三张地图（左右侧、视角、子区域、描述问题、必答危险信号、就医提示）和共享的鉴别项 `CONSIDERATIONS` |
+| `src/data/detailImaging.ts` | 影像报告用语 `IMAGING_TERMS` |
+| `src/data/detailEvidence.ts` | 上面两者的逐条出处，键由 `src/detail/logic.ts` 的 `detailCitationKeys()` / `imagingCitationKeys()` 生成 |
+| `src/model/detailShapes.ts` | 自绘局部图（轮廓、骨性标志、可点击区域）和放射范围示意图 |
+| `src/detail/` | 页面（`DetailApp.tsx`）、纯逻辑（`logic.ts`）、界面文字（`ui.ts`）、AI 提示词（`prompt.ts`）、保存后的描述重建（`snapshot.ts`） |
+| `src/detailHandoff.ts`、`src/journal/DetailImport.tsx` | 保存到“我的康复”：精细地图只在内存暂存结果，由康复模块确认后写入 `Condition.detailSnapshots` |
+
+**必须遵守的规则**（`tests/detailMap.test.ts` 会检查）：
+- 鉴别项按数据顺序显示，不随用户回答排序、筛选或汇总；“与你的描述相同”只标单条特征。不出现“你可能是 / 诊断为 / 最可能”等措辞，不根据用户选择输出神经节段。
+- 医生常用检查只写用途，不写操作步骤。
+- 每条医学文字都要有出处，不能用 `support: 'none'`；找不到可直接打开的网页来源就不上线（子区域可以没有鉴别项，但必须写 `considerationNote` 并给出就医提示或 `notHere`）。
+- 子区域 id 和影像用语 id 会写进用户数据，**只能新增，不能改名或删除**。
+- 腰部马尾综合征始终是第一条危险信号；颈部 `neuroDeficit` 对每个子区域都在前四条。
+- 影像并排对照只列两边，不输出“一致 / 不一致”；应用内不解读报告原文。
+
+**新增一个子区域或影像用语**：
+1. 在 `detailMaps.ts` / `detailImaging.ts` 添加三语内容（鉴别项可复用已有的 `CONSIDERATIONS`）；子区域还要在 `detailShapes.ts` 画出点击区域（手机上至少 44×44 px）。
+2. 在 `detailEvidence.ts` 为每个新键写原文逐字摘录；新来源加到 `evidence.ts` 的 `SOURCES`。
+3. 运行 `npm test`，再运行 `npm run verify:evidence -- --only detail/ --out audits/detail-map-2026-10-22/verification.json --browser-results audits/detail-map-2026-10-22/browser-verification.json`；NICE 等对脚本返回 403 的页面需要在浏览器中补核（见 `audits/evidence-trace-2026-10-20/browser-verification.md`）。
+4. 新 id 加入测试里的冻结清单；更新审计记录。
+
 ## 6. 医学内容审核
 
 ### 内容编写原则
@@ -149,7 +178,7 @@ tests/authorityAudit.test.ts 权威来源核查后的分级与关键措辞回归
 ### 内容来源与复核状态（v1.0）
 1. 医疗内容由 Claude 模型编写，并经多轮 AI 模型复核与权威指南来源核对（审核过程记录已在 v1.0 发布前从仓库移除，保留于 git 历史中）；
 2. **未经执业医师或物理治疗师审阅**，独立性有限，这是 v1.0 的已知限制（见第 7 节第 1 条）；
-3. 修改 `src/data/` 后：运行 `npm test`，并请人工或其他审核者复核改动部分；可用 `npm run export:content` 导出全文（生成至 `content-export.md`，已加入 `.gitignore`）通读。
+3. 修改 `src/data/` 后：运行 `npm test`，并请人工或其他审核者复核改动部分；可用 `npm run export:content` 导出全文（生成至 `content-export.md`，已加入 `.gitignore`）通读；`npx vite-node scripts/export-medical-review.ts` 导出逐条正文与出处（`medical-review.json`）。两者都包含精细地图的鉴别项、影像报告用语和出处。
 
 第 1 轮使用了 Opus / Sonnet / Haiku 三个 Claude 模型；从第 2 轮起项目内只使用 Opus。
 
@@ -163,7 +192,8 @@ tests/authorityAudit.test.ts 权威来源核查后的分级与关键措辞回归
 5. **AI 推荐模型**：`prompt.ts` 的 `MODELS` 只写服务名与网址，不写版本号。各服务在不同地区的可用性会变化，建议每季度检查一次。
 6. **无数据统计**：目前不收集任何数据。如需了解哪些部位最常被点击，可接入隐私友好的统计（如自托管 Plausible / Umami），注意不要记录危险信号勾选等健康信息，或事先取得同意。
 7. **可访问性**：人体图多边形支持键盘（Tab + Enter）与读屏标签；未做完整的 WCAG 审计。
-8. **离线图标**：manifest 目前只提供 SVG 图标，部分旧版 Android / iOS 的“添加到主屏幕”可能显示默认图标；如需要可补 192×192、512×512 PNG。
+8. **精细地图**：未经临床审阅（按设计文档决定 D3，每个部位公开发布前必须审阅）；只在浏览器模拟的手机尺寸下测试过，未上真机；因无来源未上线的内容（神经节段分布图、膝盖骨正上方子区域、肩胛间区鉴别项、部分影像用语等）见 [精细地图审计记录](audits/detail-map-2026-10-22/README.md)；“就诊后记录”转存为就诊记录尚未实现。
+9. **离线图标**：manifest 目前只提供 SVG 图标，部分旧版 Android / iOS 的“添加到主屏幕”可能显示默认图标；如需要可补 192×192、512×512 PNG。
 
 ## 8. 联系与交接清单
 
