@@ -546,6 +546,135 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
     d('nhs-tth', 'Causes of tension headaches', 'sleep problems'),
     d('nhs-tth', 'Causes of tension headaches', 'caffeine'),
   ],
+  // ================= 影像报告术语（阶段 3.5） =================
+
+  'imaging/kMeniscusTear/meaning': [
+    d('aaos-meniscus', 'Anatomy', 'Two wedge-shaped pieces of fibrocartilage act as shock absorbers between the femur and tibia.'),
+    d('aaos-meniscus', 'Cause', 'The meniscus can tear from acute trauma or as the result of degenerative changes that happen over time.'),
+  ],
+  'imaging/kMeniscusTear/typical': [
+    d('aaos-meniscus', 'Symptoms', 'Stiffness and swelling'),
+    d('aaos-meniscus', 'Symptoms', 'Catching or locking of your knee'),
+    d('aaos-meniscus', 'Symptoms', 'The sensation of your knee giving way'),
+    d('aaos-meniscus', 'Symptoms', 'Inability to move your knee through its full range of motion'),
+  ],
+  'imaging/kMeniscusTear/grade/0': [
+    d('aaos-meniscus', 'Treatment', 'The outer one-third of the meniscus has a rich blood supply.'),
+    d('aaos-meniscus', 'Treatment', 'may heal on its own or can often be repaired with surgery'),
+  ],
+  'imaging/kMeniscusTear/grade/1': [
+    d('aaos-meniscus', 'Treatment', 'the inner two-thirds of the meniscus lacks a significant blood supply'),
+    d('aaos-meniscus', 'Treatment', 'zone with limited blood flow cannot heal'),
+  ],
+  'imaging/kCollateral/meaning': [
+    d('aaos-collateral', 'Overview', 'Collateral ligament injuries involve stretching or tearing the ligaments on the sides of the knee.'),
+    d('aaos-collateral', 'Overview', 'The medial collateral ligament (MCL), located on the inner side'),
+    d('aaos-collateral', 'Overview', 'The lateral collateral ligament (LCL), located on the outer side'),
+  ],
+  'imaging/kCollateral/grade/0': [d('aaos-collateral', 'Classification of Collateral Ligament Tears', 'The ligament is mildly damaged. It has been slightly stretched but is still able to help keep the knee joint stable.')],
+  'imaging/kCollateral/grade/1': [d('aaos-collateral', 'Classification of Collateral Ligament Tears', 'A Grade 2 sprain stretches the ligament to the point where it becomes loose. This is often referred to as a partial tear of the ligament.')],
+  'imaging/kCollateral/grade/2': [
+    d('aaos-collateral', 'Classification of Collateral Ligament Tears', 'This type of sprain is most commonly referred to as a complete tear of the ligament.'),
+    d('aaos-collateral', 'Classification of Collateral Ligament Tears', 'The knee joint is unstable.'),
+  ],
+  'imaging/kOsteoarthritis/meaning': [
+    d('aaos-knee-arthritis', 'Imaging Tests', 'X-rays of an arthritic knee may show a narrowing of the joint space, changes in the bone, and the formation of bone spurs (osteophytes).'),
+    { support: 'direct', source: 'nice-ng226', locator: 'Recommendation 1.1.2', anchor: 'ng226-1_1_2', quote: 'Do not routinely use imaging to diagnose osteoarthritis unless there are atypical features' },
+  ],
+  'imaging/kOsteoarthritis/typical': [d('aaos-knee-arthritis', 'Osteoarthritis', 'Osteoarthritis usually develops slowly, and the pain it causes worsens over time.')],
+  'imaging/kBakersCyst/meaning': [
+    d('nhs-bakers', 'Page summary', "A Baker's cyst (popliteal cyst) is a fluid-filled lump at the back of the knee."),
+    d('nhs-bakers', 'Causes', 'In adults they usually happen when another health condition causes damage to the knee joint'),
+  ],
+  'imaging/kBakersCyst/typical': [
+    d('nhs-bakers', 'Symptoms', "The main symptom of a Baker's cyst is a soft lump at the back of the knee."),
+    d('nhs-bakers', 'Symptoms', 'knee or leg pain'),
+    d('nhs-bakers', 'Symptoms', 'tightness, stiffness or aching in your knee'),
+    d('nhs-bakers', 'Symptoms', 'difficulty bending your knee'),
+    d('nhs-bakers', 'Symptoms', 'Your symptoms may be worse after walking.'),
+  ],
+  'imaging/kPatellarTendonTear/meaning': [d('aaos-patellar', 'Anatomy', 'The patellar tendon attaches the bottom of the patella (kneecap) to the top of the tibia (shinbone).')],
+  'imaging/kPatellarTendonTear/grade/0': [d('aaos-patellar', 'Types of Tears', 'Many tears do not completely disrupt the tendon.')],
+  'imaging/kPatellarTendonTear/grade/1': [
+    d('aaos-patellar', 'Types of Tears', 'When the patellar tendon is completely torn, the tendon is separated from the kneecap.'),
+    d('aaos-patellar', 'Types of Tears', 'Without this attachment, you cannot straighten your knee.'),
+  ],
+
+  'imaging/lbDiscHerniation/meaning': [
+    d('aaos-hnp-low-back', 'Description', 'A herniated disk happens when the soft, jelly-like center of the disk pushes through the tough outer ring.'),
+    d('nhs-slipped-disc', 'Page summary', "It's painful if it presses on nerves."),
+  ],
+  'imaging/lbDiscHerniation/asymptomatic': [
+    d('nhs-slipped-disc', 'Symptoms of a slipped disc', 'Not all slipped discs cause symptoms.'),
+    d('nhs-slipped-disc', 'Symptoms of a slipped disc', 'Many people will never know they have slipped a disc.'),
+  ],
+  'imaging/lbDiscHerniation/typical': [
+    d('aaos-hnp-low-back', 'Symptoms', 'This is a sharp, often shooting pain that travels from the buttock down the back of one leg.'),
+    d('aaos-hnp-low-back', 'Symptoms', 'Numbness or a tingling sensation in the leg and/or foot.'),
+    d('aaos-hnp-low-back', 'Symptoms', 'Weakness in the leg and/or foot.'),
+  ],
+  'imaging/lbDegeneration/meaning': [
+    d('aaos-low-back', 'Cause', 'Aging causes degenerative changes in the spine.'),
+    d('aaos-low-back', 'Cause', 'These changes can start in our 30s'),
+  ],
+  'imaging/lbDegeneration/asymptomatic': [
+    d('aaos-lumbar-stenosis', 'Cause', 'By age 50, up to 95% of people have some wear and tear'),
+    d('aaos-low-back', 'Cause', 'These aging-related changes do not keep most people from leading productive and generally pain-free lives.'),
+  ],
+  'imaging/lbAnnularTear/meaning': [d('aaos-low-back', 'Cause', 'Small tears to the outer part of the disk (annulus) sometimes occur with aging.')],
+  'imaging/lbAnnularTear/asymptomatic': [
+    d('aaos-low-back', 'Cause', 'Some people with disk tears have no pain at all.'),
+    d('aaos-low-back', 'Cause', 'Others can have pain that lasts for weeks, months, or even longer.'),
+  ],
+  'imaging/lbFacetArthritis/meaning': [
+    d('aaos-low-back', 'Cause', 'With age, intervertebral disks begin to wear away and shrink.'),
+    d('aaos-low-back', 'Cause', 'the small joints located between each vertebra on the back of the spine'),
+    d('aaos-low-back', 'Cause', 'to rub against one another. Pain and stiffness result.'),
+  ],
+  'imaging/lbStenosis/meaning': [
+    d('aaos-lumbar-stenosis', 'Cause', 'This wear and tear can make the space inside the spinal canal smaller.'),
+    d('aaos-lumbar-stenosis', 'Cause', 'when it gets too tight, these nerves can be squeezed'),
+  ],
+  'imaging/lbStenosis/typical': [
+    d('aaos-lumbar-stenosis', 'Symptoms', 'People with spinal stenosis often feel better when they lean forward or sit down.'),
+    d('aaos-lumbar-stenosis', 'Symptoms', 'Standing up straight or walking usually make the pain worse.'),
+    d('aaos-lumbar-stenosis', 'Symptoms', 'Numbness or tingling in buttocks or legs.'),
+  ],
+  'imaging/lbSpondylolisthesis/meaning': [d('nhs-spondylolisthesis', 'Page summary', 'Spondylolisthesis is where 1 of the bones in your spine, called a vertebra, slips forward.')],
+  'imaging/lbSpondylolisthesis/asymptomatic': [d('nhs-spondylolisthesis', 'Symptoms', 'Spondylolisthesis does not always cause symptoms.')],
+  'imaging/lbSpondylolisthesis/typical': [
+    d('nhs-spondylolisthesis', 'Symptoms', 'pain in your lower back, often worse when standing or walking and relieved when sitting or bending forward'),
+    d('nhs-spondylolisthesis', 'Symptoms', 'pain spreading to your bottom or thighs'),
+  ],
+  'imaging/lbCompressionFracture/meaning': [
+    d('aaos-low-back', 'Cause', 'Vertebral compression fractures are a common cause of back pain in the elderly.'),
+    d('aaos-low-back', 'Cause', 'In people with osteoporosis, minor trauma'),
+  ],
+  'imaging/lbCaudaCompression/meaning': [d('aaos-lumbar-stenosis', 'Symptoms', 'This rare condition is considered a medical emergency that requires prompt treatment.')],
+
+  'imaging/nDegeneration/meaning': [
+    d('aaos-cervical-radiculopathy', 'Cause', 'Degenerative changes in the disks are often called arthritis or spondylosis.'),
+    d('nhs-cervical-spondylosis', 'Symptoms', 'Cervical spondylosis is a normal part of ageing and many people do not have any symptoms.'),
+  ],
+  'imaging/nDegeneration/asymptomatic': [
+    d('nhs-cervical-spondylosis', 'Symptoms', 'Cervical spondylosis is a normal part of ageing and many people do not have any symptoms.'),
+    d('aaos-cervical-radiculopathy', 'Cause', 'Nearly half of all people middle-aged and older have worn disks and pinched nerves that do not cause painful symptoms.'),
+  ],
+  'imaging/nDiscHerniation/meaning': [d('aaos-cervical-radiculopathy', 'Cause', 'When the herniated disk bulges out toward the spinal canal, it puts pressure on the sensitive nerve root, causing pain and weakness in the area the nerve supplies.')],
+  'imaging/nDiscHerniation/asymptomatic': [d('aaos-cervical-radiculopathy', 'Cause', 'Nearly half of all people middle-aged and older have worn disks and pinched nerves that do not cause painful symptoms.')],
+  'imaging/nDiscHerniation/typical': [
+    d('aaos-cervical-radiculopathy', 'Symptoms', 'In most cases, the pain of cervical radiculopathy starts at the neck and travels down the arm in the area served by the damaged nerve.'),
+    d('aaos-cervical-radiculopathy', 'Symptoms', 'in the fingers or hand, also known as paresthesia'),
+  ],
+  'imaging/nForaminalStenosis/meaning': [
+    d('aaos-cervical-radiculopathy', 'Anatomy', 'Nerve roots branch out from the spinal cord through openings (called foramen) in the sides of the spinal vertebrae.'),
+    d('aaos-cervical-radiculopathy', 'Imaging Tests', 'It can also reveal whether there is any narrowing of the foramen and damage to the disks.'),
+  ],
+  'imaging/nCordCompression/meaning': [
+    d('aaos-cervical-myelopathy', 'Overview', 'Cervical spondylotic myelopathy (CSM) is a neck condition that arises when the spinal cord becomes compressed'),
+    d('aaos-cervical-myelopathy', 'Imaging Tests', 'An MRI scan can show spinal cord compression'),
+  ],
+
   'consideration/tensionHeadache/against/0': [
     d('nhs-tth', 'Causes of tension headaches', 'Taking painkillers for headaches too often or for a long time can also cause headaches.'),
     d('nhs-tth', 'Causes of tension headaches', 'These are known as overuse or rebound headaches.'),

@@ -426,4 +426,20 @@ export const JOURNAL_UI = {
   clearTitle: { zh: '清空全部康复数据', en: 'Delete all rehab data', ja: 'リハビリデータをすべて削除' },
   clearWarn: { zh: '会删除这台设备上的全部康复记录，无法恢复。建议先导出备份。', en: 'This deletes all rehab records on this device and cannot be undone. Export a backup first.', ja: 'この端末のリハビリ記録をすべて削除し、元に戻せません。先にバックアップを書き出してください。' },
   clearConfirm: { zh: '确定删除全部康复数据？此操作无法撤销。', en: 'Delete all rehab data? This cannot be undone.', ja: 'リハビリデータをすべて削除しますか？元に戻せません。' },
+
+  // ---------- 精细地图结果（详见 docs/detail-map-design.md 第 7 节） ----------
+  detailImportTitle: { zh: '保存精细地图结果', en: 'Save detail map result', ja: '詳細マップの結果を保存' },
+  detailImportNone: {
+    zh: '没有待保存的精细地图结果。请在专项地图的结果页点“保存到‘我的康复’”。',
+    en: 'There is no detail map result waiting to be saved. Use "Save to My rehab" on a detail map result page.',
+    ja: '保存待ちの詳細マップの結果はありません。詳細マップの結果ページで「マイリハビリに保存」を押してください。',
+  },
+  detailImportTo: { zh: '将保存到当前康复问题：{title}', en: 'This will be saved to your current problem: {title}', ja: '現在の症状に保存します：{title}' },
+  detailImportSave: { zh: '保存', en: 'Save', ja: '保存' },
+  detailImportCancel: { zh: '不保存', en: "Don't save", ja: '保存しない' },
+  detailPending: { zh: '有一份精细地图结果等待保存，点这里查看', en: 'A detail map result is waiting to be saved: tap to review', ja: '保存待ちの詳細マップの結果があります。ここをタップして確認' },
+  detailBackToMap: { zh: '去专项地图', en: 'Go to detail maps', ja: '詳細マップへ' },
+  caseDetailTitle: { zh: '精细地图记录（患者自选位置）', en: 'Detail map records (location chosen by the patient)', ja: '詳細マップの記録（患者が選んだ場所）' },
+  hDetail: { zh: '精细地图描述（患者自选，非诊断）', en: 'Detail map description (chosen by the patient, not a diagnosis)', ja: '詳細マップでの症状（患者が選択。診断ではない）' },
+  hDetailImaging: { zh: '患者勾选的影像报告用语', en: 'Imaging report terms ticked by the patient', ja: '患者がチェックした画像検査の報告書の言葉' },
 };

@@ -4,6 +4,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { useLang } from '../i18n';
 import type { L, Lang } from '../data/types';
 import { routeHash } from '../route';
+import { peekPendingDetail } from '../detailHandoff';
 import { JOURNAL_UI as J, fmt } from './ui';
 import { backupAgeDays, currentCondition, localDate } from './logic';
 import { dbName, deploymentScope, emptyData, emptyMeta, idbStore, memoryStore, openIdb, type JournalStore } from './store';
@@ -11,6 +12,7 @@ import type { JournalData, Meta, Profile, RecordStore } from './types';
 import { Consent, ConditionSetup } from './Setup';
 import { Today } from './Today';
 import { CaseView } from './CaseView';
+import { DetailImport } from './DetailImport';
 import { VisitEditor } from './VisitEditor';
 import { LogView } from './LogView';
 import { Handoff } from './Handoff';
@@ -159,6 +161,11 @@ export default function JournalApp({ path, active }: { path: string[]; active: b
       {blocked && <p className="notice" role="alert">{t(J.blocked)}</p>}
       {saveError && <p className="notice" role="alert">{t(J.saveFailed)}</p>}
       {status === 'memoryOnly' && <p className="notice" role="status">{t(J.storageUnavailable)}</p>}
+      {peekPendingDetail() && path[0] !== 'detail-import' && (
+        <p className="notice" role="status">
+          <a href={routeHash('journal', 'detail-import')}>{t(J.detailPending)}</a>
+        </p>
+      )}
     </>
   );
 
@@ -174,6 +181,7 @@ export default function JournalApp({ path, active }: { path: string[]; active: b
     else if (sub === 'log') page = <LogView condition={condition} />;
     else if (sub === 'handoff') page = <Handoff condition={condition} />;
     else if (sub === 'settings') page = <Settings />;
+    else if (sub === 'detail-import') page = <DetailImport condition={condition} />;
     else page = <Today condition={condition} />;
   }
   const current = path[0] ?? 'today';

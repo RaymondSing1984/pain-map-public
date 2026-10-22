@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { UI } from '../data/ui';
 import { routeHash, navigate } from '../route';
 import { useJournal } from './JournalApp';
+import { DetailSnapshots } from './DetailImport';
 import { JOURNAL_UI as J, fmt } from './ui';
 import { activePrescriptions, activeRestrictions, alive, findItem, liveConflicts, newBase, restrictionActive, text, visitsOf } from './logic';
 import { clinicianLabel, conflictQuestion, formatDose, exerciseName, generatedQuestionText, itemSummary } from './format';
@@ -59,6 +60,7 @@ export function CaseView({ condition }: { condition: Condition }) {
   return (
     <div className="case-view">
       <h2>{condition.title.text}</h2>
+      <DetailSnapshots condition={condition} />
       <div className="row">
         <a className="btn primary" href={routeHash('journal', 'visit', 'new')}>
           + {t(J.newVisit)}

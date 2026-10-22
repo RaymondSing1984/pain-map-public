@@ -1,6 +1,6 @@
 // 精细地图的纯逻辑：出处键、特征标记、“我的描述”和核实清单文本。不依赖 React，便于测试。
 import { CONSIDERATION_MAP } from '../data/detailMaps';
-import type { Consideration, DetailMap, DetailSideId, DetailZone, L, Lang, LList } from '../data/types';
+import type { Consideration, DetailMap, DetailSideId, DetailZone, ImagingTerm, L, Lang, LList } from '../data/types';
 import { DETAIL_UI, fmt } from './ui';
 
 export type Leg = DetailSideId;
@@ -40,7 +40,30 @@ export function detailCitationKeys(map: DetailMap): string[] {
   return keys;
 }
 
+export const imagingKey = (id: string, part: 'meaning' | 'asymptomatic' | 'typical') => `imaging/${id}/${part}`;
+export const imagingGradeKey = (id: string, i: number) => `imaging/${id}/grade/${i}`;
+
+/** 影像术语中必须有出处的文字（核实问题除外；危险提示复用 redFlags 的出处） */
+export function imagingCitationKeys(terms: ImagingTerm[]): string[] {
+  return terms.flatMap(t => [
+    ...(t.meaning ? [imagingKey(t.id, 'meaning')] : []),
+    ...(t.asymptomatic ? [imagingKey(t.id, 'asymptomatic')] : []),
+    ...(t.typical ? [imagingKey(t.id, 'typical')] : []),
+    ...(t.grades ?? []).map((_, i) => imagingGradeKey(t.id, i)),
+  ]);
+}
+
 // ---- 特征标记（设计文档 4.2）：只标单条特征，不汇总、不排序 ----
+
+/** 去掉未回答的问题，用于保存到康复日志 */
+export function cleanAnswers(a: DetailAnswers): Record<string, string | string[]> {
+  return Object.fromEntries(
+    Object.entries(a).filter((e): e is [string, string | string[]] => e[1] !== undefined && !(Array.isArray(e[1]) && e[1].length === 0)),
+  );
+}
+
+export const newId = (): string =>
+  typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
 
 export function answerKeys(answers: DetailAnswers): Set<string> {
   const out = new Set<string>();
@@ -98,9 +121,75 @@ export function buildDescription(map: DetailMap, leg: Leg, zones: DetailZone[], 
   return parts.join(clauseSep(lang)) + (lang === 'en' ? '.' : '。');
 }
 
+// ---- 影像报告术语（设计文档 4.4）：只解释和并排列出，不判断是否一致 ----
+
+export type ReportSide = 'left' | 'right' | 'both';
+
+/** 用户勾选的报告术语，可附报告写的侧别和节段 */
+export interface ImagingPick {
+  id: string;
+  side?: ReportSide;
+  level?: string;
+}
+
+/** 术语名称 + 报告写的侧别、节段，如“椎间盘突出（L4/5，左侧）” */
+export function imagingLabel(term: ImagingTerm, pick: ImagingPick, lang: Lang): string {
+  const extra = [pick.level?.trim(), pick.side ? DETAIL_UI.reportSides[pick.side][lang] : undefined].filter(Boolean);
+  if (!extra.length) return term.name[lang];
+  return lang === 'en' ? `${term.name[lang]} (${extra.join(', ')})` : `${term.name[lang]}（${extra.join('，')}）`;
+}
+
+/** 把问题模板里的 {side}、{level} 换成用户填写的内容；没写时用中性的占位说法 */
+export function fillTemplate(template: string, pick: ImagingPick, lang: Lang): string {
+  // 没写侧别：中日文直接省略（“报告上半月板的撕裂”），英文用 reported 补位
+  const side = pick.side ? DETAIL_UI.reportSides[pick.side][lang] : lang === 'en' ? 'reported' : '';
+  const level = pick.level?.trim() || DETAIL_UI.levelUnspecified[lang];
+  return template.replace(/\{side\}/g, side).replace(/\{level\}/g, level).replace(/\s{2,}/g, ' ');
+}
+
+export interface ComparisonRow {
+  label: string;
+  report: string;
+  mine: string;
+}
+
+/** 并排对照：左栏是报告 / 这个术语通常对应的，右栏是用户在精细地图里的描述；不输出“一致 / 不一致” */
+export function comparisonRows(
+  term: ImagingTerm, pick: ImagingPick, map: DetailMap, leg: Leg | undefined, zones: DetailZone[], answers: DetailAnswers, lang: Lang,
+): ComparisonRow[] {
+  const sep = listSep(lang);
+  const none = DETAIL_UI.notAnswered[lang];
+  const rows: ComparisonRow[] = [];
+  if (pick.side || leg) {
+    const side = map.sides.find(s => s.id === leg);
+    rows.push({
+      label: DETAIL_UI.rowSide[lang],
+      report: pick.side ? DETAIL_UI.reportSides[pick.side][lang] : DETAIL_UI.sideNotOnReport[lang],
+      mine: side ? side.label[lang] : none,
+    });
+  }
+  if (term.typicalZones?.length) {
+    const labels = term.typicalZones.map(id => map.zones.find(z => z.id === id)?.label[lang]).filter(Boolean);
+    rows.push({ label: DETAIL_UI.rowZone[lang], report: labels.join(sep), mine: zones.map(z => z.label[lang]).join(sep) || none });
+  }
+  const radiationQ = map.questions.find(q => q.figure);
+  if (term.typicalRadiation?.length && radiationQ) {
+    const opt = (id: string) => radiationQ.options.find(o => o.id === id)?.label[lang];
+    const a = answers[radiationQ.id];
+    rows.push({
+      label: DETAIL_UI.rowRadiation[lang],
+      report: term.typicalRadiation.map(opt).filter(Boolean).join(sep),
+      mine: typeof a === 'string' ? opt(a) ?? none : none,
+    });
+  }
+  return rows;
+}
+
 export interface Checklist {
   description: string;
   flags: string[];
+  /** 报告上勾选的发现 */
+  imaging: string[];
   considerations: string[];
   tests: string[];
   questions: string[];
@@ -108,19 +197,25 @@ export interface Checklist {
 
 export function buildChecklist(
   map: DetailMap, leg: Leg, zones: DetailZone[], answers: DetailAnswers, flagTexts: string[], lang: Lang,
+  picks: ImagingPick[] = [], terms: Record<string, ImagingTerm> = {},
 ): Checklist {
   const cs = considerationsFor(zones);
   const uniq = (xs: string[]) => [...new Set(xs)];
   const pick = (x: LList) => x[lang];
+  const picked = picks.filter(p => terms[p.id]);
   return {
     description: buildDescription(map, leg, zones, answers, lang),
     flags: flagTexts,
+    imaging: picked.map(p => imagingLabel(terms[p.id], p, lang)),
     considerations: cs.map(c => c.name[lang]),
     tests: uniq(cs.flatMap(c => [
       ...c.clinicianTests.map(t => `${t.name[lang]}${lang === 'en' ? ': ' : '：'}${t.purpose[lang]}`),
       ...(c.imaging ? [`${DETAIL_UI.imaging[lang]}${lang === 'en' ? ': ' : '：'}${c.imaging[lang]}`] : []),
     ])),
-    questions: uniq(cs.flatMap(c => pick(c.verifyQuestions))),
+    questions: uniq([
+      ...picked.flatMap(p => pick(terms[p.id].verifyQuestions).map(q => fillTemplate(q, p, lang))),
+      ...cs.flatMap(c => pick(c.verifyQuestions)),
+    ]),
   };
 }
 
@@ -136,6 +231,7 @@ export function checklistText(c: Checklist, lang: Lang): string {
     c.description,
     '',
     ...section(DETAIL_UI.checklistFlags, c.flags),
+    ...section(DETAIL_UI.checklistImaging, c.imaging),
     ...section(DETAIL_UI.checklistConsider, c.considerations),
     ...section(DETAIL_UI.checklistTests, c.tests),
     ...section(DETAIL_UI.checklistQuestions, c.questions),

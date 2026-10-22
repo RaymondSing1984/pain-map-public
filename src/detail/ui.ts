@@ -54,7 +54,7 @@ export const DETAIL_UI = {
     ja: '選べるのは 2 か所までです。先に 1 か所削除してください。',
   },
   stepQuestions: { zh: '3. 描述（都可以跳过）', en: '3. Describe it (all optional)', ja: '3. 症状の説明（すべて省略可）' },
-  stepFlags: { zh: '4. 危险信号自查（必答）', en: '4. Warning signs (required)', ja: '4. 危険なサインの確認（必須）' },
+  stepFlags: { zh: '5. 危险信号自查（必答）', en: '5. Warning signs (required)', ja: '5. 危険なサインの確認（必須）' },
   stepFlagsHint: {
     zh: '有任何一条符合就勾选；都没有就点“以上都没有”。',
     en: 'Tick any that apply; if none do, press "None of these".',
@@ -139,6 +139,66 @@ export const DETAIL_UI = {
   afterPlan: { zh: '给的方案：', en: 'Plan given:', ja: '示された方針：' },
   copyChecklist: { zh: '复制清单', en: 'Copy checklist', ja: 'リストをコピー' },
   print: { zh: '打印', en: 'Print', ja: '印刷' },
+
+  // ---------- 影像报告（阶段 3.5） ----------
+  stepImaging: { zh: '4. 已有影像报告？（可选）', en: '4. Have an imaging report? (optional)', ja: '4. 画像検査の報告書がありますか？（任意）' },
+  stepImagingHint: {
+    zh: '勾选报告里出现的词，可以填写报告上的侧别和节段。这里不读取报告原文；没有列出的词，可以在下面的 AI 提示词里粘贴原文。',
+    en: 'Tick the terms that appear on your report and, if you like, the side and level it gives. The report itself is not read here; for terms not listed, paste the report into the AI prompt below.',
+    ja: '報告書に出てくる言葉にチェックし、必要なら左右や部位（高さ）も入力してください。報告書の原文はここでは読み取りません。一覧にない言葉は、下の AI プロンプトに原文を貼り付けてください。',
+  },
+  modality: {
+    mri: { zh: 'MRI', en: 'MRI', ja: 'MRI' },
+    xray: { zh: 'X 线', en: 'X-ray', ja: 'X 線' },
+    us: { zh: '超声', en: 'Ultrasound', ja: '超音波' },
+    ct: { zh: 'CT', en: 'CT', ja: 'CT' },
+  } as Record<'mri' | 'xray' | 'us' | 'ct', L>,
+  reportSide: { zh: '报告写的侧别', en: 'Side on the report', ja: '報告書の左右' },
+  reportSides: {
+    left: { zh: '左侧', en: 'left', ja: '左' },
+    right: { zh: '右侧', en: 'right', ja: '右' },
+    both: { zh: '双侧', en: 'both sides', ja: '両側' },
+  } as Record<'left' | 'right' | 'both', L>,
+  levelUnspecified: { zh: '报告所写节段', en: 'the reported level', ja: '報告書の高さ' },
+  sideNotOnReport: { zh: '报告未写侧别', en: 'Not stated on the report', ja: '報告書に記載なし' },
+  level: { zh: '节段（如 L4/5、C5/6）', en: 'Level (e.g. L4/5, C5/6)', ja: '高さ（例：L4/5、C5/6）' },
+  imagingTitle: { zh: '影像报告对照', en: 'Imaging report comparison', ja: '画像検査の報告書との照合' },
+  meaning: { zh: '这个词的意思', en: 'What it means', ja: 'この言葉の意味' },
+  asymptomatic: { zh: '没有症状的人中', en: 'In people without symptoms', ja: '症状のない人では' },
+  typical: { zh: '通常对应的症状', en: 'Symptoms it usually goes with', ja: 'ふつう伴う症状' },
+  grades: { zh: '分级 / 分型', en: 'Grades / types', ja: 'グレード・分類' },
+  compareTitle: { zh: '并排对照', en: 'Side by side', ja: '並べて比較' },
+  compareNote: {
+    zh: '这里只把两边并排列出，不判断是否一致；差异的原因请医生解释。',
+    en: 'This only lists both sides next to each other and does not judge whether they match; ask your doctor to explain any differences.',
+    ja: 'ここでは両方を並べるだけで、一致するかどうかは判断しません。違いの理由は医師に説明してもらってください。',
+  },
+  colReport: { zh: '报告 / 这个词通常对应', en: 'Report / what this term usually goes with', ja: '報告書・この言葉がふつう伴うもの' },
+  colMine: { zh: '我的描述', en: 'My description', ja: '私の症状' },
+  rowSide: { zh: '侧别', en: 'Side', ja: '左右' },
+  rowZone: { zh: '位置', en: 'Location', ja: '場所' },
+  rowRadiation: { zh: '放射范围', en: 'Spread', ja: '広がり' },
+  notAnswered: { zh: '未回答', en: 'Not answered', ja: '未回答' },
+  imagingAlertTitle: {
+    zh: '你勾选的报告用语需要先注意这条危险信号',
+    en: 'A term you ticked on your report goes with this warning sign',
+    ja: 'チェックした報告書の言葉は、この危険なサインに注意が必要です',
+  },
+  checklistImaging: { zh: '报告上的发现', en: 'Findings on my report', ja: '報告書の所見' },
+
+  // ---------- AI 提示词与保存（阶段 4） ----------
+  reportText: { zh: '影像报告原文（可选，只用于生成下面的提示词）', en: 'Imaging report text (optional, only used for the prompt below)', ja: '画像検査の報告書の原文（任意。下のプロンプトの作成にのみ使用）' },
+  reportPrivacy: {
+    zh: '粘贴前请删除姓名、病历号、医院等身份信息。原文只在本页使用，不会保存或上传；复制到外部 AI 工具即表示交给该服务处理。',
+    en: 'Remove your name, record number, hospital and other identifying details before pasting. The text is used on this page only and is not saved or uploaded; copying it into an outside AI tool hands it to that service.',
+    ja: '貼り付ける前に、氏名・カルテ番号・病院名など個人が特定できる情報を削除してください。原文はこのページでのみ使い、保存も送信もしません。外部の AI に貼り付けると、そのサービスに渡すことになります。',
+  },
+  saveToJournal: { zh: '保存到“我的康复”', en: 'Save to "My rehab"', ja: '「マイリハビリ」に保存' },
+  saveToJournalHint: {
+    zh: '保存位置、回答和勾选的报告用语，交接单上会显示“我的描述”。',
+    en: 'Saves the location, answers and ticked report terms; the handoff sheet will show "My description".',
+    ja: '場所・回答・チェックした報告書の言葉を保存し、引き継ぎシートに「私の症状」を表示します。',
+  },
 
   restart: { zh: '重新开始', en: 'Start over', ja: '最初から' },
   backToTriage: { zh: '返回疼痛自查', en: 'Back to pain check', ja: '痛みチェックに戻る' },

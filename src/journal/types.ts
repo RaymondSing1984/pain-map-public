@@ -3,6 +3,7 @@
 // 注意：用户数据结构里不使用 zh / en / ja 作为键，避免被 tests/i18nCheck.ts 误判为翻译对象。
 
 import type { Lang } from '../data/types';
+import type { DetailSnapshot } from '../detailHandoff';
 
 export type ISODateTime = string; // new Date().toISOString()
 export type LocalDate = string; // 'YYYY-MM-DD'，用户所在地的日历日
@@ -50,6 +51,8 @@ export interface Condition extends Base {
    * 用户记录新就诊或主动确认“已就医，医生允许继续”后解除（记录在此）
    */
   safetyClearedAt?: ISODateTime;
+  /** 从精细地图保存的位置与回答（只存 id，交接单按输出语言重新生成“我的描述”）；旧数据没有这个字段 */
+  detailSnapshots?: DetailSnapshot[];
 }
 
 export type ClinicianRole = 'orthopedics' | 'rehabMedicine' | 'physiotherapist' | 'gp' | 'sportsMedicine' | 'other';

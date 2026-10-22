@@ -8,7 +8,16 @@ import { RED_FLAG_MAP } from '../src/data/redFlags';
 import { FLAG_SHORT } from '../src/data/flagGroups';
 import { EXERCISE_MAP } from '../src/data/exercises';
 import { DETAIL_ENTRY_REGIONS, DETAIL_UI } from '../src/detail/ui';
-import { answerKeys, buildChecklist, buildDescription, checklistText, detailCitationKeys, featureMatches, orderFlags } from '../src/detail/logic';
+import {
+  answerKeys, buildChecklist, buildDescription, checklistText, comparisonRows, detailCitationKeys, featureMatches, fillTemplate,
+  imagingCitationKeys, orderFlags,
+} from '../src/detail/logic';
+import { IMAGING_MAP, IMAGING_TERMS } from '../src/data/detailImaging';
+import { buildDetailPrompt } from '../src/detail/prompt';
+import { snapshotDescription, snapshotImaging } from '../src/detail/snapshot';
+import { buildExport, parseImport } from '../src/journal/backup';
+import { emptyData, emptyMeta } from '../src/journal/store';
+import type { Condition } from '../src/journal/types';
 import { LANGS } from '../src/data/types';
 import { validateI18n } from './i18nCheck';
 
@@ -101,7 +110,7 @@ describe('精细地图：出处', () => {
   });
 
   it('出处文件里没有多余的键', () => {
-    const keys = new Set(maps.flatMap(detailCitationKeys));
+    const keys = new Set([...maps.flatMap(detailCitationKeys), ...imagingCitationKeys(IMAGING_TERMS)]);
     for (const k of Object.keys(DETAIL_EVIDENCE)) expect(keys.has(k), `${k} 未被内容使用`).toBe(true);
   });
 });
@@ -212,5 +221,99 @@ describe('精细地图：不诊断、不排序', () => {
     // “能否主动伸直膝盖”描述的是检查内容，不是让用户自己做
     for (const verb of ['自己做', '自己试', '用力推', '弯曲到', 'try it yourself', 'do it yourself', 'push your', 'bend your knee to', '自分で試', '自分でやって'])
       expect(purposes.includes(verb), verb).toBe(false);
+  });
+});
+
+describe('影像报告对照（阶段 3.5）', () => {
+  it('术语三语齐全，每条医学文字都有出处', () => {
+    expect(validateI18n(IMAGING_TERMS, 'imagingTerms')).toEqual([]);
+    for (const key of imagingCitationKeys(IMAGING_TERMS)) {
+      expect(DETAIL_EVIDENCE[key]?.length, `${key} 缺少出处`).toBeGreaterThan(0);
+      for (const c of DETAIL_EVIDENCE[key]) expect(c.support, key).not.toBe('none');
+    }
+  });
+
+  it('术语引用的危险信号、子区域、放射选项都存在于对应地图', () => {
+    for (const term of IMAGING_TERMS) {
+      const m = DETAIL_MAPS[term.map];
+      if (term.alertFlag) expect(RED_FLAG_MAP[term.alertFlag], term.id).toBeDefined();
+      for (const z of term.typicalZones ?? []) expect(m.zones.some(x => x.id === z), `${term.id} → ${z}`).toBe(true);
+      const q = m.questions.find(x => x.figure);
+      for (const r of term.typicalRadiation ?? []) expect(q?.options.some(o => o.id === r), `${term.id} → ${r}`).toBe(true);
+      expect(term.meaning || term.alertFlag, `${term.id} 需要解释或危险提示`).toBeTruthy();
+    }
+    for (const m of maps) expect(IMAGING_TERMS.some(x => x.map === m.id), m.id).toBe(true);
+  });
+
+  it('已发布的影像术语 id 仍然存在（会写进用户数据）', () => {
+    for (const id of ['kMeniscusTear', 'kCollateral', 'kOsteoarthritis', 'kBakersCyst', 'kPatellarTendonTear',
+      'lbDiscHerniation', 'lbDegeneration', 'lbAnnularTear', 'lbFacetArthritis', 'lbStenosis', 'lbSpondylolisthesis',
+      'lbCompressionFracture', 'lbCaudaCompression', 'nDegeneration', 'nDiscHerniation', 'nForaminalStenosis', 'nCordCompression'])
+      expect(IMAGING_MAP[id], id).toBeDefined();
+  });
+
+  it('问题模板的占位符都能被替换，没写侧别和节段时也通顺', () => {
+    for (const term of IMAGING_TERMS)
+      for (const lang of LANGS)
+        for (const q of term.verifyQuestions[lang]) {
+          expect(fillTemplate(q, { id: term.id, side: 'left', level: 'L4/5' }, lang)).not.toMatch(/[{}]/);
+          expect(fillTemplate(q, { id: term.id }, lang)).not.toMatch(/[{}]|\s{2}/);
+        }
+    expect(fillTemplate('报告上{level}{side}的椎间盘突出', { id: 'x', side: 'left', level: 'L4/5' }, 'zh')).toBe('报告上L4/5左侧的椎间盘突出');
+  });
+
+  it('并排对照只列出两边，不输出“一致 / 不一致”的结论', () => {
+    const zones = LOW_BACK_MAP.zones.filter(z => z.id === 'lbButtock');
+    for (const lang of LANGS) {
+      const rows = comparisonRows(IMAGING_MAP.lbDiscHerniation, { id: 'lbDiscHerniation', side: 'left' }, LOW_BACK_MAP, 'right', zones, { radiation: 'foot' }, lang);
+      expect(rows.map(r => r.label)).toHaveLength(3);
+      const txt = JSON.stringify(rows);
+      for (const w of ['一致', '不符', '对得上', 'match', 'consistent', '一致し', '合って']) expect(txt.includes(w), w).toBe(false);
+    }
+  });
+
+  it('勾选的报告用语进入核实清单，问题已替换侧别和节段', () => {
+    const zones = LOW_BACK_MAP.zones.filter(z => z.id === 'lbButtock');
+    const c = buildChecklist(LOW_BACK_MAP, 'left', zones, {}, [], 'zh', [{ id: 'lbDiscHerniation', side: 'left', level: 'L5/S1' }], IMAGING_MAP);
+    expect(c.imaging).toEqual(['椎间盘突出 / 膨出 / 脱出（L5/S1，左侧）']);
+    expect(c.questions[0]).toContain('L5/S1左侧');
+    expect(checklistText(c, 'zh')).toContain('报告上的发现');
+  });
+});
+
+describe('AI 提示词与保存到康复日志（阶段 4）', () => {
+  it('提示词包含描述、报告原文，并要求不下诊断', () => {
+    for (const lang of LANGS) {
+      const p = buildDetailPrompt({ lang, description: 'DESC', flags: [], considerations: ['A'], imaging: ['IMG'], reportText: 'REPORT TEXT' });
+      expect(p).toContain('DESC');
+      expect(p).toContain('REPORT TEXT');
+      expect(p).toContain('IMG');
+    }
+    expect(buildDetailPrompt({ lang: 'zh', description: 'd', flags: [], considerations: [], imaging: [], reportText: ' ' })).toContain('（未提供）');
+    expect(buildDetailPrompt({ lang: 'zh', description: 'd', flags: [], considerations: [], imaging: [], reportText: '' })).toContain('不要给出诊断');
+  });
+
+  const snap = {
+    id: 's1', at: '2026-10-22T05:00:00.000Z', map: 'lowBack', side: 'left', zoneIds: ['lbButtock'],
+    answers: { radiation: 'foot' }, imaging: [{ id: 'lbDiscHerniation', side: 'left' as const, level: 'L5/S1' }],
+  };
+
+  it('保存的结果按任意语言重新生成描述', () => {
+    expect(snapshotDescription(snap, 'zh')).toBe(buildDescription(LOW_BACK_MAP, 'left', LOW_BACK_MAP.zones.filter(z => z.id === 'lbButtock'), { radiation: 'foot' }, 'zh'));
+    expect(snapshotDescription(snap, 'en')).toContain('Lower back, left side');
+    expect(snapshotImaging(snap, 'ja')[0]).toContain('L5/S1');
+    expect(snapshotDescription({ ...snap, map: 'gone' }, 'zh')).toBeUndefined();
+  });
+
+  it('带 detailSnapshots 的备份可以正常导入，旧备份也不受影响', () => {
+    const at = '2026-10-22T05:00:00.000Z';
+    const cond: Condition = {
+      id: 'c1', createdAt: at, updatedAt: at, title: { text: '腰痛' }, regionIds: ['lowerBack'], status: 'active', detailSnapshots: [snap],
+    };
+    const withSnap = parseImport(JSON.stringify(buildExport({ ...emptyData(), conditions: [cond] }, emptyMeta(), at, 'test')));
+    expect(withSnap.ok).toBe(true);
+    if (withSnap.ok) expect(withSnap.data.conditions[0].detailSnapshots?.[0].zoneIds).toEqual(['lbButtock']);
+    const { detailSnapshots: _drop, ...old } = cond;
+    expect(parseImport(JSON.stringify(buildExport({ ...emptyData(), conditions: [old] }, emptyMeta(), at, 'test'))).ok).toBe(true);
   });
 });

@@ -1,0 +1,422 @@
+// 影像报告术语（阶段 3.5，设计文档 4.4）。用户勾选报告里出现的词，页面给出解释、无症状人群中的常见程度
+// 和“通常对应的症状 / 你的描述”并排对照；系统不判断两者是否一致，也不在应用内解读报告原文。
+// 每条医学文字的出处在 detailEvidence.ts（键见 src/detail/logic.ts 的 imagingCitationKeys）。
+import type { ImagingTerm } from './types';
+
+export const IMAGING_TERMS: ImagingTerm[] = [
+  // ================= 膝部 =================
+  {
+    id: 'kMeniscusTear',
+    map: 'knee',
+    modality: ['mri'],
+    name: { zh: '半月板撕裂', en: 'Meniscus tear', ja: '半月板損傷（断裂）' },
+    meaning: {
+      zh: '半月板是股骨和胫骨之间两块楔形的纤维软骨垫，起减震作用；可因急性外伤撕裂，也可随时间退变撕裂',
+      en: 'The menisci are two wedge-shaped pieces of fibrocartilage acting as shock absorbers between the femur and tibia; they can tear from acute trauma or from degenerative changes over time',
+      ja: '半月板は太ももの骨とすねの骨の間にある 2 枚のくさび形の線維軟骨で、クッションの役割をする。急なけがでも、時間をかけた変性でも裂けることがある',
+    },
+    typical: {
+      zh: '疼痛、僵硬肿胀、卡住或交锁、打软腿、活动范围受限',
+      en: 'Pain, stiffness and swelling, catching or locking, the knee giving way, and limited range of motion',
+      ja: '痛み、こわばりと腫れ、引っかかり・ロック、膝崩れ、動かせる範囲の制限',
+    },
+    grades: [
+      {
+        label: { zh: '外侧 1/3（“红区”）', en: 'Outer third ("red" zone)', ja: '外側 1/3（「赤い領域」）' },
+        meaning: {
+          zh: '血供丰富，撕裂可能自行愈合或常可手术修复',
+          en: 'Rich blood supply; a tear here may heal on its own or can often be repaired',
+          ja: '血流が豊富で、自然に治ることや手術で修復できることが多い',
+        },
+      },
+      {
+        label: { zh: '内侧 2/3（“白区”）', en: 'Inner two-thirds ("white" zone)', ja: '内側 2/3（「白い領域」）' },
+        meaning: {
+          zh: '血供少，撕裂无法自行愈合',
+          en: 'Lacks a significant blood supply; tears here cannot heal on their own',
+          ja: '血流が乏しく、裂けた部分は自然には治らない',
+        },
+      },
+    ],
+    typicalZones: ['kneeMedialLine', 'kneeLateralLine'],
+    verifyQuestions: {
+      zh: ['报告上{side}半月板的撕裂，和我现在的症状对得上吗？', '撕裂在红区还是白区？这会影响处理方式吗？'],
+      en: ['Does the {side} meniscus tear on my report match my current symptoms?', 'Is the tear in the red or white zone, and does that change the treatment?'],
+      ja: ['報告書の{side}半月板の損傷は、今の症状と合っていますか？', '損傷は赤い領域と白い領域のどちらですか？治療方針は変わりますか？'],
+    },
+  },
+  {
+    id: 'kCollateral',
+    map: 'knee',
+    modality: ['mri'],
+    name: { zh: '侧副韧带损伤（MCL / LCL）', en: 'Collateral ligament injury (MCL / LCL)', ja: '側副靱帯損傷（MCL／LCL）' },
+    meaning: {
+      zh: '膝关节两侧的韧带被拉伸或撕裂：内侧副韧带（MCL）在内侧，外侧副韧带（LCL）在外侧',
+      en: 'Stretching or tearing of the ligaments on the sides of the knee: the MCL on the inner side and the LCL on the outer side',
+      ja: '膝の両側の靱帯が伸びたり裂けたりした状態。内側側副靱帯（MCL）は内側、外側側副靱帯（LCL）は外側',
+    },
+    grades: [
+      {
+        label: { zh: '1 级', en: 'Grade 1', ja: 'グレード 1' },
+        meaning: { zh: '轻度损伤，韧带被轻微拉伸，仍能维持膝关节稳定', en: 'Mildly damaged and slightly stretched, but still helps keep the knee stable', ja: '軽い損傷で少し伸びているが、膝の安定は保たれている' },
+      },
+      {
+        label: { zh: '2 级', en: 'Grade 2', ja: 'グレード 2' },
+        meaning: { zh: '韧带被拉伸到松弛，常称为部分撕裂', en: 'Stretched to the point of becoming loose; often called a partial tear', ja: '緩むほど伸びた状態で、部分断裂と呼ばれることが多い' },
+      },
+      {
+        label: { zh: '3 级', en: 'Grade 3', ja: 'グレード 3' },
+        meaning: { zh: '完全撕裂，膝关节不稳定', en: 'A complete tear; the knee joint is unstable', ja: '完全断裂で、膝が不安定' },
+      },
+    ],
+    typicalZones: ['kneeMedialLine', 'kneeLateralLine'],
+    verifyQuestions: {
+      zh: ['报告上{side}的侧副韧带损伤是几级？膝关节稳定吗？', '需要佩戴铰链式护具吗？'],
+      en: ['What grade is the {side} collateral ligament injury, and is my knee stable?', 'Do I need a hinged knee brace?'],
+      ja: ['報告書の{side}側副靱帯損傷はグレードいくつですか？膝は安定していますか？', 'ヒンジ付き装具は必要ですか？'],
+    },
+  },
+  {
+    id: 'kOsteoarthritis',
+    map: 'knee',
+    modality: ['xray'],
+    name: { zh: '关节间隙变窄 / 骨刺（骨关节炎改变）', en: 'Joint space narrowing / bone spurs (osteoarthritis changes)', ja: '関節のすき間の狭まり・骨棘（変形性関節症の変化）' },
+    meaning: {
+      zh: '骨关节炎的 X 线可见关节间隙变窄、骨质改变和骨刺（骨赘）；NICE 指南不建议常规用影像诊断骨关节炎',
+      en: 'X-rays of an arthritic knee may show joint space narrowing, bone changes and bone spurs (osteophytes); NICE advises against routinely using imaging to diagnose osteoarthritis',
+      ja: '変形性関節症の X 線では、関節のすき間の狭まり・骨の変化・骨棘が見られることがある。NICE は変形性関節症の診断に画像をルーチンで使わないよう勧めている',
+    },
+    typical: {
+      zh: '疼痛通常逐渐出现、随时间加重',
+      en: 'The pain usually develops slowly and worsens over time',
+      ja: '痛みはたいてい徐々に出て、時間とともに強くなる',
+    },
+    typicalZones: ['kneeMedialLine', 'kneeDiffuse'],
+    verifyQuestions: {
+      zh: ['片子上的骨关节炎改变，和我现在的疼痛有关吗？', '按我的情况，运动治疗和体重管理怎么安排？'],
+      en: ['Are the osteoarthritis changes on my X-ray related to my current pain?', 'How should exercise and weight management be arranged for me?'],
+      ja: ['X 線の変形性関節症の変化は、今の痛みと関係していますか？', '私の場合、運動療法と体重管理をどう進めればよいですか？'],
+    },
+  },
+  {
+    id: 'kBakersCyst',
+    map: 'knee',
+    modality: ['us', 'mri'],
+    name: { zh: '腘窝囊肿（Baker 囊肿）', en: "Baker's cyst (popliteal cyst)", ja: 'ベーカー嚢腫（膝窩嚢腫）' },
+    meaning: {
+      zh: '膝盖后方的积液包块；成人多由其他膝关节问题（如损伤、骨关节炎）引起',
+      en: 'A fluid-filled lump at the back of the knee; in adults it usually follows another condition that damages the knee, such as an injury or osteoarthritis',
+      ja: '膝の裏の液体のたまったしこり。成人ではけがや変形性関節症など他の膝の病気に続いて起こることが多い',
+    },
+    typical: {
+      zh: '膝后柔软包块，可伴膝痛、发紧、屈膝困难，走路后可能加重',
+      en: 'A soft lump behind the knee, sometimes with knee pain, tightness and difficulty bending; symptoms may be worse after walking',
+      ja: '膝の裏の柔らかいしこりで、膝の痛み・張り・曲げにくさを伴うことがあり、歩いた後に悪化することがある',
+    },
+    typicalZones: ['kneePopliteal'],
+    verifyQuestions: {
+      zh: ['引起囊肿的膝关节问题是什么？需要先处理它吗？'],
+      en: ['What knee problem is causing the cyst, and should that be treated first?'],
+      ja: ['嚢腫の原因となっている膝の問題は何ですか？先にそれを治療すべきですか？'],
+    },
+  },
+  {
+    id: 'kPatellarTendonTear',
+    map: 'knee',
+    modality: ['xray', 'mri'],
+    name: { zh: '髌腱撕裂', en: 'Patellar tendon tear', ja: '膝蓋腱断裂' },
+    meaning: {
+      zh: '连接膝盖骨下缘和胫骨上端的髌腱撕裂',
+      en: 'A tear of the patellar tendon, which attaches the bottom of the kneecap to the top of the shinbone',
+      ja: 'お皿の下端とすねの骨の上端をつなぐ膝蓋腱の断裂',
+    },
+    grades: [
+      {
+        label: { zh: '部分撕裂', en: 'Partial tear', ja: '部分断裂' },
+        meaning: { zh: '肌腱没有完全断开', en: 'The tendon is not completely disrupted', ja: '腱は完全には切れていない' },
+      },
+      {
+        label: { zh: '完全撕裂', en: 'Complete tear', ja: '完全断裂' },
+        meaning: { zh: '肌腱与膝盖骨分离，无法伸直膝盖', en: 'The tendon is separated from the kneecap and the knee cannot be straightened', ja: '腱がお皿から離れ、膝を伸ばせない' },
+      },
+    ],
+    typicalZones: ['kneeInfrapatellar'],
+    verifyQuestions: {
+      zh: ['报告上是部分撕裂还是完全撕裂？需要手术吗，多快需要做？'],
+      en: ['Is it a partial or complete tear, and if surgery is needed, how soon?'],
+      ja: ['部分断裂ですか、完全断裂ですか？手術が必要なら、いつまでに行うべきですか？'],
+    },
+  },
+
+  // ================= 腰部 =================
+  {
+    id: 'lbDiscHerniation',
+    map: 'lowBack',
+    modality: ['mri'],
+    name: { zh: '椎间盘突出 / 膨出 / 脱出', en: 'Disc herniation / bulge / extrusion', ja: '椎間板ヘルニア・膨隆・脱出' },
+    meaning: {
+      zh: '椎间盘中央的胶状髓核突破外层纤维环；压迫神经时会引起疼痛',
+      en: 'The soft, jelly-like centre of the disc pushes through the tough outer ring; it is painful if it presses on nerves',
+      ja: '椎間板の中心のゼリー状の部分が外側の丈夫な輪を押し出す状態。神経を圧迫すると痛む',
+    },
+    asymptomatic: {
+      zh: '并非所有椎间盘突出都会引起症状，很多人一辈子都不知道自己有椎间盘突出',
+      en: 'Not all slipped discs cause symptoms; many people will never know they have slipped a disc',
+      ja: '椎間板ヘルニアがすべて症状を起こすわけではなく、気づかないまま過ごす人も多い',
+    },
+    typical: {
+      zh: '坐骨神经痛：从臀部沿一侧腿后方往下的锐痛或放射痛；腿或脚麻木、刺痛、无力',
+      en: 'Sciatica: a sharp, often shooting pain from the buttock down the back of one leg; numbness, tingling or weakness in the leg or foot',
+      ja: '坐骨神経痛：お尻から片脚の裏側に走る鋭い痛み。脚や足のしびれ・ピリピリ感・脱力',
+    },
+    typicalZones: ['lbParaspinal', 'lbButtock'],
+    typicalRadiation: ['thigh', 'belowKnee', 'foot'],
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}{side}的椎间盘突出，和我的腿部症状对得上吗？', '这个突出需要处理吗，还是可能和症状无关？'],
+      en: ['Does the {side} disc herniation at {level} match my leg symptoms?', 'Does this herniation need treatment, or might it be unrelated to my symptoms?'],
+      ja: ['報告書の{level}{side}の椎間板ヘルニアは、脚の症状と合っていますか？', 'このヘルニアは治療が必要ですか、それとも症状と関係ない可能性がありますか？'],
+    },
+  },
+  {
+    id: 'lbDegeneration',
+    map: 'lowBack',
+    modality: ['xray', 'mri'],
+    name: { zh: '退行性改变 / 椎间盘退变', en: 'Degenerative changes / disc degeneration', ja: '変性・椎間板の変性' },
+    meaning: {
+      zh: '随年龄增长出现的脊柱退变，可从 30 多岁甚至更早开始',
+      en: 'Ageing causes degenerative changes in the spine, which can start in our 30s or even younger',
+      ja: '加齢による背骨の変化で、30 代、あるいはもっと早くから始まることがある',
+    },
+    asymptomatic: {
+      zh: '50 岁时多达 95% 的人脊柱有一定退变；这些改变并不妨碍大多数人正常、基本无痛地生活',
+      en: 'By age 50, up to 95% of people have some wear and tear in the spine; these changes do not keep most people from leading productive, generally pain-free lives',
+      ja: '50 歳までに最大 95% の人に背骨の加齢変化がある。多くの人はこの変化があっても、ほぼ痛みなく普通に生活している',
+    },
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上的退变改变和我现在的症状有关系吗，还是只是常见的老化？'],
+      en: ['Are the degenerative changes on my report related to my current symptoms, or just common ageing?'],
+      ja: ['報告書の変性は今の症状と関係していますか、それとも一般的な老化ですか？'],
+    },
+  },
+  {
+    id: 'lbAnnularTear',
+    map: 'lowBack',
+    modality: ['mri'],
+    name: { zh: '纤维环撕裂（高信号区）', en: 'Annular tear (high-intensity zone)', ja: '線維輪断裂（高信号域）' },
+    meaning: {
+      zh: '椎间盘外层（纤维环）的小撕裂，有时随年龄出现',
+      en: 'Small tears in the outer part of the disc (the annulus), which sometimes occur with ageing',
+      ja: '椎間板の外側（線維輪）の小さな裂け目で、加齢とともに生じることがある',
+    },
+    asymptomatic: {
+      zh: '有些人有纤维环撕裂却完全不痛，有些人则疼痛持续数周、数月甚至更久',
+      en: 'Some people with disc tears have no pain at all; others have pain that lasts weeks, months or longer',
+      ja: '線維輪断裂があってもまったく痛まない人もいれば、数週間〜数か月以上痛みが続く人もいる',
+    },
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}的纤维环撕裂，和我的疼痛有关吗？'],
+      en: ['Is the annular tear at {level} related to my pain?'],
+      ja: ['報告書の{level}の線維輪断裂は、私の痛みと関係していますか？'],
+    },
+  },
+  {
+    id: 'lbFacetArthritis',
+    map: 'lowBack',
+    modality: ['xray', 'mri', 'ct'],
+    name: { zh: '小关节退变 / 关节炎', en: 'Facet joint degeneration / arthritis', ja: '椎間関節の変性・関節炎' },
+    meaning: {
+      zh: '椎间盘磨损变薄后，脊柱后方各椎骨之间的小关节（小关节）相互摩擦，可引起疼痛和僵硬',
+      en: 'As discs wear and shrink, the small facet joints between each vertebra at the back of the spine can rub against one another, causing pain and stiffness',
+      ja: '椎間板がすり減って薄くなると、背骨の後ろ側で椎骨どうしをつなぐ小さな椎間関節がこすれ合い、痛みやこわばりが出ることがある',
+    },
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}的小关节退变，和我的疼痛位置对得上吗？'],
+      en: ['Does the facet joint degeneration at {level} match where I feel pain?'],
+      ja: ['報告書の{level}の椎間関節の変性は、痛む場所と合っていますか？'],
+    },
+  },
+  {
+    id: 'lbStenosis',
+    map: 'lowBack',
+    modality: ['mri', 'ct'],
+    name: { zh: '椎管狭窄 / 侧隐窝狭窄 / 椎间孔狭窄', en: 'Spinal canal / lateral recess / foraminal stenosis', ja: '脊柱管狭窄・外側陥凹狭窄・椎間孔狭窄' },
+    meaning: {
+      zh: '脊柱磨损使椎管内空间变小，空间太紧时神经可能受压',
+      en: 'Wear and tear can make the space inside the spinal canal smaller; when it gets too tight the nerves can be squeezed',
+      ja: '背骨のすり減りで脊柱管の中のすき間が狭くなり、狭くなりすぎると神経が圧迫されることがある',
+    },
+    typical: {
+      zh: '前倾或坐下时好些，站直或走路时加重；臀部或腿部麻木、刺痛',
+      en: 'Often better leaning forward or sitting, worse standing straight or walking; numbness or tingling in the buttocks or legs',
+      ja: '前かがみや座ると楽になり、まっすぐ立つ・歩くと悪化する。お尻や脚のしびれ・ピリピリ感',
+    },
+    typicalZones: ['lbMidline', 'lbDiffuse'],
+    typicalRadiation: ['buttock', 'thigh', 'belowKnee', 'foot'],
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}的狭窄，和我走路时的腿部症状对得上吗？'],
+      en: ['Does the stenosis at {level} match my leg symptoms when walking?'],
+      ja: ['報告書の{level}の狭窄は、歩く時の脚の症状と合っていますか？'],
+    },
+  },
+  {
+    id: 'lbSpondylolisthesis',
+    map: 'lowBack',
+    modality: ['xray'],
+    name: { zh: '腰椎滑脱', en: 'Spondylolisthesis', ja: '腰椎すべり症' },
+    meaning: {
+      zh: '一节椎骨向前滑移',
+      en: 'One of the bones of the spine (a vertebra) slips forward',
+      ja: '背骨の骨（椎骨）の 1 つが前にずれる',
+    },
+    asymptomatic: {
+      zh: '腰椎滑脱不一定引起症状',
+      en: 'Spondylolisthesis does not always cause symptoms',
+      ja: '腰椎すべり症が必ず症状を起こすとは限らない',
+    },
+    typical: {
+      zh: '下腰痛，站立或行走时常加重，坐下或前倾缓解；可扩散到臀部或大腿',
+      en: 'Lower back pain, often worse standing or walking and relieved by sitting or bending forward; may spread to the bottom or thighs',
+      ja: '腰の下の方の痛みで、立つ・歩くと悪化し、座る・前かがみで和らぐ。お尻や太ももに広がることがある',
+    },
+    typicalZones: ['lbMidline'],
+    typicalRadiation: ['buttock', 'thigh'],
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}的滑脱，和我的症状对得上吗？需要限制哪些活动？'],
+      en: ['Does the slip at {level} match my symptoms, and which activities should I limit?'],
+      ja: ['報告書の{level}のすべりは症状と合っていますか？どの活動を控えるべきですか？'],
+    },
+  },
+  {
+    id: 'lbCompressionFracture',
+    map: 'lowBack',
+    modality: ['xray', 'mri', 'ct'],
+    name: { zh: '椎体压缩性骨折', en: 'Vertebral compression fracture', ja: '椎体圧迫骨折' },
+    meaning: {
+      zh: '老年人腰背痛的常见原因；骨质疏松时轻微外伤也可能导致',
+      en: 'A common cause of back pain in older people; with osteoporosis, minor trauma can cause it',
+      ja: '高齢者の腰背部痛のよくある原因。骨粗しょう症があると軽いけがでも起こりうる',
+    },
+    alertFlag: 'fragility',
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}的骨折是新发的还是陈旧的？需要做骨密度检查吗？'],
+      en: ['Is the fracture at {level} new or old, and should my bone density be checked?'],
+      ja: ['報告書の{level}の骨折は新しいものですか、古いものですか？骨密度を調べる必要はありますか？'],
+    },
+  },
+  {
+    id: 'lbCaudaCompression',
+    map: 'lowBack',
+    modality: ['mri'],
+    name: { zh: '马尾受压', en: 'Cauda equina compression', ja: '馬尾の圧迫' },
+    meaning: {
+      zh: '急性马尾综合征少见，但属于需要立即治疗的急症',
+      en: 'Acute cauda equina syndrome is rare but is a medical emergency that needs prompt treatment',
+      ja: '急性の馬尾症候群はまれだが、すぐに治療が必要な緊急事態',
+    },
+    alertFlag: 'caudaEquina',
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告提到马尾受压：我需要立即去急诊吗？'],
+      en: ['My report mentions cauda equina compression: do I need to go to the emergency department now?'],
+      ja: ['報告書に馬尾の圧迫とあります。すぐに救急を受診すべきですか？'],
+    },
+  },
+
+  // ================= 颈部 =================
+  {
+    id: 'nDegeneration',
+    map: 'neck',
+    modality: ['xray', 'mri'],
+    name: { zh: '颈椎退行性改变 / 骨赘（颈椎病改变）', en: 'Cervical degenerative changes / bone spurs (spondylosis)', ja: '頸椎の変性・骨棘（頸椎症の変化）' },
+    meaning: {
+      zh: '椎间盘的退行性改变常被称为关节炎或颈椎病，是正常老化的一部分',
+      en: 'Degenerative changes in the discs are often called arthritis or spondylosis, and are a normal part of ageing',
+      ja: '椎間板の変性は関節炎や頸椎症と呼ばれることが多く、加齢の一部',
+    },
+    asymptomatic: {
+      zh: '很多人有颈椎退变却没有任何症状；中老年人近半数有椎间盘磨损和神经受压却不痛',
+      en: 'Many people with spondylosis have no symptoms; nearly half of middle-aged and older people have worn discs and pinched nerves without pain',
+      ja: '頸椎症があっても症状のない人は多い。中高年の約半数は椎間板のすり減りや神経の圧迫があっても痛まない',
+    },
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上的颈椎退变和我的症状有关系吗，还是只是常见的老化？'],
+      en: ['Are the degenerative changes on my report related to my symptoms, or just common ageing?'],
+      ja: ['報告書の頸椎の変性は症状と関係していますか、それとも一般的な老化ですか？'],
+    },
+  },
+  {
+    id: 'nDiscHerniation',
+    map: 'neck',
+    modality: ['mri'],
+    name: { zh: '颈椎间盘突出 / 膨出', en: 'Cervical disc herniation / bulge', ja: '頸椎椎間板ヘルニア・膨隆' },
+    meaning: {
+      zh: '突出的椎间盘向椎管方向膨出，压迫敏感的神经根，引起该神经支配区域的疼痛和无力',
+      en: 'A herniated disc bulging towards the spinal canal presses on the sensitive nerve root, causing pain and weakness in the area the nerve supplies',
+      ja: 'ヘルニアになった椎間板が脊柱管の方へ膨らみ、敏感な神経根を圧迫して、その神経が受け持つ範囲に痛みや脱力を起こす',
+    },
+    asymptomatic: {
+      zh: '中老年人近半数有椎间盘磨损和神经受压却没有疼痛',
+      en: 'Nearly half of middle-aged and older people have worn discs and pinched nerves that do not cause pain',
+      ja: '中高年の約半数は椎間板のすり減りや神経の圧迫があっても痛みがない',
+    },
+    typical: {
+      zh: '疼痛从颈部沿受损神经支配的区域往手臂下传；手指或手刺痛',
+      en: 'Pain from the neck travelling down the arm in the area served by the affected nerve; tingling in the fingers or hand',
+      ja: '首から、影響を受けた神経が受け持つ範囲に沿って腕に下りる痛み。指や手のピリピリ感',
+    },
+    typicalZones: ['neckUpperTrap'],
+    typicalRadiation: ['upperArm', 'forearm', 'fingers'],
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}{side}的椎间盘突出，和我手臂症状的范围对得上吗？'],
+      en: ['Does the {side} disc herniation at {level} match where my arm symptoms are?'],
+      ja: ['報告書の{level}{side}の椎間板ヘルニアは、腕の症状の範囲と合っていますか？'],
+    },
+  },
+  {
+    id: 'nForaminalStenosis',
+    map: 'neck',
+    modality: ['xray', 'ct', 'mri'],
+    name: { zh: '椎间孔狭窄', en: 'Foraminal narrowing', ja: '椎間孔狭窄' },
+    meaning: {
+      zh: '神经根从脊髓分出后，经椎骨侧方的开口（椎间孔）穿出；X 线可显示椎间孔是否变窄',
+      en: 'Nerve roots branch out from the spinal cord through openings (foramen) in the sides of the vertebrae; an X-ray can show whether the foramen are narrowed',
+      ja: '神経根は脊髄から分かれ、椎骨の横の開口部（椎間孔）を通って出ていく。X 線で椎間孔が狭くなっているかがわかる',
+    },
+    typicalRadiation: ['upperArm', 'forearm', 'fingers'],
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}{side}的椎间孔狭窄，和我手臂症状的一侧对得上吗？'],
+      en: ['Does the {side} foraminal narrowing at {level} match the side of my arm symptoms?'],
+      ja: ['報告書の{level}{side}の椎間孔狭窄は、腕の症状の側と合っていますか？'],
+    },
+  },
+  {
+    id: 'nCordCompression',
+    map: 'neck',
+    modality: ['mri'],
+    name: { zh: '脊髓受压 / 脊髓信号改变', en: 'Spinal cord compression / cord signal change', ja: '脊髄の圧迫・脊髄の信号変化' },
+    meaning: {
+      zh: '颈部脊髓因退行性改变受压，称为脊髓型颈椎病；MRI 可显示脊髓受压',
+      en: 'Compression of the spinal cord in the neck from wear-and-tear changes is called cervical spondylotic myelopathy; MRI can show cord compression',
+      ja: '加齢変化で首の脊髄が圧迫される状態を頸椎症性脊髄症と呼ぶ。MRI で脊髄の圧迫がわかる',
+    },
+    alertFlag: 'neuroDeficit',
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告提到{level}脊髓受压：需要多快见脊柱专科医生？', '我的手部和走路情况需要做哪些检查？'],
+      en: ['My report mentions cord compression at {level}: how soon should I see a spine specialist?', 'What checks do my hands and walking need?'],
+      ja: ['報告書に{level}の脊髄の圧迫とあります。どのくらい早く脊椎の専門医にかかるべきですか？', '手や歩き方についてどんな検査が必要ですか？'],
+    },
+  },
+];
+
+export const IMAGING_MAP = Object.fromEntries(IMAGING_TERMS.map(t => [t.id, t])) as Record<string, ImagingTerm>;

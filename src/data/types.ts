@@ -244,3 +244,28 @@ export interface DetailMap {
   seeDoctor: LList;
   guidance: GuidanceGroupId;
 }
+
+/** 影像报告术语（设计文档 4.4）：内容按术语固定，不随用户输入变化；id 会写进用户数据，永久冻结 */
+export interface ImagingTerm {
+  id: string;
+  map: DetailMapId;
+  modality: ('mri' | 'xray' | 'us' | 'ct')[];
+  name: L;
+  /** 这个词是什么意思；仅作危险提示的术语可省略 */
+  meaning?: L;
+  /** 无症状人群中的常见程度，必须有出处 */
+  asymptomatic?: L;
+  /** 通常对应的症状 */
+  typical?: L;
+  /** 分级或分型的含义（只解释，不据此给建议） */
+  grades?: { label: L; meaning: L }[];
+  /** 并排对照：通常对应的子区域与放射范围（选项 id） */
+  typicalZones?: string[];
+  typicalRadiation?: string[];
+  /** 报告出现这个词时置顶的危险信号（复用 redFlags.ts 的文字与出处） */
+  alertFlag?: string;
+  /** 报告是否常写节段（如 L4/5），决定是否显示节段输入框 */
+  hasLevel?: boolean;
+  /** 问题模板：{side}、{level} 由用户勾选或填写的内容替换 */
+  verifyQuestions: LList;
+}

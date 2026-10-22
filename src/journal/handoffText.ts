@@ -1,6 +1,7 @@
 // 交接单的纯文本版本（复制粘贴到微信 / LINE / 邮件）。输出语言独立于界面语言；
 // 用户自由文本不翻译，原样输出并标注“患者原文”。只放事实，不放本应用的任何结论。
 import { EXERCISE_MAP } from '../data/exercises';
+import { snapshotDescription, snapshotImaging } from '../detail/snapshot';
 import { FLAG_SHORT } from '../data/flagGroups';
 import { REGION_MAP } from '../data/regions';
 import { UI } from '../data/ui';
@@ -37,6 +38,14 @@ export function handoffText(h: HandoffData, condition: Condition, profile: Profi
   if (profile?.allergies) L.push(`${tt(J.hAllergies)}${c}${original(profile.allergies, lang)}`);
   const regions = condition.regionIds.filter(r => REGION_MAP[r]).map(r => tt(REGION_MAP[r].label));
   L.push(`${tt(J.hProblem)}${c}${original(condition.title, lang)}${regions.length ? ` · ${regions.join(tt(J.sep))}` : ''}`);
+  // 精细地图：只显示最近一次保存的结果，按交接单语言重新生成
+  const snap = condition.detailSnapshots?.at(-1);
+  const snapText = snap && snapshotDescription(snap, lang);
+  if (snap && snapText) {
+    L.push(`${tt(J.hDetail)}${c}${snapText}${paren(snap.at.slice(0, 10), lang)}`);
+    const imaging = snapshotImaging(snap, lang);
+    if (imaging.length) L.push(`${tt(J.hDetailImaging)}${c}${imaging.join(tt(J.sep))}`);
+  }
 
   sec(J.hTimeline);
   if (!h.visits.length) none();

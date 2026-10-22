@@ -15,10 +15,15 @@ import { CitedParagraph, CiteMarks, EvidenceList, numberCitations, useEvidencePa
 import { FlagAlert, topLevel } from '../components/FlagAlert';
 import { ExerciseItem } from '../components/Results';
 import { GuidanceCard } from '../triage/TriageFlow';
+import { PromptPanel } from '../components/PromptPanel';
+import { IMAGING_MAP, IMAGING_TERMS } from '../data/detailImaging';
+import { setPendingDetail } from '../detailHandoff';
+import { buildDetailPrompt } from './prompt';
 import { navigate, routeHash } from '../route';
 import { DETAIL_UI } from './ui';
 import {
-  answerKeys, buildChecklist, orderFlags, checklistText, considerationKey, considerationsFor, featureKey, featureMatches,
+  answerKeys, buildChecklist, orderFlags, cleanAnswers, comparisonRows, fillTemplate, imagingGradeKey, imagingKey, imagingLabel, newId,
+  type ImagingPick, type ReportSide, checklistText, considerationKey, considerationsFor, featureKey, featureMatches,
   mapSeeDoctorKey, zoneKey, zoneNotHereKey, zoneSeeDoctorKey, type DetailAnswers, type Leg,
 } from './logic';
 
@@ -55,6 +60,7 @@ function DetailFlow({ map }: { map: DetailMap }) {
   const [view, setView] = useState(map.views[0].id);
   const [zones, setZones] = useState<string[]>([]);
   const [answers, setAnswers] = useState<DetailAnswers>({});
+  const [picks, setPicks] = useState<ImagingPick[]>([]);
   const [checked, setChecked] = useState<string[]>([]);
   const [none, setNone] = useState(false);
   const [showResults, setShowResults] = useState(false);
@@ -112,7 +118,7 @@ function DetailFlow({ map }: { map: DetailMap }) {
   }, [showResults]);
 
   const restart = () => {
-    setLeg(undefined); setView(map.views[0].id); setZones([]); setAnswers({});
+    setLeg(undefined); setView(map.views[0].id); setZones([]); setAnswers({}); setPicks([]);
     setChecked([]); setNone(false); setShowResults(false); setShowGated(false); setNotice(undefined);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -211,6 +217,8 @@ function DetailFlow({ map }: { map: DetailMap }) {
             ))}
           </section>
 
+          <ImagingStep mapId={map.id} picks={picks} onChange={f => { changed(); setPicks(f); }} />
+
           <section className="card">
             <h3>{t(DETAIL_UI.stepFlags)}</h3>
             <p className="muted small">{t(DETAIL_UI.stepFlagsHint)}</p>
@@ -239,7 +247,7 @@ function DetailFlow({ map }: { map: DetailMap }) {
               </div>
             </>
           ) : (
-            <Results map={map} leg={leg} zones={selectedZones} answers={answers} checked={checked} lang={lang} />
+            <Results map={map} leg={leg} zones={selectedZones} answers={answers} checked={checked} picks={picks} lang={lang} />
           )}
           <div className="row center">
             <button className="btn" onClick={restart}>{t(DETAIL_UI.restart)}</button>
@@ -318,13 +326,27 @@ function useCited(keys: string[]) {
   return { ev, panel, cites, marks };
 }
 
-function Results({ map, leg, zones, answers, checked, lang }: {
-  map: DetailMap; leg: Leg; zones: DetailZone[]; answers: DetailAnswers; checked: string[]; lang: Lang;
+function Results({ map, leg, zones, answers, checked, picks, lang }: {
+  map: DetailMap; leg: Leg; zones: DetailZone[]; answers: DetailAnswers; checked: string[]; picks: ImagingPick[]; lang: Lang;
 }) {
   const { t } = useLang();
   const given = answerKeys(answers);
   const considerations = considerationsFor(zones);
-  const checklist = buildChecklist(map, leg, zones, answers, checked.map(id => t(FLAG_SHORT[id])), lang);
+  const checklist = buildChecklist(map, leg, zones, answers, checked.map(id => t(FLAG_SHORT[id])), lang, picks, IMAGING_MAP);
+  const [reportText, setReportText] = useState('');
+  const prompt = buildDetailPrompt({
+    lang, description: checklist.description, flags: checklist.flags, considerations: checklist.considerations,
+    imaging: checklist.imaging, reportText,
+  });
+  const save = () => {
+    setPendingDetail({
+      id: newId(),
+      at: new Date().toISOString(),
+      map: map.id, side: leg, zoneIds: zones.map(z => z.id), answers: cleanAnswers(answers),
+      imaging: picks.length ? picks.map(p => ({ ...p, level: p.level?.trim() || undefined })) : undefined,
+    });
+    navigate('journal', 'detail-import');
+  };
   const exerciseIds = [...new Set(zones.flatMap(z => z.parentRegions.flatMap(r => (REGION_MAP[r].exercises ?? []).map(e => `${r}|${e}`))))];
   const [openEx, setOpenEx] = useState<Set<string>>(new Set());
 
@@ -337,6 +359,9 @@ function Results({ map, leg, zones, answers, checked, lang }: {
         <p className="description">{checklist.description}</p>
         <CopyButton text={checklist.description} label={t(DETAIL_UI.copy)} />
       </section>
+
+      <ImagingAlerts picks={picks} />
+      {picks.length > 0 && <ImagingCompare picks={picks} map={map} leg={leg} zones={zones} answers={answers} />}
 
       <section className="card">
         <h3>{t(DETAIL_UI.considerTitle)}</h3>
@@ -372,7 +397,16 @@ function Results({ map, leg, zones, answers, checked, lang }: {
 
       <GuidanceCard id={map.guidance} />
 
-      <ChecklistCard text={checklistText(checklist, lang)} checklist={checklist} />
+      <section className="card">
+        <label className="field">
+          <span>{t(DETAIL_UI.reportText)}</span>
+          <textarea value={reportText} rows={5} onChange={e => setReportText(e.target.value)} />
+        </label>
+        <p className="muted small">{t(DETAIL_UI.reportPrivacy)}</p>
+      </section>
+      <PromptPanel prompt={prompt} />
+
+      <ChecklistCard text={checklistText(checklist, lang)} checklist={checklist} onSave={save} />
     </>
   );
 }
@@ -473,6 +507,130 @@ function RadiationFigure({ figure, selected }: { figure: keyof typeof RADIATION_
   );
 }
 
+/** 第 4 步：勾选报告里出现的用语（可选），可填报告写的侧别和节段 */
+function ImagingStep({ mapId, picks, onChange }: { mapId: DetailMapId; picks: ImagingPick[]; onChange: (f: (p: ImagingPick[]) => ImagingPick[]) => void }) {
+  const { t } = useLang();
+  const terms = IMAGING_TERMS.filter(x => x.map === mapId);
+  // 用函数式更新：连续修改同一术语的侧别和节段时不会互相覆盖
+  const toggle = (id: string) => onChange(ps => (ps.some(p => p.id === id) ? ps.filter(p => p.id !== id) : [...ps, { id }]));
+  const update = (id: string, change: Partial<ImagingPick>) => onChange(ps => ps.map(p => (p.id === id ? { ...p, ...change } : p)));
+  return (
+    <section className="card imaging-step">
+      <h3>{t(DETAIL_UI.stepImaging)}</h3>
+      <p className="muted small">{t(DETAIL_UI.stepImagingHint)}</p>
+      {terms.map(term => {
+        const p = picks.find(x => x.id === term.id);
+        return (
+          <div key={term.id} className={`imaging-term ${p ? 'on' : ''}`}>
+            <label className="imaging-term-main">
+              <input type="checkbox" checked={!!p} onChange={() => toggle(term.id)} />
+              <span>{t(term.name)}</span>
+              <span className="muted small"> {term.modality.map(m => t(DETAIL_UI.modality[m])).join(' / ')}</span>
+            </label>
+            {p && (
+              <div className="imaging-term-extra">
+                <div className="chips" role="group" aria-label={t(DETAIL_UI.reportSide)}>
+                  <span className="muted small">{t(DETAIL_UI.reportSide)}</span>
+                  {(['left', 'right', 'both'] as ReportSide[]).map(sd => (
+                    <button key={sd} type="button" className={`chip ${p.side === sd ? 'on' : ''}`} aria-pressed={p.side === sd}
+                      onClick={() => update(term.id, { side: p.side === sd ? undefined : sd })}>
+                      {t(DETAIL_UI.reportSides[sd])}
+                    </button>
+                  ))}
+                </div>
+                {term.hasLevel && (
+                  <label className="field">
+                    <span className="muted small">{t(DETAIL_UI.level)}</span>
+                    <input type="text" value={p.level ?? ''} maxLength={20} onChange={e => update(term.id, { level: e.target.value })} />
+                  </label>
+                )}
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </section>
+  );
+}
+
+/** 报告用语对应的危险信号：置顶显示，文字和出处复用 redFlags */
+function ImagingAlerts({ picks }: { picks: ImagingPick[] }) {
+  const { t } = useLang();
+  const flags = [...new Set(picks.map(p => IMAGING_MAP[p.id]?.alertFlag).filter((f): f is string => !!f))];
+  if (!flags.length) return null;
+  return (
+    <section className={`alert ${topLevel(flags.map(f => RED_FLAG_MAP[f].level)) ?? 'urgent'}`} role="alert">
+      <h3>{t(DETAIL_UI.imagingAlertTitle)}</h3>
+      {flags.map(f => (
+        <CitedParagraph key={f} text={<><strong>{t(LEVEL_LABEL[RED_FLAG_MAP[f].level])}</strong>{t(UI.colon)}{t(RED_FLAG_MAP[f].text)}</>}
+          pick={ev => ev.RED_FLAG_EVIDENCE[f]} prefix={`ev-imgflag-${f}`} />
+      ))}
+    </section>
+  );
+}
+
+/** 影像报告对照：每个勾选的用语给出解释、无症状人群中的情况、通常对应的症状和并排对照 */
+function ImagingCompare({ picks, map, leg, zones, answers }: {
+  picks: ImagingPick[]; map: DetailMap; leg: Leg; zones: DetailZone[]; answers: DetailAnswers;
+}) {
+  const { t, lang } = useLang();
+  return (
+    <>
+      <section className="card">
+        <h3>{t(DETAIL_UI.imagingTitle)}</h3>
+        <p className="muted small">{t(DETAIL_UI.compareNote)}</p>
+      </section>
+      {picks.filter(p => IMAGING_MAP[p.id]).map(p => (
+        <ImagingTermCard key={p.id} pick={p} rows={comparisonRows(IMAGING_MAP[p.id], p, map, leg, zones, answers, lang)} />
+      ))}
+    </>
+  );
+}
+
+function ImagingTermCard({ pick, rows }: { pick: ImagingPick; rows: ReturnType<typeof comparisonRows> }) {
+  const { t, tl, lang } = useLang();
+  const term = IMAGING_MAP[pick.id];
+  const keys = [
+    ...(term.meaning ? [imagingKey(term.id, 'meaning')] : []),
+    ...(term.asymptomatic ? [imagingKey(term.id, 'asymptomatic')] : []),
+    ...(term.typical ? [imagingKey(term.id, 'typical')] : []),
+    ...(term.grades ?? []).map((_, i) => imagingGradeKey(term.id, i)),
+  ];
+  const { ev, panel, cites, marks } = useCited(keys);
+  const prefix = `ev-imaging-${term.id}`;
+  let k = 0;
+  const cite = () => {
+    const m = marks[k++];
+    return ev && m?.length ? <CiteMarks nums={m} prefix={prefix} onJump={panel.jump} /> : null;
+  };
+  return (
+    <section className="card consideration imaging-card">
+      <h4>{imagingLabel(term, pick, lang)}</h4>
+      {term.meaning && <><h5>{t(DETAIL_UI.meaning)}</h5><p>{t(term.meaning)}{cite()}</p></>}
+      {term.asymptomatic && <><h5>{t(DETAIL_UI.asymptomatic)}</h5><p>{t(term.asymptomatic)}{cite()}</p></>}
+      {term.typical && <><h5>{t(DETAIL_UI.typical)}</h5><p>{t(term.typical)}{cite()}</p></>}
+      {term.grades && (
+        <>
+          <h5>{t(DETAIL_UI.grades)}</h5>
+          <ul>{term.grades.map((g, i) => <li key={i}><strong>{t(g.label)}</strong>{t(UI.colon)}{t(g.meaning)}{cite()}</li>)}</ul>
+        </>
+      )}
+      {rows.length > 0 && (
+        <>
+          <h5>{t(DETAIL_UI.compareTitle)}</h5>
+          <table className="compare-table">
+            <thead><tr><th /><th>{t(DETAIL_UI.colReport)}</th><th>{t(DETAIL_UI.colMine)}</th></tr></thead>
+            <tbody>{rows.map(r => <tr key={r.label}><th scope="row">{r.label}</th><td>{r.report}</td><td>{r.mine}</td></tr>)}</tbody>
+          </table>
+        </>
+      )}
+      <h5>{t(DETAIL_UI.verify)}</h5>
+      <ul className="verify-questions">{tl(term.verifyQuestions).map((q, i) => <li key={i}>{fillTemplate(q, pick, lang)}</li>)}</ul>
+      {ev && <EvidenceList cites={cites} prefix={prefix} title={t(UI.evidenceTitle)} panel={panel} />}
+    </section>
+  );
+}
+
 function SeeDoctorCard({ map, zones }: { map: DetailMap; zones: DetailZone[] }) {
   const { t, tl } = useLang();
   const items: { text: string; key: string }[] = [
@@ -523,7 +681,7 @@ function CopyButton({ text, label }: { text: string; label: string }) {
   );
 }
 
-function ChecklistCard({ text, checklist }: { text: string; checklist: ReturnType<typeof buildChecklist> }) {
+function ChecklistCard({ text, checklist, onSave }: { text: string; checklist: ReturnType<typeof buildChecklist>; onSave: () => void }) {
   const { t } = useLang();
   const print = () => {
     document.body.classList.add('print-checklist');
@@ -545,6 +703,7 @@ function ChecklistCard({ text, checklist }: { text: string; checklist: ReturnTyp
       <h4>{t(DETAIL_UI.myDescription)}</h4>
       <p>{checklist.description}</p>
       {section(t(DETAIL_UI.checklistFlags), checklist.flags)}
+      {section(t(DETAIL_UI.checklistImaging), checklist.imaging)}
       {section(t(DETAIL_UI.checklistConsider), checklist.considerations)}
       {section(t(DETAIL_UI.checklistTests), checklist.tests)}
       {section(t(DETAIL_UI.checklistQuestions), checklist.questions)}
@@ -557,7 +716,9 @@ function ChecklistCard({ text, checklist }: { text: string; checklist: ReturnTyp
       <div className="row no-print">
         <CopyButton text={text} label={t(DETAIL_UI.copyChecklist)} />
         <button type="button" className="btn" onClick={print}>{t(DETAIL_UI.print)}</button>
+        <button type="button" className="btn primary" onClick={onSave}>{t(DETAIL_UI.saveToJournal)}</button>
       </div>
+      <p className="muted small no-print">{t(DETAIL_UI.saveToJournalHint)}</p>
     </section>
   );
 }
