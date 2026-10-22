@@ -1,5 +1,8 @@
 # 危险信号逐条出处（2026-10-20）
 
+> 本文是早期溯源阶段的历史记录。2026-10-21 已实际修改正文；已处理差异、当前范围及未决限制以 [最新修订](../medical-content-revision-2026-10-21.md) 为准。书籍流程不再适用。
+
+
 > **2026-10-21 更新**：项目已删除全部 NotebookLM 书籍来源，本文中涉及 Magee、ACSM 书籍出处的统计和说明是删除前的记录，现状见 [book-removal.md](book-removal.md)。
 
 范围：[src/data/redFlags.ts](../../src/data/redFlags.ts) 的全部 59 条危险信号。每条都有出处。危险信号自查弹窗中点“详情”后，完整描述句末会显示编号角标，下方是可展开的出处清单。结果页已勾选的危险信号同样带角标和清单。**本次没有修改任何危险信号的医疗文案或分级**，只标注出处，并把与来源不一致的地方记录在每条的 note 和下文中，供临床专业人员审阅。
@@ -24,8 +27,8 @@
 - **书籍**：Magee DJ, Manske RC. *Orthopedic Physical Assessment*, 7th ed. Elsevier, 2021. ISBN 978-0-323-52299-1。文本用 `notebooklm source fulltext 0c0cde0f-… -n e067c3e0-… --json` 只读取出，存在会话临时目录，**未放入仓库**。verify 脚本新增可选参数，设置后会逐句比对书籍摘录：
 
   ```bash
-  EVIDENCE_BOOK_TEXT="magee-opa-7=<本地全文路径>" npm run verify:evidence
-  ```
+npm run verify:evidence
+```
 
   本次带该参数运行，39 条 Magee 摘录全部逐字匹配，结果见 [verification.json](verification.json)（共 277 条：成功 260，失败 0，跳过 17）。不设该参数时，书籍条目记为 skipped。
 - 定位格式为 章 › 节 › 表格行/列 或段落。节名取自电子文本中该段之前最近的一级标题（Patient History、Special Tests 等），表名和行名照录原文。**不写页码**：电子文本里只有校样页眉数字，不是正式页码。

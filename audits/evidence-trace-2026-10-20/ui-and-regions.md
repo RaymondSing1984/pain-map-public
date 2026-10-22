@@ -1,5 +1,8 @@
 # 界面医疗文字与部位提示的逐条出处（2026-10-21）
 
+> 本文是早期溯源阶段的历史记录。2026-10-21 已实际修改正文；已处理差异、当前范围及未决限制以 [最新修订](../medical-content-revision-2026-10-21.md) 为准。书籍流程不再适用。
+
+
 范围：此前未溯源的界面医疗文字和部位提示。**医疗文案一字未改**，只标注出处、记录差异。规则同其余部分：只用全球可直接打开的网页，摘录逐字核对。
 
 数据：[src/data/uiEvidence.ts](../../src/data/uiEvidence.ts)、[src/data/regionEvidence.ts](../../src/data/regionEvidence.ts)；界面：`Evidence.tsx` 新增 `CitedParagraph`、`CitedList`，用于结果页、危险信号警报和“我的康复”的练习须知。

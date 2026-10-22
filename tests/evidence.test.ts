@@ -7,6 +7,7 @@ import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
 import { MUSCLE_EVIDENCE, flattenMuscleEvidence } from '../src/data/muscleEvidence';
 import { EMERGENCY_NUMBER_EVIDENCE, EXERCISE_RULES_EVIDENCE, NOTE_EVIDENCE } from '../src/data/uiEvidence';
 import { REGION_EVIDENCE } from '../src/data/regionEvidence';
+import { REGION_MUSCLE_EVIDENCE, REGION_EXERCISE_EVIDENCE } from '../src/data/regionMappingEvidence';
 import { REGIONS } from '../src/data/regions';
 import { UI } from '../src/data/ui';
 import { EXERCISES, EXERCISE_MAP } from '../src/data/exercises';
@@ -28,9 +29,28 @@ const allCites: [string, Citation][] = [
   ...EMERGENCY_NUMBER_EVIDENCE.map((c, i) => [`emergencyNumbers#${i + 1}`, c] as [string, Citation]),
   ...Object.entries(NOTE_EVIDENCE).flatMap(([k, list]) => list.map(c => [`note:${k}`, c] as [string, Citation])),
   ...Object.entries(REGION_EVIDENCE).flatMap(([id, list]) => list.map(c => [`region:${id}`, c] as [string, Citation])),
+  ...[REGION_MUSCLE_EVIDENCE, REGION_EXERCISE_EVIDENCE].flatMap(evidence =>
+    Object.entries(evidence).flatMap(([region, entries]) => Object.entries(entries).flatMap(([id, list]) =>
+      list.map(c => [`region:${region}/${id}`, c] as [string, Citation])))),
 ];
 
 describe('逐条证据溯源：结构', () => {
+  it('每条部位与肌肉、练习的关联都有出处，且没有多余的关联', () => {
+    expect(Object.keys(REGION_MUSCLE_EVIDENCE).sort()).toEqual(REGIONS.map(r => r.id).sort());
+    expect(Object.keys(REGION_EXERCISE_EVIDENCE).sort()).toEqual(REGIONS.filter(r => r.exercises?.length).map(r => r.id).sort());
+    for (const region of REGIONS) {
+      const muscles = REGION_MUSCLE_EVIDENCE[region.id];
+      expect(Object.keys(muscles).sort(), region.id).toEqual(region.muscles.map(m => m.muscle).sort());
+      for (const rm of region.muscles) {
+        expect(muscles[rm.muscle].length, `${region.id}/${rm.muscle}`).toBeGreaterThan(0);
+        // 位置来源不等于疼痛病因的直接证据。
+        expect(muscles[rm.muscle].every(c => c.support === 'partial' || c.support === 'none')).toBe(true);
+      }
+      const exercises = REGION_EXERCISE_EVIDENCE[region.id] ?? {};
+      expect(Object.keys(exercises).sort(), region.id).toEqual([...(region.exercises ?? [])].sort());
+      for (const id of region.exercises ?? []) expect(exercises[id].length, `${region.id}/${id}`).toBeGreaterThan(0);
+    }
+  });
   it('每组指南的每一条建议都有出处条目（与 advice 下标一一对应）', () => {
     for (const g of GUIDANCE) {
       const ev = GUIDANCE_EVIDENCE[g.id];
@@ -58,7 +78,7 @@ describe('逐条证据溯源：结构', () => {
 
   it('肌肉卡片关联的练习与补充练习都有出处：动作、剂量分开标注，注意事项与 caution 一一对应', () => {
     const ids = new Set([...MUSCLES.flatMap(m => m.exercises), ...SUPPLEMENT_EXERCISES.map(e => e.id)]);
-    expect(ids.size).toBeGreaterThanOrEqual(55);
+    expect([...ids].sort()).toEqual(EXERCISES.map(e => e.id).sort());
     for (const id of ids) {
       const ev = EXERCISE_EVIDENCE[id];
       expect(ev, `${id} 缺少出处`).toBeDefined();
@@ -146,6 +166,7 @@ describe('逐条证据溯源：结构', () => {
     expect(validateI18n(EXERCISE_EVIDENCE, 'exerciseEvidence')).toEqual([]);
     expect(validateI18n(MUSCLE_EVIDENCE, 'muscleEvidence')).toEqual([]);
     expect(validateI18n([EXERCISE_RULES_EVIDENCE, EMERGENCY_NUMBER_EVIDENCE, NOTE_EVIDENCE, REGION_EVIDENCE], 'uiRegionEvidence')).toEqual([]);
+    expect(validateI18n([REGION_MUSCLE_EVIDENCE, REGION_EXERCISE_EVIDENCE], 'regionMappingEvidence')).toEqual([]);
   });
 });
 

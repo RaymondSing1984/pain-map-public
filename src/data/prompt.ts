@@ -38,7 +38,7 @@ const T = {
   flagsEmergency: { zh: '注意：我勾选了需要立即急救的危险信号', en: 'Note: I ticked a warning sign that needs emergency care', ja: '注意：今すぐ救急が必要な危険なサインにチェックした' },
   flagsSameDay: { zh: '注意：我勾选了需要当天就医的危险信号，请优先判断是否需要当天面诊，对活动或锻炼建议保持谨慎', en: 'Note: I ticked a warning sign that needs a doctor the same day; please first judge whether I need to be seen today and be cautious about activity or exercise advice', ja: '注意：当日中の受診が必要な危険なサインにチェックした。まず今日診察が必要かを判断し、運動や活動のアドバイスは慎重に' },
   flagsSkipped: { zh: '危险信号自查：未完成', en: 'Warning-sign check: not completed', ja: '危険なサインのチェック：未完了' },
-  muscles: { zh: '一个疼痛地图网页提示可能相关的肌肉（仅供参考，不一定正确）', en: 'A pain-map website suggested these muscles may be involved (for reference only; may be wrong)', ja: '痛みマップのサイトが示した関係しそうな筋肉（参考のみ・正しいとは限らない）' },
+  muscles: { zh: '疼痛地图按部位列出的解剖参考（并非已确定的疼痛来源，请勿据此优先诊断）', en: 'Anatomical references listed by area on a pain map (not established pain sources; do not prioritize diagnoses from this list)', ja: '痛みマップが部位に応じて示した解剖の参考（確認された痛みの原因ではなく、この一覧で診断を優先しないでください）' },
   extra: { zh: '【补充说明（请自己填写，不知道的可以删掉）】', en: '[Additional details (fill in yourself; delete what you do not know)]', ja: '【補足（自分で記入してください。わからない項目は削除してOK）】' },
   answer: { zh: '【请你这样回答】', en: '[How I would like you to answer]', ja: '【回答の仕方】' },
 };

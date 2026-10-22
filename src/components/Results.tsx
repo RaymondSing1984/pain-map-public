@@ -18,6 +18,7 @@ export function ExerciseItem({
   open,
   onToggle,
   related,
+  regionRefs = [],
   relatedMuscles,
   doseOverride,
 }: {
@@ -25,16 +26,21 @@ export function ExerciseItem({
   open: boolean;
   onToggle: (open: boolean) => void;
   related?: string;
+  /** 由部位直接关联的练习：即使也通过肌肉关联，也保留此出处。 */
+  regionRefs?: { region: string; label: string }[];
   /** 总览入口：相关肌肉（已按 id 去重），其“避免”事项随条目展示，不必先展开肌肉卡片（R5-01） */
   relatedMuscles?: Muscle[];
   /** 康复模块：医生剂量优先显示，库剂量改标为“通用参考” */
   doseOverride?: { label: string; text: string; libraryLabel: string };
 }) {
   const { t, tl } = useLang();
-  const ev = useEvidence()?.EXERCISE_EVIDENCE[ex.id];
+  const bundle = useEvidence();
+  const ev = bundle?.EXERCISE_EVIDENCE[ex.id];
   const panel = useEvidencePanel();
-  // 动作 / 剂量 / 注意 三组出处在同一张卡片内连续编号
-  const { cites, marks } = numberCitations(ev ? [ev.movement, ev.dose, ev.caution ?? []] : []);
+  // 动作 / 剂量 / 注意保持原编号，后接每个直接关联部位的出处。
+  const { cites, marks } = numberCitations(ev ? [ev.movement, ev.dose, ev.caution ?? [],
+    ...regionRefs.map(r => bundle?.REGION_EXERCISE_EVIDENCE[r.region]?.[ex.id] ?? []),
+  ] : []);
   const prefix = `ev-ex-${ex.id}`;
   const cite = (k: number) => ev && marks[k].length > 0 && <CiteMarks nums={marks[k]} prefix={prefix} onJump={panel.jump} />;
   const steps = tl(ex.steps);
@@ -44,14 +50,19 @@ export function ExerciseItem({
         <span className={`kind kind-${ex.kind}`}>{t(UI.kinds[ex.kind])}</span>
         <span className="exercise-name">{t(ex.name)}</span>
       </summary>
-      <div className="exercise-body">
-        {ex.pose && <Pictogram pose={ex.pose} label={t(ex.name)} />}
+      <div className={ex.pose ? 'exercise-body has-pose' : 'exercise-body'}>
+        {ex.pose &&<Pictogram pose={ex.pose} label={t(ex.name)} />}
         <div>
-          {related && (
+          {(related || regionRefs.length > 0) && (
             <p className="related small muted">
               {t(UI.relatedTo)}
               {t(UI.colon)}
               {related}
+              {regionRefs.map((r, i) => (
+                <span key={r.region}>
+                  {(related || i > 0) && t(UI.listSep)}{r.label}{cite(3 + i)}
+                </span>
+              ))}
             </p>
           )}
           <ol className="steps">
@@ -89,20 +100,20 @@ export function ExerciseItem({
               {cite(2)}
             </p>
           )}
-          {relatedMuscles && relatedMuscles.length > 0 && (
+          {relatedMuscles && relatedMuscles.some(m => m.avoid.zh.length > 0) && (
             <div className="related-avoid">
               <h5>{t(UI.relatedAvoidTitle)}</h5>
               <p className="small muted">{t(UI.relatedAvoidNote)}</p>
-              {relatedMuscles.map(m => (
+              {relatedMuscles.filter(m => m.avoid.zh.length > 0).map(m => (
                 <div key={m.id}>
                   <p className="small">
                     <strong>{t(m.name)}</strong>
                   </p>
-                  <ul className="avoid-list">
+                  {m.avoid.zh.length > 0 && <ul className="avoid-list">
                     {tl(m.avoid).map((a, i) => (
                       <li key={i}>{a}</li>
                     ))}
-                  </ul>
+                  </ul>}
                 </div>
               ))}
             </div>
@@ -118,15 +129,18 @@ export function ExerciseItem({
  * 肌肉卡片。展开后的顺序：常见诱因 → 简单自查 → 避免 → 日常建议 → 相关练习（只列名称，
  * 点击跳到下方“练习总览”中的完整说明，避免同一动作在多张卡片里重复出现，U-05 / U-06）。
  */
-export function MuscleCard({ rm, muscle, onOpenExercise }: { rm: RegionMuscle; muscle: Muscle; onOpenExercise: (id: string) => void }) {
+export function MuscleCard({ region, rm, muscle, onOpenExercise }: { region: string; rm: RegionMuscle; muscle: Muscle; onOpenExercise: (id: string) => void }) {
   const { t, tl } = useLang();
   const [open, setOpen] = useState(false);
   const views = viewsOf(muscle.showOn);
-  const ev = useEvidence()?.MUSCLE_EVIDENCE[muscle.id];
+  const bundle = useEvidence();
+  const ev = bundle?.MUSCLE_EVIDENCE[muscle.id];
   const panel = useEvidencePanel();
-  const prefix = `ev-muscle-${muscle.id}`;
-  // 按页面显示顺序连续编号：位置、疼痛、诱因、自查、避免、建议
-  const groups = ev ? [ev.where, ev.pain, ...ev.causes, ev.check ?? [], ...ev.avoid, ...ev.tips] : [];
+  const prefix = `ev-muscle-${region}-${muscle.id}`;
+  // 原字段保持连续编号：位置、疼痛、诱因、自查、避免、建议；末尾加入部位关联。
+  const groups = ev ? [ev.where, ev.pain, ...ev.causes, ev.check ?? [], ...ev.avoid, ...ev.tips,
+    bundle?.REGION_MUSCLE_EVIDENCE[region]?.[muscle.id] ?? [],
+  ] : [];
   const { cites, marks } = numberCitations(groups);
   const at = { where: 0, pain: 1, causes: 2, check: 2 + muscle.causes.zh.length, avoid: 3 + muscle.causes.zh.length, tips: 3 + muscle.causes.zh.length + muscle.avoid.zh.length };
   const cite = (k: number) => ev && marks[k]?.length > 0 && <CiteMarks nums={marks[k]} prefix={prefix} onJump={id => { setOpen(true); panel.jump(id); }} />;
@@ -139,7 +153,7 @@ export function MuscleCard({ rm, muscle, onOpenExercise }: { rm: RegionMuscle; m
           ))}
         </div>
         <div className="muscle-title">
-          <span className={`badge ${rm.kind}`}>{t(rm.kind === 'local' ? UI.kindLocal : UI.kindReferred)}</span>
+          <span className={`badge ${rm.kind}`}>{t(rm.kind === 'local' ? UI.kindLocal : UI.kindReferred)}</span>{cite(groups.length - 1)}
           <h4>{t(muscle.name)}</h4>
           <p className="latin">{muscle.latin}</p>
         </div>
@@ -155,30 +169,30 @@ export function MuscleCard({ rm, muscle, onOpenExercise }: { rm: RegionMuscle; m
       </button>
       {open && (
         <div className="muscle-more">
-          <h5>{t(UI.causes)}</h5>
+          {muscle.causes.zh.length > 0 && <><h5>{t(UI.causes)}</h5>
           <ul>
             {tl(muscle.causes).map((c, i) => (
               <li key={i}>{c}{cite(at.causes + i)}</li>
             ))}
-          </ul>
+          </ul></>}
           {muscle.check && (
             <>
               <h5>{t(UI.selfCheck)}</h5>
               <p>{t(muscle.check)}{cite(at.check)}</p>
             </>
           )}
-          <h5>{t(UI.avoid)}</h5>
+          {muscle.avoid.zh.length > 0 && <><h5>{t(UI.avoid)}</h5>
           <ul className="avoid-list">
             {tl(muscle.avoid).map((c, i) => (
               <li key={i}>{c}{cite(at.avoid + i)}</li>
             ))}
-          </ul>
-          <h5>{t(UI.tips)}</h5>
+          </ul></>}
+          {muscle.tips.zh.length > 0 && <><h5>{t(UI.tips)}</h5>
           <ul>
             {tl(muscle.tips).map((c, i) => (
               <li key={i}>{c}{cite(at.tips + i)}</li>
             ))}
-          </ul>
+          </ul></>}
           <h5>{t(UI.exercises)}</h5>
           <p className="small muted">{t(UI.exercisesInOverview)}</p>
           <div className="exercise-chips">
@@ -216,16 +230,14 @@ export function ExerciseOverview({
   areaText: (region: string) => string;
 }) {
   const { t } = useLang();
+  if (items.length === 0) return null;
   return (
     <section className="card exercise-overview" id="exercise-overview">
       <h3>{t(UI.overviewTitle)}</h3>
       <p className="muted">{t(UI.overviewIntro)}</p>
       <div className="exercise-list">
         {items.map(item => {
-          const related = [
-            ...item.refs.map(r => `${areaText(r.region)} · ${t(MUSCLE_MAP[r.muscle].name)}`),
-            ...(item.regionRefs ?? []).filter(region => !item.refs.some(r => r.region === region)).map(areaText),
-          ].join(t(UI.listSep));
+          const related = item.refs.map(r => `${areaText(r.region)} · ${t(MUSCLE_MAP[r.muscle].name)}`).join(t(UI.listSep));
           return (
             <ExerciseItem
               key={item.exercise}
@@ -233,6 +245,7 @@ export function ExerciseOverview({
               open={openIds.has(item.exercise)}
               onToggle={o => setOpen(item.exercise, o)}
               related={related}
+              regionRefs={(item.regionRefs ?? []).map(region => ({ region, label: areaText(region) }))}
               relatedMuscles={[...new Set(item.refs.map(r => r.muscle))].map(id => MUSCLE_MAP[id])}
             />
           );

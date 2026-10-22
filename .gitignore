@@ -5,3 +5,7 @@ dist
 
 # 本地导出的医疗内容通读稿（npm run export:content 生成）
 content-export.md
+medical-review.json
+
+# 由上次核对报告生成的临时浏览器待办清单
+audits/evidence-trace-2026-10-20/browser-queue.json

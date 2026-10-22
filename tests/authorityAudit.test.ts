@@ -67,7 +67,8 @@ describe('中优先级：证据表达', () => {
 
   it('8. 不再把高血压列为普通头痛原因', () => {
     expect(REGION_MAP.headFront.notMuscle!.zh).not.toMatch(/眼部问题、高血压/);
-    expect(REGION_MAP.headBack.notMuscle!.zh).toContain('急剧、严重升高');
+    expect(REGION_MAP.headBack.notMuscle!.zh).toContain('不能凭位置确定');
+    expect(REGION_MAP.headBack.notMuscle!.zh).not.toContain('只有血压');
   });
 
   it('9. “每周 10%”只作为经验参考', () => {

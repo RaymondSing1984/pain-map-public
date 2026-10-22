@@ -34,7 +34,7 @@ describe('第二轮核查', () => {
   });
 
   it('通用用药说明明确氟喹诺酮肌腱症状的停药并联系医生例外', () => {
-    expect(UI.medSafety.zh).toContain('除下述情况外');
+    expect(UI.medSafety.zh).toContain('不要仅根据本页自行停用');
     expect(UI.medSafety.zh).toContain('应停止服用该药、立即联系开药医生');
     expect(UI.medSafety.en).toContain('stop that antibiotic, contact the prescriber immediately');
     expect(UI.medSafety.ja).toContain('その薬を中止してすぐに処方医に連絡');
@@ -89,7 +89,7 @@ describe('第二轮核查', () => {
       expect(UI.medSafety[l]).not.toMatch(/65 岁以上，或|are over 65, or|65歳以上、抗凝固/);
     }
     expect(UI.medSafety.zh).toContain('个体化评估');
-    expect(UI.medSafety.zh).toContain('不要自行停用');
+    expect(UI.medSafety.zh).toContain('不要仅根据本页自行停用');
     expect(UI.medSafety.en).toContain('individual assessment');
     expect(UI.medSafety.ja).toContain('個別の評価');
   });

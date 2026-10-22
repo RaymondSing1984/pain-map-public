@@ -1,10 +1,8 @@
-// 危险信号（red flags）。
-// emergency = 立即拨打急救电话 / 去急诊；sameDay = 当天就医；urgent = 尽快（数天内）就医。
-// GLOBAL_RED_FLAGS 无论点哪个部位都会显示；区域特有的信号在 regions.ts 里按 id 引用。
+// 2026-10-21：按公开网页修订；不使用 NotebookLM 书籍来源。见 audits/medical-content-revision-2026-10-21.md。
 import type { RedFlag } from './types';
 
 export const RED_FLAGS: RedFlag[] = [
-  // ---------- 全身通用：立即急救 ----------
+
   {
     id: 'chestPain',
     level: 'emergency',
@@ -24,14 +22,14 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
   {
-    id: 'thunderclap',
-    level: 'emergency',
-    text: {
-      zh: '突然发生的剧烈头痛，几秒到一分钟内达到最痛（“一生中最严重的头痛”）',
-      en: 'A sudden, severe headache that peaks within seconds to a minute ("the worst headache of my life")',
-      ja: '数秒〜1分以内にピークに達する突然の激しい頭痛（「人生最悪の頭痛」）',
-    },
-  },
+  "id": "thunderclap",
+  "level": "emergency",
+  "text": {
+    "zh": "突然发生、在几分钟内（5 分钟内）达到最痛的剧烈头痛；不要等待满 5 分钟才求助。",
+    "en": "A sudden severe headache reaching maximum intensity within minutes (within 5 minutes); do not wait 5 minutes before seeking help.",
+    "ja": "突然起こり数分以内（5分以内）に最も強くなる激しい頭痛。5分たつまで助けを待たないでください。"
+  }
+},
   {
     id: 'feverStiffNeck',
     level: 'emergency',
@@ -104,7 +102,7 @@ export const RED_FLAGS: RedFlag[] = [
       ja: '皮膚の赤みや腫れが急速に広がる（数時間ではっきり大きくなる）、見た目よりはるかに強い痛み、または発熱・皮膚の紫色や黒ずみ・水ぶくれ・ぐったりを伴う（重い軟部組織の感染症の可能性）',
     },
   },
-  // ---------- 全身通用：当天 / 尽快就医 ----------
+
   {
     id: 'hotJoint',
     level: 'sameDay',
@@ -169,7 +167,6 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
 
-  // ---------- 区域特有 ----------
   {
     id: 'headInjury',
     level: 'emergency',
@@ -297,14 +294,14 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
   {
-    id: 'handInfection',
-    level: 'emergency',
-    text: {
-      zh: '手指或手掌红肿、发热、剧痛，手指半弯着、一伸直就剧痛，或红肿迅速扩散、伴发热',
-      en: 'A red, hot, very painful, swollen finger or palm, a finger held bent that hurts badly to straighten, or redness spreading fast or with fever',
-      ja: '指や手のひらの赤み・熱感・激痛・腫れ、指が曲がったまま伸ばすと激痛、または赤みが急に広がる・発熱を伴う',
-    },
-  },
+  "id": "handInfection",
+  "level": "emergency",
+  "text": {
+    "zh": "手指或手掌红肿、发热、剧痛，或红肿明显加重、伴发热或寒战（可能是感染，需要及时就医）",
+    "en": "Red, hot, swollen and very painful fingers or palm, or worsening swelling with fever or shivering (possible infection needing prompt medical care)",
+    "ja": "指や手のひらが赤く熱をもち腫れて強く痛む、または腫れの悪化に発熱・悪寒を伴う（感染の可能性があり早めの受診が必要）"
+  }
+},
   {
     id: 'handBite',
     level: 'sameDay',
@@ -378,14 +375,14 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
   {
-    id: 'preeclampsia',
-    level: 'emergency',
-    text: {
-      zh: '怀孕 20 周后或产后出现剧烈头痛、视物模糊或眼前闪光、上腹或右上腹痛，或脸和手突然肿胀',
-      en: 'From 20 weeks of pregnancy or after giving birth: severe headache, blurred vision or flashing lights, upper (right) abdominal pain, or sudden swelling of the face and hands',
-      ja: '妊娠20週以降または産後の激しい頭痛、かすみ目・光がちらつく、みぞおち〜右上腹部の痛み、顔や手の急なむくみ',
-    },
-  },
+  "id": "preeclampsia",
+  "level": "emergency",
+  "text": {
+    "zh": "怀孕期间（通常在 20 周后，但更早也可能）或产后数周出现剧烈头痛、视物模糊或眼前闪光、上腹或右上腹痛，或脸和手突然肿胀",
+    "en": "During pregnancy (usually after 20 weeks, but possible earlier) or the weeks after birth: severe headache, blurred vision or flashing lights, upper or right-upper abdominal pain, or sudden swelling of the face and hands",
+    "ja": "妊娠中（通常20週以降ですが、それ以前もありえます）や産後数週間の激しい頭痛、目のかすみ・光が見える、上腹部・右上腹部痛、顔や手の突然のむくみ"
+  }
+},
   {
     id: 'appendicitis',
     level: 'emergency',
@@ -504,14 +501,14 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
   {
-    id: 'achillesRupture',
-    level: 'sameDay',
-    text: {
-      zh: '脚跟后方突然“啪”一声或像被踢了一下，之后无法踮脚（可能是跟腱断裂，请当天就医，最迟不超过次日；期间尽量不负重）',
-      en: 'A sudden "pop" or feeling of being kicked at the back of the heel, then being unable to stand on tiptoe (possible Achilles rupture — see a doctor today, or at the latest tomorrow, and keep weight off it meanwhile)',
-      ja: 'かかとの後ろで突然「バチッ」と音がした、または蹴られたような感覚があり、その後つま先立ちができない（アキレス腱断裂の可能性。今日中、遅くとも翌日には受診し、それまでできるだけ体重をかけない）',
-    },
-  },
+  "id": "achillesRupture",
+  "level": "sameDay",
+  "text": {
+    "zh": "脚跟后方突然“啪”一声或像被踢了一下，之后无法踮脚（可能是跟腱断裂，请当天寻求紧急医疗评估，不要继续训练或自行做断裂测试）",
+    "en": "A sudden pop or kicked feeling behind the heel, followed by inability to stand on tiptoe (possible Achilles rupture: seek urgent assessment today; do not continue training or perform a home rupture test)",
+    "ja": "かかとの後ろで突然切れる音や蹴られた感じがし、その後つま先立ちができない（アキレス腱断裂の可能性。当日中に緊急の診察を受け、運動継続や家庭での断裂テストはしないでください）"
+  }
+},
   {
     id: 'stressFracture',
     level: 'urgent',
@@ -533,7 +530,7 @@ export const RED_FLAGS: RedFlag[] = [
 ];
 
 export const GLOBAL_RED_FLAGS = [
-  // 頭部が痛まない転倒・頭部外傷でも、選択部位にかかわらず確認する。
+
   'headInjury',
   'headInjuryBloodThinner',
   'chestPain',

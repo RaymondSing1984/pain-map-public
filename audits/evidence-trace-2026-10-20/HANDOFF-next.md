@@ -1,55 +1,34 @@
-# 证据溯源 · 交接记录（2026-10-21）
+# 医疗数据交接（2026-10-21）
 
-给接手继续做证据溯源的工具或开发者。分支 `feature/rehab-journal-trial`，截至提交 `ebc1c66`。
+2026-10-21 医疗正文已按产品方授权实际修订，且不使用 NotebookLM 书籍来源。当前：29 个部位、34 块肌肉、59 条危险信号、48 个活跃练习和 7 个兼容旧记录的暂停练习；62 条解剖关联、10 条直接练习关联。183 个网页来源、884 条出处（484 直接、341 部分、3 仅指南、56 无直接出处）。313 项测试及生产构建通过；03:18 UTC 联网核对 825 通过、0 失败、0 受阻待核对、59 跳过，其中 120 条正常浏览器补核。
 
-## 一、现状
+最新工作见 [医疗正文修订](../medical-content-revision-2026-10-21.md) 和 [逐项清单](../medical-content-revision-2026-10-21.json)。真机验收已由产品方确认完成；旧版“只标注、不改文案”的限制已由此次修订授权取代。
 
-全站 952 条出处，全部来自可直接打开的网页（182 个来源）：原文直接支持 470、部分支持 315、仅定位到指南 8、未找到直接出处 159。
+## 已处理
 
-| 内容 | 状态 | 数据文件 | 记录 |
-|---|---|---|---|
-| 公认处理原则（8 组 39 条）、用药安全（5 点） | 已完成 | `src/data/evidence.ts` | [README.md](README.md) |
-| 危险信号（59 条） | 已完成 | `src/data/redFlagEvidence.ts` | [red-flags.md](red-flags.md) |
-| 练习（55 个，动作/剂量/注意事项分开） | 已完成 | `src/data/exerciseEvidence.ts` | [exercises.md](exercises.md) |
-| 肌肉卡片（34 块，6 个字段，列表逐条） | 已完成 | `src/data/muscleEvidence.ts` | [muscles.md](muscles.md) |
-| 练习前必读、急救电话、分诊与就医提示 | 已完成 | `src/data/uiEvidence.ts` | [ui-and-regions.md](ui-and-regions.md) |
-| 部位“也可能不是肌肉”提示（29 段） | 已完成 | `src/data/regionEvidence.ts` | [ui-and-regions.md](ui-and-regions.md) |
-| **部位→候选肌肉映射（91 条，其中 23 条牵涉痛）** | **未开始** | `src/data/regions.ts` 的 `muscles` | — |
-| **部位直接关联练习（12 条）** | **未开始** | `src/data/regions.ts` 的 `exercises` | — |
+撤下 6 条局部关联、23 条牵涉痛关联、2 条膝部平衡关联和 7 个动作说明；取消缺乏支持的自诊操作及统一训练阈值。纠正肩痛时限、急性热敷、肿块时限等旧差异。手部空映射与肌肉空列表有明确的显示处理；旧康复记录保留。
 
-已删除：NotebookLM 书籍来源及 10-19 书籍初筛记录，见 [book-removal.md](book-removal.md)。
+## 维护规则
 
-## 二、必须遵守的规则
+1. 不使用 NotebookLM 书籍、书籍电子文本或旧书籍摘录。使用公开网页；不用 NICE CKS。现有 OpenStax 网页仅用于解剖参考，不推断疼痛病因。来源访问以当次核对为准，不保证所有网络始终可用。
+2. 原文摘录逐字、少于 30 词，维护条款锚点与文本片段链接。如实区分 direct、partial、guideline、none；部分支持与无出处均需三语说明。
+3. 可以继续按产品方授权修正文案；缺乏依据时删除、收窄或暂停，不为填满页面编造建议。一般原则不能证明具体年龄、次数、时限或肌肉病因。
+4. 练习 ID 是已有记录的外键；暂停动作保留 ID 和名称，新推荐不得继续提供旧指导。
+5. 证据通过 evidenceBundle.ts 按需加载；改动后运行测试、构建与联网核对并更新修订记录。
 
-1. **只用全球可直接打开的网页**。不用 NotebookLM 或任何书籍电子文本；不用 NICE CKS（只对英国 IP 开放）。优先 NHS、NHS inform、NICE、AAOS OrthoInfo、MHRA、FDA、PubMed 摘要、PMC 全文、OpenStax 开放教材网页版。
-2. **摘录逐字**（来源语言，30 词以内）。链接由 `src/evidenceLink.ts` 自动生成文本片段 `#:~:text=`，点击直达并高亮原句；NICE 条款同时写 `anchor`（如 `ng59-1_2_1`）。
-3. **如实标注 support**：`direct`（原文直接支持）、`partial`（必须写 `note` 说明差异）、`guideline`（只适用于有机器人验证、无法核对段落的页面，不能附摘录）、`none`（必须写 `note` 说明原因）。不能为了“有出处”放宽：一般原则不能证明具体天数、阈值、年龄界限。
-4. **不改医疗文案**。与来源不一致的地方只写在 `note` 和对应审核记录的“差异”表中，等临床人员决定。
-5. 所有 `note` 必须中、英、日三语齐全（`npm test` 会检查）。
+## 核对操作
 
-## 三、新增一类出处的步骤
+```bash
+npm test
+npm run build
+npm run verify:evidence
+npm run verify:evidence -- --browser-queue
+npm run verify:evidence -- --browser-results audits/evidence-trace-2026-10-20/browser-verification.json
+npx vite-node scripts/export-medical-review.ts
+```
 
-1. 在 `src/data/` 新建或扩展证据文件，类型见 `src/data/types.ts` 的 `Citation`；新网页来源登记在 `src/data/evidence.ts` 的 `SOURCES`（每个来源都必须被引用，否则测试失败）。
-2. 在 `src/data/evidenceBundle.ts` 导出（证据数据是按需加载的独立分包，不要从组件直接 import 证据文件）。
-3. 界面用 `src/components/Evidence.tsx` 的 `CitedParagraph`（单段文字）或 `CitedList`（列表逐条），或 `CiteMarks` + `EvidenceList`；数据通过 `useEvidence()` 取得。
-4. 在 `scripts/verify-evidence.ts` 的 `main()` 里加入新数据的核对循环；在 `tests/evidence.test.ts` 的 `allCites` 和结构测试里加入新数据（条数与原数据一一对应）。
-5. 运行 `npm test`、`npm run build`、`npm run verify:evidence`，并在本目录写一份审核记录（统计、来源、差异表、未覆盖项），更新 [README.md](README.md) 的总体进度表。
+浏览器补核须实际逐条检查 DOM，绑定同页面、同内容指纹且在 24 小时内，不能覆盖 HTTP 成功页面中的摘录不匹配。没有有效结果时记 blocked 并非零退出。详见 [流程](browser-verification.md) 及 [当前报告](verification.json)。脚本 HTTP 403 未被误报为已恢复访问。
 
-## 四、待办
+## 尚存限制
 
-- **重跑联网核对**：最近一次（10-21 01:19 UTC）有 130 条是 NICE、NHS inform 返回 HTTP 403（当天请求过多被限流），不是摘录不符。隔天运行 `npm run verify:evidence`，确认 0 失败后提交新的 `verification.json`。若仍被限流，可把脚本里的并发数（`limitedFetch` 中的 6）调低。
-- **部位→候选肌肉映射**：说明“这个部位疼痛可能与哪些肌肉有关”。局部肌肉可用 OpenStax 第 11 章的位置描述；23 条牵涉痛原依据 Travell & Simons，网页来源很少，找不到时标 `none` 并写明。
-- **部位直接关联练习**（12 条）：多数可沿用 `exerciseEvidence.ts` 中已核对的来源，说明这些练习为什么与该部位相关。
-- **可选**：免责声明、警报文字属于产品说明，可不溯源。
-
-## 五、需要临床审阅的差异汇总
-
-各审核记录中的“差异”表仍然有效，代表性的几项：
-
-- 肩痛：本项目写 6 周无改善就医，NHS 为 2 周。
-- 肌肉拉伤：本项目写可热敷，NHS 建议受伤后头几天避免热敷。
-- 训练疼痛上限 3/10：NHS inform 为 5/10，3/10 无直接出处。
-- 颈部肿块：本项目写 3 周，NHS 为 2 周。
-- 孕期：本项目写 20 周后避免平躺，NHS 只说“孕晚期”。
-
-**医疗内容未经执业医师或物理治疗师审阅；标注出处不等于医学批准。**
+部分支持仍有解剖与病因、特定患者与一般用户之间的范围差异；无直接出处主要是产品范围说明。3 条仅指南仍不能逐句核对。医疗内容未经执业医师或物理治疗师审阅，技术检查通过不等于医学批准。此次改动在本地，尚未提交或发布。

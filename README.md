@@ -9,8 +9,8 @@ Tap an approximate pain location on a 2D body map to see which muscles may be in
 ## Features
 
 - **Pick a body area**: front and back 2D body maps with 29 surface regions. Tapping empty space snaps to the nearest region. Up to 3 areas can be selected, with left/right distinguished.
-- **Red-flag check**: 55 items in three levels: immediate emergency, same-day medical care, and prompt medical care. Ticking an emergency item shows only emergency guidance.
-- **Results**: 34 candidate muscles (local pain vs. referred pain), 48 rehabilitation exercises, a note that the problem may not be muscular, guideline consensus per body area, and medication safety notes.
+- **Red-flag check**: 59 items in three levels: immediate emergency, same-day medical care, and prompt medical care. Ticking an emergency item shows only emergency guidance.
+- **Results**: 34 anatomical muscle references (not identified pain causes), 48 active rehabilitation exercises (7 withdrawn IDs remain readable in existing records), a note that the problem may not be muscular, guideline consensus per body area, and medication safety notes.
 - **AI prompt**: generates a prompt from the user's selections to paste into tools such as DeepSeek, Qwen, Kimi, Doubao, Claude, ChatGPT, or Gemini.
 - **Privacy**: a purely static front end. No backend, no analytics, and no data is uploaded.
 

@@ -1,0 +1,504 @@
+[
+  {
+    "source": "nice-ng59",
+    "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations",
+    "checkedAt": "2026-10-21T02:18:05.845Z",
+    "checks": [
+      {
+        "id": "8d01f4bec10a75350556e4955c140e83e3269f98374e2ce8ce95c17318fa5663",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "b039e1c7b5bf6952a386bb67f1046689b5ff999970ab8856845f9dd6ef9f6f55",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "6f37ddf32481bf6bf993241f3dfcc73cd4f2410329cdd88047ea6fa88b7dc999",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "f548acb5db4b546a0d4ff8d7a153edfea0e81b8e1d2836cff0ba8c902e9943bb",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "b16cebdaca87aa3861e8b282da515fb00b39b4380b0055ef954bead0ee907010",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nice-cg150",
+    "url": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations",
+    "checkedAt": "2026-10-21T02:18:24.738Z",
+    "checks": [
+      {
+        "id": "942a25e838b00566e1c96c32f61c0d4c740504a618eb2e2c734aebbd0c17a363",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "90bc808d5e6638486e4efc6b79d5883dbf89e87231f1bea67892678f8546bd9d",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "c5c122072e1a3c223c3223e74c7e1a53b6693b9a2ce4e452031b56283bb04f75",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "e4369f8cad8e909e6a3678d4cc57fa9b30f98e3844fc8b7d0dab269c36894b7e",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "8c720df89a9b2d2e57f08abb52480efd43305dec36598101087c1557e9e10a2e",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "06db416cd01553e0fd6fd9adfd537943271b93479b6b619864c90f3376fc2475",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "12594a121bf4d7bfb90093851773f9c5148fc8232e2df0c2a4690280ce855721",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nice-ng226",
+    "url": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations",
+    "checkedAt": "2026-10-21T02:18:25.692Z",
+    "checks": [
+      {
+        "id": "13f8a95909c1b6234e02883328bfd86cfb43fd66b1686bca16202d15d844a9cb",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "bcb6d835a21c96d371a0c61506f8811be548a9c1778d437561a6087d4083aa65",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "6cf6cc3142c14dc57582147a324892ddcd7f8acd654c82aac2d90f839c7e3462",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "80595f69f37c6f1f5851e1831a92c3e40685680871c125ef89a3d438a12dbaa6",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "247322986434fd5978091cf1797de9746089e4e836708e3ce18dcac043f867bf",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "e6fa0b7661facec191f12e5eefd81635a8ef8da2c2f3c1e64132ee71f732f9ca",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "76db257793481c5ec707bb792b08374090bbc238f71276f2063c5d69dcee824c",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nhsinform-nsaids",
+    "url": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/",
+    "checkedAt": "2026-10-21T02:18:29.165Z",
+    "checks": [
+      {
+        "id": "a0f7b0c29cca68cb967ace2499207d19523062276fa27cff164247fb38d022e7",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "f67ff1b1150f5abfae6b8d8837d943c8a7c4632383eb60a6efa8573f0239830b",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nice-ng234",
+    "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+    "checkedAt": "2026-10-21T02:18:49.805Z",
+    "checks": [
+      {
+        "id": "2de18ee8b43f4558e4bca95ce75e73e2508a9cb46c64cfd8e4e051a397a35f96",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "16f19bffec3bba3277601d52ce37cf675508f6f221f40855272bfc4a8a5def18",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "f47738b2598a9d3506e8a75481ad39da383c588196cbe9a8e55cd0c4b6f77573",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "82244da814053c0340dbc760812417278e9e92524c4b73cd3dd58104c80b37db",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "280ee0370a74942baf3405b63148cb6d3a9dc895c2666145b4d0de0e2b0e49a3",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "b2f443fd0eeba900eb98000f39f1f77a57f66e6a0d48221e9d1491c3fadc05a4",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nice-ng232",
+    "url": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations",
+    "checkedAt": "2026-10-21T02:18:50.734Z",
+    "checks": [
+      {
+        "id": "e481b7e702ec0f96d70989cbdce3decd4cb174554b1fb7416c48f224b9572f51",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "6c6e506eb33899412d6cbde12be423c8600ad142d6a2ecd307abedf2bd037f51",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "296de01ec46f6d02b21a6fd221b2b65d37b92df842b7073f04e74bf0c4f9ba02",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "6daeecb2007ee45652994d38615a67752531c938769254dea8e0e7cd3f86a936",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "9d84f131bcc5dd112d29429a81a4180f46420148eda2bfd5f757b6b7940d746c",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "6f03bdf8e9602e73e0455c58e28c7990aa7d84b989550cd69dbbe9d90b575f22",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "d999e55305e01cce6b5e00479aabf229ed37ca3cf26055e3822ef3e91f8ff7d4",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nice-ng19",
+    "url": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations",
+    "checkedAt": "2026-10-21T02:18:51.82Z",
+    "checks": [
+      {
+        "id": "464ed0d2e08565cf243972df2d9c1f89ec80df9f740b98ff270e4cb719d1585b",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "e1a105d05fb71d4fdc37b5aa33e72c892e9020b8adb3f1d9d55ebdc7a702b0e2",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "2feabffeb02d89126376edea8e7a4bc42bf6b30d6c7a2b07362351c46af6e541",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "8576720b12e77bf7b70f9bc8579374981e22821616445f220dab099c37758a59",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nhsinform-ex-knee",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/",
+    "checkedAt": "2026-10-21T02:19:56.659Z",
+    "checks": [
+      {
+        "id": "2a142a9cdffa3e16228f680933a1333f64997dfde3b2980c76e967aad9d686a1",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "03cd716caae27bf987db5379c36dde00c6bd10469c3a7f7aa0442f82ab42270a",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "a3f2f6f7ba4fa1e18f4ea0115c84fa74752ac487871d05e556493dab246d6fb3",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "63f7199207a2d207ac3056e82c4d55212bafab0941b98ecd2de3d530f51cb8e3",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "8f68b15c37c575356c6aff21a0d85e99ccd3ad3fe87ebfded7267a5c5409b094",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "c4e5c67ce36a1d5e9ae2bf0e9f54b01fde07ff103828511d1d915ac87c28ed55",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "60bc2523ccaff157a345cbe9fb168a5d5dbc4b2e42ad4850491c89212383734a",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "b26f083c0fce7c56821bcda2f8bbe525e96d059d96f45d6db8025f5716c05d33",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "0c05261feea93ef9119fbc9497e1825b707cfcef01894773893ed6506ac6b8ba",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "2c91009d5d44b2ec126759eb6ec28e37d82d884bef2740a13e8430c448992471",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nhsinform-ex-neck",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/",
+    "checkedAt": "2026-10-21T02:19:56.401Z",
+    "checks": [
+      {
+        "id": "10b47849aedf55912e242540c1dabf6f997a66df3a7aab7f697b0cf1b7da1fa4",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "3734d7850b8778a4e9c5dd8094b2e92570b843103fb4bc867764317aceb8ed29",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "dc345bcdff3a074da8ba5badf111b1e28a4e7b7af8dfd498761d4ff7c806c5ae",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "e7517af81c586d17d506d20a7ebb1f903c364108ea8c9988e4b4349316a5e22c",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "3f8c1e0c0a5be5f78253d865d35e58eca01211bee0a55a95aeae161f215cf437",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nhsinform-ex-shoulder",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/",
+    "checkedAt": "2026-10-21T02:20:18.727Z",
+    "checks": [
+      {
+        "id": "a53253359e026afa102d9570860c606ce1c0f2ee4244e82f4e1f2b294edc4092",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "7431350874d09dc5d31b3b211fbde82e5044575428e652e4bb17dc2f90101100",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "3cb1de225d70572064eff2bb46b08c22bc8753f2884915ea67cea783c6d6fa07",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "b8df051f27ffcdd621decdf56a61f4c534e089f7797629e583ab08259583cd2a",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nhsinform-ex-golfers",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow",
+    "checkedAt": "2026-10-21T02:20:40.426Z",
+    "checks": [
+      {
+        "id": "9795ceacf4b87581b002077e24399ceab1f455398bcc0dba81fb69bdce3a802d",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "7344e6f07d8d0c3ef7554bd6de67302a0bdbe1c969118132a101db239827cb9c",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "05eea24ec95cbc32c876c7a17595acc59acbb74d863d542fbccb0cf0e960a81e",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "2ba63534d8d6a5936fc6013af9422b84c231a1f2174e2682c6db32c9b81b82ea",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "3a1888bf9d069c19834a83f7b26f97c2f1e3b2ba30f15de2639d64ecf2904dbc",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "e277e3537c5d30b109dee9a56773183edc2ae95913a02b8957107a662e881ef0",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nhsinform-ex-tennis",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow",
+    "checkedAt": "2026-10-21T02:20:40.136Z",
+    "checks": [
+      {
+        "id": "f5e63b09b23e744b476b71665d00115beecf91587b038eb82498940f3c5187f2",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "530ac1c1e5fe516aeb6cc1b5d0a4f224517ef4457b7da27fc1a129dfb95e1979",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "8a6ba6104bf28ba5d91f2908692a88dda3a1d1e3886e5c740255379b1fac2c80",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "0f0eb04f65ef405bfa70a8302250456084431e34c7a5b92d2325ec79361cf504",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "da9259632a33b37e2521d9b454529d4d14fb9928a9c98a18ef06cce713376409",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nhsinform-ex-back",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/",
+    "checkedAt": "2026-10-21T02:20:55.435Z",
+    "checks": [
+      {
+        "id": "0cad5c0afced739f7f204bf443f0ee9fcc6581a42bdbcd7073367534a7e9fd08",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "52218587aaa45c6fbf7265d3bcd94981293dc33cd9f6c8a862db1a870e2e054c",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "91f4a42c7ecf690b529d107dbc9ff841071c87848521f4cbb97b875e86c27110",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "2e5ec90e9fd800868277e413a96e2a8529fbb942ababa4d6efdb003471c1de7a",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "a0866baadebee3b0a48a5e33bb40af84e20a73b30f47c0dd21c3f35fa9b649f4",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nhsinform-ex-hip",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-hip-problems/",
+    "checkedAt": "2026-10-21T02:20:57.337Z",
+    "checks": [
+      {
+        "id": "f7b6cf9fd10dd7be339368fbfa8e0b701741c8d9458c3bdd5a4c8c76761037ea",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nhsinform-ex-ankle",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-ankle-pain/",
+    "checkedAt": "2026-10-21T02:20:59.156Z",
+    "checks": [
+      {
+        "id": "e84a0a79d0a1943e83dbc1e9c7b5a6ce5ac231c42721f32f3f0b798d9e2ea01c",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "cf53d1c942362eed5aa1aaa72354a7a92cf7df92b395db0373bfa611ae9af966",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  },
+  {
+    "source": "nice-ng193",
+    "url": "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations",
+    "checkedAt": "2026-10-21T02:21:00.018Z",
+    "checks": [
+      {
+        "id": "83516e25cb73219aa4c525226be21b718f2aefed71c86bca886d27c16e230164",
+        "quoteFound": true,
+        "anchorFound": true
+      },
+      {
+        "id": "82a2f5e9b526f4d30f71c8ab0ef7de8a48d2e93b71a873b27cfea4fce1868fbe",
+        "quoteFound": true,
+        "anchorFound": true
+      }
+    ]
+  }
+]

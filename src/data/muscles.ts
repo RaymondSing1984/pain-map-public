@@ -1,841 +1,2116 @@
-// 肌肉知识库。内容定位：面向无医学背景的患者的健康科普，不是诊断。
-// 牵涉痛模式主要参考 Travell & Simons 肌筋膜疼痛体系（属经验性描述，证据等级有限，界面中已提示）；
-// 处理方法优先采用临床指南共识（见 guidance.ts 的 sources）。
+// 2026-10-21：按公开网页修订；不使用 NotebookLM 书籍来源。见 audits/medical-content-revision-2026-10-21.md。
 import type { Muscle } from './types';
 
 export const MUSCLES: Muscle[] = [
-  // ======================= 头颈 =======================
+
   {
-    id: 'upperTrapezius',
-    name: { zh: '斜方肌上部', en: 'Upper trapezius', ja: '僧帽筋上部' },
-    latin: 'Trapezius (upper fibres)',
-    showOn: ['neckBack'],
-    where: { zh: '从后脑勺和颈后延伸到肩膀顶部的大块肌肉，就是平时说的“肩颈”。', en: 'The large muscle running from the back of the head and neck to the top of the shoulder — the classic "neck-and-shoulder" area.', ja: '後頭部・首の後ろから肩の上まで広がる大きな筋肉。いわゆる「肩こり」の場所です。' },
-    pain: { zh: '肩颈酸胀、僵硬。按肌筋膜疼痛理论，它也可能把痛感投射到同侧太阳穴、耳后和头侧，常与紧张型头痛同时出现。', en: 'Aching and stiffness at the neck and top of the shoulder. According to myofascial pain descriptions, it may also send pain to the temple, behind the ear and the side of the head, and often goes along with tension-type headache.', ja: '首〜肩のだるさ・こわばり。筋膜性疼痛の考え方では、同じ側のこめかみ、耳の後ろ、頭の横に痛みが広がることがあり、緊張型頭痛と一緒に起こりやすいとされています。' },
-    causes: {
-      zh: ['长时间低头看手机或电脑', '精神紧张时不自觉耸肩', '长期单肩背重包'],
-      en: ['Long periods looking down at a phone or computer', 'Shrugging the shoulders when stressed', 'Carrying a heavy bag on one shoulder'],
-      ja: ['スマホやパソコンで長時間下を向く', 'ストレスで無意識に肩をすくめる', '重いバッグをいつも片方の肩にかける'],
-    },
-    check: { zh: '用拇指和其他手指捏住肩膀顶部的肌肉，如果能引出“熟悉的那种痛”，说明可能与它有关。', en: 'Pinch the muscle on top of the shoulder between thumb and fingers. If it reproduces your familiar pain, this muscle may be involved.', ja: '肩の上の筋肉を親指と他の指でつまみ、「いつもの痛み」が再現されれば、この筋肉が関係しているかもしれません。' },
-    exercises: ['upperTrapStretch', 'neckRom', 'chinTuck', 'scapularSqueeze', 'ballRelease', 'heat'],
-    tips: {
-      zh: ['屏幕上沿与眼睛平齐，手肘有支撑', '每 30–45 分钟起身活动肩颈', '背包两肩交替或用双肩包'],
-      en: ['Put the top of the screen at eye level and support your elbows', 'Get up and move your neck and shoulders every 30–45 minutes', 'Switch shoulders or use a two-strap backpack'],
-      ja: ['画面の上端を目の高さに、ひじは支えのある状態に', '30〜45分ごとに立ち上がって首と肩を動かす', 'バッグは左右交互にかけるかリュックにする'],
-    },
-    avoid: {
-      zh: ['用耳朵和肩膀夹着手机打电话'],
-      en: ['Holding the phone between ear and shoulder'],
-      ja: ['耳と肩で電話をはさむ'],
-    },
+  "id": "upperTrapezius",
+  "name": {
+    "zh": "斜方肌上部",
+    "en": "Upper trapezius",
+    "ja": "僧帽筋上部"
   },
+  "latin": "Trapezius (upper fibres)",
+  "showOn": [
+    "neckBack"
+  ],
+  "where": {
+    "zh": "从后脑勺和颈后延伸到肩膀顶部的大块肌肉，就是平时说的“肩颈”。",
+    "en": "The large muscle running from the back of the head and neck to the top of the shoulder — the classic \"neck-and-shoulder\" area.",
+    "ja": "後頭部・首の後ろから肩の上まで広がる大きな筋肉。いわゆる「肩こり」の場所です。"
+  },
+  "pain": {
+    "zh": "紧张型头痛可累及头部、面部或颈部两侧；这种分布不能确定斜方肌是疼痛来源。",
+    "en": "Tension-type headache can affect both sides of the head, face or neck. This distribution does not identify trapezius as its source.",
+    "ja": "緊張型頭痛は頭・顔・首の両側に出ることがあります。この分布から僧帽筋が原因とは判断できません。"
+  },
+  "causes": {
+    "zh": [
+      "NHS 颈痛资料列出不良姿势，例如长时间坐在桌前。",
+      "办公时放松肩膀。"
+    ],
+    "en": [
+      "NHS neck-pain information lists poor posture, for example sitting at a desk for a long time.",
+      "Relax your shoulders at your workstation."
+    ],
+    "ja": [
+      "NHSの首の痛みの資料には、長時間机に向かうなどの不良姿勢が挙げられています。",
+      "デスク作業では肩の力を抜きます。"
+    ]
+  },
+  "exercises": [
+    "upperTrapStretch",
+    "neckRom",
+    "chinTuck",
+    "scapularSqueeze",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "办公键盘放在略低于肘部的高度。",
+      "办公时经常短暂休息，比很久才休息一次更合适；这里不规定固定分钟数。"
+    ],
+    "en": [
+      "Position the keyboard just below elbow height.",
+      "Take short, frequent breaks from desk work; no fixed minute interval is specified here."
+    ],
+    "ja": [
+      "キーボードはひじより少し低い高さに置きます。",
+      "デスク作業では短い休憩をこまめに取り、このページで一律の分間隔は定めません。"
+    ]
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
   {
-    id: 'levatorScapulae',
-    name: { zh: '肩胛提肌', en: 'Levator scapulae', ja: '肩甲挙筋' },
-    latin: 'Levator scapulae',
-    showOn: ['neckBack', 'shoulderBlade'],
-    where: { zh: '颈部侧后方，从颈椎上段斜向下连到肩胛骨内上角。', en: 'At the side-back of the neck, running from the upper neck bones down to the upper inner corner of the shoulder blade.', ja: '首の横〜後ろ、首の骨の上部から肩甲骨の内側上の角までつながる筋肉。' },
-    pain: { zh: '典型的“落枕”：颈肩交界处和肩胛骨内上角疼痛，转头受限（尤其转向疼痛侧）。', en: 'The classic "stiff neck" (crick in the neck): pain where the neck meets the shoulder and at the upper inner corner of the shoulder blade; turning the head is limited, especially towards the painful side.', ja: '典型的な「寝違え」：首と肩の境目や肩甲骨の内側上の角が痛み、首が回しにくい（特に痛い側へ）。' },
-    causes: {
-      zh: ['睡姿不良、枕头不合适', '长时间把头转向一侧（屏幕放在侧面）', '紧张、受凉后肌肉紧绷'],
-      en: ['Awkward sleeping position or unsuitable pillow', 'Keeping the head turned to one side for long (screen placed off to the side)', 'Muscle tension from stress or cold'],
-      ja: ['寝相や合わない枕', '長時間首を片側に向けている（画面が横にある）', 'ストレスや冷えによる筋肉の緊張'],
-    },
-    check: { zh: '慢慢转头看向疼痛侧，若转动明显受限并在肩胛骨上角引出疼痛，可能与它有关。', en: 'Slowly turn your head towards the painful side. If it is clearly limited and causes pain at the top corner of the shoulder blade, this muscle may be involved.', ja: 'ゆっくり痛い側へ首を回し、動きが明らかに制限され肩甲骨の上の角に痛みが出れば、この筋肉が関係しているかもしれません。' },
-    exercises: ['levatorStretch', 'neckRom', 'ballRelease', 'heat'],
-    tips: {
-      zh: ['屏幕放在正前方', '选择能让颈部保持中立的枕头高度'],
-      en: ['Place your screen directly in front of you', 'Choose a pillow height that keeps your neck level'],
-      ja: ['画面は正面に置く', '首がまっすぐ保てる高さの枕を選ぶ'],
-    },
-    avoid: {
-      zh: ['趴着睡、头长时间扭向一侧'],
-      en: ['Sleeping on your stomach with the head twisted to one side'],
-      ja: ['うつぶせで首を横にねじったまま寝る'],
-    },
+  "id": "levatorScapulae",
+  "name": {
+    "zh": "肩胛提肌",
+    "en": "Levator scapulae",
+    "ja": "肩甲挙筋"
   },
+  "latin": "Levator scapulae",
+  "showOn": [
+    "neckBack",
+    "shoulderBlade"
+  ],
+  "where": {
+    "zh": "肩胛提肌从第 1–4 颈椎横突延伸至肩胛骨内侧缘。",
+    "en": "Levator scapulae runs from the transverse processes of C1–C4 to the medial border of the scapula.",
+    "ja": "肩甲挙筋は第1〜4頸椎の横突起から肩甲骨の内側縁へ延びます。"
+  },
+  "pain": {
+    "zh": "NHS 颈痛资料列出的常见原因包括睡眠时颈部处于别扭的位置；出现“落枕”并不能确定是肩胛提肌引起的。",
+    "en": "NHS neck-pain information includes awkward neck position during sleep as a cause. A stiff neck does not identify levator scapulae as its source.",
+    "ja": "NHSの首の痛みの資料には睡眠時の不自然な首の位置が原因として挙げられています。「寝違え」だけで肩甲挙筋が原因とは判断できません。"
+  },
+  "causes": {
+    "zh": [
+      "睡姿不良、枕头不合适",
+      "长时间把头转向一侧（屏幕放在侧面）"
+    ],
+    "en": [
+      "Awkward sleeping position or unsuitable pillow",
+      "Keeping the head turned to one side for long (screen placed off to the side)"
+    ],
+    "ja": [
+      "寝相や合わない枕",
+      "長時間首を片側に向けている（画面が横にある）"
+    ]
+  },
+  "exercises": [
+    "levatorStretch",
+    "neckRom",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "屏幕放在正前方",
+      "选择能让颈部保持中立的枕头高度"
+    ],
+    "en": [
+      "Place your screen directly in front of you",
+      "Choose a pillow height that keeps your neck level"
+    ],
+    "ja": [
+      "画面は正面に置く",
+      "首がまっすぐ保てる高さの枕を選ぶ"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "趴着睡、头长时间扭向一侧"
+    ],
+    "en": [
+      "Sleeping on your stomach with the head twisted to one side"
+    ],
+    "ja": [
+      "うつぶせで首を横にねじったまま寝る"
+    ]
+  }
+},
   {
-    id: 'sternocleidomastoid',
-    name: { zh: '胸锁乳突肌', en: 'Sternocleidomastoid (SCM)', ja: '胸鎖乳突筋' },
-    latin: 'Sternocleidomastoideus',
-    showOn: ['neckFront'],
-    where: { zh: '颈部前侧，从耳后斜向下到锁骨和胸骨，转头时可以看到它鼓起。', en: 'At the front of the neck, running diagonally from behind the ear to the collarbone and breastbone — you can see it stand out when you turn your head.', ja: '首の前、耳の後ろから鎖骨・胸骨へ斜めに走る筋肉。首を回すと浮き上がって見えます。' },
-    pain: { zh: '按肌筋膜疼痛理论，可能把痛感投射到眼眶周围、额头、耳朵和后脑勺，常与头痛混在一起；本身也会有颈前侧酸痛。', en: 'According to myofascial pain descriptions, it may send pain around the eye, the forehead, the ear and the back of the head, often blending in with headaches; the front of the neck itself may also ache.', ja: '筋膜性疼痛の考え方では、目のまわり、額、耳、後頭部に痛みが広がることがあり、頭痛と混ざりやすいとされています。首の前側自体も痛むことがあります。' },
-    causes: {
-      zh: ['头部前伸的姿势（“乌龟颈”）', '长时间仰头（如刷天花板）', '挥鞭样损伤、长期咳嗽'],
-      en: ['Forward head posture', 'Looking up for long periods (e.g. painting a ceiling)', 'Whiplash or a long-lasting cough'],
-      ja: ['頭が前に出た姿勢（いわゆるスマホ首）', '長時間上を向く（天井の作業など）', 'むち打ち、長引くせき'],
-    },
-    exercises: ['chinTuck', 'neckRom', 'heat'],
-    tips: {
-      zh: ['调整屏幕高度，减少仰头和低头', '咳嗽超过 3 周要就医查明原因'],
-      en: ['Adjust screen height to reduce looking up or down', 'See a doctor about a cough that lasts more than 3 weeks'],
-      ja: ['画面の高さを調整し、見上げる・見下ろす時間を減らす', '3週間以上続くせきは受診して原因を調べる'],
-    },
-    avoid: {
-      zh: ['用力按压或用按摩球压颈部前侧和侧面（这里有大血管和神经）'],
-      en: ['Pressing hard or using a massage ball on the front or sides of the neck (major blood vessels and nerves run here)'],
-      ja: ['首の前や横を強く押す、ボールで押す（太い血管や神経が通っています）'],
-    },
+  "id": "sternocleidomastoid",
+  "name": {
+    "zh": "胸锁乳突肌",
+    "en": "Sternocleidomastoid (SCM)",
+    "ja": "胸鎖乳突筋"
   },
+  "latin": "Sternocleidomastoideus",
+  "showOn": [
+    "neckFront"
+  ],
+  "where": {
+    "zh": "颈部前侧，从耳后斜向下到锁骨和胸骨，转头时可以看到它鼓起。",
+    "en": "At the front of the neck, running diagonally from behind the ear to the collarbone and breastbone — you can see it stand out when you turn your head.",
+    "ja": "首の前、耳の後ろから鎖骨・胸骨へ斜めに走る筋肉。首を回すと浮き上がって見えます。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [
+      "NHS 颈痛资料列出不良姿势，例如长时间坐在桌前。",
+      "挥鞭样损伤、长期咳嗽"
+    ],
+    "en": [
+      "NHS neck-pain information lists poor posture, for example sitting at a desk for a long time.",
+      "Whiplash or a long-lasting cough"
+    ],
+    "ja": [
+      "NHSの首の痛みの資料には、長時間机に向かうなどの不良姿勢が挙げられています。",
+      "むち打ち、長引くせき"
+    ]
+  },
+  "exercises": [
+    "chinTuck",
+    "neckRom",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "调整屏幕高度，减少仰头和低头",
+      "咳嗽超过 3 周要就医查明原因"
+    ],
+    "en": [
+      "Adjust screen height to reduce looking up or down",
+      "See a doctor about a cough that lasts more than 3 weeks"
+    ],
+    "ja": [
+      "画面の高さを調整し、見上げる・見下ろす時間を減らす",
+      "3週間以上続くせきは受診して原因を調べる"
+    ]
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
   {
-    id: 'scalenes',
-    name: { zh: '斜角肌', en: 'Scalenes', ja: '斜角筋' },
-    latin: 'Musculi scaleni',
-    showOn: ['neckFront'],
-    where: { zh: '颈部两侧较深处，从颈椎连到第一、二肋骨。', en: 'Deep in the sides of the neck, from the neck bones to the first and second ribs.', ja: '首の両横の深いところ、首の骨から第1・第2肋骨につながる筋肉。' },
-    pain: { zh: '按肌筋膜疼痛理论，痛感可能投射到胸前、肩前、上臂和肩胛骨内侧缘。若伴手臂或手指麻木刺痛，更可能是颈椎神经或胸廓出口（锁骨与第一肋之间的通道）处神经受压，需要就医评估。', en: 'According to myofascial pain descriptions, it may send pain to the chest, the front of the shoulder, the upper arm and the inner edge of the shoulder blade. If there is numbness or tingling in the arm or fingers, a pinched nerve in the neck or at the thoracic outlet (the passage between the collarbone and first rib) is more likely and should be checked by a doctor.', ja: '筋膜性疼痛の考え方では、胸、肩の前、上腕、肩甲骨の内側のふちに痛みが広がることがあるとされています。腕や指のしびれ・ピリピリ感を伴う場合は、首の神経や胸郭出口（鎖骨と第1肋骨の間の通り道）での神経の圧迫の可能性が高く、受診が必要です。' },
-    causes: {
-      zh: ['精神紧张时用胸部浅快呼吸', '肩扛、手提重物', '挥鞭样损伤、睡姿不良'],
-      en: ['Shallow, fast chest breathing when stressed', 'Carrying heavy loads on the shoulder or in the hands', 'Whiplash or an awkward sleeping position'],
-      ja: ['ストレスで胸だけで浅く速く呼吸する', '重い物を肩にかつぐ・手で持つ', 'むち打ち、悪い寝姿勢'],
-    },
-    exercises: ['scaleneStretch', 'chinTuck', 'neckRom', 'heat'],
-    tips: {
-      zh: ['练习缓慢的腹式呼吸：吸气时腹部鼓起、肩膀不动', '背包肩带宽一些、重量轻一些'],
-      en: ['Practise slow belly breathing: the tummy rises as you breathe in while the shoulders stay still', 'Use wider bag straps and lighter loads'],
-      ja: ['ゆっくりした腹式呼吸を練習：息を吸うとお腹がふくらみ、肩は動かない', 'バッグの肩ひもは太めに、荷物は軽めに'],
-    },
-    avoid: {
-      zh: ['用力按压颈部侧面'],
-      en: ['Pressing hard on the sides of the neck'],
-      ja: ['首の横を強く押す'],
-    },
+  "id": "scalenes",
+  "name": {
+    "zh": "斜角肌",
+    "en": "Scalenes",
+    "ja": "斜角筋"
   },
+  "latin": "Musculi scaleni",
+  "showOn": [
+    "neckFront"
+  ],
+  "where": {
+    "zh": "颈部两侧较深处，从颈椎连到第一、二肋骨。",
+    "en": "Deep in the sides of the neck, from the neck bones to the first and second ribs.",
+    "ja": "首の両横の深いところ、首の骨から第1・第2肋骨につながる筋肉。"
+  },
+  "pain": {
+    "zh": "颈痛伴手臂麻木、针刺感或发冷需要就医评估；不能据此判断是斜角肌或哪一条神经的问题。",
+    "en": "Neck pain with arm tingling or a cold arm needs medical assessment. It does not identify a scalene muscle or a particular nerve as the cause.",
+    "ja": "首の痛みに腕のしびれや冷たさが伴う場合は診察を受けてください。斜角筋や特定の神経が原因とは判断できません。"
+  },
+  "causes": {
+    "zh": [
+      "挥鞭样损伤、睡姿不良"
+    ],
+    "en": [
+      "Whiplash or an awkward sleeping position"
+    ],
+    "ja": [
+      "むち打ち、悪い寝姿勢"
+    ]
+  },
+  "exercises": [
+    "chinTuck",
+    "neckRom",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "不要搬抬超过自己能轻松应付的重量。"
+    ],
+    "en": [
+      "Do not lift or handle more than you can easily manage."
+    ],
+    "ja": [
+      "楽に扱える以上の重さを持ち上げたり運んだりしないでください。"
+    ]
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
   {
-    id: 'suboccipitals',
-    name: { zh: '枕下肌群', en: 'Suboccipital muscles', ja: '後頭下筋群' },
-    latin: 'Musculi suboccipitales',
-    showOn: ['headBack'],
-    where: { zh: '后脑勺下沿与颈部交界处的一组小肌肉。', en: 'A group of small muscles where the base of the skull meets the neck.', ja: '後頭部の下のふちと首の境目にある小さな筋肉の集まり。' },
-    pain: { zh: '后脑勺发紧；按肌筋膜疼痛理论，痛感可能从后脑向头侧、眼眶后方和额头延伸，像“箍着一条带子”。', en: 'Tightness at the back of the head; according to myofascial pain descriptions, the pain may wrap from the back of the head to the side, behind the eye and the forehead, like a tight band.', ja: '後頭部の締めつけ感。筋膜性疼痛の考え方では、痛みが後頭部から頭の横、目の奥、額へと広がり、「はちまきで締めつけられる」ように感じることがあるとされています。' },
-    causes: {
-      zh: ['头部前伸、下巴前探地看屏幕', '视力矫正不足、长时间眯眼', '精神紧张、睡眠不足'],
-      en: ['Poking the chin forward to look at a screen', 'Uncorrected vision or squinting for long periods', 'Stress and poor sleep'],
-      ja: ['あごを前に突き出して画面を見る', '視力が合っていない、長時間目を細める', 'ストレス、睡眠不足'],
-    },
-    exercises: ['suboccipitalRelease', 'chinTuck', 'neckRom', 'heat'],
-    tips: {
-      zh: ['看屏幕总是眯眼时去检查视力', '屏幕距离约一臂长'],
-      en: ['Get your eyes checked if you often squint at screens', 'Keep the screen about an arm\'s length away'],
-      ja: ['画面を見るときに目を細めるなら視力検査を', '画面は腕の長さほど離す'],
-    },
-    avoid: {
-      zh: ['长时间下巴前伸'],
-      en: ['Holding the chin poked forward for long periods'],
-      ja: ['長時間あごを前に突き出す'],
-    },
+  "id": "suboccipitals",
+  "name": {
+    "zh": "枕下肌群",
+    "en": "Suboccipital muscles",
+    "ja": "後頭下筋群"
   },
+  "latin": "Musculi suboccipitales",
+  "showOn": [
+    "headBack"
+  ],
+  "where": {
+    "zh": "枕下肌位于颅底的枕骨下方。",
+    "en": "The suboccipital muscles lie just below the occipital bone at the base of the skull.",
+    "ja": "後頭下筋は頭蓋底の後頭骨のすぐ下にあります。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [
+      "NHS 颈痛资料列出不良姿势，例如长时间坐在桌前。",
+      "NHS 头痛资料也列出视力问题；不能据此判断某块颈部肌肉受累。",
+      "精神紧张、睡眠不足"
+    ],
+    "en": [
+      "NHS neck-pain information lists poor posture, for example sitting at a desk for a long time.",
+      "NHS headache information also lists eyesight problems; this does not identify a neck muscle as the cause.",
+      "Stress and poor sleep"
+    ],
+    "ja": [
+      "NHSの首の痛みの資料には、長時間机に向かうなどの不良姿勢が挙げられています。",
+      "NHSの頭痛の資料には視力の問題も挙げられていますが、これで首の筋が原因とは判断できません。",
+      "ストレス、睡眠不足"
+    ]
+  },
+  "exercises": [
+    "chinTuck",
+    "neckRom",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "避免长时间盯屏幕造成眼疲劳。",
+      "屏幕距离约一臂长"
+    ],
+    "en": [
+      "Avoid straining your eyes for long periods, for example at a screen.",
+      "Keep the screen about an arm's length away"
+    ],
+    "ja": [
+      "画面を見るなどして長時間目を酷使しないでください。",
+      "画面は腕の長さほど離す"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "长时间下巴前伸"
+    ],
+    "en": [
+      "Holding the chin poked forward for long periods"
+    ],
+    "ja": [
+      "長時間あごを前に突き出す"
+    ]
+  }
+},
   {
-    id: 'temporalis',
-    name: { zh: '颞肌', en: 'Temporalis', ja: '側頭筋' },
-    latin: 'Temporalis',
-    showOn: ['headFront'],
-    where: { zh: '太阳穴处扇形的咀嚼肌，用力咬牙时可以摸到它收缩。', en: 'A fan-shaped chewing muscle over the temple — you can feel it tighten when you clench your teeth.', ja: 'こめかみにある扇形の咀嚼筋。歯をかみしめると動くのがわかります。' },
-    pain: { zh: '太阳穴头痛，也可能引起上排牙齿酸痛或对冷热敏感。', en: 'Headache at the temple; it can also cause aching or sensitivity in the upper teeth.', ja: 'こめかみの頭痛。上の歯のうずきやしみる感じを起こすこともあります。' },
-    causes: {
-      zh: ['白天咬牙或夜间磨牙', '精神压力', '经常嚼口香糖或硬食'],
-      en: ['Clenching by day or grinding at night', 'Stress', 'Frequent gum chewing or hard foods'],
-      ja: ['日中の食いしばり、夜間の歯ぎしり', 'ストレス', 'ガムや硬い物をよく噛む'],
-    },
-    exercises: ['jawRelax', 'heat'],
-    tips: {
-      zh: ['夜间磨牙者可请牙医评估是否需要咬合垫', '牙痛要先排除牙齿本身的问题'],
-      en: ['If you grind at night, ask a dentist about a night guard', 'Toothache should first be checked by a dentist'],
-      ja: ['夜の歯ぎしりがあれば歯科でマウスピースを相談', '歯の痛みはまず歯科で歯そのものの問題を確認'],
-    },
-    avoid: {
-      zh: ['嚼口香糖、啃硬物'],
-      en: ['Chewing gum and very hard foods'],
-      ja: ['ガム、硬い食べ物'],
-    },
+  "id": "temporalis",
+  "name": {
+    "zh": "颞肌",
+    "en": "Temporalis",
+    "ja": "側頭筋"
   },
+  "latin": "Temporalis",
+  "showOn": [
+    "headFront"
+  ],
+  "where": {
+    "zh": "太阳穴处扇形的咀嚼肌，用力咬牙时可以摸到它收缩。",
+    "en": "A fan-shaped chewing muscle over the temple — you can feel it tighten when you clench your teeth.",
+    "ja": "こめかみにある扇形の咀嚼筋。歯をかみしめると動くのがわかります。"
+  },
+  "pain": {
+    "zh": "颞下颌关节紊乱可能伴太阳穴周围头痛；单凭这一症状不能确定颞肌是病因。",
+    "en": "Temporomandibular disorder may include headache around the temples. This alone does not identify temporalis as the cause.",
+    "ja": "顎関節症ではこめかみの周りに頭痛が出ることがあります。この症状だけで側頭筋が原因とは判断できません。"
+  },
+  "causes": {
+    "zh": [
+      "白天咬牙或夜间磨牙",
+      "精神压力",
+      "经常嚼口香糖或硬食"
+    ],
+    "en": [
+      "Clenching by day or grinding at night",
+      "Stress",
+      "Frequent gum chewing or hard foods"
+    ],
+    "ja": [
+      "日中の食いしばり、夜間の歯ぎしり",
+      "ストレス",
+      "ガムや硬い物をよく噛む"
+    ]
+  },
+  "exercises": [
+    "jawRelax",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "夜间磨牙者可请牙医评估是否需要咬合垫",
+      "牙痛要先排除牙齿本身的问题"
+    ],
+    "en": [
+      "If you grind at night, ask a dentist about a night guard",
+      "Toothache should first be checked by a dentist"
+    ],
+    "ja": [
+      "夜の歯ぎしりがあれば歯科でマウスピースを相談",
+      "歯の痛みはまず歯科で歯そのものの問題を確認"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "嚼口香糖、啃硬物"
+    ],
+    "en": [
+      "Chewing gum and very hard foods"
+    ],
+    "ja": [
+      "ガム、硬い食べ物"
+    ]
+  }
+},
   {
-    id: 'masseter',
-    name: { zh: '咬肌', en: 'Masseter', ja: '咬筋' },
-    latin: 'Masseter',
-    showOn: ['headFront'],
-    where: { zh: '下颌角上方的脸颊处，咬紧牙时会鼓起。', en: 'In the cheek above the angle of the jaw; it bulges when you bite down.', ja: 'えらの上の頬にある筋肉。かみしめると盛り上がります。' },
-    pain: { zh: '下颌、脸颊、耳朵前方或耳内疼痛，像牙痛；可伴张口受限、下颌关节弹响（颞下颌关节紊乱）。', en: 'Pain in the jaw, cheek, in front of or inside the ear, sometimes like a toothache; may come with limited mouth opening and jaw clicking (temporomandibular disorder, TMD).', ja: 'あご、頬、耳の前や耳の中の痛み、歯痛のような痛み。口が開きにくい、あごがカクカク鳴る（顎関節症）を伴うことがあります。' },
-    causes: {
-      zh: ['咬牙、磨牙', '精神压力', '长时间张大嘴（如看牙）、嚼口香糖'],
-      en: ['Clenching or grinding the teeth', 'Stress', 'Keeping the mouth wide open for long (e.g. dental work), chewing gum'],
-      ja: ['食いしばり、歯ぎしり', 'ストレス', '歯科治療などで長時間口を大きく開ける、ガムを噛む'],
-    },
-    exercises: ['jawRelax', 'heat'],
-    tips: {
-      zh: ['疼痛期吃软食，把食物切小块', '打哈欠时用手托住下巴，避免张口过大'],
-      en: ['Eat soft food cut into small pieces during a flare', 'Support your chin with your hand when yawning to avoid opening too wide'],
-      ja: ['痛い時期はやわらかい物を小さく切って食べる', 'あくびのときは手であごを支え、口を開けすぎない'],
-    },
-    avoid: {
-      zh: ['嚼口香糖、咬指甲、用手托腮'],
-      en: ['Chewing gum, biting nails, resting your chin on your hand'],
-      ja: ['ガム、爪かみ、頬づえ'],
-    },
+  "id": "masseter",
+  "name": {
+    "zh": "咬肌",
+    "en": "Masseter",
+    "ja": "咬筋"
   },
-  // ======================= 胸 / 肩 =======================
+  "latin": "Masseter",
+  "showOn": [
+    "headFront"
+  ],
+  "where": {
+    "zh": "下颌角上方的脸颊处，咬紧牙时会鼓起。",
+    "en": "In the cheek above the angle of the jaw; it bulges when you bite down.",
+    "ja": "えらの上の頬にある筋肉。かみしめると盛り上がります。"
+  },
+  "pain": {
+    "zh": "下颌、脸颊、耳朵前方或耳内疼痛，像牙痛；可伴张口受限、下颌关节弹响（颞下颌关节紊乱）。",
+    "en": "Pain in the jaw, cheek, in front of or inside the ear, sometimes like a toothache; may come with limited mouth opening and jaw clicking (temporomandibular disorder, TMD).",
+    "ja": "あご、頬、耳の前や耳の中の痛み、歯痛のような痛み。口が開きにくい、あごがカクカク鳴る（顎関節症）を伴うことがあります。"
+  },
+  "causes": {
+    "zh": [
+      "咬牙、磨牙",
+      "精神压力",
+      "长时间张大嘴（如看牙）、嚼口香糖"
+    ],
+    "en": [
+      "Clenching or grinding the teeth",
+      "Stress",
+      "Keeping the mouth wide open for long (e.g. dental work), chewing gum"
+    ],
+    "ja": [
+      "食いしばり、歯ぎしり",
+      "ストレス",
+      "歯科治療などで長時間口を大きく開ける、ガムを噛む"
+    ]
+  },
+  "exercises": [
+    "jawRelax",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "疼痛期吃软食，把食物切小块",
+      "颞下颌关节不适时避免张口过大的哈欠。"
+    ],
+    "en": [
+      "Eat soft food cut into small pieces during a flare",
+      "With temporomandibular symptoms, avoid yawning too wide."
+    ],
+    "ja": [
+      "痛い時期はやわらかい物を小さく切って食べる",
+      "顎関節が不調のときは大きく口を開けるあくびを避けます。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "嚼口香糖、咬指甲、用手托腮"
+    ],
+    "en": [
+      "Chewing gum, biting nails, resting your chin on your hand"
+    ],
+    "ja": [
+      "ガム、爪かみ、頬づえ"
+    ]
+  }
+},
+
   {
-    id: 'pectoralisMajor',
-    name: { zh: '胸大肌', en: 'Pectoralis major', ja: '大胸筋' },
-    latin: 'Pectoralis major',
-    showOn: ['chest'],
-    where: { zh: '胸前大块肌肉，从锁骨和胸骨连到上臂。', en: 'The large muscle across the front of the chest, from the collarbone and breastbone to the upper arm.', ja: '胸の前の大きな筋肉。鎖骨・胸骨から上腕につながります。' },
-    pain: { zh: '胸前和肩前酸痛，可沿上臂内侧向下。肌肉痛通常在按压肌肉或活动手臂时加重——但这一点不能用来排除心脏问题。', en: 'Aching at the front of the chest and shoulder, sometimes down the inner arm. Muscle pain is usually worse when you press on the muscle or move the arm — but this cannot be used to rule out a heart problem.', ja: '胸の前や肩の前のだるい痛み。上腕の内側に広がることも。筋肉の痛みは押したり腕を動かしたりすると強くなるのが普通ですが、それで心臓の病気を否定することはできません。' },
-    causes: {
-      zh: ['含胸驼背的姿势', '新开始或突然加量的俯卧撑、卧推', '搬重物、剧烈咳嗽'],
-      en: ['Rounded-shoulder posture', 'Starting or suddenly increasing push-ups or bench press', 'Heavy lifting or a hard cough'],
-      ja: ['猫背・巻き肩の姿勢', '腕立て伏せやベンチプレスを始めた・急に増やした', '重い物を運ぶ、激しいせき'],
-    },
-    check: { zh: '胸痛只有在明确由运动或搬重物引起、按压或活动手臂能重现、且没有任何危险信号时，才考虑肌肉原因。第一次出现的胸痛应先就医排除心肺疾病。', en: 'Only consider a muscle cause if the pain clearly started after exercise or lifting, is reproduced by pressing or moving the arm, and there are no warning signs. A first episode of chest pain should be checked by a doctor to rule out heart and lung problems.', ja: '胸の痛みを筋肉が原因と考えてよいのは、運動や重い物を持った後に始まったことが明らかで、押したり腕を動かしたりで再現でき、危険なサインが一つもない場合だけです。初めての胸痛はまず受診して心臓や肺の病気を除外してください。' },
-    exercises: ['doorwayStretch', 'scapularSqueeze', 'thoracicExtension', 'heat'],
-    tips: {
-      zh: ['训练后酸痛时减量，逐步恢复', '久坐时注意打开胸口、肩膀放松向后'],
-      en: ['Reduce training load if sore and build back up gradually', 'When sitting long, open your chest and let your shoulders settle back'],
-      ja: ['トレーニング後に痛むときは量を減らし、少しずつ戻す', '長く座るときは胸を開き、肩を後ろに下ろす'],
-    },
-    avoid: {
-      zh: ['自行判断胸痛是“肌肉拉伤”而忽视气短、出汗等症状'],
-      en: ['Deciding chest pain is "just a pulled muscle" while ignoring breathlessness, sweating or similar symptoms'],
-      ja: ['息切れや冷や汗などがあるのに「ただの筋肉痛」と自己判断する'],
-    },
+  "id": "pectoralisMajor",
+  "name": {
+    "zh": "胸大肌",
+    "en": "Pectoralis major",
+    "ja": "大胸筋"
   },
+  "latin": "Pectoralis major",
+  "showOn": [
+    "chest"
+  ],
+  "where": {
+    "zh": "胸前大块肌肉，从锁骨和胸骨连到上臂。",
+    "en": "The large muscle across the front of the chest, from the collarbone and breastbone to the upper arm.",
+    "ja": "胸の前の大きな筋肉。鎖骨・胸骨から上腕につながります。"
+  },
+  "pain": {
+    "zh": "胸部受伤或运动后的疼痛可能与胸部扭拉伤有关，但不能通过按压或活动重现疼痛来排除其他原因。胸痛请先按危险信号判断就医紧急程度。",
+    "en": "Pain after a chest injury or exercise may involve a chest strain, but reproducing pain with movement or pressure does not exclude other causes. Follow the chest-pain warning signs for urgency.",
+    "ja": "胸のけがや運動後の痛みは筋を傷めたためのこともありますが、押したり動かしたりして痛むことだけで他の原因は除外できません。胸痛の危険なサインに従って受診してください。"
+  },
+  "causes": {
+    "zh": [
+      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。",
+      "胸部受伤或运动后的疼痛可能与胸部扭拉伤有关，仍需结合胸痛危险信号评估。"
+    ],
+    "en": [
+      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors.",
+      "Pain after a chest injury or exercise may involve a chest strain; assess chest-pain warning signs as well."
+    ],
+    "ja": [
+      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。",
+      "胸のけがや運動後の痛みは筋を傷めたためのこともありますが、胸痛の危険なサインも確認してください。"
+    ]
+  },
+  "exercises": [
+    "scapularSqueeze",
+    "thoracicExtension",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "扭拉伤恢复期间先避免剧烈活动；何时恢复应结合损伤和症状评估。"
+    ],
+    "en": [
+      "Avoid strenuous activity during recovery from a sprain or strain; timing of return depends on the injury and symptoms."
+    ],
+    "ja": [
+      "捻挫・肉離れの回復中は激しい活動を避け、再開時期はけがと症状に応じて判断します。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "自行判断胸痛是“肌肉拉伤”而忽视气短、出汗等症状"
+    ],
+    "en": [
+      "Deciding chest pain is \"just a pulled muscle\" while ignoring breathlessness, sweating or similar symptoms"
+    ],
+    "ja": [
+      "息切れや冷や汗などがあるのに「ただの筋肉痛」と自己判断する"
+    ]
+  }
+},
   {
-    id: 'pectoralisMinor',
-    name: { zh: '胸小肌', en: 'Pectoralis minor', ja: '小胸筋' },
-    latin: 'Pectoralis minor',
-    showOn: ['chest', 'shoulderFront'],
-    where: { zh: '在胸大肌深层，从第 3–5 肋骨连到肩前方的喙突。', en: 'Beneath pectoralis major, running from ribs 3–5 up to a bony point at the front of the shoulder (the coracoid).', ja: '大胸筋の下、第3〜5肋骨から肩の前の骨の突起（烏口突起）につながる筋肉。' },
-    pain: { zh: '肩前和胸前疼痛，可沿手臂内侧向下；常与圆肩有关。', en: 'Pain at the front of the shoulder and chest, sometimes down the inner arm; often linked to rounded shoulders.', ja: '肩の前や胸の前の痛み。腕の内側に広がることも。巻き肩と関係しやすい筋肉です。' },
-    causes: {
-      zh: ['长时间伏案、含胸', '双肩背包过重', '用胸部浅呼吸'],
-      en: ['Long hours hunched at a desk', 'Heavy backpacks', 'Shallow chest breathing'],
-      ja: ['長時間の前かがみのデスクワーク', '重いリュック', '胸だけの浅い呼吸'],
-    },
-    exercises: ['doorwayStretch', 'scapularSqueeze', 'thoracicExtension'],
-    tips: {
-      zh: ['拉伸胸前的同时加强肩胛骨之间的肌肉，效果更好'],
-      en: ['Stretching the front of the chest works best combined with strengthening between the shoulder blades'],
-      ja: ['胸の前を伸ばすと同時に、肩甲骨の間の筋肉を鍛えると効果的'],
-    },
-    avoid: {
-      zh: ['连续几小时弓背窝在沙发或椅子里'],
-      en: ['Slumping in a sofa or chair for hours at a time'],
-      ja: ['何時間もソファやいすで背中を丸めている'],
-    },
+  "id": "pectoralisMinor",
+  "name": {
+    "zh": "胸小肌",
+    "en": "Pectoralis minor",
+    "ja": "小胸筋"
   },
+  "latin": "Pectoralis minor",
+  "showOn": [
+    "chest",
+    "shoulderFront"
+  ],
+  "where": {
+    "zh": "在胸大肌深层，从第 3–5 肋骨连到肩前方的喙突。",
+    "en": "Beneath pectoralis major, running from ribs 3–5 up to a bony point at the front of the shoulder (the coracoid).",
+    "ja": "大胸筋の下、第3〜5肋骨から肩の前の骨の突起（烏口突起）につながる筋肉。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [
+      "NHS 颈痛资料列出不良姿势，例如长时间坐在桌前。"
+    ],
+    "en": [
+      "NHS neck-pain information lists poor posture, for example sitting at a desk for a long time."
+    ],
+    "ja": [
+      "NHSの首の痛みの資料には、長時間机に向かうなどの不良姿勢が挙げられています。"
+    ]
+  },
+  "exercises": [
+    "scapularSqueeze",
+    "thoracicExtension"
+  ],
+  "tips": {
+    "zh": [
+      "肩部理疗也可能包括整体姿势的调整。"
+    ],
+    "en": [
+      "Shoulder physiotherapy may also address overall posture."
+    ],
+    "ja": [
+      "肩の理学療法では全体の姿勢も扱うことがあります。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "连续几小时弓背窝在沙发或椅子里"
+    ],
+    "en": [
+      "Slumping in a sofa or chair for hours at a time"
+    ],
+    "ja": [
+      "何時間もソファやいすで背中を丸めている"
+    ]
+  }
+},
   {
-    id: 'deltoid',
-    name: { zh: '三角肌', en: 'Deltoid', ja: '三角筋' },
-    latin: 'Deltoideus',
-    showOn: ['shoulderFront', 'shoulderBack'],
-    where: { zh: '包裹肩膀外形的“肩头”肌肉，分前、中、后三部分。', en: 'The rounded "cap" muscle of the shoulder, with front, middle and back parts.', ja: '肩の丸みをつくる筋肉で、前部・中部・後部に分かれます。' },
-    pain: { zh: '肩头前、外或后方局部酸痛，抬手时加重。注意：上臂外侧的疼痛很多其实来自深层的肩袖（牵涉痛）。', en: 'Local aching at the front, side or back of the shoulder cap, worse when lifting the arm. Note: pain on the outer upper arm often actually comes from the deeper rotator cuff (referred pain).', ja: '肩の前・横・後ろの局所的な痛みで、腕を上げると強くなります。注意：上腕の外側の痛みは、実は深いところの回旋筋腱板から来ていることが多いです（関連痛）。' },
-    causes: {
-      zh: ['反复举臂过头的工作或运动', '突然加量的肩部训练', '直接撞击'],
-      en: ['Repeated overhead work or sport', 'A sudden increase in shoulder training', 'A direct knock'],
-      ja: ['腕を頭より上に上げる作業やスポーツの繰り返し', '肩のトレーニングを急に増やした', '直接の打撲'],
-    },
-    exercises: ['pendulum', 'wallSlide', 'crossBody', 'externalRotation', 'heat'],
-    tips: {
-      zh: ['暂时减轻过头举重的负荷，再逐步恢复'],
-      en: ['Temporarily lighten overhead loads, then build back up gradually'],
-      ja: ['頭上に持ち上げる負荷を一時的に減らし、少しずつ戻す'],
-    },
-    avoid: {
-      zh: ['疼痛时继续反复举重物过头'],
-      en: ['Repeatedly lifting heavy things overhead while it hurts'],
-      ja: ['痛みがあるのに重い物を頭上に持ち上げ続ける'],
-    },
+  "id": "deltoid",
+  "name": {
+    "zh": "三角肌",
+    "en": "Deltoid",
+    "ja": "三角筋"
   },
+  "latin": "Deltoideus",
+  "showOn": [
+    "shoulderFront",
+    "shoulderBack"
+  ],
+  "where": {
+    "zh": "包裹肩膀外形的“肩头”肌肉，分前、中、后三部分。",
+    "en": "The rounded \"cap\" muscle of the shoulder, with front, middle and back parts.",
+    "ja": "肩の丸みをつくる筋肉で、前部・中部・後部に分かれます。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [
+      "反复举臂过头的工作或运动",
+      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。",
+      "直接撞击"
+    ],
+    "en": [
+      "Repeated overhead work or sport",
+      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors.",
+      "A direct knock"
+    ],
+    "ja": [
+      "腕を頭より上に上げる作業やスポーツの繰り返し",
+      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。",
+      "直接の打撲"
+    ]
+  },
+  "exercises": [
+    "pendulum",
+    "wallSlide",
+    "crossBody",
+    "externalRotation",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "扭拉伤恢复期间先避免剧烈活动；何时恢复应结合损伤和症状评估。"
+    ],
+    "en": [
+      "Avoid strenuous activity during recovery from a sprain or strain; timing of return depends on the injury and symptoms."
+    ],
+    "ja": [
+      "捻挫・肉離れの回復中は激しい活動を避け、再開時期はけがと症状に応じて判断します。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "疼痛时继续反复举重物过头"
+    ],
+    "en": [
+      "Repeatedly lifting heavy things overhead while it hurts"
+    ],
+    "ja": [
+      "痛みがあるのに重い物を頭上に持ち上げ続ける"
+    ]
+  }
+},
   {
-    id: 'rotatorCuff',
-    name: { zh: '肩袖肌群（冈上肌、冈下肌、小圆肌、肩胛下肌）', en: 'Rotator cuff (supraspinatus, infraspinatus, teres minor, subscapularis)', ja: '回旋筋腱板（棘上筋・棘下筋・小円筋・肩甲下筋）' },
-    latin: 'Rotator cuff',
-    showOn: ['shoulderBlade', 'shoulderBack', 'shoulderFront'],
-    where: { zh: '起自肩胛骨、包绕肱骨头的四块小肌肉，负责稳定肩关节。', en: 'Four small muscles that start on the shoulder blade and wrap around the top of the upper-arm bone, keeping the shoulder joint stable.', ja: '肩甲骨から始まり上腕骨の頭を包む4つの小さな筋肉で、肩関節を安定させます。' },
-    pain: { zh: '肩部深层酸痛，常在肩前外侧和上臂外侧；侧举手臂到中间角度时最痛、举得更高反而减轻（“疼痛弧”），向后摸背、夜间压着患侧睡觉时加重。这是肩痛最常见的原因之一。', en: 'A deep ache at the front-outer shoulder and outer upper arm; it hurts most in the middle of raising the arm sideways and eases higher up (a "painful arc"), and when reaching behind your back or lying on that side at night. This is one of the most common causes of shoulder pain.', ja: '肩の前外側や上腕の外側の深い痛み。腕を横から上げる途中の角度で最も痛み、それより上では楽になります（有痛弧）。背中に手を回す動作や、夜にその側を下にして寝ると悪化します。肩の痛みで最も多い原因の一つです。' },
-    causes: {
-      zh: ['反复过头动作（晾衣服、粉刷、游泳、投掷）', '活动量突然增加', '随年龄出现的肌腱退变'],
-      en: ['Repeated overhead movements (hanging laundry, painting, swimming, throwing)', 'A sudden increase in activity', 'Age-related tendon changes'],
-      ja: ['頭上での動作の繰り返し（洗濯物干し、ペンキ塗り、水泳、投球）', '活動量の急な増加', '加齢による腱の変化'],
-    },
-    check: { zh: '把手臂从体侧慢慢向外侧举起，如果在大约 60–120 度之间最痛，而举得更高反而减轻，提示与肩袖有关。', en: 'Slowly raise your arm out to the side. If it hurts most somewhere between about 60° and 120° and eases higher up, the rotator cuff may be involved.', ja: '腕を体の横からゆっくり上げ、およそ60〜120度の間で最も痛く、それより上ではむしろ楽になる場合、回旋筋腱板の関与が考えられます。' },
-    exercises: ['pendulum', 'externalRotation', 'scapularSqueeze', 'wallSlide', 'crossBody'],
-    tips: {
-      zh: ['循序渐进的力量训练是首选治疗，通常需要 6–12 周见效', '夜间在患侧手臂下垫一个枕头', '保持在不加重疼痛的范围内活动'],
-      en: ['Gradual strengthening exercise is the first-line treatment and usually takes 6–12 weeks to work', 'At night, rest the painful arm on a pillow', 'Keep moving within a range that does not make the pain worse'],
-      ja: ['段階的な筋力トレーニングが第一選択で、効果が出るまで通常6〜12週', '夜は痛む腕の下にクッションを置く', '痛みが悪化しない範囲で動かし続ける'],
-    },
-    avoid: {
-      zh: ['长期把手臂完全固定不动（可能导致肩关节僵硬）', '疼痛发作期反复举臂过头'],
-      en: ['Keeping the arm completely still for long periods (can lead to a stiff shoulder)', 'Repeated overhead activity during a flare'],
-      ja: ['腕を長期間まったく動かさない（肩が固まる原因に）', '痛みが強い時期に頭上の動作を繰り返す'],
-    },
+  "id": "rotatorCuff",
+  "name": {
+    "zh": "肩袖肌群（冈上肌、冈下肌、小圆肌、肩胛下肌）",
+    "en": "Rotator cuff (supraspinatus, infraspinatus, teres minor, subscapularis)",
+    "ja": "回旋筋腱板（棘上筋・棘下筋・小円筋・肩甲下筋）"
   },
-  // ======================= 手臂 =======================
+  "latin": "Rotator cuff",
+  "showOn": [
+    "shoulderBlade",
+    "shoulderBack",
+    "shoulderFront"
+  ],
+  "where": {
+    "zh": "起自肩胛骨、包绕肱骨头的四块小肌肉，负责稳定肩关节。",
+    "en": "Four small muscles that start on the shoulder blade and wrap around the top of the upper-arm bone, keeping the shoulder joint stable.",
+    "ja": "肩甲骨から始まり上腕骨の頭を包む4つの小さな筋肉で、肩関節を安定させます。"
+  },
+  "pain": {
+    "zh": "肩袖相关问题可在抬臂或向上取物时疼痛、僵硬，也可有影响睡眠的夜间痛。症状不能单独确定是哪条肌腱或肌肉受累。",
+    "en": "Rotator-cuff-related problems may cause pain and stiffness when raising the arm or reaching overhead, and night pain affecting sleep. Symptoms alone do not identify a particular tendon or muscle.",
+    "ja": "腱板に関連する問題では腕を上げたり頭上の物を取ったりするときの痛みやこわばり、睡眠を妨げる夜の痛みが出ることがあります。症状だけでは特定の腱や筋は判別できません。"
+  },
+  "causes": {
+    "zh": [
+      "反复过头动作（晾衣服、粉刷、游泳、投掷）",
+      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。",
+      "AAOS 肩袖撕裂资料指出，40 岁以上人群风险较高。"
+    ],
+    "en": [
+      "Repeated overhead movements (hanging laundry, painting, swimming, throwing)",
+      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors.",
+      "AAOS rotator-cuff-tear information notes a higher risk over age 40."
+    ],
+    "ja": [
+      "頭上での動作の繰り返し（洗濯物干し、ペンキ塗り、水泳、投球）",
+      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。",
+      "AAOSの腱板断裂の資料では40歳を超えるとリスクが高いとされています。"
+    ]
+  },
+  "exercises": [
+    "pendulum",
+    "externalRotation",
+    "scapularSqueeze",
+    "wallSlide",
+    "crossBody"
+  ],
+  "tips": {
+    "zh": [
+      "肩袖相关肩痛的综述支持循序渐进、合理安排的运动；这里不承诺固定周数见效。",
+      "坐着时可把手臂放在腿上的垫子上休息。",
+      "保持在不加重疼痛的范围内活动"
+    ],
+    "en": [
+      "A review supports graduated, well-structured exercise for rotator-cuff-related shoulder pain; no fixed response time is promised here.",
+      "When sitting, rest the arm on a cushion in your lap.",
+      "Keep moving within a range that does not make the pain worse"
+    ],
+    "ja": [
+      "腱板関連肩痛の総説は段階的で適切に構成された運動を支持しており、一定の週数での改善は約束しません。",
+      "座っているときはひざの上のクッションに腕を置いて休ませます。",
+      "痛みが悪化しない範囲で動かし続ける"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "长期把手臂完全固定不动（可能导致肩关节僵硬）",
+      "疼痛发作期反复举臂过头"
+    ],
+    "en": [
+      "Keeping the arm completely still for long periods (can lead to a stiff shoulder)",
+      "Repeated overhead activity during a flare"
+    ],
+    "ja": [
+      "腕を長期間まったく動かさない（肩が固まる原因に）",
+      "痛みが強い時期に頭上の動作を繰り返す"
+    ]
+  }
+},
+
   {
-    id: 'bicepsBrachii',
-    name: { zh: '肱二头肌', en: 'Biceps', ja: '上腕二頭筋' },
-    latin: 'Biceps brachii',
-    showOn: ['upperArmFront'],
-    where: { zh: '上臂前侧，屈肘时鼓起的那块肌肉。', en: 'The front of the upper arm — the muscle that bulges when you bend your elbow.', ja: '上腕の前側、ひじを曲げると盛り上がる「力こぶ」。' },
-    pain: { zh: '肩前方、上臂前侧或肘窝疼痛，掌心朝上提重物时加重。', en: 'Pain at the front of the shoulder, front of the upper arm or the crease of the elbow, worse lifting with the palm up.', ja: '肩の前、上腕の前、ひじの前（ひじを曲げたときのくぼみ）の痛み。手のひらを上にして物を持ち上げると悪化します。' },
-    causes: {
-      zh: ['屈肘搬运重物', '突然开始做弯举、引体向上', '反复过头动作'],
-      en: ['Carrying heavy loads with bent elbows', 'Suddenly starting curls or pull-ups', 'Repeated overhead movements'],
-      ja: ['ひじを曲げて重い物を運ぶ', 'アームカールや懸垂を急に始めた', '頭上での動作の繰り返し'],
-    },
-    exercises: ['bicepsStretch', 'pendulum', 'wallSlide', 'heat'],
-    tips: {
-      zh: ['提物时贴近身体', '训练量根据疼痛和次日反应逐步增加（“每周增加约 10%”只是经验参考，不能保证预防损伤）'],
-      en: ['Carry things close to your body', 'Increase training gradually based on pain and how you feel the next day ("about 10% a week" is only a rule of thumb and does not guarantee you will avoid injury)'],
-      ja: ['物は体の近くで持つ', 'トレーニング量は痛みや翌日の反応を見ながら少しずつ増やす（「1週間に約10%」は経験的な目安にすぎず、けがを防げる保証はありません）'],
-    },
-    avoid: {
-      zh: ['疼痛时突然发力提重物'],
-      en: ['Sudden heavy lifting while it hurts'],
-      ja: ['痛みがあるときに急に重い物を持ち上げる'],
-    },
+  "id": "bicepsBrachii",
+  "name": {
+    "zh": "肱二头肌",
+    "en": "Biceps",
+    "ja": "上腕二頭筋"
   },
+  "latin": "Biceps brachii",
+  "showOn": [
+    "upperArmFront"
+  ],
+  "where": {
+    "zh": "上臂前侧，屈肘时鼓起的那块肌肉。",
+    "en": "The front of the upper arm — the muscle that bulges when you bend your elbow.",
+    "ja": "上腕の前側、ひじを曲げると盛り上がる「力こぶ」。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [
+      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。",
+      "反复过头动作"
+    ],
+    "en": [
+      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors.",
+      "Repeated overhead movements"
+    ],
+    "ja": [
+      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。",
+      "頭上での動作の繰り返し"
+    ]
+  },
+  "exercises": [
+    "pendulum",
+    "wallSlide",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "提物时贴近身体",
+      "避免跑步的强度或距离增加过快。"
+    ],
+    "en": [
+      "Carry things close to your body",
+      "Avoid increasing running intensity or distance too quickly."
+    ],
+    "ja": [
+      "物は体の近くで持つ",
+      "走る強度や距離を急に増やさないでください。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "不要搬抬超过自己能轻松应付的重量。"
+    ],
+    "en": [
+      "Do not lift or handle more than you can easily manage."
+    ],
+    "ja": [
+      "楽に扱える以上の重さを持ち上げたり運んだりしないでください。"
+    ]
+  }
+},
   {
-    id: 'tricepsBrachii',
-    name: { zh: '肱三头肌', en: 'Triceps', ja: '上腕三頭筋' },
-    latin: 'Triceps brachii',
-    showOn: ['upperArmBack'],
-    where: { zh: '上臂后侧，伸直手肘时收缩。', en: 'The back of the upper arm; it works when you straighten the elbow.', ja: '上腕の後ろ側、ひじを伸ばすときに働く筋肉。' },
-    pain: { zh: '上臂后侧、肩后方和肘后方疼痛。', en: 'Pain at the back of the upper arm, back of the shoulder and back of the elbow.', ja: '上腕の後ろ、肩の後ろ、ひじの後ろの痛み。' },
-    causes: {
-      zh: ['俯卧撑、臂屈伸等推的动作', '网球等挥拍运动', '使用拐杖或助行器'],
-      en: ['Pushing exercises such as push-ups and dips', 'Racket sports such as tennis', 'Using crutches or a walking frame'],
-      ja: ['腕立て伏せやディップスなど押す動作', 'テニスなどのラケット競技', '松葉づえや歩行器の使用'],
-    },
-    exercises: ['tricepsStretch', 'crossBody', 'ballRelease', 'heat'],
-    tips: {
-      zh: ['使用拐杖时请人帮忙调整到合适高度（站立时手肘微弯约 15–30 度）'],
-      en: ['If using crutches, have them adjusted so your elbow is slightly bent (about 15–30°) when standing'],
-      ja: ['松葉づえは、立ったときにひじが軽く曲がる（約15〜30度）高さに調整'],
-    },
-    avoid: {
-      zh: ['突然大量做俯卧撑'],
-      en: ['Suddenly doing large numbers of push-ups'],
-      ja: ['急に大量の腕立て伏せをする'],
-    },
+  "id": "tricepsBrachii",
+  "name": {
+    "zh": "肱三头肌",
+    "en": "Triceps",
+    "ja": "上腕三頭筋"
   },
+  "latin": "Triceps brachii",
+  "showOn": [
+    "upperArmBack"
+  ],
+  "where": {
+    "zh": "上臂后侧，伸直手肘时收缩。",
+    "en": "The back of the upper arm; it works when you straighten the elbow.",
+    "ja": "上腕の後ろ側、ひじを伸ばすときに働く筋肉。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  },
+  "exercises": [
+    "crossBody",
+    "heat"
+  ],
+  "tips": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  },
+  "avoid": {
+    "zh": [
+      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。"
+    ],
+    "en": [
+      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors."
+    ],
+    "ja": [
+      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。"
+    ]
+  }
+},
   {
-    id: 'wristExtensors',
-    name: { zh: '前臂伸肌群（与“网球肘”相关）', en: 'Wrist extensors (linked to "tennis elbow")', ja: '前腕伸筋群（「テニス肘」に関連）' },
-    latin: 'Extensor carpi radialis brevis/longus, extensor digitorum',
-    showOn: ['forearmBack'],
-    where: { zh: '前臂手背一侧，从肘外侧的骨突一直到手背。', en: 'On the back-of-hand side of the forearm, from the bony point on the outside of the elbow down to the back of the hand.', ja: '前腕の手の甲側、ひじの外側の骨の出っぱりから手の甲まで。' },
-    pain: { zh: '肘外侧疼痛（网球肘，医学上叫肱骨外上髁痛），可沿前臂向下扩散；握紧东西、掌心朝下提物、拧瓶盖时加重。多见于 35–55 岁，并不只是打网球的人才会得。', en: 'Pain on the outside of the elbow (tennis elbow, or lateral elbow tendinopathy), sometimes spreading down the forearm; worse when gripping, lifting with the palm down or opening jars. Most common at ages 35–55 — and not just in tennis players.', ja: 'ひじの外側の痛み（テニス肘、医学的には上腕骨外側上顆炎）。前腕に広がることも。強く握る、手のひらを下にして持ち上げる、びんのふたを開けると悪化します。35〜55歳に多く、テニスをしない人にもよく起こります。' },
-    causes: {
-      zh: ['反复抓握：鼠标、键盘、工具、炒锅', '挥拍运动', '掌心朝下提重物'],
-      en: ['Repeated gripping: mouse, keyboard, tools, cooking pans', 'Racket sports', 'Lifting heavy things with the palm down'],
-      ja: ['握る動作の繰り返し：マウス、キーボード、工具、フライパン', 'ラケット競技', '手のひらを下にして重い物を持ち上げる'],
-    },
-    check: { zh: '掌心朝下、手臂伸直去提一把椅子，如果肘外侧疼痛明显，提示与此有关。', en: 'With the arm straight and palm down, try lifting a chair. Clear pain on the outer elbow suggests this problem.', ja: '腕を伸ばし手のひらを下にしていすを持ち上げ、ひじの外側がはっきり痛む場合は、この問題が考えられます。' },
-    exercises: ['wristExtensionStrength', 'wristExtensorStretch', 'ballRelease'],
-    tips: {
-      zh: ['尽量掌心朝上提物，把工具手柄加粗', '可以短期使用前臂加压护带缓解疼痛', '大多数人在一年内好转，循序渐进的力量训练帮助最大'],
-      en: ['Lift with the palm up where possible, and use thicker tool handles', 'A forearm counterforce strap may help pain in the short term', 'Most people recover within a year; gradual strengthening exercise helps most'],
-      ja: ['できるだけ手のひらを上にして持つ、道具の握りを太くする', '前腕のサポーター（テニス肘バンド）は短期的に痛みを和らげることがある', '多くは1年以内に回復し、段階的な筋トレが最も役立つ'],
-    },
-    avoid: {
-      zh: ['忍着剧痛反复用力抓握', '只靠长期休息、完全不用手臂'],
-      en: ['Repeated forceful gripping through sharp pain', 'Relying only on long rest and not using the arm at all'],
-      ja: ['強い痛みをがまんして何度も強く握る', '長期間の安静だけに頼り、腕をまったく使わない'],
-    },
+  "id": "wristExtensors",
+  "name": {
+    "zh": "前臂伸肌群（与“网球肘”相关）",
+    "en": "Wrist extensors (linked to \"tennis elbow\")",
+    "ja": "前腕伸筋群（「テニス肘」に関連）"
   },
+  "latin": "Extensor carpi radialis brevis/longus, extensor digitorum",
+  "showOn": [
+    "forearmBack"
+  ],
+  "where": {
+    "zh": "前臂手背一侧，从肘外侧的骨突一直到手背。",
+    "en": "On the back-of-hand side of the forearm, from the bony point on the outside of the elbow down to the back of the hand.",
+    "ja": "前腕の手の甲側、ひじの外側の骨の出っぱりから手の甲まで。"
+  },
+  "pain": {
+    "zh": "网球肘可表现为肘外侧疼痛，在使用前臂、握持或转动物品时加重；并不只发生于打网球的人。",
+    "en": "Tennis elbow can cause pain on the outside of the elbow, aggravated by forearm use, gripping or turning objects. It is not limited to tennis players.",
+    "ja": "テニス肘ではひじ外側が痛み、前腕を使う・握る・物を回す動作で悪化することがあります。テニスをする人だけの病気ではありません。"
+  },
+  "causes": {
+    "zh": [
+      "反复抓握：鼠标、键盘、工具、炒锅",
+      "挥拍运动"
+    ],
+    "en": [
+      "Repeated gripping: mouse, keyboard, tools, cooking pans",
+      "Racket sports"
+    ],
+    "ja": [
+      "握る動作の繰り返し：マウス、キーボード、工具、フライパン",
+      "ラケット競技"
+    ]
+  },
+  "exercises": [
+    "wristExtensionStrength"
+  ],
+  "tips": {
+    "zh": [
+      "可以短期使用前臂加压护带缓解疼痛",
+      "大多数人在一年内好转，循序渐进的力量训练帮助最大"
+    ],
+    "en": [
+      "A forearm counterforce strap may help pain in the short term",
+      "Most people recover within a year; gradual strengthening exercise helps most"
+    ],
+    "ja": [
+      "前腕のサポーター（テニス肘バンド）は短期的に痛みを和らげることがある",
+      "多くは1年以内に回復し、段階的な筋トレが最も役立つ"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "忍着剧痛反复用力抓握"
+    ],
+    "en": [
+      "Repeated forceful gripping through sharp pain"
+    ],
+    "ja": [
+      "強い痛みをがまんして何度も強く握る"
+    ]
+  }
+},
   {
-    id: 'wristFlexors',
-    name: { zh: '前臂屈肌群（与“高尔夫球肘”相关）', en: 'Wrist flexors (linked to "golfer\'s elbow")', ja: '前腕屈筋群（「ゴルフ肘」に関連）' },
-    latin: 'Flexor carpi radialis/ulnaris, flexor digitorum',
-    showOn: ['forearmFront'],
-    where: { zh: '前臂掌心一侧，从肘内侧的骨突一直到手腕和手指。', en: 'On the palm side of the forearm, from the bony point on the inside of the elbow down to the wrist and fingers.', ja: '前腕の手のひら側、ひじの内側の骨の出っぱりから手首・指まで。' },
-    pain: { zh: '肘内侧疼痛（高尔夫球肘），可沿前臂掌侧到手腕；用力握拳、屈腕时加重。', en: 'Pain on the inside of the elbow (golfer\'s elbow), sometimes along the palm side of the forearm to the wrist; worse when making a tight fist or bending the wrist.', ja: 'ひじの内側の痛み（ゴルフ肘）。前腕の手のひら側〜手首に広がることも。強く握る、手首を曲げると悪化します。' },
-    causes: {
-      zh: ['反复抓握、提重物', '高尔夫、投掷等运动', '长时间屈腕打字'],
-      en: ['Repeated gripping and carrying', 'Golf, throwing and similar sports', 'Typing for long periods with the wrists bent'],
-      ja: ['握る・持ち運ぶ動作の繰り返し', 'ゴルフや投球などのスポーツ', '手首を曲げたまま長時間タイピング'],
-    },
-    exercises: ['wristFlexionStrength', 'wristFlexorStretch', 'ballRelease'],
-    tips: {
-      zh: ['打字时让手腕保持平直', '提袋子时把重量分散到两只手'],
-      en: ['Keep your wrists straight when typing', 'Split heavy bags between both hands'],
-      ja: ['タイピング中は手首をまっすぐに', '重い荷物は両手に分けて持つ'],
-    },
-    avoid: {
-      zh: ['忍着疼痛继续高强度抓握'],
-      en: ['Continuing hard gripping through pain'],
-      ja: ['痛みをがまんして強く握り続ける'],
-    },
+  "id": "wristFlexors",
+  "name": {
+    "zh": "前臂屈肌群（与“高尔夫球肘”相关）",
+    "en": "Wrist flexors (linked to \"golfer's elbow\")",
+    "ja": "前腕屈筋群（「ゴルフ肘」に関連）"
   },
-  // ======================= 背 =======================
+  "latin": "Flexor carpi radialis/ulnaris, flexor digitorum",
+  "showOn": [
+    "forearmFront"
+  ],
+  "where": {
+    "zh": "前臂掌心一侧，从肘内侧的骨突一直到手腕和手指。",
+    "en": "On the palm side of the forearm, from the bony point on the inside of the elbow down to the wrist and fingers.",
+    "ja": "前腕の手のひら側、ひじの内側の骨の出っぱりから手首・指まで。"
+  },
+  "pain": {
+    "zh": "高尔夫球肘可表现为肘内侧痛和压痛；它涉及前臂屈腕、屈指的肌腱，具体病因需要评估。",
+    "en": "Golfer’s elbow can cause pain and tenderness on the inner side of the elbow. It involves forearm tendons that bend the wrist and fingers; assessment is needed to identify the cause.",
+    "ja": "ゴルフ肘ではひじ内側の痛みや圧痛が出ることがあります。手首や指を曲げる前腕の腱に関係しますが、原因の判断には診察が必要です。"
+  },
+  "causes": {
+    "zh": [
+      "NHS 腕管综合征资料提及反复屈腕或用力抓握；不能据此诊断前臂肌肉痛。"
+    ],
+    "en": [
+      "NHS carpal-tunnel information mentions frequent wrist bending or forceful gripping; this does not diagnose forearm muscle pain."
+    ],
+    "ja": [
+      "NHSの手根管症候群の資料は手首を繰り返し曲げることや強い握りに触れていますが、前腕の筋の痛みの診断には使えません。"
+    ]
+  },
+  "exercises": [
+    "wristFlexionStrength",
+    "wristFlexorStretch"
+  ],
+  "tips": {
+    "zh": [
+      "提袋子时把重量分散到两只手"
+    ],
+    "en": [
+      "Split heavy bags between both hands"
+    ],
+    "ja": [
+      "重い荷物は両手に分けて持つ"
+    ]
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
+
   {
-    id: 'rhomboidsMidTrap',
-    name: { zh: '菱形肌与斜方肌中下部', en: 'Rhomboids and middle/lower trapezius', ja: '菱形筋・僧帽筋中部と下部' },
-    latin: 'Rhomboideus major/minor, trapezius (middle & lower fibres)',
-    showOn: ['shoulderBlade'],
-    where: { zh: '两侧肩胛骨与脊柱之间。', en: 'Between the shoulder blades and the spine.', ja: '左右の肩甲骨と背骨の間。' },
-    pain: { zh: '肩胛骨之间酸痛、烧灼感，久坐后明显。注意：这个部位的疼痛也常来自颈椎或斜角肌的牵涉痛。', en: 'Aching or burning between the shoulder blades, especially after long sitting. Note: pain here is also often referred from the neck or the scalenes.', ja: '肩甲骨の間のだるさや焼けるような痛み。長く座った後に目立ちます。注意：この部位の痛みは首や斜角筋からの関連痛であることも多いです。' },
-    causes: {
-      zh: ['长期圆肩含胸地伏案', '长时间伸手向前操作（鼠标离身体太远）', '单侧背重物'],
-      en: ['Long periods hunched over a desk with rounded shoulders', 'Reaching forward for long periods (mouse too far away)', 'Carrying heavy loads on one side'],
-      ja: ['巻き肩・猫背でのデスクワークが長い', '長時間腕を前に伸ばした作業（マウスが遠い）', '片側で重い物を持つ'],
-    },
-    exercises: ['scapularSqueeze', 'thoracicExtension', 'doorwayStretch', 'ballRelease', 'heat'],
-    tips: {
-      zh: ['鼠标、键盘靠近身体', '拉伸胸前 + 加强肩胛骨之间，两者结合'],
-      en: ['Keep mouse and keyboard close to your body', 'Combine stretching the chest with strengthening between the shoulder blades'],
-      ja: ['マウスとキーボードは体の近くに', '胸のストレッチと肩甲骨の間の筋トレを組み合わせる'],
-    },
-    avoid: {
-      zh: ['连续数小时弓背不动'],
-      en: ['Staying hunched for hours without moving'],
-      ja: ['何時間も背中を丸めたまま動かない'],
-    },
+  "id": "rhomboidsMidTrap",
+  "name": {
+    "zh": "菱形肌与斜方肌中下部",
+    "en": "Rhomboids and middle/lower trapezius",
+    "ja": "菱形筋・僧帽筋中部と下部"
   },
+  "latin": "Rhomboideus major/minor, trapezius (middle & lower fibres)",
+  "showOn": [
+    "shoulderBlade"
+  ],
+  "where": {
+    "zh": "两侧肩胛骨与脊柱之间。",
+    "en": "Between the shoulder blades and the spine.",
+    "ja": "左右の肩甲骨と背骨の間。"
+  },
+  "pain": {
+    "zh": "颈椎病资料也列有肩胛骨之间疼痛；这个部位痛不能证明是菱形肌或斜方肌所致。",
+    "en": "Cervical-spondylosis information also lists pain between the shoulder blades. Pain here does not establish rhomboids or trapezius as its source.",
+    "ja": "頸椎症の資料にも肩甲骨の間の痛みが挙げられています。この部位が痛むだけで菱形筋や僧帽筋が原因とは判断できません。"
+  },
+  "causes": {
+    "zh": [
+      "NHS 颈痛资料列出不良姿势，例如长时间坐在桌前。"
+    ],
+    "en": [
+      "NHS neck-pain information lists poor posture, for example sitting at a desk for a long time."
+    ],
+    "ja": [
+      "NHSの首の痛みの資料には、長時間机に向かうなどの不良姿勢が挙げられています。"
+    ]
+  },
+  "exercises": [
+    "scapularSqueeze",
+    "thoracicExtension",
+    "heat"
+  ],
+  "tips": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  },
+  "avoid": {
+    "zh": [
+      "连续数小时弓背不动"
+    ],
+    "en": [
+      "Staying hunched for hours without moving"
+    ],
+    "ja": [
+      "何時間も背中を丸めたまま動かない"
+    ]
+  }
+},
   {
-    id: 'latissimusDorsi',
-    name: { zh: '背阔肌', en: 'Latissimus dorsi', ja: '広背筋' },
-    latin: 'Latissimus dorsi',
-    showOn: ['shoulderBlade', 'flank'],
-    where: { zh: '背部最宽的肌肉，从中下背和骨盆延伸到腋下。', en: 'The widest back muscle, running from the mid-to-low back and pelvis up to the armpit.', ja: '背中で最も広い筋肉。背中の中部〜下部と骨盤から脇の下へ伸びます。' },
-    pain: { zh: '肩胛骨下角附近和腋下后方疼痛，可沿手臂内侧向下。', en: 'Pain near the lower tip of the shoulder blade and the back of the armpit, sometimes down the inner arm.', ja: '肩甲骨の下の角の付近や脇の下の後ろの痛み。腕の内側に広がることも。' },
-    causes: {
-      zh: ['引体向上、划船、攀爬、游泳', '反复向上够物、用力拉拽'],
-      en: ['Pull-ups, rowing, climbing, swimming', 'Repeated reaching up and heavy pulling'],
-      ja: ['懸垂、ボート、クライミング、水泳', '高い所に手を伸ばす、強く引っぱる動作の繰り返し'],
-    },
-    exercises: ['latStretch', 'sideBend', 'thoracicExtension', 'ballRelease'],
-    tips: {
-      zh: ['拉类训练逐步加量'],
-      en: ['Build up pulling exercises gradually'],
-      ja: ['引く動作のトレーニングは少しずつ増やす'],
-    },
-    avoid: {
-      zh: ['疼痛时突然大力拉拽'],
-      en: ['Sudden heavy pulling while it hurts'],
-      ja: ['痛みがあるときに急に強く引っぱる'],
-    },
+  "id": "latissimusDorsi",
+  "name": {
+    "zh": "背阔肌",
+    "en": "Latissimus dorsi",
+    "ja": "広背筋"
   },
+  "latin": "Latissimus dorsi",
+  "showOn": [
+    "shoulderBlade",
+    "flank"
+  ],
+  "where": {
+    "zh": "背部最宽的肌肉，从中下背和骨盆延伸到腋下。",
+    "en": "The widest back muscle, running from the mid-to-low back and pelvis up to the armpit.",
+    "ja": "背中で最も広い筋肉。背中の中部〜下部と骨盤から脇の下へ伸びます。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  },
+  "exercises": [
+    "latStretch",
+    "sideBend",
+    "thoracicExtension"
+  ],
+  "tips": {
+    "zh": [
+      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。"
+    ],
+    "en": [
+      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors."
+    ],
+    "ja": [
+      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "不要搬抬超过自己能轻松应付的重量。"
+    ],
+    "en": [
+      "Do not lift or handle more than you can easily manage."
+    ],
+    "ja": [
+      "楽に扱える以上の重さを持ち上げたり運んだりしないでください。"
+    ]
+  }
+},
   {
-    id: 'erectorSpinae',
-    name: { zh: '腰背伸肌群（竖脊肌、多裂肌）', en: 'Low back extensors (erector spinae, multifidus)', ja: '腰背部の伸筋群（脊柱起立筋・多裂筋）' },
-    latin: 'Erector spinae, multifidus',
-    showOn: ['lowerBack'],
-    where: { zh: '沿脊柱两侧纵向走行的长条肌肉。', en: 'Long muscles running up and down either side of the spine.', ja: '背骨の両側を縦に走る長い筋肉。' },
-    pain: { zh: '腰部脊柱两侧酸痛、僵硬，可扩散到臀部。绝大多数腰痛属于“非特异性腰痛”——肌肉、关节、椎间盘都可能参与，通常并不严重，多数急性发作在几周内明显好转。', en: 'Aching and stiffness either side of the spine in the low back, sometimes spreading to the buttocks. Most low back pain is "non-specific": muscles, joints and discs may all play a part. It is usually not serious, and most acute episodes improve a lot within a few weeks.', ja: '腰の背骨の両側のだるさ・こわばり。お尻に広がることも。腰痛の大部分は「非特異的腰痛」で、筋肉・関節・椎間板などが関わります。通常は深刻ではなく、急な腰痛の多くは数週間で大きく改善します。' },
-    causes: {
-      zh: ['弯腰扭身搬物、疲劳时用力', '久坐或长时间弯腰', '缺乏运动、压力大、睡眠差'],
-      en: ['Lifting while bent and twisted, or when tired', 'Prolonged sitting or bending', 'Lack of exercise, stress and poor sleep'],
-      ja: ['前かがみでひねりながら持ち上げる、疲れているときに力を入れる', '長時間の座位や前かがみ', '運動不足、ストレス、睡眠不足'],
-    },
-    exercises: ['walking', 'heat', 'catCow', 'kneeToChest', 'pelvicTilt', 'birdDog', 'bridge'],
-    tips: {
-      zh: ['保持日常活动比卧床恢复得更快', '疼痛不等于损伤，适度活动是安全的', '如需止痛药，请按说明书或药师建议使用'],
-      en: ['Staying active helps you recover faster than bed rest', 'Hurt does not equal harm — moderate activity is safe', 'If you need painkillers, follow the leaflet or a pharmacist\'s advice'],
-      ja: ['普段の活動を続ける方が、寝ているより早く回復する', '痛み＝損傷ではなく、適度に動くことは安全', '痛み止めを使うときは添付文書や薬剤師の指示に従う'],
-    },
-    avoid: {
-      zh: ['卧床超过 1–2 天', '疼痛发作期弯腰扭身搬重物'],
-      en: ['Bed rest for more than 1–2 days', 'Lifting heavy things while bent and twisted during a flare'],
-      ja: ['1〜2日以上寝たままでいる', '痛みが強い時期に前かがみ・ひねった姿勢で重い物を持つ'],
-    },
+  "id": "erectorSpinae",
+  "name": {
+    "zh": "腰背伸肌群（竖脊肌、多裂肌）",
+    "en": "Low back extensors (erector spinae, multifidus)",
+    "ja": "腰背部の伸筋群（脊柱起立筋・多裂筋）"
   },
+  "latin": "Erector spinae, multifidus",
+  "showOn": [
+    "lowerBack"
+  ],
+  "where": {
+    "zh": "沿脊柱两侧纵向走行的长条肌肉。",
+    "en": "Long muscles running up and down either side of the spine.",
+    "ja": "背骨の両側を縦に走る長い筋肉。"
+  },
+  "pain": {
+    "zh": "腰痛可能与肌肉拉伤有关，但原因并不总能确定。多数腰痛在数周内改善，也可能持续或反复；不能凭位置判断是哪块肌肉。",
+    "en": "A pulled muscle can cause back pain, but the cause is not always clear. Most back pain improves within weeks, though it can persist or recur; location does not identify a particular muscle.",
+    "ja": "腰痛には筋を傷めたことが関係する場合がありますが、原因は必ずしも明らかになりません。多くは数週間で改善しますが、長引いたり繰り返したりもします。位置だけで筋は特定できません。"
+  },
+  "causes": {
+    "zh": [
+      "弯腰扭身搬物、疲劳时用力",
+      "不习惯的活动可能与腰部拉伤有关。"
+    ],
+    "en": [
+      "Lifting while bent and twisted, or when tired",
+      "Unaccustomed activity can contribute to a back strain."
+    ],
+    "ja": [
+      "前かがみでひねりながら持ち上げる、疲れているときに力を入れる",
+      "慣れていない活動が腰の筋を傷めることに関係する場合があります。"
+    ]
+  },
+  "exercises": [
+    "walking",
+    "heat",
+    "catCow",
+    "kneeToChest",
+    "pelvicTilt",
+    "birdDog",
+    "bridge"
+  ],
+  "tips": {
+    "zh": [
+      "保持日常活动比卧床恢复得更快",
+      "疼痛不等于损伤，适度活动是安全的",
+      "如需止痛药，请按说明书或药师建议使用"
+    ],
+    "en": [
+      "Staying active helps you recover faster than bed rest",
+      "Hurt does not equal harm — moderate activity is safe",
+      "If you need painkillers, follow the leaflet or a pharmacist's advice"
+    ],
+    "ja": [
+      "普段の活動を続ける方が、寝ているより早く回復する",
+      "痛み＝損傷ではなく、適度に動くことは安全",
+      "痛み止めを使うときは添付文書や薬剤師の指示に従う"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "长时间卧床",
+      "疼痛发作期弯腰扭身搬重物"
+    ],
+    "en": [
+      "Prolonged bed rest",
+      "Lifting heavy things while bent and twisted during a flare"
+    ],
+    "ja": [
+      "1〜2日以上寝たままでいる",
+      "痛みが強い時期に前かがみ・ひねった姿勢で重い物を持つ"
+    ]
+  }
+},
   {
-    id: 'quadratusLumborum',
-    name: { zh: '腰方肌', en: 'Quadratus lumborum', ja: '腰方形筋' },
-    latin: 'Quadratus lumborum',
-    showOn: ['lowerBack', 'flank'],
-    where: { zh: '腰部深层两侧，连接最下面的肋骨和骨盆上缘。', en: 'Deep at each side of the low back, connecting the lowest rib to the top of the pelvis.', ja: '腰の両側の深いところ、いちばん下の肋骨と骨盤の上のふちをつなぐ筋肉。' },
-    pain: { zh: '一侧腰部深层酸痛，按肌筋膜疼痛理论可能扩散到臀部和髋外侧；床上翻身、坐着起身、咳嗽时加重。', en: 'A deep ache on one side of the low back that, according to myofascial pain descriptions, may spread to the buttock and side of the hip; worse turning over in bed, getting up from sitting or coughing.', ja: '片側の腰の深い痛み。筋膜性疼痛の考え方では、お尻や股関節の外側に広がることもあるとされています。寝返り、座った姿勢から立ち上がる、せきで悪化します。' },
-    causes: {
-      zh: ['侧弯着搬东西', '站立时总把重心放在一条腿上', '单手提重物'],
-      en: ['Lifting while bending sideways', 'Always standing with your weight on one leg', 'Carrying heavy things in one hand'],
-      ja: ['横に体を倒しながら物を持ち上げる', 'いつも片脚に体重をかけて立つ', '片手で重い物を持つ'],
-    },
-    exercises: ['sideBend', 'kneeToChest', 'catCow', 'walking', 'heat', 'ballRelease'],
-    tips: {
-      zh: ['站立时两腿平均负重', '重物两手分提'],
-      en: ['Stand with weight evenly on both legs', 'Split heavy loads between both hands'],
-      ja: ['立つときは両脚に均等に体重をかける', '重い物は両手に分けて持つ'],
-    },
-    avoid: {
-      zh: ['长期单侧提重物'],
-      en: ['Regularly carrying heavy loads on one side'],
-      ja: ['いつも片側で重い物を持つ'],
-    },
+  "id": "quadratusLumborum",
+  "name": {
+    "zh": "腰方肌",
+    "en": "Quadratus lumborum",
+    "ja": "腰方形筋"
   },
-  // ======================= 腹 =======================
+  "latin": "Quadratus lumborum",
+  "showOn": [
+    "lowerBack",
+    "flank"
+  ],
+  "where": {
+    "zh": "腰部深层两侧，连接最下面的肋骨和骨盆上缘。",
+    "en": "Deep at each side of the low back, connecting the lowest rib to the top of the pelvis.",
+    "ja": "腰の両側の深いところ、いちばん下の肋骨と骨盤の上のふちをつなぐ筋肉。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [
+      "侧弯着搬东西",
+      "单手提重物"
+    ],
+    "en": [
+      "Lifting while bending sideways",
+      "Carrying heavy things in one hand"
+    ],
+    "ja": [
+      "横に体を倒しながら物を持ち上げる",
+      "片手で重い物を持つ"
+    ]
+  },
+  "exercises": [
+    "sideBend",
+    "kneeToChest",
+    "catCow",
+    "walking",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "重物两手分提"
+    ],
+    "en": [
+      "Split heavy loads between both hands"
+    ],
+    "ja": [
+      "重い物は両手に分けて持つ"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "长期单侧提重物"
+    ],
+    "en": [
+      "Regularly carrying heavy loads on one side"
+    ],
+    "ja": [
+      "いつも片側で重い物を持つ"
+    ]
+  }
+},
+
   {
-    id: 'rectusAbdominis',
-    name: { zh: '腹直肌', en: 'Rectus abdominis', ja: '腹直筋' },
-    latin: 'Rectus abdominis',
-    showOn: ['abdomen'],
-    where: { zh: '腹部正前方，从肋骨下缘到耻骨（“六块腹肌”）。', en: 'The front of the abdomen, from the lower ribs to the pubic bone (the "six-pack").', ja: 'お腹の正面、肋骨の下から恥骨まで（いわゆる「シックスパック」）。' },
-    pain: { zh: '腹部局部酸痛，起身、咳嗽、大笑时加重。腹痛更常见的原因是内脏，只有在明确由运动或咳嗽引起时才考虑肌肉。', en: 'Local soreness in the abdomen, worse sitting up, coughing or laughing. Abdominal pain is much more often caused by internal organs — consider a muscle cause only when it clearly started after exercise or coughing.', ja: 'お腹の局所的な痛み。起き上がる、せき、大笑いで悪化します。腹痛は内臓が原因のことの方がずっと多いため、運動やせきの後に始まったことが明らかな場合にのみ筋肉を疑います。' },
-    causes: {
-      zh: ['突然大量做仰卧起坐、卷腹', '长期剧烈咳嗽', '扭转类运动'],
-      en: ['Suddenly doing lots of sit-ups or crunches', 'A long-lasting hard cough', 'Twisting sports'],
-      ja: ['急に大量の腹筋運動をした', '長引く激しいせき', 'ひねる動作の多いスポーツ'],
-    },
-    check: { zh: '仰卧找到压痛点，然后抬头抬肩绷紧腹肌：如果疼痛减轻，可能来自内脏，应就医；如果加重，可能与腹壁有关，但也不能因此排除腹腔疾病。发热、呕吐、疼痛持续加重、腹部发硬或无法走动时，仍需就医。这个方法不能代替医生检查。', en: 'Lying on your back, find the tender spot, then tense your abdomen by lifting your head and shoulders. If the pain eases, the cause may be an internal organ — see a doctor. If it gets worse, the abdominal wall may be involved, but this does not rule out an abdominal-organ problem. With fever, vomiting, worsening pain, a hard belly or being unable to walk, still see a doctor. This does not replace a medical examination.', ja: '仰向けで押すと痛い場所を見つけ、頭と肩を持ち上げて腹筋に力を入れます。痛みが弱くなれば内臓が原因の可能性があるので受診してください。強くなれば腹壁が関係している可能性がありますが、お腹の臓器の病気を否定することはできません。発熱、嘔吐、痛みの悪化、お腹の硬さ、歩けないときは受診してください。この方法は医師の診察の代わりにはなりません。' },
-    exercises: ['pelvicTilt', 'walking', 'heat'],
-    tips: {
-      zh: ['暂停高强度腹肌训练 1–2 周', '咳嗽、打喷嚏时用枕头按住腹部'],
-      en: ['Pause intense abdominal training for 1–2 weeks', 'Hug a pillow against your tummy when coughing or sneezing'],
-      ja: ['激しい腹筋トレーニングは1〜2週間休む', 'せきやくしゃみのときはクッションでお腹を押さえる'],
-    },
-    avoid: {
-      zh: ['把持续或加重的腹痛当作肌肉问题拖延就医'],
-      en: ['Treating persistent or worsening abdominal pain as a muscle problem and delaying medical care'],
-      ja: ['続く・悪化する腹痛を筋肉の問題と考えて受診を遅らせる'],
-    },
+  "id": "rectusAbdominis",
+  "name": {
+    "zh": "腹直肌",
+    "en": "Rectus abdominis",
+    "ja": "腹直筋"
   },
+  "latin": "Rectus abdominis",
+  "showOn": [
+    "abdomen"
+  ],
+  "where": {
+    "zh": "腹部正前方，从肋骨下缘到耻骨（“六块腹肌”）。",
+    "en": "The front of the abdomen, from the lower ribs to the pubic bone (the \"six-pack\").",
+    "ja": "お腹の正面、肋骨の下から恥骨まで（いわゆる「シックスパック」）。"
+  },
+  "pain": {
+    "zh": "腹痛有很多可能原因；本卡片不能通过压痛、咳嗽或收腹反应区分腹壁和腹腔疾病。请勿据此自我诊断。",
+    "en": "Abdominal pain has many possible causes. This card cannot distinguish abdominal-wall from internal disease using tenderness, coughing or abdominal tensing. Do not self-diagnose from it.",
+    "ja": "腹痛には多くの原因があります。このカードでは圧痛・せき・腹筋を緊張させた反応から腹壁と腹腔内の病気を区別できません。自己診断しないでください。"
+  },
+  "causes": {
+    "zh": [
+      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。"
+    ],
+    "en": [
+      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors."
+    ],
+    "ja": [
+      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。"
+    ]
+  },
+  "exercises": [
+    "pelvicTilt",
+    "walking",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "扭拉伤恢复期间先避免剧烈活动；何时恢复应结合损伤和症状评估。"
+    ],
+    "en": [
+      "Avoid strenuous activity during recovery from a sprain or strain; timing of return depends on the injury and symptoms."
+    ],
+    "ja": [
+      "捻挫・肉離れの回復中は激しい活動を避け、再開時期はけがと症状に応じて判断します。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "把持续或加重的腹痛当作肌肉问题拖延就医"
+    ],
+    "en": [
+      "Treating persistent or worsening abdominal pain as a muscle problem and delaying medical care"
+    ],
+    "ja": [
+      "続く・悪化する腹痛を筋肉の問題と考えて受診を遅らせる"
+    ]
+  }
+},
   {
-    id: 'obliques',
-    name: { zh: '腹斜肌', en: 'Obliques', ja: '腹斜筋' },
-    latin: 'Obliquus externus/internus abdominis',
-    showOn: ['flank', 'abdomen'],
-    where: { zh: '腹部两侧，负责转身和侧弯。', en: 'The sides of the abdomen; they turn and side-bend the trunk.', ja: 'お腹の両わき。体をひねる・横に倒す働きをします。' },
-    pain: { zh: '侧腹部疼痛，转身、咳嗽、打喷嚏时加重。', en: 'Pain at the side of the abdomen, worse when twisting, coughing or sneezing.', ja: 'わき腹の痛み。体をひねる、せき、くしゃみで悪化します。' },
-    causes: {
-      zh: ['高尔夫、网球、投掷等转体运动', '突然扭身', '剧烈咳嗽'],
-      en: ['Twisting sports such as golf, tennis and throwing', 'A sudden twist', 'Hard coughing'],
-      ja: ['ゴルフ、テニス、投球などひねるスポーツ', '急に体をひねった', '激しいせき'],
-    },
-    exercises: ['sideBend', 'pelvicTilt', 'walking', 'heat'],
-    tips: {
-      zh: ['转体运动逐步恢复'],
-      en: ['Return to twisting sports gradually'],
-      ja: ['ひねるスポーツには少しずつ復帰する'],
-    },
-    avoid: {
-      zh: ['疼痛期用力扭转'],
-      en: ['Forceful twisting during a flare'],
-      ja: ['痛みが強い時期に強くひねる'],
-    },
+  "id": "obliques",
+  "name": {
+    "zh": "腹斜肌",
+    "en": "Obliques",
+    "ja": "腹斜筋"
   },
-  // ======================= 髋 / 臀 / 大腿 =======================
+  "latin": "Obliquus externus/internus abdominis",
+  "showOn": [
+    "flank",
+    "abdomen"
+  ],
+  "where": {
+    "zh": "腹部两侧，负责转身和侧弯。",
+    "en": "The sides of the abdomen; they turn and side-bend the trunk.",
+    "ja": "お腹の両わき。体をひねる・横に倒す働きをします。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  },
+  "exercises": [
+    "sideBend",
+    "pelvicTilt",
+    "walking",
+    "heat"
+  ],
+  "tips": {
+    "zh": [
+      "NHS 扭拉伤资料列出热身不足、肌肉疲劳和运动等常见因素。"
+    ],
+    "en": [
+      "NHS sprain-and-strain information lists inadequate warm-up, tired muscles and sport among common factors."
+    ],
+    "ja": [
+      "NHSの捻挫・肉離れの資料には、準備運動不足、筋肉の疲労、スポーツなどが挙げられています。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "疼痛期用力扭转"
+    ],
+    "en": [
+      "Forceful twisting during a flare"
+    ],
+    "ja": [
+      "痛みが強い時期に強くひねる"
+    ]
+  }
+},
+
   {
-    id: 'iliopsoas',
-    name: { zh: '髂腰肌', en: 'Iliopsoas (hip flexor)', ja: '腸腰筋' },
-    latin: 'Iliopsoas',
-    showOn: ['groin'],
-    where: { zh: '身体深层，从腰椎经骨盆内侧连到大腿根部内侧，负责抬腿。', en: 'Deep inside, running from the lumbar spine through the pelvis to the top of the inner thigh; it lifts the leg.', ja: '体の深部、腰椎から骨盤の内側を通って太ももの付け根の内側につながり、脚を持ち上げる筋肉。' },
-    pain: { zh: '腹股沟或髋前方深层疼痛，也可引起腰部沿脊柱的疼痛和大腿前侧痛；久坐后站直、抬腿时加重。', en: 'Deep pain in the groin or front of the hip; it can also cause low back pain along the spine and front-thigh pain. Worse standing up straight after sitting, or lifting the knee.', ja: '足の付け根や股関節の前の深い痛み。背骨に沿った腰の痛みや太ももの前の痛みを起こすことも。長く座った後にまっすぐ立つ、脚を上げると悪化します。' },
-    causes: {
-      zh: ['长时间坐着', '踢球、冲刺、仰卧起坐等反复屈髋'],
-      en: ['Sitting for long periods', 'Repeated hip bending: kicking, sprinting, sit-ups'],
-      ja: ['長時間座っている', 'キック、ダッシュ、腹筋運動など股関節を曲げる動作の繰り返し'],
-    },
-    check: { zh: '坐着时用手按住大腿，同时用力抬膝盖对抗，若引出腹股沟熟悉的疼痛，提示可能与它有关。', en: 'Sitting down, press your hand on your thigh while trying to lift the knee against it. If this brings on your familiar groin pain, this muscle may be involved.', ja: '座って手で太ももを押さえ、その手に逆らってひざを持ち上げます。いつもの足の付け根の痛みが出れば、この筋肉が関係しているかもしれません。' },
-    exercises: ['hipFlexorStretch', 'walking', 'bridge', 'pelvicTilt'],
-    tips: {
-      zh: ['每 30–45 分钟站起来走动'],
-      en: ['Stand up and walk around every 30–45 minutes'],
-      ja: ['30〜45分ごとに立って歩く'],
-    },
-    avoid: {
-      zh: ['疼痛期大量做仰卧起坐和举腿'],
-      en: ['Lots of sit-ups and leg raises during a flare'],
-      ja: ['痛みが強い時期の腹筋運動や脚上げの繰り返し'],
-    },
+  "id": "iliopsoas",
+  "name": {
+    "zh": "髂腰肌",
+    "en": "Iliopsoas (hip flexor)",
+    "ja": "腸腰筋"
   },
+  "latin": "Iliopsoas",
+  "showOn": [
+    "groin"
+  ],
+  "where": {
+    "zh": "身体深层，从腰椎经骨盆内侧连到大腿根部内侧，负责抬腿。",
+    "en": "Deep inside, running from the lumbar spine through the pelvis to the top of the inner thigh; it lifts the leg.",
+    "ja": "体の深部、腰椎から骨盤の内側を通って太ももの付け根の内側につながり、脚を持ち上げる筋肉。"
+  },
+  "pain": {
+    "zh": "Doha 共识包含“髂腰肌相关腹股沟痛”这一临床分类，需由专业人员结合检查判断；本页不据此描述腰部或大腿牵涉痛。",
+    "en": "The Doha agreement includes a clinical category of iliopsoas-related groin pain, requiring professional assessment. It does not establish the lower-back or thigh referral patterns previously shown here.",
+    "ja": "Doha合意には「腸腰筋関連鼠径部痛」という臨床分類がありますが、専門家の評価が必要です。このページでは腰や太ももへの関連痛の分布を示しません。"
+  },
+  "causes": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  },
+  "exercises": [
+    "hipFlexorStretch",
+    "walking",
+    "bridge",
+    "pelvicTilt"
+  ],
+  "tips": {
+    "zh": [
+      "办公时经常起身活动"
+    ],
+    "en": [
+      "Get up and move regularly during desk work"
+    ],
+    "ja": [
+      "デスク作業ではこまめに立って動く"
+    ]
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
   {
-    id: 'gluteusMaximus',
-    name: { zh: '臀大肌', en: 'Gluteus maximus', ja: '大殿筋' },
-    latin: 'Gluteus maximus',
-    showOn: ['buttock'],
-    where: { zh: '臀部最大、最表浅的肌肉。', en: 'The largest, most superficial buttock muscle.', ja: 'お尻のいちばん大きく表面にある筋肉。' },
-    pain: { zh: '臀部酸痛，坐硬椅子不适，尾骨附近也可能疼。', en: 'Aching in the buttock, discomfort on hard chairs, sometimes pain near the tailbone.', ja: 'お尻のだるい痛み。硬いいすに座るとつらく、尾骨のあたりが痛むことも。' },
-    causes: {
-      zh: ['久坐', '爬坡、爬楼梯、深蹲突然加量', '摔倒时臀部着地'],
-      en: ['Prolonged sitting', 'A sudden increase in hill walking, stairs or squats', 'Falling onto the buttocks'],
-      ja: ['長時間座る', '坂道、階段、スクワットを急に増やした', '転んでお尻を打った'],
-    },
-    exercises: ['figure4', 'kneeToChest', 'bridge', 'ballRelease', 'walking'],
-    tips: {
-      zh: ['坐硬椅时加坐垫'],
-      en: ['Use a cushion on hard chairs'],
-      ja: ['硬いいすにはクッションを使う'],
-    },
-    avoid: {
-      zh: ['把钱包放在后裤袋里久坐'],
-      en: ['Sitting for long with a wallet in your back pocket'],
-      ja: ['お尻のポケットに財布を入れたまま長く座る'],
-    },
+  "id": "gluteusMaximus",
+  "name": {
+    "zh": "臀大肌",
+    "en": "Gluteus maximus",
+    "ja": "大殿筋"
   },
+  "latin": "Gluteus maximus",
+  "showOn": [
+    "buttock"
+  ],
+  "where": {
+    "zh": "臀部最大、最表浅的肌肉。",
+    "en": "The largest, most superficial buttock muscle.",
+    "ja": "お尻のいちばん大きく表面にある筋肉。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  },
+  "exercises": [
+    "figure4",
+    "kneeToChest",
+    "bridge",
+    "walking"
+  ],
+  "tips": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
   {
-    id: 'gluteusMediusMinimus',
-    name: { zh: '臀中肌和臀小肌', en: 'Gluteus medius and minimus', ja: '中殿筋・小殿筋' },
-    latin: 'Gluteus medius, gluteus minimus',
-    showOn: ['buttock', 'thighOuter'],
-    where: { zh: '臀部外上方、髋关节外侧，负责单腿站立时稳定骨盆。', en: 'At the upper-outer buttock and side of the hip; they keep the pelvis level when you stand on one leg.', ja: 'お尻の外上部〜股関節の外側。片脚で立つときに骨盤を安定させます。' },
-    pain: { zh: '髋外侧（大腿根外侧的骨突处）、臀部和下腰部疼痛。夜间侧躺压着患侧疼痛，常见于 40–60 岁女性，多为臀肌肌腱的问题（臀肌腱病/大转子疼痛综合征）。按肌筋膜疼痛理论，臀小肌也可能把痛感投射到大腿外侧或后侧；但沿腿向下放射并伴麻木时，更可能来自腰椎神经，应就医。', en: 'Pain at the side of the hip (over the bony point at the top of the outer thigh), the buttock and the low back. Pain lying on that side at night is common in women aged 40–60 and is usually a gluteal tendon problem (gluteal tendinopathy / greater trochanteric pain syndrome). According to myofascial pain descriptions, gluteus minimus may also send pain down the outer or back of the thigh; but pain shooting down the leg with numbness more likely comes from a nerve in the lower back and should be checked by a doctor.', ja: '股関節の外側（太ももの付け根の外側の骨の出っぱり）、お尻、腰の下部の痛み。夜にその側を下にして寝ると痛むのは40〜60歳の女性に多く、お尻の筋肉の腱の問題（殿筋腱障害／大転子疼痛症候群）であることが多いです。筋膜性疼痛の考え方では、小殿筋が太ももの外側や後ろに痛みを広げることもあるとされますが、脚に沿って走りしびれを伴う痛みは腰の神経から来ている可能性が高く、受診が必要です。' },
-    causes: {
-      zh: ['站立时“挂”在一侧髋上', '跷二郎腿', '跑步加量、髋部肌力不足'],
-      en: ['Standing with your weight "hanging" on one hip', 'Sitting with legs crossed', 'Increasing running, weak hip muscles'],
-      ja: ['片側の股関節に「もたれて」立つ', '脚を組んで座る', 'ランニングの増加、股関節まわりの筋力不足'],
-    },
-    check: { zh: '单腿站立 30 秒，或侧躺压着患侧，若引出髋外侧熟悉的疼痛，提示与此有关。', en: 'Stand on the painful leg for 30 seconds, or lie on that side. If this brings on your familiar outer-hip pain, these muscles or their tendons may be involved.', ja: '痛む側の脚で30秒片脚立ちをする、またはその側を下にして横になり、いつもの股関節外側の痛みが出れば、これらの筋肉や腱が関係しているかもしれません。' },
-    exercises: ['clamshell', 'sideLegRaise', 'bridge', 'walking'],
-    tips: {
-      zh: ['侧睡时两膝之间夹枕头', '站立时两腿平均负重'],
-      en: ['When side-lying, put a pillow between your knees', 'Stand with weight evenly on both legs'],
-      ja: ['横向きに寝るときは両ひざの間にクッションをはさむ', '立つときは両脚に均等に体重をかける'],
-    },
-    avoid: {
-      zh: ['跷二郎腿', '髋外侧肌腱痛时做把腿交叉拉向对侧的拉伸（会压迫肌腱、可能加重）'],
-      en: ['Crossing your legs', 'With outer-hip tendon pain, stretches that pull the leg across the body (they compress the tendon and may make it worse)'],
-      ja: ['脚を組む', '股関節外側の腱の痛みがあるときに、脚を体の反対側へ交差させるストレッチ（腱を圧迫し悪化することがある）'],
-    },
+  "id": "gluteusMediusMinimus",
+  "name": {
+    "zh": "臀中肌和臀小肌",
+    "en": "Gluteus medius and minimus",
+    "ja": "中殿筋・小殿筋"
   },
+  "latin": "Gluteus medius, gluteus minimus",
+  "showOn": [
+    "buttock",
+    "thighOuter"
+  ],
+  "where": {
+    "zh": "臀部外上方、髋关节外侧，负责单腿站立时稳定骨盆。",
+    "en": "At the upper-outer buttock and side of the hip; they keep the pelvis level when you stand on one leg.",
+    "ja": "お尻の外上部〜股関節の外側。片脚で立つときに骨盤を安定させます。"
+  },
+  "pain": {
+    "zh": "AAOS 髋部滑囊炎资料描述髋外侧骨突处疼痛、患侧侧卧时加重，女性和中老年人更常见。这些表现不能区分滑囊、肌腱或其他原因。",
+    "en": "AAOS hip-bursitis information describes pain at the outer hip, worse lying on that side, more common in women and middle-aged or older people. These features do not distinguish bursa, tendon or other causes.",
+    "ja": "AAOSの股関節滑液包炎の資料には、股関節外側の骨の突起の痛み、患側を下にして寝ると悪化し、女性と中高年に多いことが記されています。この症状だけで滑液包・腱・他の原因を区別できません。"
+  },
+  "causes": {
+    "zh": [
+      "跑步加量、髋部肌力不足"
+    ],
+    "en": [
+      "Increasing running, weak hip muscles"
+    ],
+    "ja": [
+      "ランニングの増加、股関節まわりの筋力不足"
+    ]
+  },
+  "exercises": [
+    "clamshell",
+    "sideLegRaise",
+    "bridge",
+    "walking"
+  ],
+  "tips": {
+    "zh": [
+      "LEAP 试验支持臀肌腱病采用负荷管理教育加运动。"
+    ],
+    "en": [
+      "The LEAP trial supports load-management education plus exercise for gluteal tendinopathy."
+    ],
+    "ja": [
+      "LEAP試験は殿筋腱障害への負荷管理の教育と運動を支持しています。"
+    ]
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
   {
-    id: 'piriformis',
-    name: { zh: '梨状肌', en: 'Piriformis', ja: '梨状筋' },
-    latin: 'Piriformis',
-    showOn: ['buttock'],
-    where: { zh: '臀部深层，从骶骨连到大腿骨上端，坐骨神经从它附近穿过。', en: 'Deep in the buttock, from the sacrum to the top of the thigh bone; the sciatic nerve passes right next to it.', ja: 'お尻の深いところ、仙骨から大腿骨の上端につながる筋肉。すぐ近くを坐骨神経が通ります。' },
-    pain: { zh: '臀部深处疼痛，久坐加重，可向大腿后侧放射。注意：真正的坐骨神经痛（疼痛过膝、伴麻木）多数来自腰椎，而不是梨状肌。', en: 'Deep buttock pain, worse with sitting, which may spread down the back of the thigh. Note: true sciatica (pain below the knee with numbness) usually comes from the lower back, not the piriformis.', ja: 'お尻の奥の痛み。長く座ると悪化し、太ももの裏に広がることも。注意：本当の坐骨神経痛（ひざより下までの痛み、しびれを伴う）は、梨状筋ではなく腰から来ていることがほとんどです。' },
-    causes: {
-      zh: ['久坐、长时间开车', '跑步、爬楼梯加量'],
-      en: ['Long sitting or driving', 'Increasing running or stair climbing'],
-      ja: ['長時間座る・運転する', 'ランニングや階段の増加'],
-    },
-    exercises: ['figure4', 'ballRelease', 'bridge', 'clamshell', 'walking'],
-    tips: {
-      zh: ['开车或久坐时每小时起身活动'],
-      en: ['Get up and move every hour when driving or sitting'],
-      ja: ['運転や座りっぱなしのときは1時間ごとに体を動かす'],
-    },
-    avoid: {
-      zh: ['长时间坐在硬面上'],
-      en: ['Sitting on hard surfaces for long periods'],
-      ja: ['硬い所に長時間座る'],
-    },
+  "id": "piriformis",
+  "name": {
+    "zh": "梨状肌",
+    "en": "Piriformis",
+    "ja": "梨状筋"
   },
+  "latin": "Piriformis",
+  "showOn": [
+    "buttock"
+  ],
+  "where": {
+    "zh": "臀部深层，从骶骨连到大腿骨上端，坐骨神经从它附近穿过。",
+    "en": "Deep in the buttock, from the sacrum to the top of the thigh bone; the sciatic nerve passes right next to it.",
+    "ja": "お尻の深いところ、仙骨から大腿骨の上端につながる筋肉。すぐ近くを坐骨神経が通ります。"
+  },
+  "pain": {
+    "zh": "坐骨神经痛可表现为臀部向腿部扩散的疼痛。这里引用的是腰椎相关资料，不能据此认定梨状肌是病因。",
+    "en": "Sciatica can cause pain in the buttock and down the leg. The cited source discusses lumbar causes; it does not identify piriformis as the cause.",
+    "ja": "坐骨神経痛ではお尻から脚へ広がる痛みが出ることがあります。引用資料は腰椎の原因を扱っており、梨状筋が原因とは示していません。"
+  },
+  "causes": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  },
+  "exercises": [
+    "figure4",
+    "bridge",
+    "clamshell",
+    "walking"
+  ],
+  "tips": {
+    "zh": [
+      "开车或久坐时每小时起身活动"
+    ],
+    "en": [
+      "Get up and move every hour when driving or sitting"
+    ],
+    "ja": [
+      "運転や座りっぱなしのときは1時間ごとに体を動かす"
+    ]
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
   {
-    id: 'tensorFasciaeLatae',
-    name: { zh: '阔筋膜张肌与髂胫束', en: 'Tensor fasciae latae and iliotibial (IT) band', ja: '大腿筋膜張筋・腸脛靭帯' },
-    latin: 'Tensor fasciae latae, tractus iliotibialis',
-    showOn: ['thighOuter'],
-    where: { zh: '髋部前外侧的小肌肉，向下延续成一条坚韧的筋膜带（髂胫束），沿大腿外侧到膝盖下方。', en: 'A small muscle at the front-outer hip that continues as a tough band (the IT band) down the outside of the thigh to just below the knee.', ja: '股関節の前外側の小さな筋肉で、太ももの外側をひざの下まで走る丈夫な帯（腸脛靭帯）につながります。' },
-    pain: { zh: '髋外侧和大腿外侧疼痛；跑步（尤其下坡）时膝盖外侧刺痛，称为髂胫束综合征。', en: 'Pain at the outer hip and thigh; sharp pain on the outside of the knee when running, especially downhill — called IT band syndrome.', ja: '股関節や太ももの外側の痛み。ランニング（特に下り坂）でひざの外側が鋭く痛むのは「腸脛靭帯炎（ランナー膝）」と呼ばれます。' },
-    causes: {
-      zh: ['跑量突然增加、下坡跑', '骑车', '髋部外展肌力不足'],
-      en: ['A sudden increase in running, downhill running', 'Cycling', 'Weak hip muscles'],
-      ja: ['走行距離の急な増加、下り坂のランニング', '自転車', '股関節まわりの筋力不足'],
-    },
-    exercises: ['sideLegRaise', 'clamshell', 'ballRelease', 'tflStretch'],
-    tips: {
-      zh: ['暂时减少跑量、避开下坡，再逐步增加', '用泡沫轴滚压髂胫束本身很痛且效果证据有限，优先做髋部力量训练'],
-      en: ['Cut back running and avoid downhills for a while, then build back up gradually', 'Foam-rolling the IT band itself is very painful and evidence is limited — prioritise hip strengthening'],
-      ja: ['しばらく走行距離を減らし下り坂を避け、少しずつ戻す', '腸脛靭帯そのものをフォームローラーで押すのはとても痛く、効果の根拠も限られる。股関節の筋トレを優先'],
-    },
-    avoid: {
-      zh: ['膝外侧刺痛时继续坚持跑'],
-      en: ['Running through sharp outer-knee pain'],
-      ja: ['ひざの外側の鋭い痛みをがまんして走り続ける'],
-    },
+  "id": "tensorFasciaeLatae",
+  "name": {
+    "zh": "阔筋膜张肌与髂胫束",
+    "en": "Tensor fasciae latae and iliotibial (IT) band",
+    "ja": "大腿筋膜張筋・腸脛靭帯"
   },
+  "latin": "Tensor fasciae latae, tractus iliotibialis",
+  "showOn": [
+    "thighOuter"
+  ],
+  "where": {
+    "zh": "髋部前外侧的小肌肉，向下延续成一条坚韧的筋膜带（髂胫束），沿大腿外侧到膝盖下方。",
+    "en": "A small muscle at the front-outer hip that continues as a tough band (the IT band) down the outside of the thigh to just below the knee.",
+    "ja": "股関節の前外側の小さな筋肉で、太ももの外側をひざの下まで走る丈夫な帯（腸脛靭帯）につながります。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [
+      "跑量突然增加、下坡跑",
+      "AAOS 髌股疼痛资料提及大腿前侧及髋外展、外旋肌的力量因素；这不是髂胫束疼痛的诊断标准。"
+    ],
+    "en": [
+      "A sudden increase in running, downhill running",
+      "AAOS patellofemoral-pain information discusses quadriceps and hip abductor/external-rotator strength; this is not an IT-band-pain diagnostic criterion."
+    ],
+    "ja": [
+      "走行距離の急な増加、下り坂のランニング",
+      "AAOSの膝蓋大腿痛の資料は大腿四頭筋と股関節外転・外旋筋の筋力に触れていますが、腸脛靱帯の痛みの診断基準ではありません。"
+    ]
+  },
+  "exercises": [
+    "sideLegRaise",
+    "clamshell",
+    "tflStretch"
+  ],
+  "tips": {
+    "zh": [
+      "暂时减少跑量、避开下坡，再逐步增加",
+      "髋部滑囊炎的医生可能安排增加髋部力量和柔韧性的练习。"
+    ],
+    "en": [
+      "Cut back running and avoid downhills for a while, then build back up gradually",
+      "A clinician treating hip bursitis may prescribe exercises to improve hip strength and flexibility."
+    ],
+    "ja": [
+      "しばらく走行距離を減らし下り坂を避け、少しずつ戻す",
+      "股関節滑液包炎では医師が股関節の筋力や柔軟性を高める運動を指示することがあります。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "膝外侧刺痛时继续坚持跑"
+    ],
+    "en": [
+      "Running through sharp outer-knee pain"
+    ],
+    "ja": [
+      "ひざの外側の鋭い痛みをがまんして走り続ける"
+    ]
+  }
+},
   {
-    id: 'quadriceps',
-    name: { zh: '股四头肌', en: 'Quadriceps', ja: '大腿四頭筋' },
-    latin: 'Quadriceps femoris',
-    showOn: ['thighFront', 'thighOuter'],
-    where: { zh: '大腿前侧的四块肌肉，向下通过髌骨（膝盖骨）连到小腿。', en: 'Four muscles at the front of the thigh, attaching via the kneecap to the shin.', ja: '太ももの前の4つの筋肉。膝のお皿（膝蓋骨）を通ってすねの骨につながります。' },
-    pain: { zh: '大腿前侧酸痛；膝盖骨周围或后方的疼痛（髌股疼痛），上下楼梯、下蹲、久坐屈膝后加重。', en: 'Aching at the front of the thigh; pain around or behind the kneecap (patellofemoral pain), worse on stairs, squatting, or after sitting with bent knees.', ja: '太ももの前のだるい痛み。膝のお皿のまわりや裏の痛み（膝蓋大腿関節痛）は、階段の上り下り、しゃがむ、ひざを曲げて長く座った後に悪化します。' },
-    causes: {
-      zh: ['爬楼梯、深蹲、跑跳突然加量', '直接撞击', '大腿和髋部肌力不足'],
-      en: ['A sudden increase in stairs, squats, running or jumping', 'A direct blow', 'Weak thigh and hip muscles'],
-      ja: ['階段、スクワット、ランニング、ジャンプの急な増加', '直接の打撲', '太ももや股関節まわりの筋力不足'],
-    },
-    exercises: ['quadStretch', 'straightLegRaise', 'sitToStand', 'walking'],
-    tips: {
-      zh: ['髌股疼痛：髋部 + 大腿的力量训练是证据最充分的方法', '暂时减少诱发疼痛的活动量，而不是完全停止', '通常需要数周到数月逐步改善'],
-      en: ['For kneecap pain, combined hip and thigh strengthening has the best evidence', 'Temporarily reduce the activities that provoke pain rather than stopping everything', 'Improvement usually takes weeks to months'],
-      ja: ['膝のお皿まわりの痛みには、股関節＋太ももの筋トレが最も根拠のある方法', '痛みを誘発する活動は完全にやめるのではなく、一時的に減らす', '改善には通常数週〜数か月かかる'],
-    },
-    avoid: {
-      zh: ['疼痛期深蹲、长时间跪地'],
-      en: ['Deep squats and long kneeling during a flare'],
-      ja: ['痛みが強い時期の深いスクワットや長時間のひざつき'],
-    },
+  "id": "quadriceps",
+  "name": {
+    "zh": "股四头肌",
+    "en": "Quadriceps",
+    "ja": "大腿四頭筋"
   },
+  "latin": "Quadriceps femoris",
+  "showOn": [
+    "thighFront",
+    "thighOuter"
+  ],
+  "where": {
+    "zh": "大腿前侧的四块肌肉，向下通过髌骨（膝盖骨）连到小腿。",
+    "en": "Four muscles at the front of the thigh, attaching via the kneecap to the shin.",
+    "ja": "太ももの前の4つの筋肉。膝のお皿（膝蓋骨）を通ってすねの骨につながります。"
+  },
+  "pain": {
+    "zh": "髌股疼痛可在膝前、膝盖骨周围或后方出现，上下楼、跪蹲等活动可能受影响；不代表股四头肌本身就是疼痛来源。",
+    "en": "Patellofemoral pain can occur at the front of or around or behind the kneecap, affecting stairs or kneeling. This does not establish the quadriceps muscle itself as the source.",
+    "ja": "膝蓋大腿痛はひざ前面や膝のお皿の周囲・裏側に出て、階段やひざをつく動作に影響することがあります。大腿四頭筋自体が原因とは限りません。"
+  },
+  "causes": {
+    "zh": [
+      "爬楼梯、深蹲、跑跳突然加量",
+      "大腿肌肉损伤可能伴局部压痛和淤青。",
+      "大腿和髋部肌力不足"
+    ],
+    "en": [
+      "A sudden increase in stairs, squats, running or jumping",
+      "A thigh-muscle injury may involve local tenderness and bruising.",
+      "Weak thigh and hip muscles"
+    ],
+    "ja": [
+      "階段、スクワット、ランニング、ジャンプの急な増加",
+      "太ももの筋の損傷では局所の圧痛やあざが出る場合があります。",
+      "太ももや股関節まわりの筋力不足"
+    ]
+  },
+  "exercises": [
+    "quadStretch",
+    "straightLegRaise",
+    "sitToStand",
+    "walking"
+  ],
+  "tips": {
+    "zh": [
+      "髌股疼痛：髋部 + 大腿的力量训练是证据最充分的方法",
+      "髌股疼痛可能在下肢负重活动时加重；活动安排应根据评估调整。"
+    ],
+    "en": [
+      "For kneecap pain, combined hip and thigh strengthening has the best evidence",
+      "Patellofemoral pain can worsen during lower-limb loading; adapt activity after assessment."
+    ],
+    "ja": [
+      "膝のお皿まわりの痛みには、股関節＋太ももの筋トレが最も根拠のある方法",
+      "膝蓋大腿痛は下肢に荷重する活動で悪化する場合があり、評価に応じて活動を調整します。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "疼痛期深蹲、长时间跪地"
+    ],
+    "en": [
+      "Deep squats and long kneeling during a flare"
+    ],
+    "ja": [
+      "痛みが強い時期の深いスクワットや長時間のひざつき"
+    ]
+  }
+},
   {
-    id: 'hamstrings',
-    name: { zh: '腘绳肌', en: 'Hamstrings', ja: 'ハムストリング' },
-    latin: 'Biceps femoris, semitendinosus, semimembranosus',
-    showOn: ['thighBack', 'innerThighBack'],
-    where: { zh: '大腿后侧，从坐骨（坐着时硌到的骨头）连到膝盖下方。', en: 'The back of the thigh, from the sitting bone down to just below the knee.', ja: '太ももの裏、坐骨（座ったときに当たる骨）からひざの下まで。' },
-    pain: { zh: '大腿后侧、膝盖后方或坐骨处疼痛；冲刺时突然出现的刺痛常是肌肉拉伤。', en: 'Pain at the back of the thigh, the back of the knee or the sitting bone; a sudden sharp pain while sprinting is usually a muscle strain.', ja: '太ももの裏、ひざの裏、坐骨のあたりの痛み。ダッシュ中に突然起こる鋭い痛みは肉離れのことが多いです。' },
-    causes: {
-      zh: ['冲刺、踢球', '久坐压迫坐骨处', '肌力不足、热身不够'],
-      en: ['Sprinting, kicking', 'Long sitting pressing on the sitting bones', 'Weakness or poor warm-up'],
-      ja: ['ダッシュ、キック', '長時間座って坐骨を圧迫', '筋力不足、準備運動不足'],
-    },
-    check: { zh: '运动中突然出现的疼痛多为拉伤。如果是滑倒劈叉或突然发力时在坐骨处“啪”一声，之后大腿后侧大片淤青、坐下很痛或无法正常走路，可能是肌腱从骨头上撕脱，请在 1 周内就医（部分需要尽早手术）。', en: 'Pain that starts suddenly during sport is usually a strain. If you felt a pop at the sitting bone (e.g. slipping into the splits) followed by large bruising, pain on sitting or difficulty walking, the tendon may have torn off the bone — see a doctor within a week (some need early surgery).', ja: 'スポーツ中に突然起こる痛みは多くが肉離れです。滑って股が開いたときなどに坐骨のあたりで「ブチッ」となり、その後太もも裏に大きなあざ、座ると強く痛む、普通に歩けない場合は腱が骨からはがれた可能性があり、1週間以内に受診を（早期手術が必要な場合あり）。' },
-    exercises: ['hamstringStretch', 'bridge', 'walking'],
-    tips: {
-      zh: ['急性拉伤后前几天以散步等轻活动为主，再逐步加入力量训练', '恢复跑步要循序渐进'],
-      en: ['After an acute strain, keep to gentle activity such as walking for the first few days, then add strengthening gradually', 'Return to running step by step'],
-      ja: ['急な肉離れの後、最初の数日は散歩などの軽い活動にとどめ、少しずつ筋トレを加える', 'ランニングへの復帰は段階的に'],
-    },
-    avoid: {
-      zh: ['拉伤后头几天用力拉伸'],
-      en: ['Forceful stretching in the first days after a strain'],
-      ja: ['肉離れ直後の数日間に強くストレッチする'],
-    },
+  "id": "hamstrings",
+  "name": {
+    "zh": "腘绳肌",
+    "en": "Hamstrings",
+    "ja": "ハムストリング"
   },
+  "latin": "Biceps femoris, semitendinosus, semimembranosus",
+  "showOn": [
+    "thighBack",
+    "innerThighBack"
+  ],
+  "where": {
+    "zh": "大腿后侧，从坐骨（坐着时硌到的骨头）连到膝盖下方。",
+    "en": "The back of the thigh, from the sitting bone down to just below the knee.",
+    "ja": "太ももの裏、坐骨（座ったときに当たる骨）からひざの下まで。"
+  },
+  "pain": {
+    "zh": "腘绳肌受伤时可突然出现大腿后侧锐痛，冲刺运动中较常见；需要结合受伤经过和检查评估。",
+    "en": "Hamstring injury can cause sudden sharp pain at the back of the thigh and is common in sprinting sports; history and examination are needed for assessment.",
+    "ja": "ハムストリングのけがでは太もも後側に突然鋭い痛みが出ることがあり、全力疾走をするスポーツでよく起こります。経過と診察による評価が必要です。"
+  },
+  "causes": {
+    "zh": [
+      "冲刺、踢球",
+      "肌力不足、热身不够"
+    ],
+    "en": [
+      "Sprinting, kicking",
+      "Weakness or poor warm-up"
+    ],
+    "ja": [
+      "ダッシュ、キック",
+      "筋力不足、準備運動不足"
+    ]
+  },
+  "check": {
+    "zh": "受伤时出现突然疼痛或“啪”的感觉、明显淤青、行走困难或坐骨附近疼痛，请尽快就医评估是否有肌腱撕脱；不要依靠居家试验判断。",
+    "en": "Seek prompt assessment after an injury with sudden pain or a pop, marked bruising, difficulty walking or pain near the sitting bone, to check for a tendon avulsion. Do not rely on a home test.",
+    "ja": "けがの際の突然の痛みや断裂感、目立つあざ、歩きにくさ、坐骨付近の痛みがあれば、腱の剥離がないか早めに診察を受けてください。家庭でのテストで判断しないでください。"
+  },
+  "exercises": [
+    "hamstringStretch",
+    "bridge",
+    "walking"
+  ],
+  "tips": {
+    "zh": [
+      "急性拉伤后前几天以散步等轻活动为主，再逐步加入力量训练",
+      "恢复跑步要循序渐进"
+    ],
+    "en": [
+      "After an acute strain, keep to gentle activity such as walking for the first few days, then add strengthening gradually",
+      "Return to running step by step"
+    ],
+    "ja": [
+      "急な肉離れの後、最初の数日は散歩などの軽い活動にとどめ、少しずつ筋トレを加える",
+      "ランニングへの復帰は段階的に"
+    ]
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
   {
-    id: 'adductors',
-    name: { zh: '大腿内收肌群', en: 'Adductors (inner thigh)', ja: '内転筋群' },
-    latin: 'Adductor longus/brevis/magnus, gracilis, pectineus',
-    showOn: ['groin', 'innerThighBack'],
-    where: { zh: '大腿内侧，负责把腿向内并拢。', en: 'The inner thigh; these muscles pull the legs together.', ja: '太ももの内側。脚を内側に閉じる筋肉。' },
-    pain: { zh: '腹股沟和大腿内侧疼痛，可延伸到膝内侧；夹腿、踢球、侧向移动时加重。', en: 'Pain in the groin and inner thigh, sometimes down to the inner knee; worse squeezing the legs together, kicking or moving sideways.', ja: '足の付け根や太ももの内側の痛み。ひざの内側まで広がることも。脚を閉じる、ボールを蹴る、横に動くと悪化します。' },
-    causes: {
-      zh: ['足球、滑冰等需急停变向的运动', '滑倒劈叉'],
-      en: ['Sports with quick changes of direction, such as football or skating', 'Slipping into the splits'],
-      ja: ['サッカーやスケートなど急な方向転換のあるスポーツ', '滑って股が大きく開いた'],
-    },
-    exercises: ['adductorSqueeze', 'butterflyStretch', 'walking'],
-    tips: {
-      zh: ['内收肌力量训练对腹股沟痛有较好证据', '能无痛夹紧枕头后，再逐步恢复运动'],
-      en: ['Adductor strengthening has good evidence for groin pain', 'Return to sport gradually once you can squeeze a pillow without pain'],
-      ja: ['内転筋の筋トレは足の付け根の痛みに対して根拠がある', 'クッションを痛みなくはさめるようになってから、少しずつスポーツに戻る'],
-    },
-    avoid: {
-      zh: ['疼痛未消时做爆发性侧向动作'],
-      en: ['Explosive sideways movements while it still hurts'],
-      ja: ['痛みが残っているうちに爆発的な横方向の動きをする'],
-    },
+  "id": "adductors",
+  "name": {
+    "zh": "大腿内收肌群",
+    "en": "Adductors (inner thigh)",
+    "ja": "内転筋群"
   },
-  // ======================= 小腿 / 足 =======================
+  "latin": "Adductor longus/brevis/magnus, gracilis, pectineus",
+  "showOn": [
+    "groin",
+    "innerThighBack"
+  ],
+  "where": {
+    "zh": "大腿内侧，负责把腿向内并拢。",
+    "en": "The inner thigh; these muscles pull the legs together.",
+    "ja": "太ももの内側。脚を内側に閉じる筋肉。"
+  },
+  "pain": {
+    "zh": "Doha 共识中的“内收肌相关腹股沟痛”需专业人员结合压痛和抗阻检查评估。这里不提供通过夹腿自行确诊的方法，也不据此描述膝内侧牵涉痛。",
+    "en": "Adductor-related groin pain in the Doha agreement requires clinical assessment of tenderness and resisted testing. This is not a home squeeze test or evidence of referral to the inner knee.",
+    "ja": "Doha合意の内転筋関連鼠径部痛は、専門家が圧痛や抵抗を加えた検査で評価する分類です。脚を閉じる家庭のテストや、ひざ内側への関連痛の根拠ではありません。"
+  },
+  "causes": {
+    "zh": [
+      "快速起动的运动可与肌肉拉伤有关。"
+    ],
+    "en": [
+      "Sports involving quick starts can be associated with muscle strains."
+    ],
+    "ja": [
+      "急に動き始めるスポーツでは肉離れが起こることがあります。"
+    ]
+  },
+  "exercises": [
+    "adductorSqueeze",
+    "butterflyStretch",
+    "walking"
+  ],
+  "tips": {
+    "zh": [
+      "内收肌力量训练对腹股沟痛有较好证据"
+    ],
+    "en": [
+      "Adductor strengthening has good evidence for groin pain"
+    ],
+    "ja": [
+      "内転筋の筋トレは足の付け根の痛みに対して根拠がある"
+    ]
+  },
+  "avoid": {
+    "zh": [],
+    "en": [],
+    "ja": []
+  }
+},
+
   {
-    id: 'gastrocnemius',
-    name: { zh: '腓肠肌', en: 'Gastrocnemius (calf)', ja: '腓腹筋' },
-    latin: 'Gastrocnemius',
-    showOn: ['calf', 'kneeBack'],
-    where: { zh: '小腿后侧上半部分的表层肌肉，跨过膝关节。', en: 'The surface muscle of the upper calf; it crosses the knee joint.', ja: 'ふくらはぎ上部の表面の筋肉で、ひざ関節をまたいでいます。' },
-    pain: { zh: '小腿后侧酸痛、抽筋（夜间小腿抽筋），可到膝盖后方；蹬地时小腿突然刺痛（“网球腿”）多为拉伤。', en: 'Calf aching and cramps (including night cramps), sometimes up to the back of the knee; a sudden sharp pain on pushing off ("tennis leg") is usually a strain.', ja: 'ふくらはぎのだるさ、こむら返り（夜間のこむら返りを含む）。ひざの裏まで痛むことも。蹴り出した瞬間の鋭い痛み（「テニスレッグ」）は肉離れのことが多いです。' },
-    causes: {
-      zh: ['跑步、爬坡', '突然发力蹬地', '穿高跟鞋、出汗多补水不足'],
-      en: ['Running and hills', 'A sudden push-off', 'High heels; heavy sweating without enough fluids'],
-      ja: ['ランニング、坂道', '急に強く地面を蹴る', 'ハイヒール、汗をかいたのに水分不足'],
-    },
-    exercises: ['calfStretchStraight', 'heelRaise', 'walking'],
-    tips: {
-      zh: ['夜间抽筋：睡前做小腿拉伸', '一侧小腿肿胀发热时先排除血栓（见危险信号）'],
-      en: ['For night cramps, stretch your calves before bed', 'If one calf is swollen and warm, rule out a blood clot first (see warning signs)'],
-      ja: ['夜のこむら返りには寝る前にふくらはぎのストレッチ', '片方のふくらはぎが腫れて熱いときは、まず血栓を除外（危険なサイン参照）'],
-    },
-    avoid: {
-      zh: ['小腿疼痛时继续跑步'],
-      en: ['Running on a painful calf'],
-      ja: ['ふくらはぎが痛いのに走り続ける'],
-    },
+  "id": "gastrocnemius",
+  "name": {
+    "zh": "腓肠肌",
+    "en": "Gastrocnemius (calf)",
+    "ja": "腓腹筋"
   },
+  "latin": "Gastrocnemius",
+  "showOn": [
+    "calf",
+    "kneeBack"
+  ],
+  "where": {
+    "zh": "小腿后侧上半部分的表层肌肉，跨过膝关节。",
+    "en": "The surface muscle of the upper calf; it crosses the knee joint.",
+    "ja": "ふくらはぎ上部の表面の筋肉で、ひざ関節をまたいでいます。"
+  },
+  "pain": {
+    "zh": "小腿抽筋可在夜间或休息时出现；小腿肌肉拉伤可表现为突然的疼痛。这些表现本身不能确定是哪块小腿肌肉受累。",
+    "en": "Calf cramps can occur at night or at rest; a calf strain can cause sudden pain. These features alone do not identify a particular calf muscle.",
+    "ja": "ふくらはぎのけいれんは夜間や安静時に起こることがあり、肉離れでは突然痛むことがあります。この症状だけでは特定の筋は判断できません。"
+  },
+  "causes": {
+    "zh": [
+      "跑步、爬坡"
+    ],
+    "en": [
+      "Running and hills"
+    ],
+    "ja": [
+      "ランニング、坂道"
+    ]
+  },
+  "exercises": [
+    "calfStretchStraight",
+    "heelRaise",
+    "walking"
+  ],
+  "tips": {
+    "zh": [
+      "夜间抽筋：睡前做小腿拉伸",
+      "单侧腿痛，尤其伴肿胀或发热时，应按危险信号提示排查血栓。"
+    ],
+    "en": [
+      "For night cramps, stretch your calves before bed",
+      "Follow the clot warning-sign advice for one-sided leg pain, particularly with swelling or warmth."
+    ],
+    "ja": [
+      "夜のこむら返りには寝る前にふくらはぎのストレッチ",
+      "片脚の痛みに腫れや熱感を伴う場合は、血栓の危険なサインの案内に従ってください。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "小腿疼痛时继续跑步"
+    ],
+    "en": [
+      "Running on a painful calf"
+    ],
+    "ja": [
+      "ふくらはぎが痛いのに走り続ける"
+    ]
+  }
+},
   {
-    id: 'soleus',
-    name: { zh: '比目鱼肌（与跟腱相关）', en: 'Soleus (and Achilles tendon)', ja: 'ヒラメ筋（アキレス腱に関連）' },
-    latin: 'Soleus, tendo calcaneus',
-    showOn: ['calf', 'achilles'],
-    where: { zh: '腓肠肌深层，小腿下半部，与腓肠肌一起汇成跟腱连到脚跟。', en: 'Beneath the gastrocnemius in the lower calf; together they form the Achilles tendon, which attaches to the heel.', ja: '腓腹筋の下、ふくらはぎの下部にあり、腓腹筋とともにアキレス腱となってかかとにつきます。' },
-    pain: { zh: '小腿下段、跟腱或脚跟疼痛；跟腱病典型表现是晨起或运动开始时跟腱僵痛，活动后稍缓解。比目鱼肌附着在胫骨内侧缘，跑量突增后胫骨内侧缘疼痛（胫骨内侧应力综合征，俗称“胫骨疼痛 / shin splints”）也与它有关。', en: 'Pain in the lower calf, Achilles tendon or heel. Achilles tendinopathy typically causes stiffness and pain in the tendon first thing in the morning or at the start of exercise, easing a little as you warm up. The soleus attaches along the inner edge of the shinbone, so pain there after a sudden increase in running (medial tibial stress syndrome, "shin splints") is also linked to it.', ja: 'ふくらはぎの下部、アキレス腱、かかとの痛み。アキレス腱症は、朝起きたときや運動の始めにアキレス腱がこわばって痛み、動くと少し楽になるのが典型です。ヒラメ筋はすねの骨の内側のふちに付いているため、ランニング量を急に増やした後のすねの内側の痛み（シンスプリント）にも関係します。' },
-    causes: {
-      zh: ['跑步距离或强度突然增加', '上坡、长时间站立'],
-      en: ['A sudden increase in running distance or intensity', 'Uphill running, long standing'],
-      ja: ['走行距離や強度の急な増加', '上り坂、長時間の立ち仕事'],
-    },
-    exercises: ['calfStretchBent', 'heelRaise', 'walking'],
-    tips: {
-      zh: ['跟腱病：坚持约 12 周的渐进式提踵训练是证据最充分的方法', '运动量根据疼痛和次日反应逐步增加（“每周约 10%”只是经验参考，不能保证预防损伤）'],
-      en: ['For Achilles tendinopathy, about 12 weeks of progressive heel-raise training has the best evidence', 'Increase exercise gradually based on pain and how you feel the next day ("about 10% a week" is only a rule of thumb, not a guarantee against injury)'],
-      ja: ['アキレス腱症には、約12週間の段階的なかかと上げトレーニングが最も根拠のある方法', '運動量は痛みや翌日の反応を見ながら少しずつ増やす（「1週間に約10%」は経験的な目安で、けがを防げる保証はありません）'],
-    },
-    avoid: {
-      zh: ['突然大幅增加跑量', '跟腱疼痛期赤脚或穿平底无支撑的鞋长时间走路'],
-      en: ['Big sudden increases in running', 'Long walks barefoot or in flat, unsupportive shoes while the Achilles hurts'],
-      ja: ['走行距離を急に大きく増やす', 'アキレス腱が痛い時期に裸足や支えのない平らな靴で長く歩く'],
-    },
+  "id": "soleus",
+  "name": {
+    "zh": "比目鱼肌（与跟腱相关）",
+    "en": "Soleus (and Achilles tendon)",
+    "ja": "ヒラメ筋（アキレス腱に関連）"
   },
+  "latin": "Soleus, tendo calcaneus",
+  "showOn": [
+    "calf",
+    "achilles"
+  ],
+  "where": {
+    "zh": "腓肠肌深层，小腿下半部，与腓肠肌一起汇成跟腱连到脚跟。",
+    "en": "Beneath the gastrocnemius in the lower calf; together they form the Achilles tendon, which attaches to the heel.",
+    "ja": "腓腹筋の下、ふくらはぎの下部にあり、腓腹筋とともにアキレス腱となってかかとにつきます。"
+  },
+  "pain": {
+    "zh": "跟腱病可伴晨起跟腱疼痛和僵硬；这是肌腱症状资料，不能说明比目鱼肌本身是病因，也不能用于判断胫骨应力损伤。",
+    "en": "Achilles tendinopathy may cause morning tendon pain and stiffness. This tendon information does not identify soleus as the cause or diagnose a tibial stress injury.",
+    "ja": "アキレス腱症では朝に腱の痛みやこわばりが出ることがあります。この腱の症状からヒラメ筋が原因とは判断できず、脛骨の疲労性損傷の診断にも使えません。"
+  },
+  "causes": {
+    "zh": [
+      "跑步距离或强度突然增加"
+    ],
+    "en": [
+      "A sudden increase in running distance or intensity"
+    ],
+    "ja": [
+      "走行距離や強度の急な増加"
+    ]
+  },
+  "exercises": [
+    "calfStretchBent",
+    "heelRaise",
+    "walking"
+  ],
+  "tips": {
+    "zh": [
+      "一项小规模跟腱病研究采用了 12 周离心训练；这不是所有跟腱疼痛的统一方案。",
+      "避免跑步的强度或距离增加过快。"
+    ],
+    "en": [
+      "A small Achilles-tendinopathy study used 12 weeks of eccentric training; this is not a universal plan for all Achilles pain.",
+      "Avoid increasing running intensity or distance too quickly."
+    ],
+    "ja": [
+      "小規模なアキレス腱症の研究では12週間の遠心性運動を用いましたが、すべての腱の痛みの共通計画ではありません。",
+      "走る強度や距離を急に増やさないでください。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "突然大幅增加跑量"
+    ],
+    "en": [
+      "Big sudden increases in running"
+    ],
+    "ja": [
+      "走行距離を急に大きく増やす"
+    ]
+  }
+},
   {
-    id: 'tibialisAnterior',
-    name: { zh: '胫骨前肌', en: 'Tibialis anterior', ja: '前脛骨筋' },
-    latin: 'Tibialis anterior',
-    showOn: ['shin'],
-    where: { zh: '小腿前侧，紧贴胫骨（迎面骨）外侧，负责勾脚。', en: 'The front of the lower leg, just to the outside of the shinbone; it lifts the foot.', ja: 'すねの前、脛骨（すねの骨）のすぐ外側にあり、つま先を上げる筋肉。' },
-    pain: { zh: '小腿前外侧、脚踝前方疼痛，勾脚时加重。跑步时越跑越胀、停下后十几分钟才缓解的小腿前外侧痛，可能是慢性骨筋膜室综合征，应就医。', en: 'Pain at the front-outer shin and front of the ankle, worse when pulling the foot up. Front-outer shin pain that builds up the longer you run and takes 10+ minutes to settle after stopping may be chronic exertional compartment syndrome — see a doctor.', ja: 'すねの前外側や足首の前の痛みで、つま先を上げると悪化します。走るほど張ってきて、止まってから十数分たたないと治まらないすねの前外側の痛みは、慢性コンパートメント症候群の可能性があり受診が必要です。' },
-    causes: {
-      zh: ['跑量突然增加、在硬地面跑', '下坡跑', '换了新鞋'],
-      en: ['A sudden increase in running, running on hard surfaces', 'Downhill running', 'New shoes'],
-      ja: ['走行距離の急な増加、硬い路面でのランニング', '下り坂のランニング', '靴を新しくした'],
-    },
-    exercises: ['toeRaise', 'calfStretchBent', 'walking'],
-    tips: {
-      zh: ['先减少跑量 1–2 周，再根据疼痛和次日反应逐步恢复（“每周约 10%”只是经验参考）', '可用游泳、骑车维持体能'],
-      en: ['Reduce running for 1–2 weeks, then build back up gradually based on pain and how you feel the next day ("about 10% a week" is only a rule of thumb)', 'Keep fit with swimming or cycling meanwhile'],
-      ja: ['1〜2週間走行距離を減らし、その後は痛みや翌日の反応を見ながら少しずつ戻す（「1週間に約10%」は経験的な目安）', 'その間は水泳や自転車で体力を維持'],
-    },
-    avoid: {
-      zh: ['忍痛继续跑步'],
-      en: ['Running through the pain'],
-      ja: ['痛みをがまんして走り続ける'],
-    },
+  "id": "tibialisAnterior",
+  "name": {
+    "zh": "胫骨前肌",
+    "en": "Tibialis anterior",
+    "ja": "前脛骨筋"
   },
+  "latin": "Tibialis anterior",
+  "showOn": [
+    "shin"
+  ],
+  "where": {
+    "zh": "小腿前侧，紧贴胫骨（迎面骨）外侧，负责勾脚。",
+    "en": "The front of the lower leg, just to the outside of the shinbone; it lifts the foot.",
+    "ja": "すねの前、脛骨（すねの骨）のすぐ外側にあり、つま先を上げる筋肉。"
+  },
+  "pain": {
+    "zh": "胫骨疼痛资料描述小腿前侧的疼痛和压痛；不能仅凭跑步后缓解所需的时间判断具体肌肉或骨筋膜室综合征。",
+    "en": "Shin-splint information describes pain and tenderness at the front of the lower leg. Time to relief after running does not identify a muscle or diagnose compartment syndrome here.",
+    "ja": "シンスプリントの資料には下腿前側の痛みや圧痛が記されています。このページでは走った後に痛みが引く時間から筋やコンパートメント症候群を判断しません。"
+  },
+  "causes": {
+    "zh": [
+      "跑量突然增加、在硬地面跑",
+      "下坡跑"
+    ],
+    "en": [
+      "A sudden increase in running, running on hard surfaces",
+      "Downhill running"
+    ],
+    "ja": [
+      "走行距離の急な増加、硬い路面でのランニング",
+      "下り坂のランニング"
+    ]
+  },
+  "exercises": [
+    "toeRaise",
+    "calfStretchBent",
+    "walking"
+  ],
+  "tips": {
+    "zh": [
+      "避免跑步的强度或距离增加过快。",
+      "可用游泳、骑车维持体能"
+    ],
+    "en": [
+      "Avoid increasing running intensity or distance too quickly.",
+      "Keep fit with swimming or cycling meanwhile"
+    ],
+    "ja": [
+      "走る強度や距離を急に増やさないでください。",
+      "その間は水泳や自転車で体力を維持"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "忍痛继续跑步"
+    ],
+    "en": [
+      "Running through the pain"
+    ],
+    "ja": [
+      "痛みをがまんして走り続ける"
+    ]
+  }
+},
   {
-    id: 'fibularis',
-    name: { zh: '腓骨长短肌', en: 'Fibularis (peroneal) muscles', ja: '腓骨筋（長腓骨筋・短腓骨筋）' },
-    latin: 'Fibularis (peroneus) longus & brevis',
-    showOn: ['shin'],
-    where: { zh: '小腿外侧，肌腱绕过外踝后方到足部，负责稳定脚踝。', en: 'The outer side of the lower leg; their tendons run behind the outer ankle bone to the foot and stabilise the ankle.', ja: 'すねの外側にあり、腱が外くるぶしの後ろを回って足につながり、足首を安定させます。' },
-    pain: { zh: '小腿外侧和外踝周围疼痛，常见于脚踝扭伤之后，或反复“崴脚”的人。', en: 'Pain on the outer lower leg and around the outer ankle, often after an ankle sprain or in people who keep rolling their ankle.', ja: 'すねの外側や外くるぶしまわりの痛み。足首の捻挫の後や、何度も足首をひねる人によく見られます。' },
-    causes: {
-      zh: ['脚踝扭伤', '在不平路面行走跑步', '高足弓'],
-      en: ['Ankle sprains', 'Walking or running on uneven ground', 'High arches'],
-      ja: ['足首の捻挫', 'でこぼこ道での歩行やランニング', '甲高・ハイアーチ'],
-    },
-    exercises: ['bandEversion', 'singleLegBalance', 'calfStretchStraight'],
-    tips: {
-      zh: ['扭伤后尽早在可承受范围内活动，并做平衡训练，可减少再次扭伤', '运动时可使用护踝'],
-      en: ['After a sprain, start moving early within comfort and do balance training — this reduces re-injury', 'Consider an ankle brace for sport'],
-      ja: ['捻挫の後は無理のない範囲で早めに動かし、バランス練習をすると再発が減る', 'スポーツ時は足首サポーターも検討'],
-    },
-    avoid: {
-      zh: ['轻度扭伤后长期完全固定不动'],
-      en: ['Keeping a mild sprain completely immobilised for a long time'],
-      ja: ['軽い捻挫を長期間まったく動かさない'],
-    },
+  "id": "fibularis",
+  "name": {
+    "zh": "腓骨长短肌",
+    "en": "Fibularis (peroneal) muscles",
+    "ja": "腓骨筋（長腓骨筋・短腓骨筋）"
   },
+  "latin": "Fibularis (peroneus) longus & brevis",
+  "showOn": [
+    "shin"
+  ],
+  "where": {
+    "zh": "小腿外侧，肌腱绕过外踝后方到足部，负责稳定脚踝。",
+    "en": "The outer side of the lower leg; their tendons run behind the outer ankle bone to the foot and stabilise the ankle.",
+    "ja": "すねの外側にあり、腱が外くるぶしの後ろを回って足につながり、足首を安定させます。"
+  },
+  "pain": {
+    "zh": "本页只提供这块肌肉的解剖资料。现有公开网页依据不足以用某种疼痛分布确认它是疼痛来源；请结合本部位的其他原因与危险信号就医评估。",
+    "en": "This card provides anatomical information. The public sources reviewed do not establish a pain pattern that identifies this muscle as the cause. Consider the other causes and warning signs for this area and seek assessment.",
+    "ja": "このカードは筋の解剖の資料です。確認した公開資料では、特定の痛みの分布からこの筋が原因と判断する根拠は十分ではありません。この部位の他の原因と危険なサインも確認し、診察を受けてください。"
+  },
+  "causes": {
+    "zh": [
+      "不平地面上的行走或运动是踝扭伤的风险情境之一。",
+      "在不平路面行走跑步"
+    ],
+    "en": [
+      "Walking or exercising on uneven ground is one risk setting for ankle sprain.",
+      "Walking or running on uneven ground"
+    ],
+    "ja": [
+      "でこぼこの地面で歩いたり運動したりすることは、足首捻挫のリスクのある状況の一つです。",
+      "でこぼこ道での歩行やランニング"
+    ]
+  },
+  "exercises": [
+    "bandEversion",
+    "singleLegBalance",
+    "calfStretchStraight"
+  ],
+  "tips": {
+    "zh": [
+      "扭伤后尽早在可承受范围内活动，并做平衡训练，可减少再次扭伤"
+    ],
+    "en": [
+      "After a sprain, start moving early within comfort and do balance training — this reduces re-injury"
+    ],
+    "ja": [
+      "捻挫の後は無理のない範囲で早めに動かし、バランス練習をすると再発が減る"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "轻度扭伤后长期完全固定不动"
+    ],
+    "en": [
+      "Keeping a mild sprain completely immobilised for a long time"
+    ],
+    "ja": [
+      "軽い捻挫を長期間まったく動かさない"
+    ]
+  }
+},
   {
-    id: 'plantarFascia',
-    name: { zh: '足底筋膜与足底小肌群', en: 'Plantar fascia and small foot muscles', ja: '足底腱膜と足裏の筋肉' },
-    latin: 'Aponeurosis plantaris, intrinsic foot muscles',
-    showOn: ['heel', 'footFront'],
-    where: { zh: '脚底从脚跟连到脚趾的一层坚韧筋膜，以及足底的小肌肉。', en: 'A tough band under the foot running from the heel to the toes, plus the small muscles of the sole.', ja: 'かかとから足指まで足裏を走る丈夫な膜と、足裏の小さな筋肉。' },
-    pain: { zh: '脚跟底部刺痛，早上下床头几步或久坐后起身时最痛，走几分钟后减轻（足底筋膜痛）。', en: 'Sharp pain under the heel, worst with the first steps in the morning or after sitting, easing after a few minutes of walking (plantar heel pain / plantar fasciitis).', ja: 'かかとの裏の鋭い痛み。朝起きて最初の数歩や、座った後に立ち上がったときが最も痛く、数分歩くと軽くなります（足底腱膜炎）。' },
-    causes: {
-      zh: ['走路、站立、跑步突然增加', '体重增加', '扁平足或高足弓、小腿紧张、鞋子缺乏支撑'],
-      en: ['A sudden increase in walking, standing or running', 'Weight gain', 'Flat feet or high arches, tight calves, unsupportive shoes'],
-      ja: ['歩行・立ち仕事・ランニングの急な増加', '体重の増加', '扁平足やハイアーチ、ふくらはぎの硬さ、支えのない靴'],
-    },
-    exercises: ['plantarStretch', 'calfStretchStraight', 'calfStretchBent', 'heelRaise'],
-    tips: {
-      zh: ['穿有缓冲和足弓支撑的鞋，可加足跟垫或鞋垫', '大多数人在 6–12 个月内好转'],
-      en: ['Wear cushioned shoes with arch support; heel cups or insoles can help', 'Most people get better within 6–12 months'],
-      ja: ['クッション性と土踏まずの支えのある靴、かかとパッドやインソールも役立つ', '多くの人は6〜12か月以内に良くなる'],
-    },
-    avoid: {
-      zh: ['在硬地板上赤脚走路', '突然长距离步行'],
-      en: ['Walking barefoot on hard floors', 'Suddenly taking long walks'],
-      ja: ['硬い床を裸足で歩く', '急に長距離を歩く'],
-    },
+  "id": "plantarFascia",
+  "name": {
+    "zh": "足底筋膜与足底小肌群",
+    "en": "Plantar fascia and small foot muscles",
+    "ja": "足底腱膜と足裏の筋肉"
   },
+  "latin": "Aponeurosis plantaris, intrinsic foot muscles",
+  "showOn": [
+    "heel",
+    "footFront"
+  ],
+  "where": {
+    "zh": "脚底从脚跟连到脚趾的一层坚韧筋膜，以及足底的小肌肉。",
+    "en": "A tough band under the foot running from the heel to the toes, plus the small muscles of the sole.",
+    "ja": "かかとから足指まで足裏を走る丈夫な膜と、足裏の小さな筋肉。"
+  },
+  "pain": {
+    "zh": "脚跟底部刺痛，早上下床头几步或久坐后起身时最痛，走几分钟后减轻（足底筋膜痛）。",
+    "en": "Sharp pain under the heel, worst with the first steps in the morning or after sitting, easing after a few minutes of walking (plantar heel pain / plantar fasciitis).",
+    "ja": "かかとの裏の鋭い痛み。朝起きて最初の数歩や、座った後に立ち上がったときが最も痛く、数分歩くと軽くなります（足底腱膜炎）。"
+  },
+  "causes": {
+    "zh": [
+      "走路、站立、跑步突然增加",
+      "体重增加",
+      "扁平足或高足弓、小腿紧张、鞋子缺乏支撑"
+    ],
+    "en": [
+      "A sudden increase in walking, standing or running",
+      "Weight gain",
+      "Flat feet or high arches, tight calves, unsupportive shoes"
+    ],
+    "ja": [
+      "歩行・立ち仕事・ランニングの急な増加",
+      "体重の増加",
+      "扁平足やハイアーチ、ふくらはぎの硬さ、支えのない靴"
+    ]
+  },
+  "exercises": [
+    "plantarStretch",
+    "calfStretchStraight",
+    "calfStretchBent",
+    "heelRaise"
+  ],
+  "tips": {
+    "zh": [
+      "穿有缓冲和足弓支撑的鞋，可加足跟垫或鞋垫",
+      "AAOS 资料报道，超过九成足底筋膜炎患者在开始简单治疗后 10 个月内改善；个人恢复时间不同。"
+    ],
+    "en": [
+      "Wear cushioned shoes with arch support; heel cups or insoles can help",
+      "AAOS reports improvement within 10 months of simple treatment in over 90% of plantar-fasciitis patients; individual recovery varies."
+    ],
+    "ja": [
+      "クッション性と土踏まずの支えのある靴、かかとパッドやインソールも役立つ",
+      "AAOSでは足底腱膜炎患者の9割以上が簡単な治療開始後10か月以内に改善すると報告していますが、回復期間には個人差があります。"
+    ]
+  },
+  "avoid": {
+    "zh": [
+      "在硬地板上赤脚走路",
+      "突然长距离步行"
+    ],
+    "en": [
+      "Walking barefoot on hard floors",
+      "Suddenly taking long walks"
+    ],
+    "ja": [
+      "硬い床を裸足で歩く",
+      "急に長距離を歩く"
+    ]
+  }
+},
 ];
 
 export const MUSCLE_MAP = Object.fromEntries(MUSCLES.map(m => [m.id, m]));

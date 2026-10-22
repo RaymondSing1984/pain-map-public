@@ -18,6 +18,8 @@ export interface Region {
   group: GuidanceGroupId;
   /** 候选解剖结构，顺序不表示诊断概率 */
   muscles: RegionMuscle[];
+  /** 无足够网页依据列出具体肌肉时，说明原因；不为了填满列表而猜测。 */
+  muscleMappingNote?: L;
   /** 部位相关的训练选项，不代表这些肌肉是疼痛来源 */
   exercises?: string[];
   /** 区域特有的危险信号 id（见 redFlags.ts） */
@@ -28,7 +30,7 @@ export interface Region {
 
 export interface RegionMuscle {
   muscle: string;
-  /** local=肌肉就在疼痛处；referred=牵涉痛，肌肉在别处但痛感投射到这里 */
+  /** local=局部解剖关联，不代表疼痛来源；referred 只可用于有具体网页证据的牵涉痛关联 */
   kind: 'local' | 'referred';
 }
 

@@ -1,0 +1,692 @@
+{
+  "date": "2026-10-21",
+  "policy": "Only publicly reachable web sources; no NotebookLM book material.",
+  "removedLocalMappings": [
+    "neckFront/upperTrapezius",
+    "forearmFront/bicepsBrachii",
+    "thighOuter/gluteusMediusMinimus",
+    "shin/soleus",
+    "footFront/plantarFascia",
+    "forearmBack/tricepsBrachii"
+  ],
+  "removedReferralMappings": [
+    "headFront/upperTrapezius",
+    "headFront/suboccipitals",
+    "headFront/sternocleidomastoid",
+    "chest/scalenes",
+    "shoulderFront/scalenes",
+    "upperArmFront/rotatorCuff",
+    "upperArmFront/scalenes",
+    "hand/wristFlexors",
+    "hand/wristExtensors",
+    "thighFront/iliopsoas",
+    "kneeFront/adductors",
+    "headBack/upperTrapezius",
+    "headBack/sternocleidomastoid",
+    "neckBack/scalenes",
+    "neckBack/rhomboidsMidTrap",
+    "shoulderBlade/scalenes",
+    "upperArmBack/rotatorCuff",
+    "upperArmBack/scalenes",
+    "lowerBack/gluteusMediusMinimus",
+    "lowerBack/iliopsoas",
+    "buttock/quadratusLumborum",
+    "thighBack/gluteusMediusMinimus",
+    "thighBack/piriformis"
+  ],
+  "retiredExercises": [
+    "bicepsStretch",
+    "tricepsStretch",
+    "ballRelease",
+    "suboccipitalRelease",
+    "wristExtensorStretch",
+    "scaleneStretch",
+    "doorwayStretch"
+  ],
+  "removedSelfChecks": [
+    "upperTrapezius",
+    "levatorScapulae",
+    "pectoralisMajor",
+    "rotatorCuff",
+    "wristExtensors",
+    "rectusAbdominis",
+    "iliopsoas",
+    "gluteusMediusMinimus"
+  ],
+  "individuallyAssessedDoseNotice": [
+    "quadSet",
+    "seatedKneeExtension",
+    "miniSquat",
+    "hamstringCurl",
+    "abdominalBrace",
+    "modifiedSidePlank",
+    "levatorStretch",
+    "chinTuck",
+    "jawRelax",
+    "scapularSqueeze",
+    "pendulum",
+    "externalRotation",
+    "crossBody",
+    "wallSlide",
+    "thoracicExtension",
+    "latStretch",
+    "wristFlexorStretch",
+    "wristExtensionStrength",
+    "wristFlexionStrength",
+    "catCow",
+    "kneeToChest",
+    "pelvicTilt",
+    "birdDog",
+    "sideBend",
+    "bridge",
+    "clamshell",
+    "sideLegRaise",
+    "figure4",
+    "hipFlexorStretch",
+    "tflStretch",
+    "quadStretch",
+    "hamstringStretch",
+    "butterflyStretch",
+    "adductorSqueeze",
+    "straightLegRaise",
+    "sitToStand",
+    "calfStretchStraight",
+    "calfStretchBent",
+    "toeRaise",
+    "bandEversion"
+  ],
+  "status": "Editorial correction against public sources; not clinical approval.",
+  "removedOrRewrittenListItems": [
+    {
+      "muscle": "upperTrapezius",
+      "field": "causes",
+      "previous": "长时间低头看手机或电脑"
+    },
+    {
+      "muscle": "upperTrapezius",
+      "field": "causes",
+      "previous": "精神紧张时不自觉耸肩"
+    },
+    {
+      "muscle": "upperTrapezius",
+      "field": "causes",
+      "previous": "长期单肩背重包"
+    },
+    {
+      "muscle": "upperTrapezius",
+      "field": "tips",
+      "previous": "屏幕上沿与眼睛平齐，手肘有支撑"
+    },
+    {
+      "muscle": "upperTrapezius",
+      "field": "tips",
+      "previous": "每 30–45 分钟起身活动肩颈"
+    },
+    {
+      "muscle": "upperTrapezius",
+      "field": "tips",
+      "previous": "背包两肩交替或用双肩包"
+    },
+    {
+      "muscle": "upperTrapezius",
+      "field": "avoid",
+      "previous": "用耳朵和肩膀夹着手机打电话"
+    },
+    {
+      "muscle": "levatorScapulae",
+      "field": "causes",
+      "previous": "紧张、受凉后肌肉紧绷"
+    },
+    {
+      "muscle": "sternocleidomastoid",
+      "field": "causes",
+      "previous": "头部前伸的姿势（“乌龟颈”）"
+    },
+    {
+      "muscle": "sternocleidomastoid",
+      "field": "causes",
+      "previous": "长时间仰头（如刷天花板）"
+    },
+    {
+      "muscle": "sternocleidomastoid",
+      "field": "avoid",
+      "previous": "用力按压或用按摩球压颈部前侧和侧面（这里有大血管和神经）"
+    },
+    {
+      "muscle": "scalenes",
+      "field": "causes",
+      "previous": "精神紧张时用胸部浅快呼吸"
+    },
+    {
+      "muscle": "scalenes",
+      "field": "causes",
+      "previous": "肩扛、手提重物"
+    },
+    {
+      "muscle": "scalenes",
+      "field": "tips",
+      "previous": "练习缓慢的腹式呼吸：吸气时腹部鼓起、肩膀不动"
+    },
+    {
+      "muscle": "scalenes",
+      "field": "tips",
+      "previous": "背包肩带宽一些、重量轻一些"
+    },
+    {
+      "muscle": "scalenes",
+      "field": "avoid",
+      "previous": "用力按压颈部侧面"
+    },
+    {
+      "muscle": "suboccipitals",
+      "field": "causes",
+      "previous": "头部前伸、下巴前探地看屏幕"
+    },
+    {
+      "muscle": "suboccipitals",
+      "field": "causes",
+      "previous": "视力矫正不足、长时间眯眼"
+    },
+    {
+      "muscle": "suboccipitals",
+      "field": "tips",
+      "previous": "看屏幕总是眯眼时去检查视力"
+    },
+    {
+      "muscle": "masseter",
+      "field": "tips",
+      "previous": "打哈欠时用手托住下巴，避免张口过大"
+    },
+    {
+      "muscle": "pectoralisMajor",
+      "field": "causes",
+      "previous": "含胸驼背的姿势"
+    },
+    {
+      "muscle": "pectoralisMajor",
+      "field": "causes",
+      "previous": "新开始或突然加量的俯卧撑、卧推"
+    },
+    {
+      "muscle": "pectoralisMajor",
+      "field": "causes",
+      "previous": "搬重物、剧烈咳嗽"
+    },
+    {
+      "muscle": "pectoralisMajor",
+      "field": "tips",
+      "previous": "训练后酸痛时减量，逐步恢复"
+    },
+    {
+      "muscle": "pectoralisMajor",
+      "field": "tips",
+      "previous": "久坐时注意打开胸口、肩膀放松向后"
+    },
+    {
+      "muscle": "pectoralisMinor",
+      "field": "causes",
+      "previous": "长时间伏案、含胸"
+    },
+    {
+      "muscle": "pectoralisMinor",
+      "field": "causes",
+      "previous": "双肩背包过重"
+    },
+    {
+      "muscle": "pectoralisMinor",
+      "field": "causes",
+      "previous": "用胸部浅呼吸"
+    },
+    {
+      "muscle": "pectoralisMinor",
+      "field": "tips",
+      "previous": "拉伸胸前的同时加强肩胛骨之间的肌肉，效果更好"
+    },
+    {
+      "muscle": "deltoid",
+      "field": "causes",
+      "previous": "突然加量的肩部训练"
+    },
+    {
+      "muscle": "deltoid",
+      "field": "tips",
+      "previous": "暂时减轻过头举重的负荷，再逐步恢复"
+    },
+    {
+      "muscle": "rotatorCuff",
+      "field": "causes",
+      "previous": "活动量突然增加"
+    },
+    {
+      "muscle": "rotatorCuff",
+      "field": "causes",
+      "previous": "随年龄出现的肌腱退变"
+    },
+    {
+      "muscle": "rotatorCuff",
+      "field": "tips",
+      "previous": "循序渐进的力量训练是首选治疗，通常需要 6–12 周见效"
+    },
+    {
+      "muscle": "rotatorCuff",
+      "field": "tips",
+      "previous": "夜间在患侧手臂下垫一个枕头"
+    },
+    {
+      "muscle": "bicepsBrachii",
+      "field": "causes",
+      "previous": "屈肘搬运重物"
+    },
+    {
+      "muscle": "bicepsBrachii",
+      "field": "causes",
+      "previous": "突然开始做弯举、引体向上"
+    },
+    {
+      "muscle": "bicepsBrachii",
+      "field": "avoid",
+      "previous": "疼痛时突然发力提重物"
+    },
+    {
+      "muscle": "tricepsBrachii",
+      "field": "causes",
+      "previous": "俯卧撑、臂屈伸等推的动作"
+    },
+    {
+      "muscle": "tricepsBrachii",
+      "field": "causes",
+      "previous": "网球等挥拍运动"
+    },
+    {
+      "muscle": "tricepsBrachii",
+      "field": "causes",
+      "previous": "使用拐杖或助行器"
+    },
+    {
+      "muscle": "tricepsBrachii",
+      "field": "tips",
+      "previous": "使用拐杖时请人帮忙调整到合适高度（站立时手肘微弯约 15–30 度）"
+    },
+    {
+      "muscle": "tricepsBrachii",
+      "field": "avoid",
+      "previous": "突然大量做俯卧撑"
+    },
+    {
+      "muscle": "wristExtensors",
+      "field": "causes",
+      "previous": "掌心朝下提重物"
+    },
+    {
+      "muscle": "wristExtensors",
+      "field": "tips",
+      "previous": "尽量掌心朝上提物，把工具手柄加粗"
+    },
+    {
+      "muscle": "wristExtensors",
+      "field": "avoid",
+      "previous": "只靠长期休息、完全不用手臂"
+    },
+    {
+      "muscle": "wristFlexors",
+      "field": "causes",
+      "previous": "反复抓握、提重物"
+    },
+    {
+      "muscle": "wristFlexors",
+      "field": "causes",
+      "previous": "高尔夫、投掷等运动"
+    },
+    {
+      "muscle": "wristFlexors",
+      "field": "causes",
+      "previous": "长时间屈腕打字"
+    },
+    {
+      "muscle": "wristFlexors",
+      "field": "tips",
+      "previous": "打字时让手腕保持平直"
+    },
+    {
+      "muscle": "wristFlexors",
+      "field": "avoid",
+      "previous": "忍着疼痛继续高强度抓握"
+    },
+    {
+      "muscle": "rhomboidsMidTrap",
+      "field": "causes",
+      "previous": "长期圆肩含胸地伏案"
+    },
+    {
+      "muscle": "rhomboidsMidTrap",
+      "field": "causes",
+      "previous": "长时间伸手向前操作（鼠标离身体太远）"
+    },
+    {
+      "muscle": "rhomboidsMidTrap",
+      "field": "causes",
+      "previous": "单侧背重物"
+    },
+    {
+      "muscle": "rhomboidsMidTrap",
+      "field": "tips",
+      "previous": "鼠标、键盘靠近身体"
+    },
+    {
+      "muscle": "rhomboidsMidTrap",
+      "field": "tips",
+      "previous": "拉伸胸前 + 加强肩胛骨之间，两者结合"
+    },
+    {
+      "muscle": "latissimusDorsi",
+      "field": "causes",
+      "previous": "引体向上、划船、攀爬、游泳"
+    },
+    {
+      "muscle": "latissimusDorsi",
+      "field": "causes",
+      "previous": "反复向上够物、用力拉拽"
+    },
+    {
+      "muscle": "latissimusDorsi",
+      "field": "tips",
+      "previous": "拉类训练逐步加量"
+    },
+    {
+      "muscle": "latissimusDorsi",
+      "field": "avoid",
+      "previous": "疼痛时突然大力拉拽"
+    },
+    {
+      "muscle": "erectorSpinae",
+      "field": "causes",
+      "previous": "久坐或长时间弯腰"
+    },
+    {
+      "muscle": "erectorSpinae",
+      "field": "causes",
+      "previous": "缺乏运动、压力大、睡眠差"
+    },
+    {
+      "muscle": "quadratusLumborum",
+      "field": "causes",
+      "previous": "站立时总把重心放在一条腿上"
+    },
+    {
+      "muscle": "quadratusLumborum",
+      "field": "tips",
+      "previous": "站立时两腿平均负重"
+    },
+    {
+      "muscle": "rectusAbdominis",
+      "field": "causes",
+      "previous": "突然大量做仰卧起坐、卷腹"
+    },
+    {
+      "muscle": "rectusAbdominis",
+      "field": "causes",
+      "previous": "长期剧烈咳嗽"
+    },
+    {
+      "muscle": "rectusAbdominis",
+      "field": "causes",
+      "previous": "扭转类运动"
+    },
+    {
+      "muscle": "rectusAbdominis",
+      "field": "tips",
+      "previous": "暂停高强度腹肌训练 1–2 周"
+    },
+    {
+      "muscle": "rectusAbdominis",
+      "field": "tips",
+      "previous": "咳嗽、打喷嚏时用枕头按住腹部"
+    },
+    {
+      "muscle": "obliques",
+      "field": "causes",
+      "previous": "高尔夫、网球、投掷等转体运动"
+    },
+    {
+      "muscle": "obliques",
+      "field": "causes",
+      "previous": "突然扭身"
+    },
+    {
+      "muscle": "obliques",
+      "field": "causes",
+      "previous": "剧烈咳嗽"
+    },
+    {
+      "muscle": "obliques",
+      "field": "tips",
+      "previous": "转体运动逐步恢复"
+    },
+    {
+      "muscle": "iliopsoas",
+      "field": "causes",
+      "previous": "长时间坐着"
+    },
+    {
+      "muscle": "iliopsoas",
+      "field": "causes",
+      "previous": "踢球、冲刺、仰卧起坐等反复屈髋"
+    },
+    {
+      "muscle": "iliopsoas",
+      "field": "avoid",
+      "previous": "疼痛期大量做仰卧起坐和举腿"
+    },
+    {
+      "muscle": "gluteusMaximus",
+      "field": "causes",
+      "previous": "久坐"
+    },
+    {
+      "muscle": "gluteusMaximus",
+      "field": "causes",
+      "previous": "爬坡、爬楼梯、深蹲突然加量"
+    },
+    {
+      "muscle": "gluteusMaximus",
+      "field": "causes",
+      "previous": "摔倒时臀部着地"
+    },
+    {
+      "muscle": "gluteusMaximus",
+      "field": "tips",
+      "previous": "坐硬椅时加坐垫"
+    },
+    {
+      "muscle": "gluteusMaximus",
+      "field": "avoid",
+      "previous": "把钱包放在后裤袋里久坐"
+    },
+    {
+      "muscle": "gluteusMediusMinimus",
+      "field": "causes",
+      "previous": "站立时“挂”在一侧髋上"
+    },
+    {
+      "muscle": "gluteusMediusMinimus",
+      "field": "causes",
+      "previous": "跷二郎腿"
+    },
+    {
+      "muscle": "gluteusMediusMinimus",
+      "field": "tips",
+      "previous": "侧睡时两膝之间夹枕头"
+    },
+    {
+      "muscle": "gluteusMediusMinimus",
+      "field": "tips",
+      "previous": "站立时两腿平均负重"
+    },
+    {
+      "muscle": "gluteusMediusMinimus",
+      "field": "avoid",
+      "previous": "跷二郎腿"
+    },
+    {
+      "muscle": "gluteusMediusMinimus",
+      "field": "avoid",
+      "previous": "髋外侧肌腱痛时做把腿交叉拉向对侧的拉伸（会压迫肌腱、可能加重）"
+    },
+    {
+      "muscle": "piriformis",
+      "field": "causes",
+      "previous": "久坐、长时间开车"
+    },
+    {
+      "muscle": "piriformis",
+      "field": "causes",
+      "previous": "跑步、爬楼梯加量"
+    },
+    {
+      "muscle": "piriformis",
+      "field": "avoid",
+      "previous": "长时间坐在硬面上"
+    },
+    {
+      "muscle": "tensorFasciaeLatae",
+      "field": "causes",
+      "previous": "骑车"
+    },
+    {
+      "muscle": "tensorFasciaeLatae",
+      "field": "causes",
+      "previous": "髋部外展肌力不足"
+    },
+    {
+      "muscle": "tensorFasciaeLatae",
+      "field": "tips",
+      "previous": "用泡沫轴滚压髂胫束本身很痛且效果证据有限，优先做髋部力量训练"
+    },
+    {
+      "muscle": "quadriceps",
+      "field": "causes",
+      "previous": "直接撞击"
+    },
+    {
+      "muscle": "quadriceps",
+      "field": "tips",
+      "previous": "暂时减少诱发疼痛的活动量，而不是完全停止"
+    },
+    {
+      "muscle": "quadriceps",
+      "field": "tips",
+      "previous": "通常需要数周到数月逐步改善"
+    },
+    {
+      "muscle": "hamstrings",
+      "field": "causes",
+      "previous": "久坐压迫坐骨处"
+    },
+    {
+      "muscle": "hamstrings",
+      "field": "avoid",
+      "previous": "拉伤后头几天用力拉伸"
+    },
+    {
+      "muscle": "adductors",
+      "field": "causes",
+      "previous": "足球、滑冰等需急停变向的运动"
+    },
+    {
+      "muscle": "adductors",
+      "field": "causes",
+      "previous": "滑倒劈叉"
+    },
+    {
+      "muscle": "adductors",
+      "field": "tips",
+      "previous": "能无痛夹紧枕头后，再逐步恢复运动"
+    },
+    {
+      "muscle": "adductors",
+      "field": "avoid",
+      "previous": "疼痛未消时做爆发性侧向动作"
+    },
+    {
+      "muscle": "gastrocnemius",
+      "field": "causes",
+      "previous": "突然发力蹬地"
+    },
+    {
+      "muscle": "gastrocnemius",
+      "field": "causes",
+      "previous": "穿高跟鞋、出汗多补水不足"
+    },
+    {
+      "muscle": "gastrocnemius",
+      "field": "tips",
+      "previous": "一侧小腿肿胀发热时先排除血栓（见危险信号）"
+    },
+    {
+      "muscle": "soleus",
+      "field": "causes",
+      "previous": "上坡、长时间站立"
+    },
+    {
+      "muscle": "soleus",
+      "field": "tips",
+      "previous": "跟腱病：坚持约 12 周的渐进式提踵训练是证据最充分的方法"
+    },
+    {
+      "muscle": "soleus",
+      "field": "avoid",
+      "previous": "跟腱疼痛期赤脚或穿平底无支撑的鞋长时间走路"
+    },
+    {
+      "muscle": "tibialisAnterior",
+      "field": "causes",
+      "previous": "换了新鞋"
+    },
+    {
+      "muscle": "fibularis",
+      "field": "causes",
+      "previous": "脚踝扭伤"
+    },
+    {
+      "muscle": "fibularis",
+      "field": "causes",
+      "previous": "高足弓"
+    },
+    {
+      "muscle": "fibularis",
+      "field": "tips",
+      "previous": "运动时可使用护踝"
+    },
+    {
+      "muscle": "plantarFascia",
+      "field": "tips",
+      "previous": "大多数人在 6–12 个月内好转"
+    }
+  ],
+  "currentCounts": {
+    "muscles": 34,
+    "regions": 29,
+    "redFlags": 59,
+    "activeExercises": 48,
+    "retiredExercises": 7,
+    "muscleMappings": 62,
+    "directExerciseMappings": 10,
+    "webSources": 183,
+    "citationsBySupport": {
+      "direct": 484,
+      "partial": 341,
+      "guideline": 3,
+      "none": 56
+    },
+    "reviewedBodyRows": 471
+  },
+  "verification": {
+    "checkedAt": "2026-10-21T03:18:08.809Z",
+    "total": 884,
+    "ok": 825,
+    "fail": 0,
+    "blocked": 0,
+    "skipped": 59,
+    "browser": 120
+  }
+}

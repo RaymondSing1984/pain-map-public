@@ -10,6 +10,9 @@ import { CiteMarks, EvidenceList, numberCitations } from '../src/components/Evid
 import { GUIDANCE_EVIDENCE } from '../src/data/evidence';
 import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
 import { loadEvidence } from '../src/evidenceStore';
+import { ExerciseOverview, MuscleCard } from '../src/components/Results';
+import { MUSCLE_MAP } from '../src/data/muscles';
+import { exerciseOverview } from '../src/exerciseOverview';
 
 // 出处数据为按需分包；静态渲染前先加载
 await loadEvidence();
@@ -48,5 +51,34 @@ describe('危险信号出处渲染', () => {
     const sup = renderToStaticMarkup(<CiteMarks nums={[1, n]} prefix="ev-flagcheck-caudaEquina" onJump={() => undefined} />);
     expect(sup).toContain(`href="#ev-flagcheck-caudaEquina-${n}"`);
     expect(html).toContain(`id="ev-flagcheck-caudaEquina-${n}"`);
+  });
+});
+
+describe('部位关联出处渲染', () => {
+  it('同一肌肉出现在两个部位时，关联角标与出处都留在各自卡片内', () => {
+    const html = renderToStaticMarkup(<>
+      <MuscleCard region="neckBack" rm={{ muscle: 'levatorScapulae', kind: 'local' }} muscle={MUSCLE_MAP.levatorScapulae} onOpenExercise={() => undefined} />
+      <MuscleCard region="shoulderBlade" rm={{ muscle: 'levatorScapulae', kind: 'local' }} muscle={MUSCLE_MAP.levatorScapulae} onOpenExercise={() => undefined} />
+    </>);
+    for (const region of ['neckBack', 'shoulderBlade']) {
+      const prefix = `ev-muscle-${region}-levatorScapulae`;
+      const targets = [...html.matchAll(new RegExp(`href="#(${prefix}-\\d+)"`, 'g'))];
+      expect(targets.length).toBeGreaterThan(0);
+      for (const [, id] of targets) expect(html.split(`id="${id}"`).length - 1).toBe(1);
+    }
+    expect(html).toContain('kenhub.com');
+  });
+
+  it('练习去重后保留两个部位的直接关联出处，也保留与肌肉关联重叠的出处', () => {
+    const html = renderToStaticMarkup(<ExerciseOverview items={exerciseOverview(['kneeFront', 'kneeBack'])}
+      openIds={new Set(['stationaryCycling', 'sideLegRaise'])} setOpen={() => undefined} areaText={id => id} />);
+    expect(html.split('id="exercise-stationaryCycling"').length - 1).toBe(1);
+    const balance = html.split('id="exercise-stationaryCycling"')[1].split('</details>')[0];
+    expect(balance).toContain('kneeFront');
+    expect(balance).toContain('kneeBack');
+    // 两条独立的直接部位关联都显示，而非只取其中一个部位。
+    expect(html.split('该动作列在膝关节训练资料中').length - 1).toBeGreaterThanOrEqual(2);
+    expect(html).toContain('10. Hip Abduction');
+    expect(html).toContain('Lie on your side with your injured leg on top');
   });
 });

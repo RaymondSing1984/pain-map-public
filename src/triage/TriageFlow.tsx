@@ -467,11 +467,13 @@ export function TriageFlow() {
                   <section key={id} className="card region-result">
                     <h3>{areaText(id)}</h3>
                     {organFirst && notMuscle}
-                    <h4>{t(UI.possibleMuscles)}</h4>
-                    <p className="muted small">{t(UI.musclesNote)}</p>
+                    {r.muscles.length > 0 ? <>
+                      <h4>{t(UI.possibleMuscles)}</h4>
+                      <p className="muted small">{t(UI.musclesNote)}</p>
+                    </> : r.muscleMappingNote && <p className="muted">{t(r.muscleMappingNote)}</p>}
                     <div className="muscle-list">
                       {r.muscles.map(rm => (
-                        <MuscleCard key={rm.muscle} rm={rm} muscle={muscleOf(rm.muscle)} onOpenExercise={openExercise} />
+                        <MuscleCard key={rm.muscle} region={id} rm={rm} muscle={muscleOf(rm.muscle)} onOpenExercise={openExercise} />
                       ))}
                     </div>
                     {!organFirst && notMuscle}

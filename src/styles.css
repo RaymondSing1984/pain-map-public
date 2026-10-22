@@ -605,7 +605,7 @@ button {
   gap: 10px;
 }
 @media (min-width: 560px) {
-  .exercise-body {
+  .exercise-body.has-pose {
     grid-template-columns: 180px 1fr;
     align-items: start;
   }

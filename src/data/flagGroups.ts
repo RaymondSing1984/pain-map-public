@@ -112,9 +112,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '突然の片側の脱力やしびれ、顔のゆがみ、ろれつが回らない、視力の消失、強いめまい',
   },
   thunderclap: {
-    zh: '突然发生、几秒到一分钟内达到最痛的剧烈头痛',
-    en: 'A sudden severe headache that peaks within seconds to a minute',
-    ja: '数秒〜1分でピークに達する突然の激しい頭痛',
+    zh: '突然发生、几分钟内达到最痛的剧烈头痛（不要等待）',
+    en: 'A sudden severe headache reaching its peak within minutes — do not wait',
+    ja: '数分以内にピークに達する突然の激しい頭痛（待たずに対応）',
   },
   neckArtery: {
     zh: '突发剧烈颈痛或头痛，伴眩晕、重影、说话或吞咽困难',
@@ -259,9 +259,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '首の前の痛みと腫れに発熱、飲み込みにくい・よだれ・息がしにくい',
   },
   handInfection: {
-    zh: '手指或手掌红肿、发热、剧痛，或手指伸直就剧痛',
-    en: 'A red, hot, very painful swollen finger or palm, or a finger that hurts badly to straighten',
-    ja: '指や手のひらの赤み・熱感・激痛・腫れ、または指を伸ばすと激痛',
+    zh: '手指或手掌红肿、发热、剧痛，或伴发烧',
+    en: 'A red, hot, very painful swollen finger or palm, or associated fever',
+    ja: '指や手のひらの赤み・熱感・激痛・腫れ、または発熱を伴う',
   },
   hotJoint: {
     zh: '关节红、肿、发热，或痛到无法活动',
@@ -331,9 +331,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '妊娠中・妊娠の可能性があるときの腹痛・性器出血、肩先の痛みとめまい・失神、または胎動の明らかな減少',
   },
   preeclampsia: {
-    zh: '孕 20 周后或产后出现上腹痛、剧烈头痛、视物模糊，或脸和手突然肿胀',
-    en: 'From 20 weeks of pregnancy or after birth: upper belly pain, severe headache, blurred vision, or sudden swelling of face and hands',
-    ja: '妊娠20週以降・産後のみぞおちの痛み、激しい頭痛、かすみ目、顔や手の急なむくみ',
+    zh: '怀孕期间或产后数周出现上腹痛、剧烈头痛、视物模糊，或脸和手突然肿胀',
+    en: 'During pregnancy or the weeks after birth: upper belly pain, severe headache, blurred vision, or sudden swelling of face and hands',
+    ja: '妊娠中・産後数週間のみぞおちの痛み、激しい頭痛、かすみ目、顔や手の急なむくみ',
   },
   // 儿童与青少年
   childFeverLimp: {

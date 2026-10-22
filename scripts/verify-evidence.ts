@@ -1,19 +1,24 @@
 // 联网逐句核对证据摘录：npm run verify:evidence
 // 对每条网页引用下载原文页，确认 quote 逐字出现（忽略空白与行内标签），并检查锚点 id 存在。
 // PubMed 页面用 NCBI E-utilities 取摘要文本，PMC 全文用 Europe PMC；有机器人验证的页面只记录、不核对。
-// 结果写入 audits/evidence-trace-2026-10-20/verification.json；有失败项时以非零状态退出。
-import { mkdirSync, writeFileSync } from 'node:fs';
+// 结果写入 audits/evidence-trace-2026-10-20/verification.json；有失败或访问受阻项时以非零状态退出。
+// --browser-queue 导出受阻待办；--browser-results <file> 显式导入正常浏览器的逐条 DOM 核对结果。
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { GUIDANCE_EVIDENCE, MED_SAFETY_EVIDENCE, SOURCE_MAP } from '../src/data/evidence';
 import { RED_FLAG_EVIDENCE } from '../src/data/redFlagEvidence';
 import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
 import { MUSCLE_EVIDENCE, flattenMuscleEvidence } from '../src/data/muscleEvidence';
 import { EMERGENCY_NUMBER_EVIDENCE, EXERCISE_RULES_EVIDENCE, NOTE_EVIDENCE } from '../src/data/uiEvidence';
 import { REGION_EVIDENCE } from '../src/data/regionEvidence';
+import { REGION_MUSCLE_EVIDENCE, REGION_EXERCISE_EVIDENCE } from '../src/data/regionMappingEvidence';
 import type { Citation, WebSource } from '../src/data/types';
 import { citationUrl } from '../src/evidenceLink';
+import { browserCheckId, browserVerdict, type BrowserPageResult } from './browser-evidence';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36';
 const OUT_DIR = 'audits/evidence-trace-2026-10-20';
+const browserFile = process.argv.indexOf('--browser-results');
+const browserPages: BrowserPageResult[] = browserFile < 0 ? [] : JSON.parse(readFileSync(process.argv[browserFile + 1], 'utf8'));
 
 const decode = (s: string) =>
   s.replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
@@ -49,11 +54,11 @@ function ncbiQueued(url: string): Promise<Response> {
   return p;
 }
 
-// 普通网页：最多 6 个并发，网络错误时重试 2 次
+// 普通网页：最多 2 个并发，减小对来源站点的负载；网络错误时重试 2 次
 let active = 0;
 const waiting: (() => void)[] = [];
 async function limitedFetch(url: string): Promise<Response> {
-  if (active >= 6) await new Promise<void>(r => waiting.push(r));
+  if (active >= 2) await new Promise<void>(r => waiting.push(r));
   active++;
   try {
     for (let attempt = 0; ; attempt++) {
@@ -89,7 +94,7 @@ async function load(src: WebSource): Promise<{ text: string; ids: Set<string>; s
   return cache.get(fetchUrl)!;
 }
 
-interface Row { where: string; source: string; support: string; result: 'ok' | 'fail' | 'skipped'; detail: string; link?: string }
+interface Row { where: string; source: string; support: string; result: 'ok' | 'fail' | 'blocked' | 'skipped'; detail: string; link?: string; method?: 'browser'; browserCheckedAt?: string }
 
 async function check(where: string, c: Citation): Promise<Row> {
   const base = { where, source: c.source ?? '-', support: c.support };
@@ -97,40 +102,72 @@ async function check(where: string, c: Citation): Promise<Row> {
   const src = SOURCE_MAP[c.source];
   const link = citationUrl(src, c);
   if (src.access === 'botCheck') return { ...base, result: 'skipped', detail: '页面有机器人验证，未自动核对', link };
+  const blocked = (detail: string): Row => {
+    const browser = browserVerdict(src, c, browserPages);
+    if (browser) return {
+      ...base, result: browser.result, link, method: 'browser',
+      browserCheckedAt: browser.checkedAt,
+      detail: browser.result === 'ok' ? `浏览器 DOM 摘录及锚点匹配；脚本访问：${detail}` : `浏览器 DOM 摘录或锚点未匹配；脚本访问：${detail}`,
+    };
+    return { ...base, result: 'blocked', detail, link };
+  };
   try {
     const page = await load(src);
+    if (page.status === 'HTTP 403' || page.status === 'HTTP 401' || page.status === 'HTTP 429') return blocked(page.status);
     if (!page.status.endsWith('200')) return { ...base, result: 'fail', detail: page.status, link };
     if (c.quote && !page.text.includes(norm(c.quote))) return { ...base, result: 'fail', detail: `未找到摘录：${c.quote}`, link };
     if (c.anchor && !page.ids.has(c.anchor)) return { ...base, result: 'fail', detail: `未找到锚点 #${c.anchor}`, link };
     return { ...base, result: 'ok', detail: c.quote ? '摘录逐字匹配' : '页面可访问', link };
   } catch (e) {
-    return { ...base, result: 'fail', detail: String(e), link };
+    return blocked(String(e));
   }
 }
 
 async function main() {
-  const jobs: Promise<Row>[] = [];
+  const jobs: { where: string; cite: Citation }[] = [];
+  const queue = (where: string, cite: Citation) => jobs.push({ where, cite });
   for (const [group, items] of Object.entries(GUIDANCE_EVIDENCE))
-    items.forEach((cites, i) => cites.forEach((c, j) => jobs.push(check(`guidance/${group}/${i + 1}.${j + 1}`, c))));
-  MED_SAFETY_EVIDENCE.forEach((claim, i) => claim.cites.forEach((c, j) => jobs.push(check(`medSafety/${i + 1}.${j + 1}`, c))));
-  for (const [id, cites] of Object.entries(RED_FLAG_EVIDENCE)) cites.forEach((c, j) => jobs.push(check(`redFlag/${id}/${j + 1}`, c)));
+    items.forEach((cites, i) => cites.forEach((c, j) => queue(`guidance/${group}/${i + 1}.${j + 1}`, c)));
+  MED_SAFETY_EVIDENCE.forEach((claim, i) => claim.cites.forEach((c, j) => queue(`medSafety/${i + 1}.${j + 1}`, c)));
+  for (const [id, cites] of Object.entries(RED_FLAG_EVIDENCE)) cites.forEach((c, j) => queue(`redFlag/${id}/${j + 1}`, c));
   for (const [id, ev] of Object.entries(EXERCISE_EVIDENCE))
     for (const part of ['movement', 'dose', 'caution'] as const)
-      (ev[part] ?? []).forEach((c, j) => jobs.push(check(`exercise/${id}/${part}/${j + 1}`, c)));
+      (ev[part] ?? []).forEach((c, j) => queue(`exercise/${id}/${part}/${j + 1}`, c));
   for (const [id, ev] of Object.entries(MUSCLE_EVIDENCE))
-    for (const [where, c] of flattenMuscleEvidence(id, ev)) jobs.push(check(where, c));
-  EXERCISE_RULES_EVIDENCE.forEach((cites, i) => cites.forEach((c, j) => jobs.push(check(`exerciseRules/${i + 1}.${j + 1}`, c))));
-  EMERGENCY_NUMBER_EVIDENCE.forEach((c, j) => jobs.push(check(`emergencyNumbers/${j + 1}`, c)));
-  for (const [k, cites] of Object.entries(NOTE_EVIDENCE)) cites.forEach((c, j) => jobs.push(check(`note/${k}/${j + 1}`, c)));
-  for (const [id, cites] of Object.entries(REGION_EVIDENCE)) cites.forEach((c, j) => jobs.push(check(`region/${id}/notMuscle/${j + 1}`, c)));
-  const rows = await Promise.all(jobs);
+    for (const [where, c] of flattenMuscleEvidence(id, ev)) queue(where, c);
+  EXERCISE_RULES_EVIDENCE.forEach((cites, i) => cites.forEach((c, j) => queue(`exerciseRules/${i + 1}.${j + 1}`, c)));
+  EMERGENCY_NUMBER_EVIDENCE.forEach((c, j) => queue(`emergencyNumbers/${j + 1}`, c));
+  for (const [k, cites] of Object.entries(NOTE_EVIDENCE)) cites.forEach((c, j) => queue(`note/${k}/${j + 1}`, c));
+  for (const [id, cites] of Object.entries(REGION_EVIDENCE)) cites.forEach((c, j) => queue(`region/${id}/notMuscle/${j + 1}`, c));
+  for (const [part, evidence] of [['muscles', REGION_MUSCLE_EVIDENCE], ['exercises', REGION_EXERCISE_EVIDENCE]] as const)
+    for (const [region, entries] of Object.entries(evidence))
+      for (const [id, cites] of Object.entries(entries))
+        cites.forEach((c, j) => queue(`region/${region}/${part}/${id}/${j + 1}`, c));
+  // 使用上次报告生成浏览器待核对清单，不重复请求网站、不改写上次报告。
+  if (process.argv.includes('--browser-queue')) {
+    const previous: { rows: Row[] } = JSON.parse(readFileSync(`${OUT_DIR}/verification.json`, 'utf8'));
+    const blockedRows = new Set(previous.rows.filter(r => r.result === 'blocked' || /^HTTP (401|403|429)$/.test(r.detail)).map(r => r.where));
+    const pages = new Map<string, { source: string; url: string; checks: { id: string; quote?: string; anchor?: string }[] }>();
+    for (const { where, cite } of jobs) {
+      if (!blockedRows.has(where) || !cite.source) continue;
+      const src = SOURCE_MAP[cite.source];
+      let page = pages.get(src.id);
+      if (!page) pages.set(src.id, page = { source: src.id, url: src.url, checks: [] });
+      const id = browserCheckId(src, cite);
+      if (!page.checks.some(check => check.id === id)) page.checks.push({ id, quote: cite.quote, anchor: cite.anchor });
+    }
+    writeFileSync(`${OUT_DIR}/browser-queue.json`, JSON.stringify([...pages.values()], null, 2) + '\n');
+    console.log(`浏览器待核对：${pages.size} 页，${[...pages.values()].reduce((n, p) => n + p.checks.length, 0)} 条不同摘录/锚点。`);
+    return;
+  }
+  const rows = await Promise.all(jobs.map(({ where, cite }) => check(where, cite)));
   const count = (r: Row['result']) => rows.filter(x => x.result === r).length;
-  const summary = { checkedAt: new Date().toISOString(), total: rows.length, ok: count('ok'), fail: count('fail'), skipped: count('skipped') };
+  const summary = { checkedAt: new Date().toISOString(), total: rows.length, ok: count('ok'), fail: count('fail'), blocked: count('blocked'), skipped: count('skipped'), browser: rows.filter(r => r.method === 'browser').length };
   mkdirSync(OUT_DIR, { recursive: true });
   writeFileSync(`${OUT_DIR}/verification.json`, JSON.stringify({ summary, rows }, null, 2) + '\n');
-  for (const r of rows.filter(x => x.result === 'fail')) console.log(`FAIL ${r.where} [${r.source}] ${r.detail}`);
+  for (const r of rows.filter(x => x.result === 'fail' || x.result === 'blocked')) console.log(`${r.result.toUpperCase()} ${r.where} [${r.source}] ${r.detail}`);
   console.log(summary);
-  if (summary.fail) process.exitCode = 1;
+  if (summary.fail || summary.blocked) process.exitCode = 1;
 }
 
 main();

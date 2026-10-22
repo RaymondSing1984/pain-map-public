@@ -44,11 +44,12 @@ describe('独立审核采纳项', () => {
     expect(t.ja).toContain('赤く腫れて熱をもつ');
   });
 
-  it('M-09 抱膝拉伸：椎间盘突出者先确认是否适合屈曲动作', () => {
+  it('M-09 抱膝拉伸：症状加重或出现新疼痛时停止，不通过动作自诊椎间盘', () => {
     const c = EXERCISE_MAP.kneeToChest.caution!;
-    expect(c.zh).toContain('腰椎间盘突出');
-    expect(c.en).toContain('disc problem');
-    expect(c.ja).toContain('ヘルニア');
+    expect(c.zh).toContain('请停止');
+    expect(c.en.toLowerCase()).toContain('stop');
+    expect(c.ja).toContain('中止');
+    expect(c.zh).not.toContain('腰椎间盘突出');
   });
 
   it('L-01 急救门控说明不得写成“尽快”，必须强调不能推迟急诊', () => {

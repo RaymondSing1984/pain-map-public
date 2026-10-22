@@ -52,7 +52,7 @@ describe('R5-01：总览直达路径可见相关避免事项', () => {
   });
   it('跟腱区域的散步条目带出比目鱼肌的鞋类/步行限制，且无需展开肌肉卡片', () => {
     const html = render(['achilles'], ['walking']);
-    expect(html).toContain(EXERCISE_MAP.walking.steps.zh[2]);
+    for (const step of EXERCISE_MAP.walking.steps.zh) expect(html).toContain(step);
     for (const a of MUSCLE_MAP.soleus.avoid.zh) expect(html).toContain(a);
   });
 
@@ -73,7 +73,7 @@ describe('R5-01：总览直达路径可见相关避免事项', () => {
     for (const item of items) {
       const anchor = `id="exercise-${item.exercise}"`;
       expect(html.split(anchor).length - 1).toBe(1);
-      const muscles = new Set(item.refs.map(r => r.muscle));
+      const muscles = new Set(item.refs.map(r => r.muscle).filter(id => MUSCLE_MAP[id].avoid.zh.length > 0));
       const section = html.split(anchor)[1].split('</details>')[0];
       expect(section.split('related-avoid').length - 1).toBe(muscles.size ? 1 : 0);
       for (const id of muscles) {

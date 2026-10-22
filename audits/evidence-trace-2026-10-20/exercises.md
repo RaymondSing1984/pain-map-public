@@ -1,5 +1,8 @@
 # 练习逐条出处（2026-10-20）
 
+> 本文是早期溯源阶段的历史记录。2026-10-21 已实际修改正文；已处理差异、当前范围及未决限制以 [最新修订](../medical-content-revision-2026-10-21.md) 为准。书籍流程不再适用。
+
+
 > **2026-10-21 更新**：项目已删除全部 NotebookLM 书籍来源，本文中涉及 Magee、ACSM 书籍出处的统计和说明是删除前的记录，现状见 [book-removal.md](book-removal.md)。
 
 范围：肌肉卡片关联的全部 48 个练习，加上补充库的 7 个膝/腰练习（原来只有页面级链接，已改为逐句出处），共 55 个。每个练习分三部分标注：**动作本身**（步骤）、**剂量**、**注意事项**。练习条目里，最后一步、剂量、注意事项后各有编号角标，卡片末尾是可展开的“逐条出处”清单。**本次没有修改任何练习的医疗文案或剂量**，差异写在每条 note 和下文中，供临床专业人员审阅。
@@ -32,10 +35,10 @@
 ## 核对方法与结果
 
 ```bash
-EVIDENCE_BOOK_TEXT="acsm-trainer-6=audits/2026-10-19-round2/trainer.fulltext.txt;magee-opa-7=<Magee 全文路径>" npm run verify:evidence
+npm run verify:evidence
 ```
 
-结果见 [verification.json](verification.json)，全站共 593 条：成功 528，**失败 0**，跳过 65。其中练习 316 条：211 条网页摘录、57 条 ACSM 书籍摘录全部逐字匹配；跳过 48 条（46 条 none、2 条有机器人验证的页面）。不设 `EVIDENCE_BOOK_TEXT` 时书籍条目记为 skipped。ACSM 电子文本已在仓库中但被 gitignore（`audits/2026-10-19-round2/trainer.fulltext.txt`）。
+结果见 [verification.json](verification.json)，全站共 593 条：成功 528，**失败 0**，跳过 65。其中练习 316 条：211 条网页摘录、57 条 ACSM 书籍摘录全部逐字匹配；跳过 48 条（46 条 none、2 条有机器人验证的页面）。此为已停用书籍流程的历史统计，当前项目不读取这些全文。
 
 浏览器实测（内置浏览器）：
 
