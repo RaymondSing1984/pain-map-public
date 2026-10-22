@@ -1,8 +1,8 @@
 {
   "summary": {
-    "checkedAt": "2026-10-22T13:16:34.976Z",
-    "total": 408,
-    "ok": 408,
+    "checkedAt": "2026-10-22T13:52:19.192Z",
+    "total": 420,
+    "ok": 420,
     "fail": 0,
     "blocked": 0,
     "skipped": 0,
@@ -175,10 +175,18 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=These%20could%20be%20symptoms%20of%20a,DVT%20%28deep%20vein%20thrombosis%29."
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=red%20or%20darkened%20skin%20on%20your%20leg"
     },
     {
       "where": "detail/zone/kneePopliteal/seeDoctor/0/4",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=These%20could%20be%20symptoms%20of%20a,DVT%20%28deep%20vein%20thrombosis%29."
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/5",
       "source": "nhs-bakers",
       "support": "direct",
       "result": "ok",
@@ -240,6 +248,14 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Unstable%2C%20gives%20way%20when%20you%20try,popping%20sound%20during%20injury"
+    },
+    {
+      "where": "detail/consideration/pfps/against/0/2",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Torn%20ligament%2C%20tendon%20or%20meniscus%2C%20cartilage%20damage"
     },
     {
       "where": "detail/consideration/pfps/test/0/1",
@@ -375,10 +391,18 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=This%20is%20often%20very%20obvious%20on,X%2Dray%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/patellarTendonTear/imaging/3",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/imaging/4",
       "source": "aaos-patellar",
       "support": "direct",
       "result": "ok",
@@ -519,7 +543,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=This%20is%20often%20very%20obvious%20on,X%2Dray%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/quadTendonTear/imaging/3",
@@ -527,10 +551,26 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20MRI%20is%20not%20typically%20necessary,examination%20is%20usually%20telling."
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
     },
     {
       "where": "detail/consideration/quadTendonTear/imaging/4",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20MRI%20is%20not%20typically%20necessary,examination%20is%20usually%20telling."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/5",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20MRI%20can%20show%20the%20amount,location%20of%20the%20tear"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/6",
       "source": "aaos-quad",
       "support": "direct",
       "result": "ok",
@@ -1959,6 +1999,14 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=such%20as%20sitting%20forcefully%20on%20a,or%20a%20ground%2Dlevel%20fall"
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/supporting/1/3",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=can%20cause%20bones%20in%20the%20spine,in%20a%20compression%20fracture"
     },
     {
@@ -2063,7 +2111,23 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=they%27re%20getting%20bigger%20or%20they%27ve%20not%20gone%20down%20within%201%20week"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/5",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
       "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=they%20feel%20hard%20or%20do%20not%20move%20when%20you%20press%20them"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/6",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=you%20have%20no%20other%20signs%20of%20illness%20or%20infection"
     },
     {
       "where": "detail/zone/neckAnterolateral/notHere/1/1",
@@ -3172,7 +3236,39 @@
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=This%20rare%20condition%20is%20considered%20a%20medical%20emergency%20that%20requires%20prompt%20treatment."
     },
     {
+      "where": "detail/imaging/lbCaudaCompression/meaning/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=If%20the%20compression%20of%20the%20nerves,bowel%20and%2For%20bladder%20function."
+    },
+    {
+      "where": "detail/imaging/lbCaudaCompression/meaning/3",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=You%20may%20also%20lose%20strength%20in,be%20able%20to%20walk."
+    },
+    {
+      "where": "detail/imaging/lbCaudaCompression/meaning/4",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=If%20these%20symptoms%20occur%2C%20you%20may%20need%20emergency%20surgery."
+    },
+    {
       "where": "detail/imaging/nDegeneration/meaning/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=As%20the%20disks%20in%20the%20spine,and%20begin%20to%20bulge."
+    },
+    {
+      "where": "detail/imaging/nDegeneration/meaning/2",
       "source": "aaos-cervical-radiculopathy",
       "support": "direct",
       "result": "ok",
@@ -3180,7 +3276,7 @@
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Degenerative%20changes%20in%20the%20disks%20are%20often%20called%20arthritis%20or%20spondylosis."
     },
     {
-      "where": "detail/imaging/nDegeneration/meaning/2",
+      "where": "detail/imaging/nDegeneration/meaning/3",
       "source": "nhs-cervical-spondylosis",
       "support": "direct",
       "result": "ok",

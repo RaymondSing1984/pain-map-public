@@ -96,6 +96,7 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'zone/kneePopliteal/seeDoctor/0': [
     d('nhs-bakers', 'Urgent advice', 'pain or swelling in your leg that suddenly gets worse'),
     d('nhs-bakers', 'Urgent advice', 'swelling, bruising and warm skin on your leg'),
+    d('nhs-bakers', 'Urgent advice', 'red or darkened skin on your leg'),
     d('nhs-bakers', 'Urgent advice', 'These could be symptoms of a burst cyst (rupture) or blood clot in the leg called DVT (deep vein thrombosis).'),
     d('nhs-bakers', 'Immediate action required', 'These could be symptoms of a blood clot that has travelled to your lungs (pulmonary embolism).'),
   ],
@@ -111,7 +112,10 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   ],
   'consideration/pfps/supporting/1': [d('aaos-pfp', 'Symptoms', 'Pain during exercise and activities that repeatedly bend the knee, such as climbing stairs, running, jumping, or squatting')],
   'consideration/pfps/supporting/2': [d('aaos-pfp', 'Symptoms', 'Pain on the front of the knee after sitting for a long period of time with your knees bent')],
-  'consideration/pfps/against/0': [p('nhs-knee', 'Knee pain after an injury', 'Unstable, gives way when you try to stand, unable to straighten, may hear a popping sound during injury', CONTRAST_NOTE)],
+  'consideration/pfps/against/0': [
+    p('nhs-knee', 'Knee pain after an injury', 'Unstable, gives way when you try to stand, unable to straighten, may hear a popping sound during injury', CONTRAST_NOTE),
+    p('nhs-knee', 'Knee pain after an injury', 'Torn ligament, tendon or meniscus, cartilage damage', CONTRAST_NOTE),
+  ],
   'consideration/pfps/test/0': [
     d('aaos-pfp', 'Health History and Physical Examination', 'To determine the exact location of the pain, the doctor may gently press and pull on the front of your knees and kneecaps.'),
     d('aaos-pfp', 'Health History and Physical Examination', 'The doctor may also ask you to squat, jump, or lunge during the exam in order to test your knee and core body strength.'),
@@ -149,6 +153,7 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'consideration/patellarTendonTear/test/0': [d('aaos-patellar', 'Medical History and Physical Examination', 'Doctors use the knee extension test to help diagnose a patellar tendon tear.')],
   'consideration/patellarTendonTear/imaging': [
     d('aaos-patellar', 'Imaging Tests', 'The kneecap moves out of place when the patellar tendon tears.'),
+    d('aaos-patellar', 'Imaging Tests', 'This is often very obvious on a side view X-ray of the knee.'),
     d('aaos-patellar', 'Imaging Tests', 'Complete tears can often be identified with these X-rays alone.'),
     d('aaos-patellar', 'Imaging Tests', 'The MRI can show the amount of tendon torn and the location of the tear.'),
   ],
@@ -185,8 +190,10 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'consideration/quadTendonTear/test/0': [d('aaos-quad', 'Medical History and Physical Examination', 'Doctors use the knee extension test to help diagnose a quadriceps tendon tear.')],
   'consideration/quadTendonTear/imaging': [
     d('aaos-quad', 'Imaging Tests', 'The kneecap moves out of place and sits lower than usual when the quadriceps tendon tears.'),
+    d('aaos-quad', 'Imaging Tests', 'This is often very obvious on a side view X-ray of the knee.'),
     d('aaos-quad', 'Imaging Tests', 'Complete tears can often be identified with these X-rays alone.'),
     d('aaos-quad', 'Imaging Tests', 'An MRI is not typically necessary after this injury, as the physical examination is usually telling.'),
+    d('aaos-quad', 'Imaging Tests', 'An MRI can show the amount of tendon torn and the location of the tear'),
     d('aaos-quad', 'Imaging Tests', 'Sometimes, an MRI is required to rule out a different injury that has similar symptoms or to distinguish a partial tear from a complete tear.'),
   ],
   'consideration/quadTendinitis/name': [
@@ -504,6 +511,7 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'consideration/vertebralFracture/supporting/0': [d('aaos-low-back', 'Cause', 'Vertebral compression fractures are a common cause of back pain in the elderly.')],
   'consideration/vertebralFracture/supporting/1': [
     d('aaos-low-back', 'Cause', 'In people with osteoporosis, minor trauma'),
+    d('aaos-low-back', 'Cause', 'such as sitting forcefully on a hard chair or toilet, or a ground-level fall'),
     d('aaos-low-back', 'Cause', 'can cause bones in the spine to break, resulting in a compression fracture'),
   ],
   'consideration/vertebralFracture/imaging': [d('aaos-low-back', 'Imaging Tests', 'They will show broken bones, aging changes, curves, or deformities.')],
@@ -527,7 +535,9 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
     d('nhs-swollen-glands', 'Page summary', 'Swollen glands are usually a sign the body is fighting an infection.'),
     d('nhs-swollen-glands', 'Symptoms', 'on each side of the neck'),
     d('nhs-swollen-glands', 'Symptoms', 'Swollen glands should go down within 1 to 2 weeks, depending on the cause.'),
+    d('nhs-swollen-glands', 'See a GP if', "they're getting bigger or they've not gone down within 1 week"),
     d('nhs-swollen-glands', 'See a GP if', 'they feel hard or do not move when you press them'),
+    d('nhs-swollen-glands', 'See a GP if', 'you have no other signs of illness or infection'),
   ],
   'zone/neckAnterolateral/notHere/1': [
     d('nhs-goitre', 'Page summary', 'A goitre is a lump or swelling at the front of the neck caused by a swollen thyroid.'),
@@ -765,9 +775,15 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
     d('aaos-low-back', 'Cause', 'Vertebral compression fractures are a common cause of back pain in the elderly.'),
     d('aaos-low-back', 'Cause', 'In people with osteoporosis, minor trauma'),
   ],
-  'imaging/lbCaudaCompression/meaning': [d('aaos-lumbar-stenosis', 'Symptoms', 'This rare condition is considered a medical emergency that requires prompt treatment.')],
+  'imaging/lbCaudaCompression/meaning': [
+    d('aaos-lumbar-stenosis', 'Symptoms', 'This rare condition is considered a medical emergency that requires prompt treatment.'),
+    d('aaos-lumbar-stenosis', 'Symptoms', 'If the compression of the nerves is severe, you can experience numbness in your private area and lose control of your bowel and/or bladder function.'),
+    d('aaos-lumbar-stenosis', 'Symptoms', 'You may also lose strength in your legs and not be able to walk.'),
+    d('aaos-lumbar-stenosis', 'Symptoms', 'If these symptoms occur, you may need emergency surgery.'),
+  ],
 
   'imaging/nDegeneration/meaning': [
+    d('aaos-cervical-radiculopathy', 'Cause', 'As the disks in the spine age, they lose height and begin to bulge.'),
     d('aaos-cervical-radiculopathy', 'Cause', 'Degenerative changes in the disks are often called arthritis or spondylosis.'),
     d('nhs-cervical-spondylosis', 'Symptoms', 'Cervical spondylosis is a normal part of ageing and many people do not have any symptoms.'),
   ],

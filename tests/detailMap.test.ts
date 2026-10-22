@@ -380,6 +380,14 @@ describe('影像报告对照（阶段 3.5）', () => {
       expect(IMAGING_MAP[id], id).toBeDefined();
   });
 
+  it('椎间盘“膨出”归在退变用语里，不归入“突出”（膨出不属于突出）', () => {
+    const bulge = { zh: '膨出', en: 'bulge', ja: '膨隆' } as const;
+    for (const lang of LANGS) {
+      for (const id of ['lbDiscHerniation', 'nDiscHerniation']) expect(IMAGING_MAP[id].name[lang], `${id} ${lang}`).not.toContain(bulge[lang]);
+      for (const id of ['lbDegeneration', 'nDegeneration']) expect(IMAGING_MAP[id].name[lang], `${id} ${lang}`).toContain(bulge[lang]);
+    }
+  });
+
   it('问题模板的占位符都能被替换，没写侧别和节段时也通顺', () => {
     for (const term of IMAGING_TERMS)
       for (const lang of LANGS)
@@ -403,7 +411,7 @@ describe('影像报告对照（阶段 3.5）', () => {
   it('勾选的报告用语进入核实清单，问题已替换侧别和节段', () => {
     const zones = LOW_BACK_MAP.zones.filter(z => z.id === 'lbButtock');
     const c = buildChecklist(LOW_BACK_MAP, 'left', zones, {}, [], 'zh', [{ id: 'lbDiscHerniation', side: 'left', level: 'L5/S1' }], IMAGING_MAP);
-    expect(c.imaging).toEqual(['椎间盘突出 / 膨出 / 脱出（L5/S1，左侧）']);
+    expect(c.imaging).toEqual(['椎间盘突出 / 脱出（L5/S1，左侧）']);
     expect(c.questions[0]).toContain('L5/S1左侧');
     expect(checklistText(c, 'zh')).toContain('报告上的发现');
   });

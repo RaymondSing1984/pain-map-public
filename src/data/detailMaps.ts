@@ -38,9 +38,9 @@ const KNEE_CONSIDERATIONS: Consideration[] = [
       },
     ],
     against: {
-      zh: ['受伤后膝盖不稳、站起时打软腿、伸不直：需要考虑韧带、肌腱或半月板损伤'],
-      en: ['Instability, giving way when standing or being unable to straighten the knee after an injury point towards a ligament, tendon or meniscus injury'],
-      ja: ['けがの後に膝が不安定・立つとガクッとなる・伸ばせない場合は、靱帯・腱・半月板の損傷を考える必要がある'],
+      zh: ['受伤后膝盖不稳、站起时打软腿、伸不直：需要考虑韧带、肌腱、半月板撕裂或软骨损伤'],
+      en: ['Instability, giving way when standing or being unable to straighten the knee after an injury point towards a torn ligament, tendon or meniscus, or cartilage damage'],
+      ja: ['けがの後に膝が不安定・立つとガクッとなる・伸ばせない場合は、靱帯・腱・半月板の断裂や軟骨の損傷を考える必要がある'],
     },
     clinicianTests: [
       {
@@ -207,7 +207,7 @@ const KNEE_CONSIDERATIONS: Consideration[] = [
       },
       {
         text: {
-          zh: '肌腱变弱的因素：股四头肌腱炎、长期使用糖皮质激素、氟喹诺酮类抗生素，以及慢性肾衰竭、痛风、类风湿关节炎、糖尿病等慢性病',
+          zh: '肌腱变弱的因素：股四头肌腱炎、使用糖皮质激素、氟喹诺酮类抗生素，以及慢性肾衰竭、痛风、类风湿关节炎、糖尿病等慢性病',
           en: 'Things that weaken the tendon: quadriceps tendinitis, corticosteroid use, fluoroquinolone antibiotics, and chronic diseases such as kidney failure, gout, rheumatoid arthritis and diabetes',
           ja: '腱を弱める要因：大腿四頭筋腱炎、副腎皮質ステロイドの使用、フルオロキノロン系抗菌薬、慢性腎不全・痛風・関節リウマチ・糖尿病などの慢性疾患',
         },
@@ -724,7 +724,7 @@ const LOW_BACK_CONSIDERATIONS: Consideration[] = [
     supporting: [
       {
         text: {
-          zh: '常在弯腰、搬重物等特定动作后出现',
+          zh: '有时在搬东西、弯腰等特定动作后出现',
           en: 'It sometimes starts after a specific movement such as lifting or bending',
           ja: '持ち上げる・かがむなど特定の動作の後に始まることがある',
         },
@@ -1359,7 +1359,7 @@ const NECK_CONSIDERATIONS: Consideration[] = [
       },
     ],
     against: {
-      zh: ['突然出现走路困难、动作协调丧失（如扣扣子）或大小便失控：需要立即急救'],
+      zh: ['新出现走路困难、突然动作不协调（如扣扣子困难）或大小便失控：需要立即急救'],
       en: ['New problems walking, a sudden lack of co-ordination (such as buttoning a shirt) or loss of bladder or bowel control need emergency help'],
       ja: ['新たな歩行の問題、急な協調運動の障害（ボタンをとめられないなど）、排尿・排便のコントロールの喪失は、すぐに救急が必要'],
     },
@@ -1918,15 +1918,15 @@ export const NECK_MAP: DetailMap = {
       pinnedFlags: ['neckInfection'],
       notHere: {
         zh: [
-          '颈部两侧淋巴结肿大：常是身体在对抗感染，一般 1–2 周内消退；摸起来硬或推不动时需要就医',
+          '颈部两侧淋巴结肿大：常是身体在对抗感染，一般 1–2 周内消退；越来越大或 1 周内没有消下去、摸起来硬或推不动，或没有其他生病或感染的迹象时，需要就医',
           '颈前下方的肿块或肿胀：可能是甲状腺肿，通常不严重，但应请医生检查',
         ],
         en: [
-          'Swollen glands on each side of the neck: usually a sign of fighting an infection and should go down within 1 to 2 weeks; see a doctor if they feel hard or do not move when pressed',
+          'Swollen glands on each side of the neck: usually a sign of fighting an infection and should go down within 1 to 2 weeks; see a doctor if they are getting bigger or have not gone down within 1 week, feel hard or do not move when pressed, or there are no other signs of illness or infection',
           'A lump or swelling at the front of the neck may be a goitre (swollen thyroid); usually not serious but it should be checked by a doctor',
         ],
         ja: [
-          '首の両側のリンパ節の腫れ：たいてい感染と闘っているサインで、1〜2 週間で引くことが多い。硬い、押しても動かない場合は受診',
+          '首の両側のリンパ節の腫れ：たいてい感染と闘っているサインで、1〜2 週間で引くことが多い。大きくなっている・1 週間たっても引かない、硬い・押しても動かない、またはほかに病気や感染のサインがない場合は受診',
           '首の前の下の方のしこりや腫れ：甲状腺腫の可能性がある。たいてい重くはないが、医師に確認してもらう',
         ],
       },

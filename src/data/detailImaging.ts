@@ -216,7 +216,8 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     id: 'lbDiscHerniation',
     map: 'lowBack',
     modality: ['mri'],
-    name: { zh: '椎间盘突出 / 膨出 / 脱出', en: 'Disc herniation / bulge / extrusion', ja: '椎間板ヘルニア・膨隆・脱出' },
+    // 膨出（bulge）不属于突出，归在下面的“退变”用语里，附无症状人群中的比例
+    name: { zh: '椎间盘突出 / 脱出', en: 'Disc herniation / protrusion / extrusion', ja: '椎間板ヘルニア・突出・脱出' },
     meaning: {
       zh: '椎间盘中央的胶状髓核突破外层纤维环；压迫神经时会引起疼痛',
       en: 'The soft, jelly-like centre of the disc pushes through the tough outer ring; it is painful if it presses on nerves',
@@ -291,7 +292,7 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     modality: ['xray', 'mri', 'ct'],
     name: { zh: '小关节退变 / 关节炎', en: 'Facet joint degeneration / arthritis', ja: '椎間関節の変性・関節炎' },
     meaning: {
-      zh: '椎间盘磨损变薄后，脊柱后方各椎骨之间的小关节（小关节）相互摩擦，可引起疼痛和僵硬',
+      zh: '椎间盘磨损变薄后，脊柱后方各椎骨之间的小关节（关节突关节）相互摩擦，可引起疼痛和僵硬',
       en: 'As discs wear and shrink, the small facet joints between each vertebra at the back of the spine can rub against one another, causing pain and stiffness',
       ja: '椎間板がすり減って薄くなると、背骨の後ろ側で椎骨どうしをつなぐ小さな椎間関節がこすれ合い、痛みやこわばりが出ることがある',
     },
@@ -379,9 +380,9 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     modality: ['mri'],
     name: { zh: '马尾受压', en: 'Cauda equina compression', ja: '馬尾の圧迫' },
     meaning: {
-      zh: '急性马尾综合征少见，但属于需要立即治疗的急症',
-      en: 'Acute cauda equina syndrome is rare but is a medical emergency that needs prompt treatment',
-      ja: '急性の馬尾症候群はまれだが、すぐに治療が必要な緊急事態',
+      zh: '急性马尾综合征少见，但属于需要立即治疗的急症：神经受压严重时，会出现会阴部麻木、大小便失控，腿部无力甚至不能走路；出现这些症状时可能需要急诊手术',
+      en: 'Acute cauda equina syndrome is rare but is a medical emergency that needs prompt treatment: if the nerves are severely compressed, there can be numbness in the private area, loss of bladder or bowel control, and leg weakness or being unable to walk; these symptoms may need emergency surgery',
+      ja: '急性の馬尾症候群はまれだが、すぐに治療が必要な緊急事態。神経の圧迫が強いと、陰部のしびれ、排尿・排便のコントロールの喪失、脚の脱力や歩けないことが起こり、これらの症状があれば緊急手術が必要になることがある',
     },
     alertFlag: 'caudaEquina',
     hasLevel: true,
@@ -397,11 +398,11 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     id: 'nDegeneration',
     map: 'neck',
     modality: ['xray', 'mri'],
-    name: { zh: '颈椎退行性改变 / 骨赘（颈椎病改变）', en: 'Cervical degenerative changes / bone spurs (spondylosis)', ja: '頸椎の変性・骨棘（頸椎症の変化）' },
+    name: { zh: '颈椎退行性改变 / 骨赘 / 椎间盘膨出（颈椎病改变）', en: 'Cervical degenerative changes / bone spurs / disc bulge (spondylosis)', ja: '頸椎の変性・骨棘・椎間板の膨隆（頸椎症の変化）' },
     meaning: {
-      zh: '椎间盘的退行性改变常被称为关节炎或颈椎病，是正常老化的一部分',
-      en: 'Degenerative changes in the discs are often called arthritis or spondylosis, and are a normal part of ageing',
-      ja: '椎間板の変性は関節炎や頸椎症と呼ばれることが多く、加齢の一部',
+      zh: '随年龄增长，椎间盘高度降低并开始膨出；椎间盘的退行性改变常被称为关节炎或颈椎病，是正常老化的一部分',
+      en: 'As discs age they lose height and begin to bulge; degenerative changes in the discs are often called arthritis or spondylosis, and are a normal part of ageing',
+      ja: '椎間板は加齢とともに高さが減り、膨らみ始める。椎間板の変性は関節炎や頸椎症と呼ばれることが多く、加齢の一部',
     },
     asymptomatic: {
       zh: '很多人有颈椎退变却没有任何症状；中老年人近半数有椎间盘磨损和神经受压却不痛',
@@ -419,7 +420,8 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     id: 'nDiscHerniation',
     map: 'neck',
     modality: ['mri'],
-    name: { zh: '颈椎间盘突出 / 膨出', en: 'Cervical disc herniation / bulge', ja: '頸椎椎間板ヘルニア・膨隆' },
+    // 膨出归在上面的“退变”用语里
+    name: { zh: '颈椎间盘突出', en: 'Cervical disc herniation', ja: '頸椎椎間板ヘルニア' },
     meaning: {
       zh: '突出的椎间盘向椎管方向膨出，压迫敏感的神经根，引起该神经支配区域的疼痛和无力',
       en: 'A herniated disc bulging towards the spinal canal presses on the sensitive nerve root, causing pain and weakness in the area the nerve supplies',
