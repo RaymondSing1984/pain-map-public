@@ -1445,6 +1445,20 @@ export const SOURCES: EvidenceSource[] = [
   },
   {
     "kind": "web",
+    "id": "medlineplus-heart-attack",
+    "title": "Heart attack",
+    "publisher": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://medlineplus.gov/ency/article/000195.htm"
+  },
+  {
+    "kind": "web",
+    "id": "ros-exercise-safely",
+    "title": "How to exercise safely for bones",
+    "publisher": "Royal Osteoporosis Society",
+    "url": "https://theros.org.uk/information-and-support/exercise/how-to-exercise-safely-for-bones/"
+  },
+  {
+    "kind": "web",
     "id": "glos-fight-bite",
     "title": "Fight Bite Injury",
     "publisher": "Gloucestershire Hospitals NHS Foundation Trust",

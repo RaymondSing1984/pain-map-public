@@ -7,9 +7,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'chestPain',
     level: 'emergency',
     text: {
-      zh: '胸口压迫感、紧缩感或疼痛（可能很轻微或时好时坏），尤其伴有气短、出冷汗、恶心，或疼痛放射到手臂、下颌、背部；或胸部、上腹部（心窝）不适在休息时也不缓解。怀疑心脏问题时请立即呼叫急救，不要等症状持续一段时间再决定。女性、老年人和糖尿病患者也可能只表现为气短、异常疲乏、恶心或上腹不适',
-      en: 'Chest pressure, tightness or pain (it may be mild or come and go), especially with shortness of breath, cold sweat, nausea, or pain spreading to the arm, jaw or back; or chest or upper-belly discomfort that does not settle with rest. If you suspect a heart problem, call your emergency number right away — do not wait to see whether it lasts. Women, older people and people with diabetes may have only breathlessness, unusual tiredness, nausea or upper-belly discomfort',
-      ja: '胸の圧迫感・締めつけ感・痛み（軽い、または出たり消えたりすることもある）、特に息切れ、冷や汗、吐き気を伴う、または腕・あご・背中に広がる場合。または安静にしても治まらない胸やみぞおちの不快感。心臓の病気が疑われるときは、しばらく様子を見ずにすぐ救急車を呼んでください。女性・高齢者・糖尿病の人は、息切れ、異常なだるさ、吐き気、みぞおちの不快感だけのこともあります',
+      zh: '胸口压迫感、紧缩感或疼痛（可能很轻微或时好时坏），尤其伴有气短、出冷汗、恶心，或疼痛放射到手臂、下颌、背部；或胸部、上腹部（心窝）不适在休息时也不缓解。怀疑心脏问题时请立即呼叫急救，不要等症状持续一段时间再决定。老年人、糖尿病患者和女性发生心梗时可能几乎没有胸痛，只表现为气短、乏力、虚弱等不典型症状',
+      en: 'Chest pressure, tightness or pain (it may be mild or come and go), especially with shortness of breath, cold sweat, nausea, or pain spreading to the arm, jaw or back; or chest or upper-belly discomfort that does not settle with rest. If you suspect a heart problem, call your emergency number right away — do not wait to see whether it lasts. Older people, people with diabetes and women may have little or no chest pain during a heart attack, only less typical symptoms such as breathlessness, tiredness or weakness',
+      ja: '胸の圧迫感・締めつけ感・痛み（軽い、または出たり消えたりすることもある）、特に息切れ、冷や汗、吐き気を伴う、または腕・あご・背中に広がる場合。または安静にしても治まらない胸やみぞおちの不快感。心臓の病気が疑われるときは、しばらく様子を見ずにすぐ救急車を呼んでください。高齢者・糖尿病の人・女性は、心筋梗塞でも胸の痛みがほとんどなく、息切れ・だるさ・脱力などの典型的でない症状だけのこともあります',
     },
   },
   {

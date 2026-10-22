@@ -1111,6 +1111,17 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "source": "nhsinform-ex-back",
         "locator": "When to stop",
         "quote": "Stop these exercises if they make your symptoms worse, or if they cause new pain."
+      },
+      {
+        "support": "partial",
+        "source": "ros-exercise-safely",
+        "locator": "Is it safe to bend forward or curve my back when exercising with osteoporosis?",
+        "quote": "But if you have osteoporosis, you may need to adapt some exercises to care for your back. This reduces the chance of spinal fractures.",
+        "note": {
+          "zh": "英国皇家骨质疏松协会说明骨质疏松者部分弯腰、拱背的练习可能需要调整；原文举例是仰卧起坐、摸脚尖和普拉提卷体，未点名猫牛式。",
+          "en": "The Royal Osteoporosis Society says people with osteoporosis may need to adapt some bending and back-curving exercises; its examples are sit-ups, toe touches and Pilates roll-downs and curl-ups, not this exercise by name.",
+          "ja": "英国王立骨粗しょう症協会は、骨粗しょう症の人は前かがみや背中を丸める運動の一部を調整する必要があるとしています。例は腹筋運動、つま先タッチ、ピラティスのロールダウン・カールアップで、この運動は名指ししていません。"
+        }
       }
     ]
   },
@@ -1187,6 +1198,12 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "source": "aaos-prog-spine",
         "locator": "6. Bird Dog",
         "quote": "Begin on your hands and knees with your shoulders positioned over your hands and your hips directly over your knees."
+      },
+      {
+        "support": "direct",
+        "source": "aaos-prog-spine",
+        "locator": "6. Bird Dog",
+        "quote": "Tighten your abdominal muscles and raise one arm straight out to shoulder-height and level with your body. Hold until you feel balanced."
       },
       {
         "support": "direct",

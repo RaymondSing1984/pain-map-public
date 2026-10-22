@@ -76,6 +76,10 @@ export function handoffText(h: HandoffData, condition: Condition, profile: Profi
   if (!h.discomfort.length) none();
   h.discomfort.forEach(d => L.push(`- ${itemSummary('prescription', d.entry.item, tt)}${c}${fmt(tt(J.hDiscomfortCounts), { mild: d.mild, stopped: d.stopped })}`));
 
+  sec(J.hNextDayWorse);
+  if (!h.nextDayWorse.length) none();
+  else L.push(h.nextDayWorse.join(tt(J.sep)));
+
   sec(J.hRechecks);
   if (!h.rechecks.length) none();
   h.rechecks.forEach(r => L.push(`- ${r.date}${c}${r.checkedFlagIds.map(id => (FLAG_SHORT[id] ? tt(FLAG_SHORT[id]) : id)).join(tt(J.sep))}`));

@@ -12,7 +12,7 @@ import { groupedFlagsFor } from '../flagState';
 import { routeHash } from '../route';
 import { useJournal } from './JournalApp';
 import { JOURNAL_UI as J, fmt } from './ui';
-import { itemDayStatus, logOf, newBase, pendingNextDay, resolveToday, updateLogItem, type TodayItem } from './logic';
+import { addDays, itemDayStatus, logOf, newBase, pendingNextDay, resolveToday, updateLogItem, type TodayItem } from './logic';
 import { clinicianLabel, exerciseName, formatDose, hasDose } from './format';
 import type { Condition, DailyLog, DailyLogItem, WeeklyRecheck } from './types';
 import { CitedList } from '../components/Evidence';
@@ -27,6 +27,7 @@ export function Today({ condition }: { condition: Condition }) {
   const view = resolveToday(data, condition, today);
   const log = logOf(data, condition.id, today);
   const yesterday = pendingNextDay(data, condition.id, today);
+  const yesterdayWorse = logOf(data, condition.id, addDays(today, -1))?.nextDayResponse === 'worse';
   const [recheckOpen, setRecheckOpen] = useState(false);
   const dismissed = new Set(meta.dismissed ?? []);
   const draft = view.drafts.find(d => !dismissed.has(`draft:${d.id}`));
@@ -101,6 +102,8 @@ export function Today({ condition }: { condition: Condition }) {
           </div>
         </section>
       )}
+
+      {yesterdayWorse && view.safety.kind !== 'gated' && <p className="notice">{t(J.nextDayWorseNote)}</p>}
 
       {view.recheckDue && view.safety.kind !== 'gated' && (
         <section className="card recheck-due">

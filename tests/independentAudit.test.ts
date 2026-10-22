@@ -81,6 +81,7 @@ describe('独立审核采纳项', () => {
     expect(buildPrompt(zh)).toContain('不要等我回答问题');
     // 一般情况仍要练习次数和频率（产品方 2026-10-22 决定）；勾选当天就医项时不要
     expect(buildPrompt(zh)).toContain('次数、频率');
+    expect(buildPrompt(zh)).toContain('不是指南规定');
     expect(buildPrompt({ ...zh, sameDay: true })).toContain('在医生评估之前，不要给我练习方案');
     expect(buildPrompt({ ...zh, sameDay: true })).not.toContain('次数、频率');
     expect(buildPrompt({ ...zh, urgent: true })).toContain('需要尽快（几天内）就医');

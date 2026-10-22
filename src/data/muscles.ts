@@ -814,7 +814,6 @@ export const MUSCLES: Muscle[] = [
     "ja": []
   },
   "exercises": [
-    "crossBody",
     "heat"
   ],
   "tips": {
@@ -1437,13 +1436,13 @@ export const MUSCLES: Muscle[] = [
   },
   "causes": {
     "zh": [
-      "跑步加量、髋部肌力不足"
+      "跑步、爬楼梯、骑车或久站造成的重复劳损"
     ],
     "en": [
-      "Increasing running, weak hip muscles"
+      "Repetitive stress from running, stair climbing, cycling or standing for long periods"
     ],
     "ja": [
-      "ランニングの増加、股関節まわりの筋力不足"
+      "ランニング、階段の上り下り、自転車、長時間の立ち仕事による繰り返しの負担"
     ]
   },
   "exercises": [

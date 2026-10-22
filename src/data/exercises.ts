@@ -619,9 +619,9 @@ export const EXERCISES: Exercise[] = [
     "ja": "一律の回数・セット数・頻度は示していません。引用した運動資料と医師・理学療法士の個別の助言に従って運動量を決めてください。"
   },
   "caution": {
-    "zh": "已知骨质疏松者避免用力弯腰；如果做完后沿腿向下的放射痛加重，请停止。",
-    "en": "If you have osteoporosis, avoid forceful forward bending; stop if pain down the leg gets worse afterwards.",
-    "ja": "骨粗しょう症がある人は強く背中を丸めないこと。脚に走る痛みが強くなったら中止。"
+    "zh": "已知骨质疏松者，部分弯腰、拱背的练习可能需要调整，以减少脊柱骨折的风险；如果做完后沿腿向下的放射痛加重，请停止。",
+    "en": "If you have osteoporosis, some exercises that bend or curve the back may need adapting to reduce the chance of spinal fractures; stop if pain down the leg gets worse afterwards.",
+    "ja": "骨粗しょう症がある人は、背骨の骨折を防ぐため、前かがみや背中を丸める運動の一部を調整する必要があることがあります。脚に走る痛みが強くなったら中止。"
   }
 },
   {
@@ -705,19 +705,19 @@ export const EXERCISES: Exercise[] = [
   "steps": {
     "zh": [
       "双手双膝撑地，背部保持平直。",
-      "慢慢向前伸出右手，同时向后伸出左腿，与身体成一直线。",
+      "收紧腹部，先把右臂向前平举到与肩同高，稳住后再慢慢向后伸直左腿，与身体成一直线。",
       "保持住（AAOS 示例为 15 秒，做不到就缩短），躯干不要晃动、腰不要下塌。",
       "回到起始位，换对侧。"
     ],
     "en": [
       "Get on your hands and knees with a flat back.",
-      "Slowly reach your right arm forward and your left leg back until they are in line with your body.",
+      "Tighten your stomach muscles and raise your right arm straight forward to shoulder height; once you feel balanced, slowly extend your left leg straight back, in line with your body.",
       "Hold the position (15 seconds in the AAOS example; shorten it if you cannot) without twisting or letting your low back sag.",
       "Return and switch sides."
     ],
     "ja": [
       "四つ這いになり背中をまっすぐに保ちます。",
-      "右腕を前に、左脚を後ろにゆっくり伸ばし、体と一直線にします。",
+      "おなかに力を入れ、まず右腕を肩の高さまで前にまっすぐ上げ、安定したら左脚をゆっくり後ろへまっすぐ伸ばし、体と一直線にします。",
       "体をねじらず、腰を反らさずにキープします（AAOSの例は15秒。難しければ短くします）。",
       "戻して反対側も行います。"
     ]

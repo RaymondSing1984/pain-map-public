@@ -20,6 +20,18 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
       "source": "nhs-chest",
       "locator": "Immediate action required: Call 999 if",
       "quote": "you have chest pain and you feel sweaty, sick, light headed or short of breath"
+    },
+    {
+      "support": "direct",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "Some people (including older adults, people with diabetes, and women) may have little or no chest pain when they have a heart attack."
+    },
+    {
+      "support": "direct",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "Or, they may have atypical symptoms such as shortness of breath, fatigue, and weakness."
     }
   ],
   "strokeSigns": [

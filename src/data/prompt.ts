@@ -93,7 +93,7 @@ const ANSWER_RULES: LList = {
   zh: [
     '先根据我的信息判断是否有需要立即就医或尽快就医的危险信号。只要已有信息提示可能需要急诊或当天就医，就在第一句话说明，不要等我回答问题。其余内容如果信息不足，请先向我提出 3–5 个最关键的问题，等我回答后再继续。',
     '列出最可能的几种原因（包括肌肉以外的原因，如关节、神经、内脏），说明各自支持和不支持的理由。不要给出确定诊断。',
-    '给出以主流临床指南（如 NICE、JOSPT、WHO 等）为依据的自我处理方案：每个练习的动作要点、次数、频率、如何进阶，以及日常生活中的调整。',
+    '给出以主流临床指南（如 NICE、JOSPT、WHO 等）为依据的自我处理方案：每个练习的动作要点、次数、频率、如何进阶，以及日常生活中的调整。次数和频率请说明出自哪份指南；指南没有统一剂量时，请说明这是你建议的起始量，不是指南规定。',
     '告诉我应该避免什么，以及练习时如何判断强度是否合适。',
     '明确说明出现哪些情况、或多长时间没有改善时必须就医，以及应该挂哪个科。',
     '使用通俗易懂的语言，尽量避免专业术语；必须使用时请解释。',
@@ -104,7 +104,7 @@ const ANSWER_RULES: LList = {
   en: [
     'First decide whether any of my information suggests I need emergency or prompt medical care. If what I have already told you suggests I may need emergency or same-day care, say so in your first sentence without waiting for answers to any questions. For everything else, if you do not have enough information, ask me the 3–5 most important questions first and wait for my answers.',
     'List the most likely causes (including non-muscle causes such as joints, nerves and internal organs), with the reasons for and against each. Do not give a definite diagnosis.',
-    'Give a self-care plan based on mainstream clinical guidelines (e.g. NICE, JOSPT, WHO): key points for each exercise, repetitions, frequency, how to progress, and changes to daily life.',
+    'Give a self-care plan based on mainstream clinical guidelines (e.g. NICE, JOSPT, WHO): key points for each exercise, repetitions, frequency, how to progress, and changes to daily life. Say which guideline each repetition or frequency comes from; where guidelines give no standard dose, say that the amount is your suggested starting point rather than a guideline figure.',
     'Tell me what to avoid and how to judge whether the exercise intensity is right.',
     'Say clearly which signs, or how long without improvement, mean I must see a doctor, and which kind of doctor or department.',
     'Use plain language and avoid jargon; explain any technical terms you must use.',
@@ -115,7 +115,7 @@ const ANSWER_RULES: LList = {
   ja: [
     'まず、私の情報から、すぐに救急受診や早めの受診が必要な危険なサインがないか判断してください。すでに伝えた情報から救急や当日受診が必要な可能性があれば、質問への回答を待たずに最初の一文で伝えてください。それ以外の点で情報が足りなければ、最も重要な質問を3〜5個先に聞き、私の回答を待ってから続けてください。',
     '考えられる原因を可能性の高い順に挙げ（関節、神経、内臓など筋肉以外も含む）、それぞれ支持する点・否定する点を説明してください。確定診断はしないでください。',
-    '主要な診療ガイドライン（NICE、JOSPT、WHOなど）に基づくセルフケアの計画を示してください：各運動のポイント、回数、頻度、進め方、日常生活での工夫。',
+    '主要な診療ガイドライン（NICE、JOSPT、WHOなど）に基づくセルフケアの計画を示してください：各運動のポイント、回数、頻度、進め方、日常生活での工夫。回数や頻度はどのガイドラインに基づくかを示し、ガイドラインに決まった量がない場合は、ガイドラインの数値ではなくあなたが提案する開始量であると明記してください。',
     '避けるべきこと、運動の強さが適切かどうかの判断方法を教えてください。',
     'どんな症状が出たら、またはどのくらい改善しなければ受診すべきか、何科を受診すべきかをはっきり示してください。',
     '専門用語はできるだけ避け、わかりやすい言葉で。使う場合は説明を加えてください。',

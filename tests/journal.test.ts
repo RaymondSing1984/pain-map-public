@@ -290,6 +290,15 @@ describe('每日记录', () => {
     expect(pendingNextDay(dataWith({ dailyLogs: [log({ nextDayResponse: 'same' })] }), 'c1', '2026-10-20')).toBeUndefined();
     expect(pendingNextDay(dataWith({ dailyLogs: [log({ items: [{ prescriptionId: 'p', timesDone: 0, skipped: true }] })] }), 'c1', '2026-10-20')).toBeUndefined();
   });
+
+  it('第二天“更差”的练习日期列入交接单，只列出、不判断', () => {
+    const log = (date: string, nextDayResponse?: DailyLog['nextDayResponse']): DailyLog => ({ id: id('l'), createdAt: ts(date), updatedAt: ts(date), conditionId: 'c1', date, items: [{ prescriptionId: 'p', timesDone: 1 }], nextDayResponse });
+    const data = dataWith({ visits: [visit('2026-10-05')], dailyLogs: [log('2026-10-18', 'worse'), log('2026-10-16', 'worse'), log('2026-10-17', 'better'), log('2026-10-01', 'worse')] });
+    const h = computeHandoff(data, condition(), { from: '2026-10-12', to: '2026-10-20' }, '2026-10-20');
+    expect(h.nextDayWorse).toEqual(['2026-10-16', '2026-10-18']);
+    const zh = handoffText(h, condition(), data.profile, 'zh', '2026-10-20', data);
+    expect(zh).toContain(`■ ${JOURNAL_UI.hNextDayWorse.zh}\n2026-10-16 · 2026-10-18`);
+  });
 });
 
 // ---------- 交接单 ----------

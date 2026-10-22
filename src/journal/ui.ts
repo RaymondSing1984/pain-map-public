@@ -196,6 +196,12 @@ export const JOURNAL_UI = {
     same: { zh: '差不多', en: 'About the same', ja: '変わらない' },
     worse: { zh: '更差', en: 'Worse', ja: '悪い' },
   } as Record<string, L>,
+  // 只转述练习须知的原则并指向医生，不替用户调整方案（设计文档 5.3：疼痛趋势只提示、不自动减量）
+  nextDayWorseNote: {
+    zh: '已记录：昨天练完，今天感觉更差。练习须知提到，练习后第二天早晨不应比练习前更痛。接下来怎么练，请联系给你开练习的医生；这一天会列在交接单里。',
+    en: 'Noted: you feel worse today after yesterday’s exercises. The exercise rules say pain should not be worse the next morning than before exercising. Ask the clinician who gave you the exercises how to continue; this day will be listed on your handoff sheet.',
+    ja: '記録しました：昨日の運動のあと、今日は悪化しています。運動の注意には、翌朝が運動前より痛くならないこととあります。この先の進め方は運動を指示した医師に相談してください。この日は引き継ぎシートに記載されます。',
+  },
   safetyPaused: {
     zh: '最近一次安全复查中勾选了需要就医的情况，练习已全部暂停。请按上面的提示就医。',
     en: 'Your latest safety check flagged something that needs medical care, so all exercises are paused. Follow the advice above to get care.',
@@ -360,6 +366,7 @@ export const JOURNAL_UI = {
   hEntries: { zh: '次数', en: 'Entries', ja: '件数' },
   hDiscomfort: { zh: '不适或被迫停止的动作', en: 'Exercises that felt bad or had to be stopped', ja: 'つらかった・中止した運動' },
   hDiscomfortCounts: { zh: '不适 {mild} 次，停止 {stopped} 次', en: 'uncomfortable {mild}×, stopped {stopped}×', ja: 'つらい {mild}回、中止 {stopped}回' },
+  hNextDayWorse: { zh: '练习后第二天感觉更差的日子（练习日期）', en: 'Days after which the patient felt worse the next day (exercise date)', ja: '翌日に悪化したと記録した日（運動した日）' },
   hRechecks: { zh: '安全复查中勾选的情况', en: 'Items ticked in safety checks', ja: '安全チェックでチェックされた項目' },
   hConflicts: { zh: '待澄清的矛盾', en: 'Conflicts to clarify', ja: '確認待ちの矛盾' },
   hQuestions: { zh: '患者想问的问题', en: 'Patient’s questions', ja: '患者からの質問' },

@@ -355,6 +355,8 @@ export interface HandoffData {
   adherence: WeekAdherence[];
   pain: WeekPain[];
   discomfort: { entry: PrescriptionEntry; mild: number; stopped: number }[];
+  /** 练习日期：用户第二天回答“更差”的那些天（只列出，不判断趋势、不调整方案） */
+  nextDayWorse: LocalDate[];
   rechecks: WeeklyRecheck[];
   conflicts: Conflict[];
   questions: Question[];
@@ -423,6 +425,7 @@ export function computeHandoff(data: JournalData, condition: Condition, range: {
     adherence,
     pain,
     discomfort,
+    nextDayWorse: logs.filter(l => l.nextDayResponse === 'worse').map(l => l.date).sort(),
     rechecks: alive(data.rechecks).filter(r => r.conditionId === condition.id && r.date >= from && r.date <= to && r.checkedFlagIds.length > 0),
     conflicts: liveConflicts(data, condition.id, today),
     questions: alive(data.questions).filter(q => (!q.conditionId || q.conditionId === condition.id) && !q.answeredAt),

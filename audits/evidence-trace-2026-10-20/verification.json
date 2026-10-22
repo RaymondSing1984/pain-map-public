@@ -1,8 +1,8 @@
 {
   "summary": {
-    "checkedAt": "2026-10-22T15:06:35.529Z",
-    "total": 905,
-    "ok": 845,
+    "checkedAt": "2026-10-22T15:38:25.282Z",
+    "total": 909,
+    "ok": 849,
     "fail": 0,
     "blocked": 0,
     "skipped": 60,
@@ -871,6 +871,22 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=you%20have%20chest%20pain%20and%20you,or%20short%20of%20breath"
+    },
+    {
+      "where": "redFlag/chestPain/4",
+      "source": "medlineplus-heart-attack",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/article/000195.htm#:~:text=Some%20people%20%28including%20older%20adults%2C%20people,have%20a%20heart%20attack."
+    },
+    {
+      "where": "redFlag/chestPain/5",
+      "source": "medlineplus-heart-attack",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/article/000195.htm#:~:text=Or%2C%20they%20may%20have%20atypical%20symptoms,breath%2C%20fatigue%2C%20and%20weakness."
     },
     {
       "where": "redFlag/strokeSigns/1",
@@ -3167,6 +3183,14 @@
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
+      "where": "exercise/catCow/caution/2",
+      "source": "ros-exercise-safely",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://theros.org.uk/information-and-support/exercise/how-to-exercise-safely-for-bones/#:~:text=But%20if%20you%20have%20osteoporosis%2C%20you,chance%20of%20spinal%20fractures."
+    },
+    {
       "where": "exercise/kneeToChest/movement/1",
       "source": "nhsinform-ex-back",
       "support": "direct",
@@ -3250,7 +3274,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Slowly%20lift%20and%20extend%20the%20opposite%20leg%20straight%20out%20from%20your%20hip."
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Tighten%20your%20abdominal%20muscles%20and%20raise,until%20you%20feel%20balanced."
     },
     {
       "where": "exercise/birdDog/movement/3",
@@ -3258,10 +3282,18 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Tighten%20the%20muscles%20in%20your%20buttocks,position%20for%2015%20seconds."
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Slowly%20lift%20and%20extend%20the%20opposite%20leg%20straight%20out%20from%20your%20hip."
     },
     {
       "where": "exercise/birdDog/movement/4",
+      "source": "aaos-prog-spine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/recovery/spine-conditioning-program#:~:text=Tighten%20the%20muscles%20in%20your%20buttocks,position%20for%2015%20seconds."
+    },
+    {
+      "where": "exercise/birdDog/movement/5",
       "source": "aaos-prog-spine",
       "support": "direct",
       "result": "ok",
