@@ -74,6 +74,12 @@ const seatedSide = (cx: number) => ({
 });
 
 export const POSES: Record<string, Pose> = {
+  wallSit: {
+    head: [40, 20], neck: [38.5, 28], hip: [39, 52],
+    armN: [[41, 40], [47, 50]], armF: [[40, 40], [46, 50]],
+    legN: [[55, 57.5], [57, 79], [62, 80]], legF: [[54, 57], [56, 79], [61, 80]],
+    props: [FLOOR, { t: 'wall', x: 33 }], target: [[47, 55]],
+  },
   abdominalBrace: {
     ...supine, ...kneesBent, props: [FLOOR], target: [[45, 73]],
   },
@@ -581,4 +587,44 @@ export const POSES: Record<string, Pose> = {
     props: [FLOOR, { t: 'wall', x: 74 }],
     target: [[56, 76]],
   },
+};
+
+/**
+ * 每个练习配图的红圈标的是哪块肌肉（只列练习库实际用到的姿势）。
+ * 'movement'：所标部位不在关联肌肉里，依据是练习自己有出处的动作说明（例如“收紧腹部”）。
+ * tests/traceability.test.ts 检查这里的肌肉都是该练习有出处的关联肌肉。
+ */
+export const POSE_TARGETS: Record<string, string[] | 'movement'> = {
+  wallSit: ['quadriceps'],
+  quadSet: ['quadriceps'],
+  seatedKneeExtension: ['quadriceps'],
+  miniSquat: ['quadriceps'],
+  hamstringCurl: ['hamstrings'],
+  scapularSqueeze: ['rhomboidsMidTrap'],
+  pendulum: ['rotatorCuff'],
+  externalRotation: ['rotatorCuff'],
+  crossBody: ['deltoid'],
+  wristCurl: ['wristExtensors', 'wristFlexors'],
+  catCow: ['erectorSpinae'],
+  kneeToChest: ['gluteusMaximus'],
+  pelvicTilt: ['erectorSpinae'],
+  birdDog: ['erectorSpinae'],
+  bridge: ['gluteusMaximus'],
+  clamshell: ['gluteusMediusMinimus'],
+  sideLegRaise: ['gluteusMediusMinimus'],
+  figure4: ['piriformis'],
+  hipFlexorStretch: ['iliopsoas'],
+  tflStretch: ['tensorFasciaeLatae'],
+  quadStretch: ['quadriceps'],
+  butterflyStretch: ['adductors'],
+  straightLegRaise: ['quadriceps'],
+  sitToStand: ['quadriceps'],
+  calfStretchStraight: ['gastrocnemius'],
+  calfStretchBent: ['soleus'],
+  heelRaise: ['gastrocnemius'],
+  plantarStretch: ['plantarFascia'],
+  bandEversion: ['fibularis'],
+  singleLegBalance: ['fibularis'],
+  abdominalBrace: 'movement',
+  chinTuck: 'movement',
 };

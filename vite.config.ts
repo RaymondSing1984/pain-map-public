@@ -69,5 +69,7 @@ function painMapServiceWorker(): Plugin {
 export default defineConfig({
   base: './',
   plugins: [react(), painMapServiceWorker()],
+  // 写入康复模块备份文件的 appBuild 字段，便于追溯
+  define: { __APP_VERSION__: JSON.stringify(JSON.parse(readFileSync('package.json', 'utf8')).version) },
   test: { include: ['tests/**/*.test.{ts,tsx}'] },
 });

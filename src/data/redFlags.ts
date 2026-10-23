@@ -1,17 +1,15 @@
-// 危险信号（red flags）。
-// emergency = 立即拨打急救电话 / 去急诊；sameDay = 当天就医；urgent = 尽快（数天内）就医。
-// GLOBAL_RED_FLAGS 无论点哪个部位都会显示；区域特有的信号在 regions.ts 里按 id 引用。
+// 2026-10-21：按公开网页修订；不使用 NotebookLM 书籍来源。见 audits/medical-content-revision-2026-10-21.md。
 import type { RedFlag } from './types';
 
 export const RED_FLAGS: RedFlag[] = [
-  // ---------- 全身通用：立即急救 ----------
+
   {
     id: 'chestPain',
     level: 'emergency',
     text: {
-      zh: '胸口压迫感、紧缩感或疼痛（可能很轻微或时好时坏），尤其伴有气短、出冷汗、恶心，或疼痛放射到手臂、下颌、背部；或胸部、上腹部（心窝）不适在休息时也不缓解。怀疑心脏问题时请立即呼叫急救，不要等症状持续一段时间再决定。女性、老年人和糖尿病患者也可能只表现为气短、异常疲乏、恶心或上腹不适',
-      en: 'Chest pressure, tightness or pain (it may be mild or come and go), especially with shortness of breath, cold sweat, nausea, or pain spreading to the arm, jaw or back; or chest or upper-belly discomfort that does not settle with rest. If you suspect a heart problem, call your emergency number right away — do not wait to see whether it lasts. Women, older people and people with diabetes may have only breathlessness, unusual tiredness, nausea or upper-belly discomfort',
-      ja: '胸の圧迫感・締めつけ感・痛み（軽い、または出たり消えたりすることもある）、特に息切れ、冷や汗、吐き気を伴う、または腕・あご・背中に広がる場合。または安静にしても治まらない胸やみぞおちの不快感。心臓の病気が疑われるときは、しばらく様子を見ずにすぐ救急車を呼んでください。女性・高齢者・糖尿病の人は、息切れ、異常なだるさ、吐き気、みぞおちの不快感だけのこともあります',
+      zh: '胸口压迫感、紧缩感或疼痛（可能很轻微或时好时坏），尤其伴有气短、出冷汗、恶心，或疼痛放射到手臂、下颌、背部；或胸部、上腹部（心窝）不适在休息时也不缓解。怀疑心脏问题时请立即呼叫急救，不要等症状持续一段时间再决定。老年人、糖尿病患者和女性发生心梗时可能几乎没有胸痛，只表现为气短、乏力、虚弱等不典型症状',
+      en: 'Chest pressure, tightness or pain (it may be mild or come and go), especially with shortness of breath, cold sweat, nausea, or pain spreading to the arm, jaw or back; or chest or upper-belly discomfort that does not settle with rest. If you suspect a heart problem, call your emergency number right away — do not wait to see whether it lasts. Older people, people with diabetes and women may have little or no chest pain during a heart attack, only less typical symptoms such as breathlessness, tiredness or weakness',
+      ja: '胸の圧迫感・締めつけ感・痛み（軽い、または出たり消えたりすることもある）、特に息切れ、冷や汗、吐き気を伴う、または腕・あご・背中に広がる場合。または安静にしても治まらない胸やみぞおちの不快感。心臓の病気が疑われるときは、しばらく様子を見ずにすぐ救急車を呼んでください。高齢者・糖尿病の人・女性は、心筋梗塞でも胸の痛みがほとんどなく、息切れ・だるさ・脱力などの典型的でない症状だけのこともあります',
     },
   },
   {
@@ -24,14 +22,14 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
   {
-    id: 'thunderclap',
-    level: 'emergency',
-    text: {
-      zh: '突然发生的剧烈头痛，几秒到一分钟内达到最痛（“一生中最严重的头痛”）',
-      en: 'A sudden, severe headache that peaks within seconds to a minute ("the worst headache of my life")',
-      ja: '数秒〜1分以内にピークに達する突然の激しい頭痛（「人生最悪の頭痛」）',
-    },
-  },
+  "id": "thunderclap",
+  "level": "emergency",
+  "text": {
+    "zh": "突然发生、在几分钟内（5 分钟内）达到最痛的剧烈头痛；不要等待满 5 分钟才求助。",
+    "en": "A sudden severe headache reaching maximum intensity within minutes (within 5 minutes); do not wait 5 minutes before seeking help.",
+    "ja": "突然起こり数分以内（5分以内）に最も強くなる激しい頭痛。5分たつまで助けを待たないでください。"
+  }
+},
   {
     id: 'feverStiffNeck',
     level: 'emergency',
@@ -90,9 +88,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'rhabdo',
     level: 'emergency',
     text: {
-      zh: '剧烈或不习惯的运动、高温环境或挤压伤之后，出现远超预期的严重肌肉痛或肿胀、明显无力，或浓茶色/可乐色尿、尿量减少——出现其中任何一项都要尽快就医（没有深色尿也不能排除）',
-      en: 'After hard or unaccustomed exercise, heat exposure or a crush injury: severe muscle pain or swelling far beyond what you would expect, marked weakness, or tea- or cola-coloured urine or passing little urine — any one of these needs prompt medical care (normal-coloured urine does not rule it out)',
-      ja: '激しい・慣れない運動、暑い環境、重い物に挟まれる・下敷きになるけがの後に、予想をはるかに超える強い筋肉痛や腫れ、明らかな脱力、紅茶やコーラのような色の尿・尿量の減少のいずれかがある（どれか1つでも早急に受診。尿の色が普通でも否定できません）',
+      zh: '剧烈或不习惯的运动、高温环境或挤压伤之后，出现远超预期的严重肌肉痛或肿胀、明显无力，或浓茶色/可乐色尿、尿量减少——出现其中任何一项都请立即去急诊（没有深色尿也不能排除）',
+      en: 'After hard or unaccustomed exercise, heat exposure or a crush injury: severe muscle pain or swelling far beyond what you would expect, marked weakness, or tea- or cola-coloured urine or passing little urine — any one of these needs emergency care now (normal-coloured urine does not rule it out)',
+      ja: '激しい・慣れない運動、暑い環境、重い物に挟まれる・下敷きになるけがの後に、予想をはるかに超える強い筋肉痛や腫れ、明らかな脱力、紅茶やコーラのような色の尿・尿量の減少のいずれかがある（どれか1つでもすぐに救急受診。尿の色が普通でも否定できません）',
     },
   },
   {
@@ -104,7 +102,7 @@ export const RED_FLAGS: RedFlag[] = [
       ja: '皮膚の赤みや腫れが急速に広がる（数時間ではっきり大きくなる）、見た目よりはるかに強い痛み、または発熱・皮膚の紫色や黒ずみ・水ぶくれ・ぐったりを伴う（重い軟部組織の感染症の可能性）',
     },
   },
-  // ---------- 全身通用：当天 / 尽快就医 ----------
+
   {
     id: 'hotJoint',
     level: 'sameDay',
@@ -169,7 +167,6 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
 
-  // ---------- 区域特有 ----------
   {
     id: 'headInjury',
     level: 'emergency',
@@ -243,12 +240,21 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
   {
-    id: 'cardiacExertion',
+    id: 'heartAttackSigns',
     level: 'emergency',
     text: {
-      zh: '肩、手臂、颈部、下颌、上背或上腹部的疼痛在活动/用力时出现、休息后减轻，或伴气短、出汗',
-      en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain that comes on with exertion and eases with rest, or comes with breathlessness or sweating',
-      ja: '肩・腕・首・あご・背中上部・みぞおちの痛みが体を動かすと起こり休むと軽くなる、または息切れや発汗を伴う',
+      zh: '肩、手臂、颈部、下颌、上背或上腹部疼痛，伴出汗、恶心、头晕或气短；或活动时出现的这类疼痛休息几分钟后仍不缓解。可能是心脏病发作，请立即呼叫急救，不要自己开车去医院',
+      en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain with sweating, nausea, light-headedness or breathlessness; or such pain that comes on with exertion and does not stop after a few minutes of rest. This could be a heart attack: call your emergency number right away and do not drive yourself to hospital',
+      ja: '肩・腕・首・あご・背中上部・みぞおちの痛みに、汗、吐き気、ふらつき、息切れを伴う。または体を動かすと起こるこうした痛みが、数分休んでも治まらない。心筋梗塞の可能性があるため、すぐに救急車を呼び、自分で運転して病院へ行かないでください',
+    },
+  },
+  {
+    id: 'cardiacExertion',
+    level: 'sameDay',
+    text: {
+      zh: '肩、手臂、颈部、下颌、上背或上腹部的疼痛反复在活动、用力、情绪激动或受冷时出现，休息几分钟后缓解。这可能是心绞痛，请当天就医；疼痛休息后不缓解，或伴出汗、气短时，按上一条立即呼叫急救',
+      en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain that keeps coming on with exertion, stress, emotion or cold and stops after a few minutes of rest. This could be angina: get medical advice today. If the pain does not stop with rest, or comes with sweating or breathlessness, call your emergency number as in the item above',
+      ja: '肩・腕・首・あご・背中上部・みぞおちの痛みが、体を動かしたとき、ストレスや感情の高ぶり、寒さで繰り返し起こり、数分休むと治まる。狭心症の可能性があるため、その日のうちに受診してください。休んでも治まらない、または汗や息切れを伴うときは、上の項目のとおりすぐに救急車を呼んでください',
     },
   },
   {
@@ -297,14 +303,14 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
   {
-    id: 'handInfection',
-    level: 'emergency',
-    text: {
-      zh: '手指或手掌红肿、发热、剧痛，手指半弯着、一伸直就剧痛，或红肿迅速扩散、伴发热',
-      en: 'A red, hot, very painful, swollen finger or palm, a finger held bent that hurts badly to straighten, or redness spreading fast or with fever',
-      ja: '指や手のひらの赤み・熱感・激痛・腫れ、指が曲がったまま伸ばすと激痛、または赤みが急に広がる・発熱を伴う',
-    },
-  },
+  "id": "handInfection",
+  "level": "sameDay",
+  "text": {
+    "zh": "手指或手掌红肿、发烫、疼痛（可能是感染，需当天就医；如伴高热或发冷寒战、心跳或呼吸很快、头晕，或意识不清，请立即急诊）",
+    "en": "Red, hot, swollen and painful fingers or palm (possible infection: get medical advice today; go to the emergency department now if there is a very high temperature or shivering, a fast heartbeat or fast breathing, dizziness, or confusion)",
+    "ja": "指や手のひらが赤く熱をもち腫れて痛む（感染の可能性があり、その日のうちに受診。高熱や寒気・震え、速い脈や呼吸、めまい、意識の混乱を伴う場合はすぐに救急受診）"
+  }
+},
   {
     id: 'handBite',
     level: 'sameDay',
@@ -327,9 +333,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'kidney',
     level: 'sameDay',
     text: {
-      zh: '腰侧（肋骨下方）痛伴发热、尿痛、尿中带血，或阵发性剧烈绞痛（发热伴寒战、精神很差、无法排尿、只有一个肾或正在怀孕时请去急诊；50 岁以上第一次出现这种剧痛，也请去急诊排除主动脉问题）',
-      en: 'Flank pain (below the ribs at the side of the back) with fever, painful urination, blood in the urine, or waves of severe cramping pain (go to the emergency department if there is fever with shivering, you feel very unwell, cannot pass urine, have only one kidney or are pregnant; if you are over 50 and this is the first time, also go to the emergency department to rule out an aortic problem)',
-      ja: 'わき腹〜腰の横（肋骨の下）の痛みに、発熱・排尿痛・血尿を伴う、または波のように来る激痛（悪寒を伴う発熱、ぐったりしている、尿が出ない、腎臓が1つしかない、妊娠中の場合は救急へ。50歳以上で初めてこのような激痛が起きた場合も、大動脈の病気を除外するため救急へ）',
+      zh: '腰侧（肋骨下方）或下腹痛（可放射到腹股沟）伴发热、尿痛、尿中带血，或阵发性剧烈绞痛（发热伴寒战、精神很差、无法排尿、只有一个肾或正在怀孕时请去急诊；50 岁以上第一次出现这种剧痛，也请去急诊排除主动脉问题）',
+      en: 'Pain in the flank (below the ribs at the side of the back) or lower tummy, which may spread to the groin, with fever, painful urination, blood in the urine, or waves of severe cramping pain (go to the emergency department if there is fever with shivering, you feel very unwell, cannot pass urine, have only one kidney or are pregnant; if you are over 50 and this is the first time, also go to the emergency department to rule out an aortic problem)',
+      ja: 'わき腹〜腰の横（肋骨の下）や下腹部の痛み（足のつけ根に広がることもある）に、発熱・排尿痛・血尿を伴う、または波のように来る激痛（悪寒を伴う発熱、ぐったりしている、尿が出ない、腎臓が1つしかない、妊娠中の場合は救急へ。50歳以上で初めてこのような激痛が起きた場合も、大動脈の病気を除外するため救急へ）',
     },
   },
   {
@@ -372,20 +378,20 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'pregnancy',
     level: 'emergency',
     text: {
-      zh: '怀孕或可能怀孕（月经推迟）时出现腹痛、阴道出血，或肩尖痛伴头晕、晕厥；或怀孕期间胎动明显减少',
-      en: 'Abdominal pain, vaginal bleeding, or shoulder-tip pain with dizziness or fainting when you are or might be pregnant (late period); or the baby moving much less during pregnancy',
-      ja: '妊娠中または妊娠の可能性（生理の遅れ）があるときの腹痛・性器出血、または肩先の痛みとめまい・失神。または妊娠中に胎動が明らかに減った',
+      zh: '怀孕或可能怀孕（月经推迟）时出现腹痛（常在下腹一侧）、阴道出血，或肩尖痛伴头晕、晕厥；或怀孕期间胎动明显减少',
+      en: 'Tummy pain (often low down on one side), vaginal bleeding, or shoulder-tip pain with dizziness or fainting when you are or might be pregnant (late period); or the baby moving much less during pregnancy',
+      ja: '妊娠中または妊娠の可能性（生理の遅れ）があるときの腹痛（下腹部の片側に多い）・性器出血、または肩先の痛みとめまい・失神。または妊娠中に胎動が明らかに減った',
     },
   },
   {
-    id: 'preeclampsia',
-    level: 'emergency',
-    text: {
-      zh: '怀孕 20 周后或产后出现剧烈头痛、视物模糊或眼前闪光、上腹或右上腹痛，或脸和手突然肿胀',
-      en: 'From 20 weeks of pregnancy or after giving birth: severe headache, blurred vision or flashing lights, upper (right) abdominal pain, or sudden swelling of the face and hands',
-      ja: '妊娠20週以降または産後の激しい頭痛、かすみ目・光がちらつく、みぞおち〜右上腹部の痛み、顔や手の急なむくみ',
-    },
-  },
+  "id": "preeclampsia",
+  "level": "emergency",
+  "text": {
+    "zh": "怀孕期间（通常在 20 周后，但更早也可能）或产后数周出现剧烈头痛、视物模糊或眼前闪光、上腹或右上腹痛，或脸和手突然肿胀",
+    "en": "During pregnancy (usually after 20 weeks, but possible earlier) or the weeks after birth: severe headache, blurred vision or flashing lights, upper or right-upper abdominal pain, or sudden swelling of the face and hands",
+    "ja": "妊娠中（通常20週以降ですが、それ以前もありえます）や産後数週間の激しい頭痛、目のかすみ・光が見える、上腹部・右上腹部痛、顔や手の突然のむくみ"
+  }
+},
   {
     id: 'appendicitis',
     level: 'emergency',
@@ -504,14 +510,14 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
   {
-    id: 'achillesRupture',
-    level: 'sameDay',
-    text: {
-      zh: '脚跟后方突然“啪”一声或像被踢了一下，之后无法踮脚（可能是跟腱断裂，请当天就医，最迟不超过次日；期间尽量不负重）',
-      en: 'A sudden "pop" or feeling of being kicked at the back of the heel, then being unable to stand on tiptoe (possible Achilles rupture — see a doctor today, or at the latest tomorrow, and keep weight off it meanwhile)',
-      ja: 'かかとの後ろで突然「バチッ」と音がした、または蹴られたような感覚があり、その後つま先立ちができない（アキレス腱断裂の可能性。今日中、遅くとも翌日には受診し、それまでできるだけ体重をかけない）',
-    },
-  },
+  "id": "achillesRupture",
+  "level": "sameDay",
+  "text": {
+    "zh": "脚跟后方突然“啪”一声或像被踢了一下，之后无法踮脚（可能是跟腱断裂，请当天寻求紧急医疗评估，不要继续训练或自行做断裂测试）",
+    "en": "A sudden pop or kicked feeling behind the heel, followed by inability to stand on tiptoe (possible Achilles rupture: seek urgent assessment today; do not continue training or perform a home rupture test)",
+    "ja": "かかとの後ろで突然切れる音や蹴られた感じがし、その後つま先立ちができない（アキレス腱断裂の可能性。当日中に緊急の診察を受け、運動継続や家庭での断裂テストはしないでください）"
+  }
+},
   {
     id: 'stressFracture',
     level: 'urgent',
@@ -533,7 +539,7 @@ export const RED_FLAGS: RedFlag[] = [
 ];
 
 export const GLOBAL_RED_FLAGS = [
-  // 頭部が痛まない転倒・頭部外傷でも、選択部位にかかわらず確認する。
+
   'headInjury',
   'headInjuryBloodThinner',
   'chestPain',

@@ -22,7 +22,7 @@ const unique = (ids: string[]) => new Set(ids).size === ids.length;
 
 describe('三语完整性', () => {
   it('regions', () => expectI18n(REGIONS, 'regions'));
-  it('muscles', () => expectI18n(MUSCLES, 'muscles'));
+  it('muscles（已撤下无依据建议的列表可为空，三语长度仍须一致）', () => expect(validateI18n(MUSCLES, 'muscles', { allowEmptyLists: true })).toEqual([]));
   it('exercises', () => expectI18n(EXERCISES, 'exercises'));
   it('red flags', () => expectI18n(RED_FLAGS, 'redFlags'));
   it('guidance', () => expectI18n(GUIDANCE, 'guidance'));
@@ -39,7 +39,11 @@ describe('引用完整性', () => {
   });
   it('区域引用的肌肉、危险信号、指南分组都存在', () => {
     for (const r of REGIONS) {
-      expect(r.muscles.length, r.id).toBeGreaterThan(0);
+      if (r.muscles.length === 0) {
+        expect(r.muscleMappingNote, `${r.id} 无肌肉关联须说明原因`).toBeDefined();
+        expect(r.notMuscle, `${r.id} 保留其他原因说明`).toBeDefined();
+        expect(r.redFlags.length, `${r.id} 保留危险信号`).toBeGreaterThan(0);
+      }
       r.muscles.forEach(m => expect(MUSCLE_MAP[m.muscle], `${r.id} → ${m.muscle}`).toBeDefined());
       r.redFlags.forEach(f => expect(RED_FLAG_MAP[f], `${r.id} → ${f}`).toBeDefined());
       r.exercises?.forEach(e => expect(EXERCISE_MAP[e], `${r.id} → ${e}`).toBeDefined());

@@ -9,8 +9,9 @@ Tap an approximate pain location on a 2D body map to see which muscles may be in
 ## Features
 
 - **Pick a body area**: front and back 2D body maps with 29 surface regions. Tapping empty space snaps to the nearest region. Up to 3 areas can be selected, with left/right distinguished.
-- **Red-flag check**: 55 items in three levels: immediate emergency, same-day medical care, and prompt medical care. Ticking an emergency item shows only emergency guidance.
-- **Results**: 34 candidate muscles (local pain vs. referred pain), 48 rehabilitation exercises, a note that the problem may not be muscular, guideline consensus per body area, and medication safety notes.
+- **Red-flag check**: 59 items in three levels: immediate emergency, same-day medical care, and prompt medical care. Ticking an emergency item shows only emergency guidance.
+- **Results**: 34 anatomical muscle references (not identified pain causes), 48 active rehabilitation exercises (7 withdrawn IDs remain readable in existing records), a note that the problem may not be muscular, guideline consensus per body area, and medication safety notes.
+- **Detail maps (trial)**: neck, low back and knee maps for patients with some rehab knowledge. Self-drawn local diagrams with finer zones, a source-cited differential list per zone (no diagnosis or ranking), what doctors' tests are for, an imaging-report term explainer with a side-by-side comparison, a printable checklist for the next appointment, and saving to the rehab journal. Not yet clinically reviewed.
 - **AI prompt**: generates a prompt from the user's selections to paste into tools such as DeepSeek, Qwen, Kimi, Doubao, Claude, ChatGPT, or Gemini.
 - **Privacy**: a purely static front end. No backend, no analytics, and no data is uploaded.
 
@@ -31,7 +32,7 @@ Open `/gallery.html` during development to view all pictograms and body maps.
 
 `dist/` contains only static files and can be hosted anywhere static files are served (GitHub Pages, Cloudflare Pages, Netlify, OSS/COS, etc.).
 
-- **GitHub Pages**: `.github/workflows/deploy.yml` tests, builds, and publishes on every push to `main`. On first use, set Settings → Pages → Source to “GitHub Actions”.
+- **GitHub Pages**: `.github/workflows/deploy.yml` tests, builds, and publishes on every push to `master`; pull requests into `master` are tested and built but not published. On first use, set Settings → Pages → Source to “GitHub Actions” (a private repository needs a plan that supports Pages).
 
 ## Documentation
 

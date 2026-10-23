@@ -102,7 +102,8 @@ describe('U-01 / U-05 / U-06 与权威核查第 12 项：界面说明文字', ()
     expect(UI.musclesNote.zh).toContain('排列顺序不代表发生概率');
     expect(UI.musclesNote.en).toContain('does not reflect how likely');
   });
-  it('剂量与疼痛上限注明为通用参考', () => {
-    expect(UI.exerciseRules.zh.some(x => x.includes('通用参考'))).toBe(true);
+  it('不设所有人通用的疼痛阈值，动作资料不是个人处方', () => {
+    expect(UI.exerciseRules.zh.some(x => x.includes('不设适用于所有人的统一分数上限'))).toBe(true);
+    expect(UI.exerciseRules.zh.some(x => x.includes('不是针对你的处方'))).toBe(true);
   });
 });

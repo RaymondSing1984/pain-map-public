@@ -1,0 +1,3975 @@
+{
+  "summary": {
+    "checkedAt": "2026-10-23T07:40:51.484Z",
+    "total": 494,
+    "ok": 494,
+    "fail": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "browser": 5
+  },
+  "rows": [
+    {
+      "where": "detail/map/knee/seeDoctor/0/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20locks%2C%20gives%20way%20or,painless%20clicking%20is%20normal"
+    },
+    {
+      "where": "detail/map/knee/seeDoctor/1/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=you%20cannot%20move%20your%20knee%20or%20put%20any%20weight%20on%20it"
+    },
+    {
+      "where": "detail/map/knee/seeDoctor/2/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=your%20knee%20is%20badly%20swollen%20or%20has%20changed%20shape"
+    },
+    {
+      "where": "detail/map/knee/seeDoctor/3/1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=knee%20pain%20does%20not%20improve%20within%20a%20few%20weeks"
+    },
+    {
+      "where": "detail/map/knee/notHere/0/1",
+      "source": "aaos-hip-oa",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/#:~:text=Pain%20in%20your%20groin%20%28most%20common%29,buttocks%20or%20your%20knee"
+    },
+    {
+      "where": "detail/map/knee/notHere/0/2",
+      "source": "aaos-hip-oa",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/#:~:text=Stiffness%20in%20the%20hip%20joint%20that,to%20walk%20or%20bend"
+    },
+    {
+      "where": "detail/zone/kneeAntPatella/hint/1",
+      "source": "aaos-pfp",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=pain%20in%20the%20front%20of%20the,the%20patella%2C%20or%20kneecap"
+    },
+    {
+      "where": "detail/zone/kneeSuprapatellar/hint/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=The%20four%20quadriceps%20muscles%20meet%20just,form%20the%20quadriceps%20tendon."
+    },
+    {
+      "where": "detail/zone/kneeInfrapatellar/hint/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20attaches%20the%20bottom,of%20the%20tibia%20%28shinbone%29."
+    },
+    {
+      "where": "detail/zone/kneeMedialLine/hint/1",
+      "source": "aaos-meniscus",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,where%20the%20meniscus%20sits."
+    },
+    {
+      "where": "detail/zone/kneeMedialBelow/hint/1",
+      "source": "aaos-pes-anserine",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20and%20tenderness%20on%20the%20inner%2Fmedial,of%20pes%20anserine%20bursitis."
+    },
+    {
+      "where": "detail/zone/kneeLateralLine/hint/1",
+      "source": "aaos-meniscus",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,where%20the%20meniscus%20sits."
+    },
+    {
+      "where": "detail/zone/kneeLateralUpper/hint/1",
+      "source": "aaos-itb",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=helps%20the%20IT%20band%20glide%20over,outside%20of%20the%20knee"
+    },
+    {
+      "where": "detail/zone/kneePopliteal/hint/1",
+      "source": "nhs-bakers",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=A%20Baker%27s%20cyst%20%28popliteal%20cyst%29%20is,back%20of%20the%20knee."
+    },
+    {
+      "where": "detail/zone/kneeInfrapatellar/seeDoctor/0/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Without%20this%20attachment%2C%20you%20cannot%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/zone/kneeInfrapatellar/seeDoctor/0/2",
+      "source": "aaos-patellar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=People%20who%20require%20surgery%20do%20better,soon%20after%20the%20injury."
+    },
+    {
+      "where": "detail/zone/kneeSuprapatellar/seeDoctor/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Without%20this%20attachment%2C%20the%20knee%20cannot%20straighten%20when%20the%20quadriceps%20muscles%20contract."
+    },
+    {
+      "where": "detail/zone/kneeSuprapatellar/seeDoctor/0/2",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=People%20who%20require%20surgery%20do%20better,soon%20after%20the%20injury."
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=pain%20or%20swelling%20in%20your%20leg%20that%20suddenly%20gets%20worse"
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/2",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=swelling%2C%20bruising%20and%20warm%20skin%20on%20your%20leg"
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/3",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=red%20or%20darkened%20skin%20on%20your%20leg"
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/4",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=These%20could%20be%20symptoms%20of%20a,DVT%20%28deep%20vein%20thrombosis%29."
+    },
+    {
+      "where": "detail/zone/kneePopliteal/seeDoctor/0/5",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=These%20could%20be%20symptoms%20of%20a,your%20lungs%20%28pulmonary%20embolism%29."
+    },
+    {
+      "where": "detail/consideration/pfps/name/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Patellofemoral%20pain%20syndrome%20%28PFPS%29%20is%20a,the%20patella%2C%20or%20kneecap."
+    },
+    {
+      "where": "detail/consideration/pfps/name/2",
+      "source": "nhs-running-injuries",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/knee-pain-and-other-running-injuries/#:~:text=you%20may%20develop%20pain%20at%20the,or%20behind%20the%20kneecap"
+    },
+    {
+      "where": "detail/consideration/pfps/supporting/0/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=The%20most%20common%20symptom%20of%20PFPS,front%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/pfps/supporting/0/2",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=which%20usually%20begins%20gradually%20and%20is%20frequently%20activity%2Drelated"
+    },
+    {
+      "where": "detail/consideration/pfps/supporting/1/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Pain%20during%20exercise%20and%20activities%20that,running%2C%20jumping%2C%20or%20squatting"
+    },
+    {
+      "where": "detail/consideration/pfps/supporting/2/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Pain%20on%20the%20front%20of%20the,with%20your%20knees%20bent"
+    },
+    {
+      "where": "detail/consideration/pfps/against/0/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Unstable%2C%20gives%20way%20when%20you%20try,popping%20sound%20during%20injury"
+    },
+    {
+      "where": "detail/consideration/pfps/against/0/2",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Torn%20ligament%2C%20tendon%20or%20meniscus%2C%20cartilage%20damage"
+    },
+    {
+      "where": "detail/consideration/pfps/test/0/1",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=To%20determine%20the%20exact%20location%20of,your%20knees%20and%20kneecaps."
+    },
+    {
+      "where": "detail/consideration/pfps/test/0/2",
+      "source": "aaos-pfp",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=The%20doctor%20may%20also%20ask%20you,and%20core%20body%20strength."
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/name/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Inflammation%20of%20the%20patellar%20tendon%2C%20called%20patellar%20tendinitis%2C%20weakens%20the%20tendon."
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/name/2",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Patellar%20tendinitis%20is%20most%20common%20in,require%20running%20or%20jumping."
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/supporting/0/1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Pain%20between%20your%20kneecap%20and%20shin%2C,repetitive%20running%20or%20jumping"
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/against/0/1",
+      "source": "aaos-patellar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=When%20a%20patellar%20tendon%20tears%2C%20you,tearing%20or%20popping%20sensation."
+    },
+    {
+      "where": "detail/consideration/patellarTendinitis/against/0/2",
+      "source": "aaos-patellar",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/consideration/osgood/name/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Osgood%20Schlatter%27s%20disease"
+    },
+    {
+      "where": "detail/consideration/osgood/supporting/0/1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Teenagers%20and%20young%20adults%20with%20pain%20and%20swelling%20below%20kneecap"
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/name/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Patellar%20tendon%20tears%20can%20be%20either%20partial%20or%20complete."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/supporting/0/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=When%20a%20patellar%20tendon%20tears%2C%20you,tearing%20or%20popping%20sensation."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/supporting/0/2",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/supporting/1/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Direct%20impact%20to%20the%20front%20of,common%20cause%20of%20tears."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/supporting/1/2",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20may%20tear%20when,or%20when%20jumping%20up."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/test/0/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Doctors%20use%20the%20knee%20extension%20test,a%20patellar%20tendon%20tear."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/imaging/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20kneecap%20moves%20out%20of%20place%20when%20the%20patellar%20tendon%20tears."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/imaging/2",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=This%20is%20often%20very%20obvious%20on,X%2Dray%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/imaging/3",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
+    },
+    {
+      "where": "detail/consideration/patellarTendonTear/imaging/4",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20MRI%20can%20show%20the%20amount,location%20of%20the%20tear."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/name/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Quadriceps%20tendon%20tears%20can%20be%20either%20partial%20or%20complete."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=When%20a%20quadriceps%20tendon%20tears%2C%20there,tearing%20or%20popping%20sensation."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/0/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/1/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=A%20quadriceps%20tear%20often%20occurs%20when,the%20knee%20partially%20bent."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/1/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Tears%20can%20also%20be%20caused%20by,knee%2C%20and%20lacerations%20%28cuts%29."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/2/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20indentation%20at%20the%20top%20of%20your%20kneecap%20where%20the%20tendon%20tore"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/2/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Your%20kneecap%20may%20sag%20or%20droop%20because%20the%20tendon%20is%20torn"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/3/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Difficulty%20walking%20due%20to%20the%20knee%20buckling%20or%20giving%20way"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/4/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=They%20most%20often%20occur%20among%20middle%2Daged,running%20or%20jumping%20sports."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/5/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Inflammation%20of%20the%20quadriceps%20tendon%2C%20called%20quadriceps%20tendinitis%2C%20weakens%20the%20tendon."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/5/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Using%20corticosteroids%20has%20been%20linked%20to%20increased%20muscle%20and%20tendon%20weakness."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/5/3",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=This%20special%20type%20of%20antibiotic%20has%20been%20associated%20with%20quadriceps%20tendon%20tears."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/supporting/5/4",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Chronic%20diseases%20that%20may%20weaken%20the%20tendon%20include%3A"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/against/0/1",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=The%20patella%20is%20attached%20to%20the%20tibia%20%28shinbone%29%20by%20the%20patellar%20tendon."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/test/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Doctors%20use%20the%20knee%20extension%20test,a%20quadriceps%20tendon%20tear."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=The%20kneecap%20moves%20out%20of%20place,the%20quadriceps%20tendon%20tears."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=This%20is%20often%20very%20obvious%20on,X%2Dray%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/3",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/4",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20MRI%20is%20not%20typically%20necessary,examination%20is%20usually%20telling."
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/5",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20MRI%20can%20show%20the%20amount,location%20of%20the%20tear"
+    },
+    {
+      "where": "detail/consideration/quadTendonTear/imaging/6",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Sometimes%2C%20an%20MRI%20is%20required%20to,from%20a%20complete%20tear."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/name/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Inflammation%20of%20the%20quadriceps%20tendon%2C%20called%20quadriceps%20tendinitis%2C%20weakens%20the%20tendon."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/name/2",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=It%20may%20also%20cause%20small%20tears."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/supporting/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Quadriceps%20tendinitis%20is%20most%20common%20in,sports%20that%20involve%20jumping."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/against/0/1",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=When%20a%20quadriceps%20tendon%20tears%2C%20there,tearing%20or%20popping%20sensation."
+    },
+    {
+      "where": "detail/consideration/quadTendinitis/against/0/2",
+      "source": "aaos-quad",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/consideration/aclTear/name/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ACL%20runs%20diagonally%20in%20the,stability%20to%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Changing%20direction%20rapidly"
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Stopping%20suddenly"
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/3",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Landing%20from%20a%20jump%20incorrectly"
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/4",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Direct%20contact%20or%20collision%2C%20such%20as%20a%20football%20tackle"
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/0/5",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Interestingly%2C%20most%20ACL%20injuries%20happen%20without%20direct%20impact%20to%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/1/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20you%20injure%20your%20anterior%20cruciate,out%20from%20under%20you."
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/2/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Within%2024%20hours%2C%20your%20knee%20will%20swell."
+    },
+    {
+      "where": "detail/consideration/aclTear/supporting/3/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=returning%20to%20normal%20activities%20often%20worsens%20the%20feeling%20of%20instability"
+    },
+    {
+      "where": "detail/consideration/aclTear/against/0/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Injuries%20to%20the%20ACL%20often%20occur,meniscus%2C%20and%20medial%20meniscus."
+    },
+    {
+      "where": "detail/consideration/aclTear/test/0/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=the%20physician%20will%20check%20all%20the,to%20your%20non%2Dinjured%20knee"
+    },
+    {
+      "where": "detail/consideration/aclTear/test/0/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Often%2C%20this%20will%20be%20enough%20to%20diagnose%20your%20injury"
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=X%2Drays%20do%20not%20specifically%20show%20ligament%20injuries."
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20an%20ACL%20tears%20at%20the,small%20piece%20of%20bone."
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/3",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=An%20MRI%20is%20not%20required%20to,of%20a%20torn%20ACL"
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/4",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=it%20allows%20your%20doctor%20to%20look,knee%20%28e.g.%2C%20meniscus%2C%20cartilage%29"
+    },
+    {
+      "where": "detail/consideration/aclTear/imaging/5",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=It%20also%20offers%20better%20insight%20into%20the%20severity%20of%20the%20ACL%20injury."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/name/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Two%20wedge%2Dshaped%20pieces%20of%20fibrocartilage%20act,the%20femur%20and%20tibia."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/0/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Acute%20meniscus%20tears%20often%20happen%20during%20sports."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/0/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=for%20example%2C%20a%20pivoting%20or%20cutting%20injury"
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/1/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Catching%20or%20locking%20of%20your%20knee"
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/2/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=The%20sensation%20of%20your%20knee%20giving%20way"
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/3/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Over%202%20to%203%20days%2C%20however%2C,stiffer%20and%20more%20swollen."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/4/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=As%20people%20age%2C%20they%20are%20more%20likely%20to%20have%20degenerative%20meniscus%20tears."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/supporting/4/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=An%20awkward%20twist%20when%20getting%20up,in%20an%20aging%20meniscus."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/test/0/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,often%20indicates%20a%20tear."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/test/1/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=This%20puts%20tension%20on%20a%20torn%20meniscus."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/test/1/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=If%20you%20have%20a%20meniscus%20tear%2C,sensation%20within%20the%20joint."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/imaging/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Although%20an%20X%2Dray%20will%20not%20show,pain%2C%20such%20as%20osteoarthritis."
+    },
+    {
+      "where": "detail/consideration/meniscusTear/imaging/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=MRI%20is%20the%20preferred%20method%20of%20diagnosing%20acute%20meniscus%20tears"
+    },
+    {
+      "where": "detail/consideration/collateralLigament/name/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Collateral%20ligament%20injuries%20involve%20stretching%20or,sides%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/supporting/0/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=When%20you%20twist%20too%20quickly%20or,in%20the%20wrong%20direction."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/supporting/1/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=When%20you%20injure%20your%20MCL%20or,hear%20or%20feel%20a"
+    },
+    {
+      "where": "detail/consideration/collateralLigament/supporting/1/2",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=you%20may%20feel%20your%20knee%20give%20out%20from%20under%20you"
+    },
+    {
+      "where": "detail/consideration/collateralLigament/supporting/2/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=If%20there%20is%20an%20MCL%20injury%2C,outside%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/test/0/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20doctor%20will%20check%20all%20the,to%20your%20non%2Dinjured%20knee."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/test/0/2",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Most%20ligament%20injuries%20can%20be%20diagnosed,examination%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/imaging/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Although%20X%2Drays%20do%20not%20explicitly%20show,when%20it%20was%20injured."
+    },
+    {
+      "where": "detail/consideration/collateralLigament/imaging/2",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=An%20MRI%20scan%20offers%20the%20best%20view%20of%20your%20injured%20ligaments."
+    },
+    {
+      "where": "detail/consideration/kneeOA/name/1",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Osteoarthritis%20is%20the%20most%20common%20form%20of%20arthritis%20in%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/kneeOA/supporting/0/1",
+      "source": "nice-ng226",
+      "support": "partial",
+      "result": "ok",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=are%2045%20or%20over%20and",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
+      "where": "detail/consideration/kneeOA/supporting/1/1",
+      "source": "nice-ng226",
+      "support": "partial",
+      "result": "ok",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
+      "where": "detail/consideration/kneeOA/supporting/2/1",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Osteoarthritis%20usually%20develops%20slowly%2C%20and%20the%20pain%20it%20causes%20worsens%20over%20time."
+    },
+    {
+      "where": "detail/consideration/kneeOA/against/0/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Hot%20and%20red%2C%20sudden%20attacks%20of%20very%20bad%20pain"
+    },
+    {
+      "where": "detail/consideration/kneeOA/against/0/2",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Gout%20or%20septic%20arthritis"
+    },
+    {
+      "where": "detail/consideration/kneeOA/test/0/1",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Joint%20swelling%2C%20warmth%2C%20or%20redness"
+    },
+    {
+      "where": "detail/consideration/kneeOA/test/0/2",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Pain%20when%20weight%20is%20placed%20on%20the%20knee"
+    },
+    {
+      "where": "detail/consideration/kneeOA/imaging/1",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "ok",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
+      "where": "detail/consideration/kneeOA/imaging/2",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=X%2Drays%20of%20an%20arthritic%20knee%20may,of%20bone%20spurs%20%28osteophytes%29."
+    },
+    {
+      "where": "detail/consideration/pesAnserine/name/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pes%20anserine%20bursitis%20is%20an%20inflammation,of%20the%20hamstring%20muscle"
+    },
+    {
+      "where": "detail/consideration/pesAnserine/supporting/0/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20slowly%20developing%20on%20the%20inner%2Fmedial,below%20your%20knee%20joint"
+    },
+    {
+      "where": "detail/consideration/pesAnserine/supporting/1/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20increasing%20with%20exercise%20or%20climbing%20stairs"
+    },
+    {
+      "where": "detail/consideration/pesAnserine/supporting/2/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Stiffness%20or%20pain%20after%20sitting%20with,long%20period%20of%20time"
+    },
+    {
+      "where": "detail/consideration/pesAnserine/against/0/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Symptoms%20of%20pes%20anserine%20bursitis%20may,medial%20collateral%20ligament%20sprain."
+    },
+    {
+      "where": "detail/consideration/pesAnserine/test/0/1",
+      "source": "aaos-pes-anserine",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=your%20doctor%20will%20examine%20your%20knee,you%20about%20your%20symptoms"
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/name/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20occurs%20when%20the,side%29%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/supporting/0/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20is%20an%20overuse,flexing%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/supporting/1/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20is%20often%20associated,gets%20better%20after%20rest."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/supporting/1/2",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=Stiffness%2C%20aching%2C%20and%20burning%20on%20the%20outside%20of%20the%20knee%20and%20hip"
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/supporting/2/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=Sudden%20increase%20in%20volume%20and%20intensity%20of%20training"
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/test/0/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=This%20test%2C%20called%20the%20Ober%20test%2C,in%20the%20IT%20band."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/imaging/1",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=Your%20doctor%20may%20order%20an%20X%2Dray,be%20causing%20similar%20symptoms."
+    },
+    {
+      "where": "detail/consideration/itbSyndrome/imaging/2",
+      "source": "aaos-itb",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=your%20doctor%20may%20also%20have%20you,out%20other%20soft%2Dtissue%20conditions"
+    },
+    {
+      "where": "detail/consideration/bakersCyst/name/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=A%20Baker%27s%20cyst%20%28popliteal%20cyst%29%20is,back%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/0/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=The%20main%20symptom%20of%20a%20Baker%27s,back%20of%20the%20knee."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/0/2",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=The%20fluid%2Dfilled%20lump%20may%20be%20more%20visible%20when%20standing%20up."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/1/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=tightness%2C%20stiffness%20or%20aching%20in%20your%20knee"
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/1/2",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=difficulty%20bending%20your%20knee"
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/1/3",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=Your%20symptoms%20may%20be%20worse%20after%20walking."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/supporting/2/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=In%20adults%20they%20usually%20happen%20when,to%20the%20knee%20joint"
+    },
+    {
+      "where": "detail/consideration/bakersCyst/test/0/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=The%20GP%20will%20examine%20your%20leg,causing%20a%20Baker%27s%20cyst."
+    },
+    {
+      "where": "detail/consideration/bakersCyst/imaging/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=They%20may%20send%20you%20for%20an%20ultrasound%20or%20MRI%20scan"
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/name/1",
+      "source": "nhs-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=Bursitis%20is%20when%20the%20fluid%2Dfilled%20sacs,painful%20and%20swollen%20%28inflamed%29."
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/supporting/0/1",
+      "source": "nhs-knee",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Warm%20and%20red%2C%20kneeling%20or%20bending%20makes%20pain%20and%20swelling%20worse"
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/against/0/1",
+      "source": "nhs-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=you%20have%20a%20high%20temperature%2C%20or%20you%20feel%20hot%2C%20cold%20or%20shivery"
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/test/0/1",
+      "source": "nhs-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=They%20may%20take%20a%20sample%20of,using%20a%20needle%20%28aspiration%29."
+    },
+    {
+      "where": "detail/consideration/kneeBursitis/test/0/2",
+      "source": "nhs-bursitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bursitis/#:~:text=This%20will%20be%20sent%20off%20to,conditions%20such%20as%20gout."
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/0/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%20does%20not%20improve%20after%20treating,for%20a%20few%20weeks"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/1/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%27s%20stopping%20you%20doing%20your%20day%2Dto%2Dday%20activities"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/2/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%20does%20not%20improve%20after%20resting%20or%20is%20worse%20at%20night"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/3/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%27s%20worse%20when%20sneezing%2C%20coughing%20or%20pooing"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/4/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=you%27ve%20lost%20weight%20without%20trying%20to"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/4/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=there%27s%20a%20lump%20or%20swelling%20in,back%20has%20changed%20shape"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/5/1",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=you%20feel%20hot%2C%20cold%2C%20shivery%20or%20generally%20unwell"
+    },
+    {
+      "where": "detail/map/lowBack/seeDoctor/5/2",
+      "source": "nhs-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%27s%20severe%20pain%20that%20starts%20suddenly%2C%20or%20it%27s%20getting%20worse%20quickly"
+    },
+    {
+      "where": "detail/zone/lbSacroiliac/hint/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=The%20sacrum%20is%20located%20at%20the%20base%20of%20your%20spine."
+    },
+    {
+      "where": "detail/zone/lbSacroiliac/hint/2",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=The%20sacrum%20sits%20between%20the%20iliac%20bones."
+    },
+    {
+      "where": "detail/zone/lbSide/notHere/0/1",
+      "source": "nhs-kidney-stones",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-stones/#:~:text=usually%20starts%20in%20the%20side%20of%20your%20tummy%20%28abdomen%29%20or%20lower%20back"
+    },
+    {
+      "where": "detail/zone/lbSide/notHere/0/2",
+      "source": "nhs-kidney-stones",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-stones/#:~:text=may%20spread%20to%20the%20area%20at,your%20inner%20thigh%20%28groin%29"
+    },
+    {
+      "where": "detail/zone/lbSide/notHere/1/1",
+      "source": "nhs-kidney-infection",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-infection/#:~:text=pain%20in%20your%20lower%20back%20or%20side"
+    },
+    {
+      "where": "detail/zone/lbSide/notHere/1/2",
+      "source": "nhs-kidney-infection",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/kidney-infection/#:~:text=a%20high%20temperature"
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/name/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=One%20of%20the%20more%20common%20causes,muscle%20soreness%20from%20activity."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/name/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=It%27s%20not%20always%20obvious%20what%20causes,better%20on%20its%20own."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/0/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=It%20sometimes%20occurs%20after%20a%20specific%20movement%20such%20as%20lifting%20or%20bending."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/1/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=One%20of%20the%20more%20common%20causes,muscle%20soreness%20from%20activity."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/1/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Muscles%20and%20ligament%20fibers%20can%20be%20overstretched%20or%20injured."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/2/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Back%20pain%20that%20comes%20and%20goes%2C,days%20and%20bad%20days."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/2/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Pain%20that%20extends%20from%20the%20back,not%20down%20the%20leg."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/supporting/3/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=It%20usually%20improves%20within%20a%20few,or%20keep%20coming%20back."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/against/0/1",
+      "source": "aaos-low-back",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=This%20is%20pain%20that%20includes%20buttock,down%20to%20the%20foot."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/against/1/1",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=it%20does%20not%20improve%20after%20resting%20or%20is%20worse%20at%20night"
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/against/1/2",
+      "source": "nhs-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/back-pain/#:~:text=you%27ve%20lost%20weight%20without%20trying%20to"
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/test/0/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Looking%20at%20your%20back%20and%20pushing,see%20if%20it%20hurts."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/test/0/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Having%20you%20bend%20forward%2C%20backward%2C%20and,for%20limitations%20or%20pain."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/test/0/3",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Measuring%20the%20nerve%20function%20in%20your,testing%20strength%20and%20sensation."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/imaging/1",
+      "source": "nice-ng59",
+      "support": "direct",
+      "result": "ok",
+      "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_1_4:~:text=Do%20not%20routinely%20offer%20imaging%20in%20a%20non%2Dspecialist%20setting",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-23T04:24:39.589Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/imaging/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=They%20will%20show%20broken%20bones%2C%20aging,disks%2C%20muscles%2C%20or%20nerves."
+    },
+    {
+      "where": "detail/consideration/nonspecificLBP/imaging/3",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Conditions%20such%20as%20a%20herniated%20disk,on%20an%20MRI%20scan."
+    },
+    {
+      "where": "detail/consideration/sciatica/name/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=Sciatica%20happens%20when%20the%20sciatic%20nerve%2C,is%20irritated%20or%20compressed."
+    },
+    {
+      "where": "detail/consideration/sciatica/name/2",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Disk%20herniation%20is%20a%20common%20cause,pain%2C%20also%20called%20sciatica."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/0/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=The%20symptoms%20of%20sciatica%20usually%20affect,your%20foot%20and%20toes."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/1/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=a%20sharp%2C%20burning%20pain%20down%20the%20back%20of%20the%20leg"
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/1/2",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Numbness%20or%20a%20tingling%20sensation%20in%20the%20leg%20and%2For%20foot."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/2/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=The%20pain%20may%20be%20worse%20when%20moving%2C%20sneezing%20or%20coughing."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/3/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=You%20may%20also%20have%20back%20pain%2C,pain%20in%20your%20leg."
+    },
+    {
+      "where": "detail/consideration/sciatica/supporting/4/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=A%20herniated%20disk%20may%20occur%20after%20lifting%2C%20pulling%2C%20bending%2C%20or%20twisting%20activities."
+    },
+    {
+      "where": "detail/consideration/sciatica/against/0/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=You%20probably%20do%20not%20have%20sciatica%20if%20you%20only%20have%20back%20pain."
+    },
+    {
+      "where": "detail/consideration/sciatica/against/1/1",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=have%20sciatica%20on%20both%20sides"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/1/2",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=have%20numbness%20around%20or%20under%20your%20genitals%2C%20or%20around%20your%20bottom%20%28anus%29"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/1/3",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=find%20it%20hard%20to%20start%20peeing%2C,control%20when%20you%20pee"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/1/4",
+      "source": "nhs-sciatica",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/sciatica/#:~:text=These%20could%20be%20symptoms%20of%20a,as%20soon%20as%20possible."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/0/1",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=A%20neurological%20examination%20will%20help%20your,loss%20of%20sensation%20%28numbness%29."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/0/2",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Test%20your%20reflexes%20at%20the%20knee%20and%20ankle."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/0/3",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=These%20may%20sometimes%20be%20absent%20if,root%20in%20your%20spine."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/1/1",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=This%20is%20a%20specialized%20test%20to,especially%20in%20younger%20patients."
+    },
+    {
+      "where": "detail/consideration/sciatica/test/1/2",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=If%20you%20feel%20pain%20in%20your,have%20a%20herniated%20disk."
+    },
+    {
+      "where": "detail/consideration/sciatica/imaging/1",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Your%20doctor%20may%20order%20an%20MRI,spinal%20nerves%20are%20affected."
+    },
+    {
+      "where": "detail/consideration/sciatica/imaging/2",
+      "source": "nhs-slipped-disc",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/slipped-disc/#:~:text=Not%20all%20slipped%20discs%20cause%20symptoms."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/name/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Lumbar%20spinal%20stenosis%20is%20a%20common,leg%20pain%2C%20or%20sciatica."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/0/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Spinal%20stenosis%20happens%20most%20often%20in,men%20and%20women%20equally."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/1/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=People%20with%20spinal%20stenosis%20often%20feel,forward%20or%20sit%20down."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/1/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Standing%20up%20straight%20or%20walking%20usually%20make%20the%20pain%20worse."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/2/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Numbness%20or%20tingling%20in%20buttocks%20or%20legs."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/supporting/2/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=The%20pain%20may%20be%20described%20as%20an%20ache%20or%20a%20burning%20feeling."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/test/0/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=This%20will%20include%20looking%20at%20your,see%20if%20it%20hurts."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/test/0/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Your%20doctor%20may%20have%20you%20bend,for%20limitations%20or%20pain."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/imaging/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=By%20age%2050%2C%20up%20to%2095%25,some%20wear%20and%20tear"
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/imaging/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=They%20will%20show%20aging%2Drelated%20changes%2C%20like,height%20or%20bone%20spurs."
+    },
+    {
+      "where": "detail/consideration/spinalStenosis/imaging/3",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=An%20MRI%20helps%20doctors%20visualize%20soft,and%20the%20spinal%20cord."
+    },
+    {
+      "where": "detail/consideration/axialSpA/name/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=Ankylosing%20spondylitis%20%28AS%29%20is%20a%20long%2Dterm,the%20body%20become%20inflamed."
+    },
+    {
+      "where": "detail/consideration/axialSpA/name/2",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=It%27s%20a%20type%20of%20axial%20spondyloarthritis."
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/0/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=AS%20and%20non%2Dradiographic%20axial%20spondyloarthritis%20tend,teenagers%20and%20young%20adults."
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/1/1",
+      "source": "nhs-as-symptoms",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/#:~:text=the%20pain%20gets%20better%20with%20exercise%2C,gets%20worse%20with%20rest"
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/2/1",
+      "source": "nhs-as-symptoms",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/#:~:text=the%20pain%20and%20stiffness%20is%20worse%20in%20the%20morning%20and%20at%20night"
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/2/2",
+      "source": "nhs-as-symptoms",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/#:~:text=you%20may%20wake%20up%20regularly%20during%20the%20night%20because%20of%20the%20pain"
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/3/1",
+      "source": "nhs-as-symptoms",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/symptoms/#:~:text=you%20have%20pain%20in%20the%20area%20around%20your%20buttocks"
+    },
+    {
+      "where": "detail/consideration/axialSpA/supporting/4/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=These%20symptoms%20tend%20to%20develop%20gradually%2C,and%20go%20over%20time."
+    },
+    {
+      "where": "detail/consideration/axialSpA/test/0/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=they%20should%20refer%20you%20to%20a,and%20any%20necessary%20treatment."
+    },
+    {
+      "where": "detail/consideration/axialSpA/test/0/2",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=Further%20tests%20may%20include%20blood%20tests%20and%20imaging%20tests."
+    },
+    {
+      "where": "detail/consideration/axialSpA/imaging/1",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=In%20AS%20changes%20to%20the%20spine%20can%20be%20seen%20on%20an%20X%2Dray."
+    },
+    {
+      "where": "detail/consideration/axialSpA/imaging/2",
+      "source": "nhs-as",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/ankylosing-spondylitis/#:~:text=where%20changes%20to%20the%20spine%20cannot,on%20an%20MRI%20scan"
+    },
+    {
+      "where": "detail/consideration/sijPain/name/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=The%20sacroiliac%20joint%20%28SIJ%29%20is%20a,the%20iliac%20bones%20join."
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/0/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Pain%20in%20the%20lower%20back%2C%20usually%20only%20on%20one%20side"
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/1/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Hip%20or%20more%20commonly%20buttock%20pain"
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/2/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Discomfort%20with%20bending%20over%20or%20standing%20after%20sitting%20for%20long%20periods"
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/2/2",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Improvement%20in%20pain%20when%20lying%20down"
+    },
+    {
+      "where": "detail/consideration/sijPain/supporting/3/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Although%20SIJ%20pain%20can%20be%20caused,over%20a%20long%20period."
+    },
+    {
+      "where": "detail/consideration/sijPain/test/0/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=your%20health%20care%20provider%20may%20move,around%20in%20different%20positions"
+    },
+    {
+      "where": "detail/consideration/sijPain/test/0/2",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=Your%20provider%20may%20want%20you%20to,accurately%20locate%20your%20pain."
+    },
+    {
+      "where": "detail/consideration/sijPain/imaging/1",
+      "source": "medline-sij",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://medlineplus.gov/ency/patientinstructions/000610.htm#:~:text=You%20may%20also%20need%20to%20have%20x%2Drays%20or%20a%20CT%20scan."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/name/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=Spondylolisthesis%20is%20where%201%20of%20the,a%20vertebra%2C%20slips%20forward."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/supporting/0/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=pain%20in%20your%20lower%20back%2C%20often,sitting%20or%20bending%20forward"
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/supporting/1/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=pain%20spreading%20to%20your%20bottom%20or%20thighs"
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/supporting/2/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=tight%20hamstrings%20%28the%20muscles%20in%20the%20back%20of%20your%20thighs%29"
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/test/0/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=If%20you%20have%20symptoms%20of%20spondylolisthesis%2C%20the%20GP%20may%20examine%20your%20back."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/test/0/2",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=This%20is%20painful%20if%20you%20have,sciatica%20caused%20by%20spondylolisthesis."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/imaging/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=The%20GP%20may%20arrange%20an%20X%2Dray,spine%20has%20slipped%20forward."
+    },
+    {
+      "where": "detail/consideration/spondylolisthesis/imaging/2",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=You%20may%20have%20other%20scans%2C%20such,weakness%20in%20your%20legs."
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/name/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/supporting/0/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/supporting/1/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=In%20people%20with%20osteoporosis%2C%20minor%20trauma"
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/supporting/1/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=such%20as%20sitting%20forcefully%20on%20a,or%20a%20ground%2Dlevel%20fall"
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/supporting/1/3",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=can%20cause%20bones%20in%20the%20spine,in%20a%20compression%20fracture"
+    },
+    {
+      "where": "detail/consideration/vertebralFracture/imaging/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=They%20will%20show%20broken%20bones%2C%20aging%20changes%2C%20curves%2C%20or%20deformities."
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/0/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=neck%20pain%20or%20stiffness%20does%20not%20go%20away%20after%20a%20few%20weeks"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/1/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=painkillers%20like%20paracetamol%20or%20ibuprofen%20have%20not%20worked"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/2/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=you%20have%20other%20symptoms%2C%20like%20pins%20and%20needles%20or%20a%20cold%20arm"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/3/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=you%20have%20severe%20neck%20pain%20that,is%20getting%20worse%20quickly"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/3/2",
+      "source": "nhs-cervical-spondylosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=heaviness%20or%20weakness%20in%20your%20arms%20or%20legs"
+    },
+    {
+      "where": "detail/map/neck/seeDoctor/3/3",
+      "source": "nhs-cervical-spondylosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=pins%20and%20needles%20in%20an%20arm%2C,your%20neck%20or%20arm"
+    },
+    {
+      "where": "detail/zone/neckInterscapular/seeDoctor/0/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=pain%20between%20your%20shoulder%20blades"
+    },
+    {
+      "where": "detail/zone/neckInterscapular/notHere/0/1",
+      "source": "nhs-chest",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/chest-pain/#:~:text=you%20get%20pain%20that%20spreads%20to,jaw%2C%20stomach%20or%20back"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/1",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=Swollen%20glands%20are%20usually%20a%20sign%20the%20body%20is%20fighting%20an%20infection."
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/2",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=on%20each%20side%20of%20the%20neck"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/3",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=Swollen%20glands%20should%20go%20down%20within,depending%20on%20the%20cause."
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/4",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=they%27re%20getting%20bigger%20or%20they%27ve%20not%20gone%20down%20within%201%20week"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/5",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=they%20feel%20hard%20or%20do%20not%20move%20when%20you%20press%20them"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/0/6",
+      "source": "nhs-swollen-glands",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/swollen-glands/#:~:text=you%20have%20no%20other%20signs%20of%20illness%20or%20infection"
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/1/1",
+      "source": "nhs-goitre",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/goitre/#:~:text=A%20goitre%20is%20a%20lump%20or,by%20a%20swollen%20thyroid."
+    },
+    {
+      "where": "detail/zone/neckAnterolateral/notHere/1/2",
+      "source": "nhs-goitre",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/goitre/#:~:text=Goitres%20are%20not%20usually%20serious%20but%20should%20be%20checked%20by%20a%20GP."
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/name/1",
+      "source": "nhs-neck",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=The%20most%20common%20causes%20of%20neck%20pain%20are%3A"
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/supporting/0/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=the%20neck%20becoming%20locked%20in%20an%20awkward%20position%20while%20sleeping"
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/supporting/1/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=when%20sitting%20at%20a%20desk%20for%20a%20long%20time"
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/supporting/2/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=Most%20neck%20pain%20only%20lasts%20a%20few%20weeks."
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/against/0/1",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=you%20have%20other%20symptoms%2C%20like%20pins%20and%20needles%20or%20a%20cold%20arm"
+    },
+    {
+      "where": "detail/consideration/nonspecificNeckPain/against/0/2",
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=this%20could%20be%20something%20more%20serious"
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/name/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Cervical%20spondylosis%20is%20a%20common%20condition,in%20people%20over%2040."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/supporting/0/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Cervical%20spondylosis%20is%20a%20common%20condition,in%20people%20over%2040."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/supporting/1/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=neck%20and%20shoulder%20pain%20or%20stiffness%20that%20can%20come%20and%20go"
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/supporting/2/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=headaches%20that%20often%20start%20at%20the%20back%20of%20the%20neck"
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/test/0/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=A%20health%20professional%20will%20examine%20your,may%20have%20cervical%20spondylosis."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/test/0/2",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=They%20may%20also%20test%20your%20reflexes%20and%20watch%20you%20walk."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/imaging/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Depending%20on%20your%20symptoms%20you%20may,as%20X%2Drays%20or%20scans."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/imaging/2",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Cervical%20spondylosis%20is%20a%20normal%20part,not%20have%20any%20symptoms."
+    },
+    {
+      "where": "detail/consideration/cervicalSpondylosis/imaging/3",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/name/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=occurs%20when%20a%20nerve%20in%20the,from%20the%20spinal%20cord"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/0/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=In%20most%20cases%2C%20the%20pain%20of,by%20the%20damaged%20nerve."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/0/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=This%20pain%20is%20usually%20described%20as%20burning%20or%20sharp"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/1/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=in%20the%20fingers%20or%20hand%2C%20also%20known%20as%20paresthesia"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/2/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Weakness%20in%20the%20muscles%20of%20the%20arm%2C%20shoulder%2C%20or%20hand"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/2/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Loss%20of%20sensation%20or%20numbness"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/3/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=like%20extending%20or%20straining%20the%20neck%20or%20turning%20the%20head"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/3/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=may%20increase%20the%20pain"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/4/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Some%20patients%20report%20that%20pain%20decreases,top%20of%20their%20head"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/0/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=looking%20for%20muscle%20weakness%2C%20loss%20of,change%20in%20your%20reflexes"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/0/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Possibly%20ask%20you%20to%20perform%20certain,and%2For%20relieve%20your%20symptoms"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/1/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Together%2C%20these%20electrodiagnostic%20tests%20can%20help,on%20spinal%20nerve%20roots."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/1/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nerve%20roots%20can%20also%20be%20compressed,damaged%20for%20other%20reasons."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/test/1/3",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=These%20studies%20help%20distinguish%20between%20cervical%20radiculopathy%20and%20other%20common%20diseases."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/imaging/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=An%20MRI%20of%20the%20neck%20can,damage%20to%20soft%20tissues"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/imaging/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/name/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Cervical%20spondylotic%20myelopathy%20%28CSM%29%20is%20a,spinal%20cord%20becomes%20compressed"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/0/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=The%20condition%20commonly%20occurs%20in%20patients%20over%20the%20age%20of%2040"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/1/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Tingling%20or%20numbness%20in%20the%20arms%2C%20fingers%2C%20or%20hands."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/2/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=You%20may%20have%20trouble%20with%20tasks,clothes%2C%20or%20feeding%20yourself."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/3/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=You%20may%20have%20trouble%20walking%2C%20or%20you%20may%20fall%20down."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/supporting/3/2",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=With%20myelopathy%2C%20there%20is%20no%20sensation%20of%20spinning%2C%20or%20vertigo."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/against/0/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=new%20problems%20walking"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/against/0/2",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=loss%20of%20bladder%20or%20bowel%20control"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/against/0/3",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=sudden%20lack%20of%20co%2Dordination"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/against/0/4",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=These%20can%20be%20signs%20of%20a%20medical%20emergency."
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/test/0/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=including%20the%20presence%20of%20hyper%2Dreflexia%2C%20a,are%20exaggerated%20or%20overactive"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/test/0/2",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Numbness%20and%20weakness%20in%20the%20arms%2C%20hands%2C%20and%20fingers"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/test/0/3",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Trouble%20walking%2C%20loss%20of%20balance%2C%20or%20weakness%20in%20the%20legs"
+    },
+    {
+      "where": "detail/consideration/cervicalMyelopathy/imaging/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=An%20MRI%20scan%20can%20show%20spinal,damage%20to%20soft%20tissues"
+    },
+    {
+      "where": "detail/consideration/whiplash/name/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=Whiplash%20is%20a%20neck%20injury%20caused%20by%20sudden%20movement%20of%20the%20head."
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/0/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=Whiplash%20most%20often%20happens%20after%20a,a%20slip%20or%20fall."
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/1/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=neck%20stiffness%20and%20difficulty%20moving%20your%20head"
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/1/2",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=pain%20and%20muscle%20spasms%20in%20the%20shoulders%20and%20arms"
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/2/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=It%20can%20take%20several%20hours%20for,you%20injure%20your%20neck."
+    },
+    {
+      "where": "detail/consideration/whiplash/supporting/3/1",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=It%20usually%20gets%20better%20within%202,have%20symptoms%20for%20longer."
+    },
+    {
+      "where": "detail/consideration/whiplash/against/0/1",
+      "source": "nhs-whiplash",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=you%20have%20tingling%20or%20pins%20and,sides%20of%20your%20body"
+    },
+    {
+      "where": "detail/consideration/whiplash/against/0/2",
+      "source": "nhs-whiplash",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=you%20have%20problems%20with%20walking%20or%20sitting%20upright"
+    },
+    {
+      "where": "detail/consideration/whiplash/against/0/3",
+      "source": "nhs-whiplash",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=your%20hands%2C%20arms%20or%20legs%20feel%20weak"
+    },
+    {
+      "where": "detail/consideration/whiplash/against/0/4",
+      "source": "nhs-whiplash",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/whiplash/#:~:text=These%20symptoms%20could%20be%20caused%20by,your%20neck%20or%20back."
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/name/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=Tension%20headaches%20are%20very%20common%20and%20many%20people%20get%20them."
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/0/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=pain%20on%20both%20sides%20of%20your%20head%2C%20face%20or%20neck"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/1/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=feeling%20like%20something%20is%20pressing%20on,being%20tightened%20around%20it"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/2/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=Common%20causes%20of%20tension%20headaches%20include%3A"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/2/2",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=sleep%20problems"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/supporting/2/3",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=caffeine"
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/meaning/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Two%20wedge%2Dshaped%20pieces%20of%20fibrocartilage%20act,the%20femur%20and%20tibia."
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/meaning/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=The%20meniscus%20can%20tear%20from%20acute,that%20happen%20over%20time."
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/typical/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Stiffness%20and%20swelling"
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/typical/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Catching%20or%20locking%20of%20your%20knee"
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/typical/3",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=The%20sensation%20of%20your%20knee%20giving%20way"
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/typical/4",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Inability%20to%20move%20your%20knee%20through%20its%20full%20range%20of%20motion"
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/grade/0/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=The%20outer%20one%2Dthird%20of%20the%20meniscus%20has%20a%20rich%20blood%20supply."
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/grade/0/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=may%20heal%20on%20its%20own%20or%20can%20often%20be%20repaired%20with%20surgery"
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/grade/1/1",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=the%20inner%20two%2Dthirds%20of%20the%20meniscus%20lacks%20a%20significant%20blood%20supply"
+    },
+    {
+      "where": "detail/imaging/kMeniscusTear/grade/1/2",
+      "source": "aaos-meniscus",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=zone%20with%20limited%20blood%20flow%20cannot%20heal"
+    },
+    {
+      "where": "detail/imaging/kCollateral/meaning/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Collateral%20ligament%20injuries%20involve%20stretching%20or,sides%20of%20the%20knee."
+    },
+    {
+      "where": "detail/imaging/kCollateral/meaning/2",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20medial%20collateral%20ligament%20%28MCL%29%2C%20located%20on%20the%20inner%20side"
+    },
+    {
+      "where": "detail/imaging/kCollateral/meaning/3",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20lateral%20collateral%20ligament%20%28LCL%29%2C%20located%20on%20the%20outer%20side"
+    },
+    {
+      "where": "detail/imaging/kCollateral/grade/0/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20ligament%20is%20mildly%20damaged.%20It,the%20knee%20joint%20stable."
+    },
+    {
+      "where": "detail/imaging/kCollateral/grade/1/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=A%20Grade%202%20sprain%20stretches%20the,tear%20of%20the%20ligament."
+    },
+    {
+      "where": "detail/imaging/kCollateral/grade/2/1",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=This%20type%20of%20sprain%20is%20most,tear%20of%20the%20ligament."
+    },
+    {
+      "where": "detail/imaging/kCollateral/grade/2/2",
+      "source": "aaos-collateral",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20knee%20joint%20is%20unstable."
+    },
+    {
+      "where": "detail/imaging/kOsteoarthritis/meaning/1",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=X%2Drays%20of%20an%20arthritic%20knee%20may,of%20bone%20spurs%20%28osteophytes%29."
+    },
+    {
+      "where": "detail/imaging/kOsteoarthritis/meaning/2",
+      "source": "nice-ng226",
+      "support": "direct",
+      "result": "ok",
+      "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
+      "where": "detail/imaging/kOsteoarthritis/typical/1",
+      "source": "aaos-knee-arthritis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Osteoarthritis%20usually%20develops%20slowly%2C%20and%20the%20pain%20it%20causes%20worsens%20over%20time."
+    },
+    {
+      "where": "detail/imaging/kBakersCyst/meaning/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=A%20Baker%27s%20cyst%20%28popliteal%20cyst%29%20is,back%20of%20the%20knee."
+    },
+    {
+      "where": "detail/imaging/kBakersCyst/meaning/2",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=In%20adults%20they%20usually%20happen%20when,to%20the%20knee%20joint"
+    },
+    {
+      "where": "detail/imaging/kBakersCyst/typical/1",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=The%20main%20symptom%20of%20a%20Baker%27s,back%20of%20the%20knee."
+    },
+    {
+      "where": "detail/imaging/kBakersCyst/typical/2",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=knee%20or%20leg%20pain"
+    },
+    {
+      "where": "detail/imaging/kBakersCyst/typical/3",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=tightness%2C%20stiffness%20or%20aching%20in%20your%20knee"
+    },
+    {
+      "where": "detail/imaging/kBakersCyst/typical/4",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=difficulty%20bending%20your%20knee"
+    },
+    {
+      "where": "detail/imaging/kBakersCyst/typical/5",
+      "source": "nhs-bakers",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/bakers-cyst/#:~:text=Your%20symptoms%20may%20be%20worse%20after%20walking."
+    },
+    {
+      "where": "detail/imaging/kPatellarTendonTear/meaning/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20attaches%20the%20bottom,of%20the%20tibia%20%28shinbone%29."
+    },
+    {
+      "where": "detail/imaging/kPatellarTendonTear/grade/0/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Many%20tears%20do%20not%20completely%20disrupt%20the%20tendon."
+    },
+    {
+      "where": "detail/imaging/kPatellarTendonTear/grade/1/1",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=When%20the%20patellar%20tendon%20is%20completely,separated%20from%20the%20kneecap."
+    },
+    {
+      "where": "detail/imaging/kPatellarTendonTear/grade/1/2",
+      "source": "aaos-patellar",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Without%20this%20attachment%2C%20you%20cannot%20straighten%20your%20knee."
+    },
+    {
+      "where": "detail/imaging/kQuadTendonTear/meaning/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=It%20connects%20the%20quadriceps%20muscle%20to%20the%20top%20of%20the%20kneecap."
+    },
+    {
+      "where": "detail/imaging/kQuadTendonTear/grade/0/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Many%20tears%20do%20not%20completely%20disrupt%20the%20tendon."
+    },
+    {
+      "where": "detail/imaging/kQuadTendonTear/grade/1/1",
+      "source": "aaos-quad",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=A%20complete%20tear%20will%20split%20the,separate%20from%20the%20bone."
+    },
+    {
+      "where": "detail/imaging/kACL/meaning/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ACL%20runs%20diagonally%20in%20the,stability%20to%20the%20knee."
+    },
+    {
+      "where": "detail/imaging/kACL/typical/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20you%20injure%20your%20anterior%20cruciate,out%20from%20under%20you."
+    },
+    {
+      "where": "detail/imaging/kACL/typical/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Within%2024%20hours%2C%20your%20knee%20will%20swell."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/0/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Your%20doctor%20will%20use%20a%20magnetic,ligament%20damage%20there%20is."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/0/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ligament%20is%20mildly%20damaged.%20It,the%20knee%20joint%20stable."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/1/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=A%20Grade%202%20sprain%20stretches%20the,tear%20of%20the%20ligament."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/2/1",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=This%20type%20of%20sprain%20is%20most,tear%20of%20the%20ligament."
+    },
+    {
+      "where": "detail/imaging/kACL/grade/2/2",
+      "source": "aaos-acl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ligament%20has%20been%20torn%20in,knee%20joint%20is%20unstable."
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/meaning/1",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=A%20herniated%20disk%20happens%20when%20the,the%20tough%20outer%20ring."
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/meaning/2",
+      "source": "nhs-slipped-disc",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/slipped-disc/#:~:text=It%27s%20painful%20if%20it%20presses%20on%20nerves."
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/meaning/3",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=a%20herniation%20was%20defined%20as%20a,of%20the%20disc%20circumference"
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/asymptomatic/1",
+      "source": "nhs-slipped-disc",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/slipped-disc/#:~:text=Not%20all%20slipped%20discs%20cause%20symptoms."
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/asymptomatic/2",
+      "source": "nhs-slipped-disc",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/slipped-disc/#:~:text=Many%20people%20will%20never%20know%20they%20have%20slipped%20a%20disc."
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/asymptomatic/3",
+      "source": "pubmed-brinjikji-2015",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/25430861/#:~:text=Disk%20protrusion%20prevalence%20increased%20from%2029%25,80%20years%20of%20age."
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/typical/1",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=This%20is%20a%20sharp%2C%20often%20shooting,back%20of%20one%20leg."
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/typical/2",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Numbness%20or%20a%20tingling%20sensation%20in%20the%20leg%20and%2For%20foot."
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/typical/3",
+      "source": "aaos-hnp-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Weakness%20in%20the%20leg%20and%2For%20foot."
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/meaning/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Aging%20causes%20degenerative%20changes%20in%20the%20spine."
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/meaning/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=These%20changes%20can%20start%20in%20our%2030s"
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/meaning/3",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=In%20a%20disc%20bulge%2C%20there%20is,displacement%20of%20the%20disc"
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/meaning/4",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=disc%20bulges%20are%20caused%20by%20normal%20wear%20and%20tear%20to%20the%20disc"
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/1",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=disc%20bulges%20are%20caused%20by%20normal,who%20have%20no%20pain"
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/2",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=even%20though%20disc%20bulges%20show%20larger,compared%20to%20disc%20herniations"
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/3",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=By%20age%2050%2C%20up%20to%2095%25,some%20wear%20and%20tear"
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/4",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=These%20aging%2Drelated%20changes%20do%20not%20keep,and%20generally%20pain%2Dfree%20lives."
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/5",
+      "source": "pubmed-brinjikji-2015",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/25430861/#:~:text=The%20prevalence%20of%20disk%20degeneration%20in,96%25%20of%2080%2Dyear%2Dold%20individuals."
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/6",
+      "source": "pubmed-brinjikji-2015",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/25430861/#:~:text=Disk%20bulge%20prevalence%20increased%20from%2030%25,80%20years%20of%20age."
+    },
+    {
+      "where": "detail/imaging/lbAnnularTear/meaning/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Small%20tears%20to%20the%20outer%20part,sometimes%20occur%20with%20aging."
+    },
+    {
+      "where": "detail/imaging/lbAnnularTear/asymptomatic/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Some%20people%20with%20disk%20tears%20have%20no%20pain%20at%20all."
+    },
+    {
+      "where": "detail/imaging/lbAnnularTear/asymptomatic/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Others%20can%20have%20pain%20that%20lasts%20for%20weeks%2C%20months%2C%20or%20even%20longer."
+    },
+    {
+      "where": "detail/imaging/lbAnnularTear/asymptomatic/3",
+      "source": "pubmed-brinjikji-2015",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/25430861/#:~:text=The%20prevalence%20of%20annular%20fissure%20increased,80%20years%20of%20age."
+    },
+    {
+      "where": "detail/imaging/lbFacetArthritis/meaning/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=With%20age%2C%20intervertebral%20disks%20begin%20to%20wear%20away%20and%20shrink."
+    },
+    {
+      "where": "detail/imaging/lbFacetArthritis/meaning/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=the%20small%20joints%20located%20between%20each,back%20of%20the%20spine"
+    },
+    {
+      "where": "detail/imaging/lbFacetArthritis/meaning/3",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=to%20rub%20against%20one%20another.%20Pain%20and%20stiffness%20result."
+    },
+    {
+      "where": "detail/imaging/lbStenosis/meaning/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=This%20wear%20and%20tear%20can%20make,the%20spinal%20canal%20smaller."
+    },
+    {
+      "where": "detail/imaging/lbStenosis/meaning/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=when%20it%20gets%20too%20tight%2C%20these%20nerves%20can%20be%20squeezed"
+    },
+    {
+      "where": "detail/imaging/lbStenosis/typical/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=People%20with%20spinal%20stenosis%20often%20feel,forward%20or%20sit%20down."
+    },
+    {
+      "where": "detail/imaging/lbStenosis/typical/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Standing%20up%20straight%20or%20walking%20usually%20make%20the%20pain%20worse."
+    },
+    {
+      "where": "detail/imaging/lbStenosis/typical/3",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Numbness%20or%20tingling%20in%20buttocks%20or%20legs."
+    },
+    {
+      "where": "detail/imaging/lbSpondylolisthesis/meaning/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=Spondylolisthesis%20is%20where%201%20of%20the,a%20vertebra%2C%20slips%20forward."
+    },
+    {
+      "where": "detail/imaging/lbSpondylolisthesis/asymptomatic/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=Spondylolisthesis%20does%20not%20always%20cause%20symptoms."
+    },
+    {
+      "where": "detail/imaging/lbSpondylolisthesis/typical/1",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=pain%20in%20your%20lower%20back%2C%20often,sitting%20or%20bending%20forward"
+    },
+    {
+      "where": "detail/imaging/lbSpondylolisthesis/typical/2",
+      "source": "nhs-spondylolisthesis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/spondylolisthesis/#:~:text=pain%20spreading%20to%20your%20bottom%20or%20thighs"
+    },
+    {
+      "where": "detail/imaging/lbCompressionFracture/meaning/1",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
+    },
+    {
+      "where": "detail/imaging/lbCompressionFracture/meaning/2",
+      "source": "aaos-low-back",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=In%20people%20with%20osteoporosis%2C%20minor%20trauma"
+    },
+    {
+      "where": "detail/imaging/lbCaudaCompression/meaning/1",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=This%20rare%20condition%20is%20considered%20a%20medical%20emergency%20that%20requires%20prompt%20treatment."
+    },
+    {
+      "where": "detail/imaging/lbCaudaCompression/meaning/2",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=If%20the%20compression%20of%20the%20nerves,bowel%20and%2For%20bladder%20function."
+    },
+    {
+      "where": "detail/imaging/lbCaudaCompression/meaning/3",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=You%20may%20also%20lose%20strength%20in,be%20able%20to%20walk."
+    },
+    {
+      "where": "detail/imaging/lbCaudaCompression/meaning/4",
+      "source": "aaos-lumbar-stenosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=If%20these%20symptoms%20occur%2C%20you%20may%20need%20emergency%20surgery."
+    },
+    {
+      "where": "detail/imaging/nDegeneration/meaning/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=As%20the%20disks%20in%20the%20spine,and%20begin%20to%20bulge."
+    },
+    {
+      "where": "detail/imaging/nDegeneration/meaning/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Degenerative%20changes%20in%20the%20disks%20are%20often%20called%20arthritis%20or%20spondylosis."
+    },
+    {
+      "where": "detail/imaging/nDegeneration/meaning/3",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Cervical%20spondylosis%20is%20a%20normal%20part,not%20have%20any%20symptoms."
+    },
+    {
+      "where": "detail/imaging/nDegeneration/asymptomatic/1",
+      "source": "nhs-cervical-spondylosis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/cervical-spondylosis/#:~:text=Cervical%20spondylosis%20is%20a%20normal%20part,not%20have%20any%20symptoms."
+    },
+    {
+      "where": "detail/imaging/nDegeneration/asymptomatic/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+    },
+    {
+      "where": "detail/imaging/nDiscHerniation/meaning/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=When%20the%20herniated%20disk%20bulges%20out,area%20the%20nerve%20supplies."
+    },
+    {
+      "where": "detail/imaging/nDiscHerniation/asymptomatic/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+    },
+    {
+      "where": "detail/imaging/nDiscHerniation/typical/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=In%20most%20cases%2C%20the%20pain%20of,by%20the%20damaged%20nerve."
+    },
+    {
+      "where": "detail/imaging/nDiscHerniation/typical/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=in%20the%20fingers%20or%20hand%2C%20also%20known%20as%20paresthesia"
+    },
+    {
+      "where": "detail/imaging/nForaminalStenosis/meaning/1",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nerve%20roots%20branch%20out%20from%20the,of%20the%20spinal%20vertebrae."
+    },
+    {
+      "where": "detail/imaging/nForaminalStenosis/meaning/2",
+      "source": "aaos-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=It%20can%20also%20reveal%20whether%20there,damage%20to%20the%20disks."
+    },
+    {
+      "where": "detail/imaging/nCordCompression/meaning/1",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Cervical%20spondylotic%20myelopathy%20%28CSM%29%20is%20a,spinal%20cord%20becomes%20compressed"
+    },
+    {
+      "where": "detail/imaging/nCordCompression/meaning/2",
+      "source": "aaos-cervical-myelopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=An%20MRI%20scan%20can%20show%20spinal%20cord%20compression"
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/against/0/1",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=Taking%20painkillers%20for%20headaches%20too%20often,can%20also%20cause%20headaches."
+    },
+    {
+      "where": "detail/consideration/tensionHeadache/against/0/2",
+      "source": "nhs-tth",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=These%20are%20known%20as%20overuse%20or%20rebound%20headaches."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/name/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Facet%20arthropathy%20is%20arthritis%20in%20the%20small%20joints%20of%20your%20spine."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/0/1",
+      "source": "cc-facet-arthropathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Pain%20near%20your%20spine%20is%20the%20main%20symptom."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/0/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=It%20usually%20affects%20the%20area%20around,spread%20to%20nearby%20areas."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/1/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Aching%20or%20sharp%20pain"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/1/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Pain%20that%20gets%20worse%20with%20extension%20and%20rotation"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/2/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=It%20can%20lead%20to%20back%20or%20neck%20pain%2C%20stiffness%20and%20limited%20movement."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/2/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Tenderness%20when%20pressed"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/3/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=The%20most%20common%20reasons%20for%20this,overuse%20Overweight%20or%20obesity"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/3/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Repetitive%20extension%2Ftwisting%20or%20poor%20lifting%20habits"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/against/0/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=In%20rare%20cases%2C%20it%20may%20also,or%20cauda%20equina%20syndrome"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/against/0/2",
+      "source": "cc-facet-arthropathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Symptoms%20of%20these%20conditions%20can%20include,bowel%20and%20bladder%20control."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/test/0/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=They%E2%80%99ll%20ask%20about%20your%20symptoms%20and%20medical%20history."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/test/0/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=they%E2%80%99ll%20press%20gently%20on%20your%20spine%20to%20find%20the%20source%20of%20pain"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/test/1/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=your%20provider%20may%20inject%20a%20numbing,supply%20the%20affected%20joint"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/test/1/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=If%20your%20pain%20improves%20while%20the,arthropathy%20is%20the%20cause."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/imaging/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=To%20see%20the%20joints%20more%20clearly%2C,CT%20scan%20or%20MRI."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/imaging/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Different%20providers%20use%20different%20grading%20systems."
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/1",
+      "source": "pmc-neupsig-2023",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Noxious%20stimulation%20of%20nerve%20endings%20in,ligaments%2C%20fascia%2C%20and%20bones"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/2",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Dull%2C%20aching%2C%20gnawing%2C%20and%20pressure"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/3",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Wide%20area%2C%20difficult%20to%20localise%2C%20and%20nondermatomal."
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/4",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Can%20be%20gluteal%20area%2C%20thigh%2C%20occasionally,rarely%20in%20the%20foot"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/5",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Lancinating%2C%20shocking%2C%20electric%2C%20burning%2C%20sharp"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/6",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Pain%20radiating%20into%20the%20leg%2C%20in,necessarily%20identical%20to%20dermatomes."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/5/1",
+      "source": "msd-nerve-root",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/nerve-root-disorders#:~:text=Pain%2C%20paresthesias%2C%20and%20numbness%20in%20the,to%20the%20middle%20finger"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/5/2",
+      "source": "aapmr-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://now.aapmr.org/cervical-radiculopathy/#:~:text=pain%20in%20the%20medial%20scapular%20border%20and%20lateral%20upper%20arm"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/5/3",
+      "source": "aapmr-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://now.aapmr.org/cervical-radiculopathy/#:~:text=pain%20referral%20patterns%20are%20highly%20variable%20from%20person%20to%20person"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/name/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=A%20cervicogenic%20headache%20is%20head%20pain,cervical%20spine%20%28neck%29%20issue."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/0/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=One%2Dsided%20head%20pain."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/0/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=It%20may%20start%20at%20the%20bottom,front%2C%20behind%20your%20eyes."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/1/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Limited%20movement%20or%20range%20of%20motion%20in%20your%20neck."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/1/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Your%20headache%20may%20get%20worse%20with%20neck%20movement."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/2/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=You%20may%20or%20may%20not%20have,time%20as%20head%20pain."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/3/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Common%20conditions%20potentially%20associated%20with%20cervicogenic%20headaches%20include"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/against/0/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=symptoms%20can%20easily%20be%20mistaken%20for,tension%20headaches%20or%20migraines"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/against/1/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Some%20causes%20of%20a%20cervicogenic%20headache%20are%20serious."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/against/1/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=They%20may%20happen%20after%20an%20injury%2C,bone%20in%20your%20neck"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/against/1/3",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Let%20your%20provider%20know%20right%20away,part%20of%20your%20body."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/test/0/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=the%20scan%20only%20looks%20at%20structure,and%20range%20of%20movement"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/test/0/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Your%20provider%20will%20assess%20these%20factors%20by%20a%20manual%20%28hands%2Don%29%20examination."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/imaging/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Your%20provider%20will%20offer%20tests%20to%20rule%20out%20conditions%20with%20similar%20symptoms."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/imaging/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=an%20unremarkable%20scan%20doesn%E2%80%99t%20always%20rule,contribution%20to%20your%20headache"
+    },
+    {
+      "where": "detail/imaging/kPCL/meaning/1",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=The%20posterior%20cruciate%20ligament%20keeps%20the%20shinbone%20from%20moving%20backward%20too%20far."
+    },
+    {
+      "where": "detail/imaging/kPCL/meaning/2",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=It%20is%20stronger%20than%20the%20anterior,injured%20far%20less%20often."
+    },
+    {
+      "where": "detail/imaging/kPCL/typical/1",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=Pain%20with%20swelling%20that%20occurs%20steadily%20and%20quickly%20after%20the%20injury"
+    },
+    {
+      "where": "detail/imaging/kPCL/typical/2",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=Swelling%20that%20makes%20the%20knee%20stiff%20and%20may%20cause%20a%20limp"
+    },
+    {
+      "where": "detail/imaging/kPCL/typical/3",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=Difficulty%20walking"
+    },
+    {
+      "where": "detail/imaging/kPCL/typical/4",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=The%20knee%20feels%20unstable"
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/meaning/1",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=Bone%20marrow%20edema%20%28BME%29%20happens%20when,your%20bones%20%28bone%20marrow%29."
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/meaning/2",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=Certain%20health%20conditions%2C%20such%20as%20osteoarthritis%20or%20osteoporosis."
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/meaning/3",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=Underlying%20health%20conditions%2C%20injury%20or%20infection%20cause%20it."
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/asymptomatic/1",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=Bone%20marrow%20edema%20is%20one%20of,MRI%20investigating%20another%20condition."
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/asymptomatic/2",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=This%20type%20can%20be%20symptomatic%20or%20asymptomatic"
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/typical/1",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=BME%20may%20be%20very%20painful%2C%20but%20it%20usually%20goes%20away%20over%20time."
+    },
+    {
+      "where": "detail/imaging/lbSchmorl/meaning/1",
+      "source": "pubmed-walters-1991",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/1754491/#:~:text=The%20intraspongious%20herniation%20of%20intervertebral%20disk,of%20a%20vertebral%20body"
+    },
+    {
+      "where": "detail/imaging/lbSchmorl/meaning/2",
+      "source": "pubmed-walters-1991",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/1754491/#:~:text=Any%20process%20which%20weakens%20the%20cartilaginous,development%20of%20Schmorl%E2%80%99s%20nodes."
+    },
+    {
+      "where": "detail/imaging/nStraightening/meaning/1",
+      "source": "pubmed-lippa-2017",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28250631/#:~:text=loss%20of%20cervical%20lordosis%20either%20under,curvature%20into%20a%20kyphosis"
+    },
+    {
+      "where": "detail/imaging/nStraightening/meaning/2",
+      "source": "pubmed-lippa-2017",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28250631/#:~:text=we%20are%20still%20far%20from%20making%20any%20definite%20statements"
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/grade/0/1",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=In%20a%20protrusion%20the%20herniated%20disc,to%20the%20disc%20space"
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/grade/1/1",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=In%20an%20extrusion%20a%20large%20amount,by%20a%20thin%20stalk"
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/grade/1/2",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=Importantly%2C%20these%20are%20descriptions%20of%20disc%2Dshape,pain%20or%20severity%20levels."
+    },
+    {
+      "where": "detail/imaging/lbModic/meaning/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=Degenerative%20vertebral%20endplate%20and%20subchondral%20bone,noted%20on%20MR%20imaging"
+    },
+    {
+      "where": "detail/imaging/lbModic/meaning/2",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=These%20changes%20are%20closely%20related%20to,prevalence%20increases%20with%20age."
+    },
+    {
+      "where": "detail/imaging/lbModic/asymptomatic/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=Modic%20changes%20are%20uncommon%20in%20asymptomatic%20individuals%20without%20DDD."
+    },
+    {
+      "where": "detail/imaging/lbModic/asymptomatic/2",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=their%20relation%20to%20segmental%20instability%20of,back%20pain%20remain%20unclear"
+    },
+    {
+      "where": "detail/imaging/lbModic/asymptomatic/3",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=the%20significance%20of%20Modic%20vertebral%20endplate,a%20matter%20of%20debate"
+    },
+    {
+      "where": "detail/imaging/lbModic/grade/0/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=were%20shown%20to%20represent%20bone%20marrow%20edema%20and%20inflammation"
+    },
+    {
+      "where": "detail/imaging/lbModic/grade/1/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=were%20associated%20with%20conversion%20of%20normal,result%20of%20marrow%20ischemia"
+    },
+    {
+      "where": "detail/imaging/lbModic/grade/2/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=were%20thought%20to%20represent%20subchondral%20bone%20sclerosis"
+    },
+    {
+      "where": "detail/imaging/lbModic/grade/3/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=Mixed%2Dtype%201%2F2%20and%202%2F3%20Modic%20changes,one%20type%20to%20another"
+    }
+  ]
+}

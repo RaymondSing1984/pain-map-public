@@ -1,14 +1,15 @@
 # “我的康复”（Rehab Journal）设计文档
 
-> 日期：2026-10-20 · 状态：草案，待产品方拍板 · 范围：在现有 Pain Map 仓库内新增患者自用的康复档案 / 执行 / 追踪 / 复诊交接模块。
+> 日期：2026-10-20（同日修订）· 状态：试用版范围已定，待实施 · 范围：在现有 Pain Map 仓库内新增患者自用的康复档案 / 执行 / 追踪 / 复诊交接模块。
 > 本文只做设计，不改代码。所有文献只列出本次通过 Crossref 查到标题、期刊、年份的条目；查不到或没核对的一律写“待核实”。法规名称凡是没有逐条核对原文的，也写“待核实 / 待法务”。
 
-> **2026-10-20 产品方拍板（试用阶段）**：D1、D2、D5、D8 暂不考虑；先在身边朋友和家人范围内试用，不公开发布。
+> **2026-10-20 产品方拍板（试用阶段）**：**采纳 D1**（MVP = 医嘱本 + 今日 + 交接单，不做模板）；**D2、D5、D8 暂缓**；先在身边朋友和家人范围内试用，不公开发布。
 > 对本文的影响：
-> - 范围收窄到第 1–2 阶段（医嘱本 / 今日 / 交接单 / 备份）；方案模板（第 3 阶段）不在试用范围内，D5 的审定门槛随之不触发。
-> - 不做域名锁定与法务评估（D2、D8），因此**试用用户须被明确告知：数据只存在本机，换地址或清缓存会丢失，请定期导出备份**；试用期间部署地址一旦确定也尽量不要变。
-> - 不公开发布，不做应用商店或搜索推广；免责声明与红旗停止条件照常保留（成本低，且试用对象是真实患者）。
-> - 试用要观察的问题：录入是否太烦、交接单是否真被医生看、每周导出是否有人做、冲突“待澄清”是否看得懂。试用结论再决定是否解锁 D1/D2/D5/D8。
+> - 实施范围以**第 10 节“试用版实施范围”**为准，它是第 7 节阶段 1–2 的裁剪版；方案模板（第 3 阶段）不在试用范围内，D5 的审定门槛随之不触发。
+> - 不做域名锁定与法务评估（D2、D8），因此**试用用户须被明确告知：数据只存在本机，换地址或清缓存会丢失，地址以后也可能更换，请定期导出备份**；试用期间部署地址一旦确定尽量不要变。
+> - 不公开发布，不做应用商店或搜索推广；免责声明、红旗停止条件、每周复查照常保留（成本低，且试用对象是真实患者）。
+> - **录入与交接单不强求**：不催促每天记录、不要求生成或出示交接单；试用观察全部靠用户自愿（见 10.3）。
+> - 试用要观察的问题：录入是否太烦、交接单是否真被医生看、有没有人定期导出、冲突“待澄清”是否看得懂。试用结论再决定是否解锁 D2/D5/D8 和第 3 阶段。
 
 ---
 
@@ -26,7 +27,7 @@
 | 4 | 复用红旗系统作为“练习中停止/就医条件” | 同意复用数据（`RED_FLAG_MAP`、`FLAG_SHORT`、分级），但**不能复用 `flagState.ts` 的状态机**（它是为一次性分诊设计的）；康复期需要的是“练习中停止条件 + 每周复查 + 触发即暂停方案”三件事 | 见第 5 节 |
 | 5 | 本地 IndexedDB + 导出/导入即可解决数据持久 | **本地存储是本方案最大的工程风险**，必须在上线前决定稳定域名，并把“定期导出”做成主流程而不是设置项 | 数据与 origin 绑定：换部署地址 = 用户全部数据“消失”；iOS Safari 对网站存储有清除策略、主屏幕 PWA 与 Safari 存储不互通（均待真机核实）；GitHub Pages 的 `<user>.github.io` 下所有项目同 origin，彼此可读 IndexedDB |
 | 6 | 产品定位不变 | **定位实质上改变了**：`HANDOFF.md:13` 写明“产品定位：健康科普资料库，不是个人康复方案”。新模块会保存“个人化方案”，合规论证需要重写（见第 5.5 节） | 原有免责声明的论证基础是“不个体化”；新模块恰恰是个体化记录，只是方案来源是医生 |
-| 7 | 动作库 `exercises.ts` 作为单一事实来源 | 同意，但要补两件事：① **练习 ID 冻结**（ID 成为用户数据中的外键，永远不能改名或删除，需加测试）；② 目前 55 个练习只有 7 个带 `sources`，**模板只能引用已有来源并已过审核的练习** | 见第 2、6 节 |
+| 7 | 动作库 `exercises.ts` 作为单一事实来源 | 同意，但要补两件事：① **练习 ID 冻结**（ID 成为用户数据中的外键，永远不能改名或删除，需加测试）；② 当前 48 个活跃练习均有独立逐条证据（另有 7 个暂停 ID 仅兼容旧记录），**模板只能引用已有来源并已过审核的练习** | 见第 2、6 节 |
 
 ### 五句话
 
@@ -58,8 +59,8 @@
 | **录入负担** | 康复期每天记录很容易放弃 | 日常记录 ≤ 3 次点击（完成情况一键 + 疼痛滑杆 + 可选备注）；就诊记录只在就诊后做一次，允许“稍后补全” |
 | **依从性** | 康复依从性本身就低；App 无后端，无法推送提醒 | 不承诺“提高依从性”；提供 .ics 日历提醒导出（由系统日历提醒）、“今日”页一屏完成、断档后不惩罚（不显示连续打卡天数清零） |
 | **交接单不被医生信任** | 医生对患者自制资料普遍警惕 | 一页 A4、只放事实、标明数据来源和缺失、不放 App 自己的结论；附录给原始记录 |
-| **内容证据链弱** | 审计结论：200 条候选记录中“医学内容批准数为 0”（`audits/2026-10-19-round2/validation.json` 中 `clinical_approved: 0`）；55 个练习只有 7 个有 `sources` | MVP 不依赖新医学内容；模板阶段只引用有来源、过审的练习 |
-| **审计材料来源** | `audits/2026-10-19-round2/results.json` 中书籍来源标题含 “z-library” 字样 | 若产品将来商业化或对外宣称“经教材核对”，需改用合法取得的版本重新核对；建议法务评估（本条为观察，不作结论） |
+| **内容证据链弱** | 审计结论：200 条候选记录中“医学内容批准数为 0”（原 `audits/2026-10-19-round2/validation.json` 中 `clinical_approved: 0`，该记录已于 2026-10-21 删除）；2026-10-21 起练习均有逐条网页出处，但仍未经临床审阅 | MVP 不依赖新医学内容；模板阶段只引用有来源、过审的练习 |
+| **审计材料来源** | 原 10-19 书籍初筛使用的书籍来源标题含 “z-library” 字样 | 2026-10-21 已删除全部 NotebookLM 书籍来源及该初筛记录，产品只引用可直接打开的网页 |
 
 ### 1.3 有没有更好的切入点
 
@@ -84,8 +85,8 @@ B 的关键是：动作从现有库中选（复用图示和三语步骤），剂
 
 ### 2.1 现状要点（与文档不一致处）
 
-- 实际数据量（本次用 vite-node 统计）：练习 **55**（`exercises.ts` 48 + `exercisesSupplement.ts` 7，后者在 `exercises.ts:14` 合并），其中 53 个有 `pose`、**仅 7 个有 `sources`**；红旗 **58** 条（emergency 31 / sameDay 16 / urgent 11），全局 **18** 条（`redFlags.ts:535-555`）；肌肉 34；区域 29。
-- `README.md:12-13` 写 55 条红旗 / 48 个练习，`HANDOFF.md:97` 写 57 条（16 全局 + 41 区域）——**都已过时**，建议另行修正（本次不改）。
+- 当前数据（2026-10-21）：48 个活跃练习、7 个暂停 ID、59 条红旗、34 块肌肉、29 个区域；动作、剂量、注意事项分别在 exerciseEvidence.ts 标注。医学批准数仍为 0。
+- README 数量已同步；最新修订与验证见 [医疗正文修订](../audits/medical-content-revision-2026-10-21.md)。
 - `.github/workflows/deploy.yml:7` 只在 `main` 分支触发，而当前仓库分支是 `master`——请确认实际部署方式（待确认，可能远端另有 main）。
 
 ### 2.2 可直接复用
@@ -237,6 +238,23 @@ export interface Visit extends Base {
   attachmentIds?: Uuid[];
   /** “就诊后 24 小时内补全”的草稿状态，降低当场录入压力 */
   draft: boolean;
+  /** 新就诊逐条确认时，对之前仍有效的处方 / 限制的处理（见 5.2） */
+  reviewOfPrevious?: PreviousItemReview[];
+  /** 试用观察（可选，可跳过，不追问）：上次的交接单是否给这位医生看了 */
+  handoffShown?: 'shown' | 'notShown' | 'notBrought' | 'noHandoff';
+}
+
+/** 新就诊时对旧指示的逐条处理 */
+export interface PreviousItemReview {
+  kind: 'prescription' | 'restriction';
+  visitId: Uuid;                     // 旧指示所在的就诊
+  itemId: Uuid;                      // Prescription.id 或 Restriction.id
+  /**
+   * keep：医生说继续；modify：医生改了（新条目写在本次就诊里，旧条目标 superseded）；
+   * stop：医生说停；notMentioned：这次医生没提到（最常见于换医生）——旧条目保持有效，
+   * 自动生成一条复诊问题“X 医生开的 Y 还要继续吗”，不当作冲突
+   */
+  decision: 'keep' | 'modify' | 'stop' | 'notMentioned';
 }
 
 /** 医生给的限制。MVP 只有自由文本 + 可选的期限；第 3 阶段再加结构化标签 */
@@ -245,9 +263,19 @@ export interface Restriction {
   text: UserText;
   /** 第 3 阶段：经审核的结构化标签，用于对动作做冲突提示 */
   tags?: RestrictionTag[];
+  /** 'nextVisit'：下一次记录的就诊对它作出 keep 以外的处理（或 notMentioned 后用户手动解除）时失效 */
   until?: LocalDate | 'nextVisit' | 'indefinite';
+  /** 与处方相同的生命周期，避免旧限制永远置顶 */
+  status: ItemStatus;
   provenance: 'patientTranscribed';
 }
+
+/** 处方 / 限制的生命周期：区分“被新指示取代”与“医生让停、没有替代” */
+export type ItemStatus =
+  | { kind: 'active' }
+  | { kind: 'stopped'; byVisitId: Uuid; at: LocalDate }
+  | { kind: 'superseded'; byVisitId: Uuid; byItemId: Uuid; at: LocalDate }
+  | { kind: 'expired'; at: LocalDate };
 export type RestrictionTag = 'noWeightBearing' | 'partialWeightBearing' | 'noDeepKneeFlexion' | 'noLumbarFlexionUnderLoad' | 'noRunningJumping';
 
 /** 医生开的一项练习。剂量结构化，医生原话另存 */
@@ -260,10 +288,21 @@ export interface Prescription {
   doctorWords?: UserText;           // 医生原话（可选）
   side?: 'left' | 'right' | 'both';
   provenance: 'patientTranscribed' | 'templateDefault';
-  /** 由哪条后来的指示取代；被取代后不再出现在“今日” */
-  supersededBy?: { visitId: Uuid; prescriptionId?: Uuid };
-  /** 冲突待澄清：见 5.2 */
-  conflict?: { withVisitId: Uuid; withPrescriptionId?: Uuid; resolution?: ConflictResolution };
+  /** 只有 active 出现在“今日”；stopped / superseded 在时间线上灰显 */
+  status: ItemStatus;
+}
+
+/**
+ * 冲突单独成表（store `conflicts`），而不是挂在其中一条处方上：
+ * 冲突是两条指示之间的关系，挂在一侧会导致另一侧看不到、合并时也容易丢
+ */
+export interface Conflict extends Base {
+  conditionId: Uuid;
+  a: { visitId: Uuid; itemId: Uuid; kind: 'prescription' | 'restriction' };
+  b: { visitId: Uuid; itemId: Uuid; kind: 'prescription' | 'restriction' };
+  /** 用户为什么认为冲突（自由文本，可空） */
+  note?: UserText;
+  resolution?: ConflictResolution;
 }
 
 export interface StructuredDose {
@@ -279,7 +318,7 @@ export interface StructuredDose {
 }
 
 export interface ConflictResolution {
-  chosen: 'this' | 'other' | 'pauseBoth';
+  chosen: 'a' | 'b' | 'pauseBoth';
   /** 用户自己写的理由，例如“已电话问过 B 医生” */
   note?: UserText;
   decidedAt: ISODateTime;
@@ -356,6 +395,11 @@ export interface DailyLog extends Base {
   nextDayResponse?: 'better' | 'same' | 'worse';
   items: {
     prescriptionId: Uuid;
+    /**
+     * 医生剂量为“每天 N 次”时记录完成了几次（默认一键 = 1 次，可再点加一）；
+     * status 由 timesDone 与 timesPerDay 推导：≥N → done，>0 → partial
+     */
+    timesDone?: number;
     status: 'done' | 'partial' | 'skipped';
     /** 不适：一键标记，可选部位与说明 */
     discomfort?: { level: 'mild' | 'stopped'; note?: UserText };
@@ -385,7 +429,7 @@ export interface WeeklyRecheck extends Base {
 export interface Question extends Base {
   conditionId?: Uuid;
   text: UserText;
-  origin: 'user' | 'conflict' | 'stopEvent' | 'progression';
+  origin: 'user' | 'conflict' | 'notMentioned' | 'stopEvent' | 'progression';
   answered?: { visitId: Uuid; answer?: UserText };
 }
 
@@ -399,7 +443,8 @@ export interface HandoffSummary {
     condition: Condition;
     visitsTimeline: Visit[];                     // 按日期排序
     activePrescriptions: Prescription[];
-    pendingConflicts: Prescription[];
+    activeRestrictions: Restriction[];
+    pendingConflicts: Conflict[];
     adherence: { weekStart: LocalDate; planned: number; done: number; partial: number }[];
     pain: { weekStart: LocalDate; min?: number; max?: number; mean?: number; n: number }[];
     discomfortByExercise: { exerciseId: string; count: number; stoppedCount: number }[];
@@ -414,7 +459,7 @@ export interface HandoffSummary {
 
 ### 3.1 存储（IndexedDB）
 
-- 数据库名 `painmap-journal|<scope>`；object stores：`profile`、`conditions`、`visits`、`enrollments`、`dailyLogs`（索引 `[conditionId, date]`）、`functionChecks`、`rechecks`、`questions`、`attachments`（Blob）、`meta`（schemaVersion、上次导出时间）。
+- 数据库名 `painmap-journal|<scope>`；object stores：`profile`、`conditions`、`visits`、`enrollments`、`dailyLogs`（索引 `[conditionId, date]`）、`conflicts`、`functionChecks`、`rechecks`、`questions`、`attachments`（Blob）、`meta`（schemaVersion、上次导出时间）。
 - 依赖：建议不引入 ORM；可考虑极小的 `idb` 包装（决策点 D7），或自写约 100 行的 Promise 封装。
 - 启动时调用 `navigator.storage.persist()`，结果存入 `meta`；`navigator.storage.estimate()` 显示用量（附件会占空间）。
 
@@ -438,7 +483,7 @@ export interface JournalExport {
   contentRefs: { exerciseIds: string[]; redFlagIds: string[]; templates: { id: string; version: number }[] };
   data: {
     profile?: Profile; conditions: Condition[]; visits: Visit[]; enrollments: ProgramEnrollment[];
-    dailyLogs: DailyLog[]; functionChecks: FunctionCheck[]; rechecks: WeeklyRecheck[]; questions: Question[];
+    dailyLogs: DailyLog[]; conflicts: Conflict[]; functionChecks: FunctionCheck[]; rechecks: WeeklyRecheck[]; questions: Question[];
   };
   /** 附件单独打包（决策点 D3）：MVP 不随 JSON 导出，或以 base64 内嵌并提示文件变大 */
   attachments?: { id: Uuid; mime: string; base64: string }[];
@@ -466,7 +511,7 @@ export interface JournalExport {
 | 场景 | 对策 |
 |---|---|
 | 部署地址变化（换域名 / 换路径 / 从 github.io 迁到自有域名） | **上线前锁定一个长期 origin**（决策点 D2）；如必须迁移，旧站点保留一个“导出数据”页面至少 6 个月 |
-| `<user>.github.io` 下多个项目同 origin | 用独立域名或独立子域；否则同 origin 的其他页面可读写本库 |
+| `<user>.github.io` 下多个项目同 origin | 用独立域名或独立子域；否则同 origin 的其他页面可读写本库。**试用期（D2 暂缓）**：部署在 `raymondsing1984.github.io/pain-map/` 时，该账号下不要再开其他 Pages 项目；将来迁到独立域名时，试用者需“旧地址导出 → 新地址导入”，所以导出导入必须从第一天起可靠 |
 | 浏览器清除存储 / iOS 对网站存储的清除策略（待真机核实） | `storage.persist()`；首页常驻“上次备份：N 天前”；超过 7 天提示导出；建议 iOS 用户添加到主屏幕 |
 | iOS 主屏幕 PWA 与 Safari 存储不互通（待真机核实） | 首次进入康复模块时检测 `display-mode: standalone`，提示“请固定在一个入口使用；换入口前先导出” |
 | 隐私 / 无痕模式 | 检测存储失败时明确告知“本模式下数据不会保存” |
@@ -499,7 +544,7 @@ export interface JournalExport {
 ### 4.2 关键屏幕（文字线框）
 
 **① 首次进入康复模块：同意页**（持久同意，带版本号）
-- 三段话：这是什么（你的康复记录本）、不是什么（不制定、不修改治疗方案；医生意见优先）、数据在哪里（只存在这台设备的这个浏览器，丢了找不回，请定期备份）。
+- 三段话：这是什么（你的康复记录本）、不是什么（不制定、不修改治疗方案；医生意见优先）、数据在哪里（只存在这台设备的这个浏览器，丢了找不回，请定期备份；试用期网址以后可能更换，换网址时需要先导出再导入）。
 - 一个勾选“我明白数据只在本机，需要自己备份” + 按钮“开始”。
 
 **② 新建档案（向导，3 步，每步可跳过）**
@@ -524,7 +569,8 @@ export interface JournalExport {
 
 **④ 档案**
 - 问题列表 → 详情：就诊时间线（纵向，每次就诊一张卡：医生、诊断原话、限制、处方、下次复诊）；被取代的处方灰显并标“已由 X 日指示取代”；冲突项用红色连线标出两条指示。
-- “记录一次新就诊”：先问“这次医生对之前的练习有调整吗？保持 / 修改 / 停止”逐条过一遍，避免新旧处方并存不明。
+- “记录一次新就诊”：把之前仍有效的**处方和限制**逐条过一遍——“继续 / 改了 / 停了 / 这次医生没提到”（`PreviousItemReview`），避免新旧指示并存不明。“没提到”是换医生时最常见的情况：旧条目保持有效，并自动生成一条复诊问题，不强迫用户猜。这一步可整体跳过（存为草稿，稍后补），不强求。
+- 同一页末尾一个可选问题：“上次的交接单给这位医生看了吗？看了 / 没看 / 没带 / 没有交接单”，可跳过，不追问（`Visit.handoffShown`，试用观察用）。
 
 **⑤ 记录**
 - 周视图：每天一个小格（完成度颜色 + 疼痛数字），点开看详情；可补录过去 7 天。
@@ -571,19 +617,26 @@ export interface JournalExport {
 
 ### 5.2 冲突指示的时间线展示
 
-- 机械检测，只检测这三类：① 同一 `exerciseId` 在两次就诊中一方开具、一方在 `supersededBy` 之外被另一方的限制文本**由用户标记**为冲突（MVP 不做文本推断，由用户在新就诊录入时逐条确认“保持 / 修改 / 停止”来避免歧义）；② 同一动作两个有效处方的剂量不同；③ 第 3 阶段：限制标签与动作元数据冲突。
+冲突**只有两个来源**，系统从不读自由文本做推断：
+
+1. **用户标记**（MVP 主要来源）：新就诊逐条确认时，或在档案里任意两条有效指示上点“这两条矛盾”，生成一条 `Conflict`。典型例子：A 医生开了“扶稳浅蹲”，B 医生的限制写“暂不深蹲”，用户自己判断两者矛盾。
+2. **机械检测**（只此一类）：同一 `conditionId` 下同一 `exerciseId` 同时有两条 `active` 处方且剂量不同。正常走逐条确认（选“改了”会把旧条目置为 superseded）就不会出现；它只在用户跳过确认、后来又补录时出现，作为兜底。
+3. 第 3 阶段：限制标签与动作元数据冲突（需审定，不在试用范围）。
+
+“这次医生没提到”**不是冲突**：旧条目保持有效 + 一条复诊问题。
+
 - 展示：时间线上两张就诊卡之间画连线，写“X 日 A 医生：……；Y 日 B 医生：……”，不写谁对。
 - 用户可选：执行 A / 执行 B / 两者都暂停，必须勾选“已向医生确认”或“未确认”，记录在 `ConflictResolution`，交接单显示。
-- 默认（用户未选）：两者都暂停，并生成一条复诊问题。
+- 默认（用户未选）：涉及的处方在“今日”暂停（限制照常置顶，限制从不因冲突被暂停——宁严勿松），并生成一条复诊问题。
 
 ### 5.3 红旗在康复期的改造
 
 | 用途 | 设计 | 复用 |
 |---|---|---|
-| 练习中停止条件 | 每个动作卡和“今日”底部显示；来源 = `UI.exerciseRules` 中的停止项 + 模板 `stopConditions` | `ui.ts:276` 起的 `exerciseRules`；注意审计已指出“≤3/10”等数值“继续待补证”（`audits/2026-10-19-round2/README.md` 第 3 条），界面需保留“通用参考”字样，医生给了 `painCeiling` 时以医生为准 |
+| 练习中停止条件 | 每个动作卡和“今日”底部显示；来源 = `UI.exerciseRules` 中的停止项 + 模板 `stopConditions` | `ui.ts:276` 起的 `exerciseRules`；注意审计已指出“≤3/10”等数值“继续待补证”（原 10-19 初筛记录第 3 条，已删除；逐条溯源同样未找到“≤3/10”的出处，见 `audits/evidence-trace-2026-10-20/README.md`），界面需保留“通用参考”字样，医生给了 `painCeiling` 时以医生为准 |
 | 每周复查 | 按问题部位选一组红旗短标题（`FLAG_SHORT`）让用户勾选或“以上都没有” | 腰：`caudaEquina`、`rapidWeakness`、`neuroDeficit`、`nightPain`、`systemic`、`spinalInfection`、`spinalMets`、`cancerHistory`；膝：`dvt`、`hotJoint`、`kneeInjury`、`softTissueInfection`、`coldLimb`（ID 均已确认存在于 `redFlags.ts` / 区域列表；**具体选哪些需审核**） |
 | 触发后行为 | `gatesGeneralInfo` 为真（emergency/sameDay）→ 方案整体暂停，“今日”只显示警报（复用抽出的 `FlagAlert`），直到用户记录一次新就诊或主动选择“已就医，医生允许继续”（记录在案）；urgent → 显示“尽快就医”横幅，不暂停 | `flagState.ts:143` |
-| 疼痛趋势提示 | 例如连续 3 次“次日更差”或疼痛周均值上升 → 只提示“建议联系医生 / 在交接单中标出”，**不自动减量** | 阈值为产品约定，需在界面说明，并进审核 |
+| 疼痛趋势提示 | 产品方 2026-10-23 定：按日期排列的已回答记录中，连续 2 次“次日更差”（“更好 / 差不多”打断，没回答的日子不打断，不限间隔）→“今日”显示提醒卡，转述练习须知（第二天早晨不应更痛、加重时停止、持续或加重的疼痛应就医）并请用户联系医生；交接单标出这段日期。**不暂停、不自动减量**。之后回答“更好 / 差不多”或在最后一次“更差”之后记录新就诊，提醒消失。疼痛周均值上升暂不做 | 次数为产品约定，没有来源；界面和交接单都写明“本应用设定的提醒条件，不是指南规定”。`logic.ts` 的 `NEXT_DAY_WORSE_STREAK` / `nextDayWorseTrend` |
 
 不复用 `flagState.ts` 的 `reconcile/recheck` 状态机：康复期没有“改部位导致重新确认”的场景。
 
@@ -618,7 +671,7 @@ export interface JournalExport {
 
 ### 6.1 方案模板的审定流程（沿用 audits 机制）
 
-现有机制（`audits/README.md`、`audits/2026-10-19-round2/README.md`、`scripts/*evidence*`）：内容快照（SHA-256）→ 分批 → 每条记录列出主张 → 检索来源 → 状态（部分支持 / 需人工判断 / 未找到依据 / 矛盾）→ 代理复核 → 完整性校验脚本。其明确边界：**“医学内容批准数保持 0”**。
+现有机制（`audits/README.md`、`audits/evidence-trace-2026-10-20/`、`scripts/verify-evidence.ts`；10-19 的书籍初筛记录与脚本已于 2026-10-21 删除）：内容快照（SHA-256）→ 分批 → 每条记录列出主张 → 检索来源 → 状态（部分支持 / 需人工判断 / 未找到依据 / 矛盾）→ 代理复核 → 完整性校验脚本。其明确边界：**“医学内容批准数保持 0”**。
 
 模板沿用并加两步：
 
@@ -644,7 +697,7 @@ export interface JournalExport {
 - 选 OA 而不是髌股痛的理由：OA 指南对“力量 + 有氧 + 教育”的核心地位共识较强，且目标人群（中老年、长期康复、多次复诊）与“跨医生连续性”最匹配；髌股痛可作为后续模板。（决策点 D6）
 - 可引用的现有动作：`quadSet`、`seatedKneeExtension`、`straightLegRaise`、`sitToStand`、`miniSquat`、`hamstringCurl`、`stationaryCycling`、`walking`、`clamshell`、`sideLegRaise`、`singleLegBalance`。
 - 不纳入：K3 上台阶（补充记录中未加入，跌倒风险需评估）、K8 髌腱病大负荷训练。
-- 前提：这些动作目前多数**没有 `sources`**（新增的 7 个有），模板引用前必须先补来源并过审。
+- 前提：活跃动作已补逐条出处，但标注不等于临床批准；模板仍需按适用人群及处方审核，暂停动作不得进入新模板。
 
 ### 6.3 每个模板需要的证据来源类型
 
@@ -701,11 +754,11 @@ export interface JournalExport {
 ### 阶段 2：安全层与追踪（6–9 人日）
 
 - 每周复查（红旗短标题）+ 触发后暂停方案；疼痛趋势提示（只提示不调整）。
-- 冲突处理（新就诊逐条“保持 / 修改 / 停止”，冲突时间线，`ConflictResolution`，问题清单自动生成）。
+- 冲突处理（新就诊逐条“继续 / 改了 / 停了 / 没提到”（处方与限制），冲突时间线，`ConflictResolution`，问题清单自动生成）。
 - 记录页（周视图、补录、趋势小图），`FunctionCheck`（PSFS，视授权）。
 - `.ics` 提醒导出；备份提醒（“上次备份 N 天前”）。
 
-验收：emergency/sameDay 勾选后“今日”只显示警报；冲突默认双暂停且出现在交接单；`resolveToday` 覆盖所有优先级分支（100% 分支覆盖）。
+验收：emergency/sameDay 勾选后“今日”只显示警报；冲突默认双暂停且出现在交接单；`resolveToday` 的每个优先级分支都有对应用例（在测试文件头部列出分支 ↔ 用例对照表；如需工具统计覆盖率，须新增 `@vitest/coverage-v8`，并入 D7）。
 
 ### 阶段 3：方案模板（开发 5–8 人日 + 内容与审定 3–6 周日历时间）
 
@@ -727,8 +780,8 @@ export interface JournalExport {
 2. 三地法规条文——全部待法务；尤其“模板 + 进阶讨论条件”是否越线。
 3. 功能量表授权（PSFS 等）。
 4. 交接单是否真的被医生接受——建议阶段 1 后找 2–3 位康复医生 / 治疗师看样例（不需要真实患者数据）。
-5. 现有 55 个动作仅 7 个有来源，审计中医学批准数为 0——模板阶段的内容前置工作量可能被低估。
-6. 审计所用书籍来源的合法性（见 1.2）。
+5. 当前 48 个活跃动作均有逐条标注，但审计中医学批准数仍为 0——模板阶段的内容前置工作量可能被低估。
+6. ~~审计所用书籍来源的合法性（见 1.2）~~：2026-10-21 已删除书籍来源。
 7. 部署分支 `main` 与本地 `master` 不一致——确认部署实际在用哪个分支。
 8. 用户可能同时管理多个问题（腰 + 膝）——数据模型已支持，界面需验证不会过载。
 9. 长期数据量：每天一条日志、几年也只有几千条，IndexedDB 无压力；附件照片是唯一的体积风险。
@@ -746,16 +799,75 @@ export interface JournalExport {
 
 ## 9. 需要用户拍板的决策点
 
-| # | 决策 | 我的建议 |
+| # | 决策 | 我的建议 | 状态（2026-10-20） |
+|---|---|---|---|
+| D1 | MVP 是否改为“医嘱本 + 今日 + 交接单”，模板推迟到第 3 阶段 | 是 | **已采纳** |
+| D2 | 锁定长期部署 origin（独立域名 / 子域，而不是共享的 `<user>.github.io`） | 上线前必须定；一旦有用户数据就不能再换 | 暂缓（试用期见 3.6） |
+| D3 | 是否允许附加医生书面材料照片（仅本地） | 阶段 4 再做；MVP 只做文字 | 试用后再议 |
+| D4 | 导出是否支持口令加密 | 可选项，默认不加密，提示风险 | 试用后再议 |
+| D5 | 模板上线是否以执业康复人员审定为硬门槛 | 是；找不到审定人就不上线模板 | 暂缓（不做模板，不触发） |
+| D6 | 膝部首个模板选膝骨关节炎还是髌股痛 | 膝骨关节炎 | 试用后再议 |
+| D7 | 是否新增开发依赖 `fake-indexeddb`（测试）和运行依赖 `idb`（可选） | 测试依赖同意；运行时自写封装 | **试用需要**：实施前定 |
+| D8 | 合规优先市场与法务预算（中国 / 日本 / 美国） | 先定一个主市场再做法务评估 | 暂缓 |
+| D9 | 是否提供“复制交接单 + 翻译/整理问题”的 AI 提示词 | 可以，但只限翻译与问题整理，并附隐私警告；禁止“生成方案”类提示 | 试用后再议 |
+| D10 | 功能量表是否在 MVP 中内置（PSFS） | 授权核实后再决定；MVP 可先只记疼痛与完成情况 | 试用不内置 |
+| D11 | 交接单以外，是否要给医生一个“快速扫码查看”能力 | 不做（无后端，二维码容量不够，且引入分享风险） | 不做 |
+
+---
+
+## 10. 试用版实施范围（2026-10-20）
+
+对象：身边朋友和家人，单设备使用，不公开发布。本节是第 7 节阶段 1–2 的裁剪版，冲突时以本节为准。
+
+### 10.1 做 / 推迟
+
+| 模块 | 试用版 | 推迟到试用后 |
 |---|---|---|
-| D1 | MVP 是否改为“医嘱本 + 今日 + 交接单”，模板推迟到第 3 阶段 | 是 |
-| D2 | 锁定长期部署 origin（独立域名 / 子域，而不是共享的 `<user>.github.io`） | 上线前必须定；一旦有用户数据就不能再换 |
-| D3 | 是否允许附加医生书面材料照片（仅本地） | 阶段 4 再做；MVP 只做文字 |
-| D4 | 导出是否支持口令加密 | 可选项，默认不加密，提示风险 |
-| D5 | 模板上线是否以执业康复人员审定为硬门槛 | 是；找不到审定人就不上线模板 |
-| D6 | 膝部首个模板选膝骨关节炎还是髌股痛 | 膝骨关节炎 |
-| D7 | 是否新增开发依赖 `fake-indexeddb`（测试）和运行依赖 `idb`（可选） | 测试依赖同意；运行时自写封装 |
-| D8 | 合规优先市场与法务预算（中国 / 日本 / 美国） | 先定一个主市场再做法务评估 |
-| D9 | 是否提供“复制交接单 + 翻译/整理问题”的 AI 提示词 | 可以，但只限翻译与问题整理，并附隐私警告；禁止“生成方案”类提示 |
-| D10 | 功能量表是否在 MVP 中内置（PSFS） | 授权核实后再决定；MVP 可先只记疼痛与完成情况 |
-| D11 | 交接单以外，是否要给医生一个“快速扫码查看”能力 | 不做（无后端，二维码容量不够，且引入分享风险） |
+| 外壳重构 | App 拆为外壳 + `TriageFlow`，hash 路由，`FlagAlert` 抽出，懒加载 | — |
+| 存储 | IndexedDB 封装、scope 化库名、`persist()`、`onversionchange` / `onblocked`、内存适配器 | — |
+| 档案 | **只支持一个问题**（数据模型保留多问题，界面先限一个） | 多问题并行 |
+| 就诊 / 处方 / 限制 | 录入、草稿、逐条确认（含“没提到”）、`ItemStatus` | 附件照片（D3） |
+| 今日 | `resolveToday`、动作卡、一键记录（含 `timesDone`）、次日反应、限制置顶 | — |
+| 冲突 | 用户标记 + 兜底机械检测、时间线连线、`ConflictResolution`、自动复诊问题 | — |
+| 安全层 | 练习中停止条件、每周红旗复查、emergency/sameDay 触发暂停、urgent 横幅、连续 2 次“次日更差”提醒 | 疼痛周均值趋势提示 |
+| 交接单 | 计算函数、打印样式、纯文本复制、输出语言独立 | — |
+| 导出 / 导入 | 导出；导入只支持“全部替换”（写入前自动快照）；保留 `formatVersion` 字段 | 合并导入、多版本迁移函数（等到 v2 结构变化时再写） |
+| 备份提醒 | 首页常驻“上次备份：N 天前” | 超时弹窗 |
+| 记录页 | 简单列表（按日倒序） | 周视图、趋势图、补录 7 天 |
+| 其他 | — | `.ics` 提醒、PSFS（D10）、加密导出（D4）、AI 提示词（D9） |
+
+粗估：9–13 人日（原阶段 1+2 为 18–27 人日）。
+
+### 10.2 “不强求”原则
+
+录入与交接单都不强求，试用版界面据此约束：
+
+- 每天记录不是任务：不显示“今天还没记录”的红点或提醒，不统计连续天数；没记录的日子在交接单里如实显示为“未记录”。
+- 新就诊的逐条确认可整体跳过（存草稿），草稿提示只在“今日”顶部显示一行，可关闭。
+- 交接单是工具，不是流程：不提示“该生成交接单了”，就诊录入也不要求先生成交接单。
+- 唯一保留的主动提示是**安全相关**（停止条件、每周复查、红旗触发）和**备份天数**（数据丢失不可恢复）。
+
+### 10.3 试用观察（无统计脚本、自愿）
+
+不加任何统计或上报（第 5.5 节红线 5）。观察来源只有三种，都由用户自愿：
+
+1. `Visit.handoffShown`：新就诊页末尾的可选问题，可跳过。
+2. **“复制试用摘要”按钮**（设置页）：生成一段只含计数、不含任何健康内容的文本，由用户自己决定是否发给产品方。内容限定为：使用天数、记录天数、就诊记录数、交接单生成次数、`handoffShown` 各选项次数、导出次数与上次导出距今天数、冲突数（已解决 / 未解决）、草稿跳过次数。不含部位、诊断、动作名、疼痛分数、自由文本。
+   - 计数存在 `meta` store；“交接单生成次数”“导出次数”只计数、不记内容。
+   - 测试：摘要文本生成函数为纯函数，断言输出中不出现任何 `UserText` 内容、`exerciseId`、`regionId`、疼痛数值。
+3. 面谈：试用 2–4 周后逐个问四个问题（录入烦不烦、医生看不看交接单、有没有导出、“待澄清”看不看得懂），可请用户现场打开交接单一起看（不收集数据）。
+
+### 10.4 试用版验收
+
+- 离线可完成：建档 → 录入一次就诊（2 个处方 + 1 条限制）→ 记录 3 天 → 第二次就诊逐条确认（含一条“没提到”、一条标记冲突）→ 生成交接单，打印预览为一页 A4（中 / 英 / 日各一次）。
+- 导出 → 清空站点数据 → 导入 → 数据逐字段一致（自动化 + 真机各一次）。
+- 新版本发布时，已打开的旧标签页不会损坏数据（`serve-subpath.mjs` 手工验证）。
+- 同 origin 两个路径部署数据互不可见。
+- 分诊流程原有测试全部通过，行为无变化。
+- 真机：试用者实际使用的设备至少各一台（预计 iOS Safari / 主屏幕 PWA、Android Chrome），包括“一周不打开后数据是否仍在”。
+
+### 10.5 实施前要先处理
+
+1. **部署分支**：`.github/workflows/deploy.yml` 只在推送到 `main` 时触发，而远端只有 `master`——目前推送不会自动部署。试用前确定是改 workflow 触发分支还是手动触发（`workflow_dispatch`）。
+2. **D7**：是否加 `fake-indexeddb`（测试依赖）。
+3. 确定试用地址后不再变动。

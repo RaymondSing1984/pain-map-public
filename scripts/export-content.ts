@@ -5,10 +5,14 @@ import { LANGS, type L, type LList } from '../src/data/types';
 import { REGIONS } from '../src/data/regions';
 import { MUSCLE_MAP, MUSCLES } from '../src/data/muscles';
 import { EXERCISES } from '../src/data/exercises';
+import { EXERCISE_EVIDENCE } from '../src/data/exerciseEvidence';
 import { GLOBAL_RED_FLAGS, RED_FLAGS } from '../src/data/redFlags';
 import { GUIDANCE, MED_SAFETY_SOURCES } from '../src/data/guidance';
 import { UI } from '../src/data/ui';
 import { buildPrompt } from '../src/data/prompt';
+import { CONSIDERATIONS, DETAIL_MAPS } from '../src/data/detailMaps';
+import { IMAGING_TERMS } from '../src/data/detailImaging';
+import { buildDetailPrompt } from '../src/detail/prompt';
 
 const out: string[] = [];
 const l3 = (x: L) => LANGS.map(l => `  - **${l}**: ${x[l]}`).join('\n');
@@ -46,7 +50,12 @@ for (const e of EXERCISES) {
   out.push(`### ${e.id} · ${e.kind} · ${e.name.zh} / ${e.name.en} / ${e.name.ja}`);
   out.push(fieldList('步骤', e.steps), field('频率', e.dose));
   if (e.caution) out.push(field('注意', e.caution));
-  if (e.sources?.length) out.push(`- 依据：${e.sources.join('；')}`);
+  const ev = EXERCISE_EVIDENCE[e.id];
+  if (ev) {
+    const list = (cites: typeof ev.dose) => cites.map(c => `${c.support}${c.source ? ` ${c.source}` : ''}`).join('；');
+    out.push(`- 出处（动作）：${list(ev.movement)}`, `- 出处（剂量）：${list(ev.dose)}`);
+    if (ev.caution) out.push(`- 出处（注意）：${list(ev.caution)}`);
+  }
   out.push('');
 }
 
@@ -75,6 +84,52 @@ for (const k of uiKeys) {
 out.push('## 7. AI 提示词示例（腰部，勾选“以上都没有”）', '');
 for (const lang of LANGS) {
   out.push(`### ${lang}`, '```', buildPrompt({ lang, areas: [REGIONS.find(r => r.id === 'lowerBack')!.label[lang]], flags: [], muscles: ['…'] }), '```', '');
+}
+
+out.push('## 8. 精细地图（颈 / 腰 / 膝，面向专业患者）', '', '> 鉴别项按数据顺序显示，不表示可能性；页面不随用户回答排序或筛选。逐条出处见 `src/data/detailEvidence.ts`。', '');
+for (const m of Object.values(DETAIL_MAPS)) {
+  out.push(`### ${m.id} · ${m.title.zh} / ${m.title.en} / ${m.title.ja}`);
+  out.push(`- 左右侧选项：${m.sides.map(s => s.label.zh).join('、')}`, `- 视角：${m.views.map(v => v.label.zh).join('、')}`);
+  out.push(`- 必答危险信号（顺序即显示顺序）：${m.flags.join(', ')}`, fieldList('就医提示', m.seeDoctor));
+  if (m.notHere) out.push(fieldList('也可能不是这里的问题（部位通用）', m.notHere));
+  for (const q of m.questions) out.push(`- 描述问题 ${q.id}${q.multi ? '（多选）' : ''}${q.figure ? `（配图 ${q.figure}）` : ''}：${q.label.zh} → ${q.options.map(o => `${o.id}=${o.label.zh}`).join('；')}`);
+  out.push('');
+  for (const z of m.zones) {
+    out.push(`#### ${z.id} · ${z.label.zh} / ${z.label.en} / ${z.label.ja}${z.diffuse ? '（说不清）' : ''}`);
+    out.push(`- 回落部位：${z.parentRegions.join(', ')}`, `- 鉴别项：${z.considerations.join(', ') || '（无）'}`);
+    if (z.pinnedFlags) out.push(`- 置顶危险信号：${z.pinnedFlags.join(', ')}`);
+    if (z.hint) out.push(field('位置说明', z.hint));
+    if (z.considerationNote) out.push(field('无鉴别项的说明', z.considerationNote));
+    if (z.seeDoctor) out.push(fieldList('子区域就医提示', z.seeDoctor));
+    if (z.notHere) out.push(fieldList('也可能不是这里的问题', z.notHere));
+    out.push('');
+  }
+}
+
+out.push('## 9. 精细地图鉴别项', '');
+for (const c of CONSIDERATIONS) {
+  out.push(`### ${c.id} · ${c.name.zh} / ${c.name.en} / ${c.name.ja}`);
+  c.supporting.forEach((f, i) => out.push(field(`支持的特征 ${i + 1}${f.matches ? `（标记：${f.matches.join(', ')}）` : ''}`, f.text)));
+  if (c.against.zh.length) out.push(fieldList('不支持 / 需要警惕', c.against));
+  c.clinicianTests.forEach(t => out.push(field(`医生常用的检查：${t.name.zh}`, t.purpose)));
+  if (c.imaging) out.push(field('影像', c.imaging));
+  out.push(fieldList('建议问医生（不需要出处）', c.verifyQuestions), '');
+}
+
+out.push('## 10. 影像报告用语', '', '> 只解释和并排列出，不判断报告与症状是否一致；问题模板中的 {side}、{level} 由用户填写的内容替换。', '');
+for (const t of IMAGING_TERMS) {
+  out.push(`### ${t.id} · ${t.map} · ${t.modality.join('/')} · ${t.name.zh} / ${t.name.en} / ${t.name.ja}`);
+  if (t.alertFlag) out.push(`- 置顶危险信号：${t.alertFlag}`);
+  out.push(field('意思', t.meaning), field('无症状人群中', t.asymptomatic), field('通常对应的症状', t.typical));
+  t.grades?.forEach(g => out.push(field(`分级 / 分型：${g.label.zh}`, g.meaning)));
+  if (t.typicalZones) out.push(`- 并排对照·通常对应的子区域：${t.typicalZones.join(', ')}`);
+  if (t.typicalRadiation) out.push(`- 并排对照·通常对应的放射范围：${t.typicalRadiation.join(', ')}`);
+  out.push(fieldList('建议问医生（模板）', t.verifyQuestions), '');
+}
+
+out.push('## 11. 精细地图 AI 提示词示例（未勾选危险信号，未提供报告原文）', '');
+for (const lang of LANGS) {
+  out.push(`### ${lang}`, '```', buildDetailPrompt({ lang, description: '…', flags: [], considerations: ['…'], imaging: [], reportText: '' }), '```', '');
 }
 
 writeFileSync('content-export.md', out.filter(s => s !== '').join('\n').replace(/\n(#+ )/g, '\n\n$1') + '\n');

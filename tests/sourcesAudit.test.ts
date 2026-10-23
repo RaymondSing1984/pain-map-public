@@ -34,7 +34,9 @@ describe('医疗数据来源与可访问性核查 (Medical Sources & Direct URL 
     // 权威机构域名验证
     expect(combined).toContain('https://www.jospt.org/');
     expect(combined).toContain('https://www.nice.org.uk/');
-    expect(combined).toContain('https://cks.nice.org.uk/');
+    // NICE CKS 仅限英国 IP 访问（2026-10-20 核实），已改用全球可访问的 NHS 页面
+    expect(combined).not.toContain('https://cks.nice.org.uk/');
+    expect(combined).toContain('https://www.nhs.uk/');
     expect(combined).toContain('https://pubmed.ncbi.nlm.nih.gov/');
     expect(combined).toContain('https://www.bmj.com/');
     expect(combined).toContain('https://bjsm.bmj.com/');

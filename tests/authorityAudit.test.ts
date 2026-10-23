@@ -7,7 +7,8 @@ import { MUSCLES } from '../src/data/muscles';
 import { GUIDANCE_MAP } from '../src/data/guidance';
 import { LANGS } from '../src/data/types';
 
-const spinal = ['lowerBack', 'shoulderBlade', 'neckBack', 'buttock'];
+// 臀部 2026-10-23 移出：脊柱感染、脊柱转移瘤的出处没有臀部依据（见 tests/traceability.test.ts）
+const spinal = ['lowerBack', 'shoulderBlade', 'neckBack'];
 
 describe('高优先级：就医时效', () => {
   it('1. 肩部受伤变形 / 完全不能活动 → 立即急诊，并提示不要自行复位（三语）', () => {
@@ -67,7 +68,8 @@ describe('中优先级：证据表达', () => {
 
   it('8. 不再把高血压列为普通头痛原因', () => {
     expect(REGION_MAP.headFront.notMuscle!.zh).not.toMatch(/眼部问题、高血压/);
-    expect(REGION_MAP.headBack.notMuscle!.zh).toContain('急剧、严重升高');
+    expect(REGION_MAP.headBack.notMuscle!.zh).toContain('不能凭位置确定');
+    expect(REGION_MAP.headBack.notMuscle!.zh).not.toContain('只有血压');
   });
 
   it('9. “每周 10%”只作为经验参考', () => {

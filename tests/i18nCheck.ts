@@ -9,7 +9,7 @@ import { LANGS } from '../src/data/types';
 
 const LANG_SET = new Set<string>(LANGS);
 
-export function validateI18n(value: unknown, path = 'root'): string[] {
+export function validateI18n(value: unknown, path = 'root', options: { allowEmptyLists?: boolean } = {}): string[] {
   const errors: string[] = [];
   const visit = (v: unknown, p: string) => {
     if (Array.isArray(v)) return v.forEach((x, i) => visit(x, `${p}[${i}]`));
@@ -37,7 +37,7 @@ export function validateI18n(value: unknown, path = 'root'): string[] {
       const lists = present.map(l => obj[l] as unknown[]);
       const lengths = lists.map(x => x.length);
       if (new Set(lengths).size > 1) errors.push(`${p}: 各语言条目数不一致（${present.map((l, i) => `${l}=${lengths[i]}`).join(', ')}）`);
-      if (lengths.some(n => n === 0)) errors.push(`${p}: 存在空列表`);
+      if (!options.allowEmptyLists && lengths.some(n => n === 0)) errors.push(`${p}: 存在空列表`);
       present.forEach(l =>
         (obj[l] as unknown[]).forEach((item, i) => {
           if (typeof item !== 'string') errors.push(`${p}.${l}[${i}]: 不是字符串`);

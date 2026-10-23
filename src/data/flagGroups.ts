@@ -15,7 +15,7 @@ export const FLAG_GROUPS: FlagGroup[] = [
   {
     id: 'heart',
     title: { zh: '胸痛、呼吸与血管', en: 'Chest pain, breathing and blood vessels', ja: '胸痛・呼吸・血管' },
-    flags: ['chestPain', 'pe', 'cardiacExertion', 'aorta', 'coldLimb', 'dvt'],
+    flags: ['chestPain', 'pe', 'heartAttackSigns', 'cardiacExertion', 'aorta', 'coldLimb', 'dvt'],
   },
   {
     id: 'neuro',
@@ -85,10 +85,15 @@ export const FLAG_SHORT: Record<string, L> = {
     en: 'Sudden shortness of breath, chest pain or coughing up blood',
     ja: '突然の息苦しさ・胸痛・喀血',
   },
+  heartAttackSigns: {
+    zh: '肩、臂、颈、下颌、上背或上腹痛伴出汗、气短，或休息后不缓解',
+    en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain with sweating or breathlessness, or not stopping with rest',
+    ja: '汗や息切れを伴う、または休んでも治まらない肩・腕・首・あご・背中上部・みぞおちの痛み',
+  },
   cardiacExertion: {
-    zh: '活动时出现、休息后减轻的肩、臂、颈、下颌、上背或上腹痛',
-    en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain that comes on with exertion',
-    ja: '体を動かすと起こり休むと軽くなる肩・腕・首・あご・背中上部・みぞおちの痛み',
+    zh: '反复在活动时出现、休息几分钟后缓解的肩、臂、颈、下颌、上背或上腹痛',
+    en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain that keeps coming on with exertion and stops with rest',
+    ja: '体を動かすと繰り返し起こり、数分休むと治まる肩・腕・首・あご・背中上部・みぞおちの痛み',
   },
   aorta: {
     zh: '突然发生的撕裂样或刀割样胸、背、腹部剧痛',
@@ -112,9 +117,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '突然の片側の脱力やしびれ、顔のゆがみ、ろれつが回らない、視力の消失、強いめまい',
   },
   thunderclap: {
-    zh: '突然发生、几秒到一分钟内达到最痛的剧烈头痛',
-    en: 'A sudden severe headache that peaks within seconds to a minute',
-    ja: '数秒〜1分でピークに達する突然の激しい頭痛',
+    zh: '突然发生、几分钟内达到最痛的剧烈头痛（不要等待）',
+    en: 'A sudden severe headache reaching its peak within minutes — do not wait',
+    ja: '数分以内にピークに達する突然の激しい頭痛（待たずに対応）',
   },
   neckArtery: {
     zh: '突发剧烈颈痛或头痛，伴眩晕、重影、说话或吞咽困难',
@@ -259,9 +264,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '首の前の痛みと腫れに発熱、飲み込みにくい・よだれ・息がしにくい',
   },
   handInfection: {
-    zh: '手指或手掌红肿、发热、剧痛，或手指伸直就剧痛',
-    en: 'A red, hot, very painful swollen finger or palm, or a finger that hurts badly to straighten',
-    ja: '指や手のひらの赤み・熱感・激痛・腫れ、または指を伸ばすと激痛',
+    zh: '手指或手掌红肿、发烫、疼痛（可能是感染）',
+    en: 'A red, hot, swollen and painful finger or palm (possible infection)',
+    ja: '指や手のひらの赤み・熱感・腫れ・痛み（感染の可能性）',
   },
   hotJoint: {
     zh: '关节红、肿、发热，或痛到无法活动',
@@ -320,9 +325,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '右上腹部や右肩甲骨の激しい痛みが数時間続く',
   },
   kidney: {
-    zh: '腰侧痛伴发热、尿痛、血尿，或阵发性剧烈绞痛',
-    en: 'Flank pain with fever, painful urination, blood in the urine, or waves of severe cramping pain',
-    ja: 'わき腹の痛みに発熱・排尿痛・血尿を伴う、または波のように来る激痛',
+    zh: '腰侧或下腹痛伴发热、尿痛、血尿，或阵发性剧烈绞痛',
+    en: 'Flank or lower tummy pain with fever, painful urination, blood in the urine, or waves of severe cramping pain',
+    ja: 'わき腹や下腹部の痛みに発熱・排尿痛・血尿を伴う、または波のように来る激痛',
   },
   // 怀孕或产后
   pregnancy: {
@@ -331,9 +336,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '妊娠中・妊娠の可能性があるときの腹痛・性器出血、肩先の痛みとめまい・失神、または胎動の明らかな減少',
   },
   preeclampsia: {
-    zh: '孕 20 周后或产后出现上腹痛、剧烈头痛、视物模糊，或脸和手突然肿胀',
-    en: 'From 20 weeks of pregnancy or after birth: upper belly pain, severe headache, blurred vision, or sudden swelling of face and hands',
-    ja: '妊娠20週以降・産後のみぞおちの痛み、激しい頭痛、かすみ目、顔や手の急なむくみ',
+    zh: '怀孕期间或产后数周出现上腹痛、剧烈头痛、视物模糊，或脸和手突然肿胀',
+    en: 'During pregnancy or the weeks after birth: upper belly pain, severe headache, blurred vision, or sudden swelling of face and hands',
+    ja: '妊娠中・産後数週間のみぞおちの痛み、激しい頭痛、かすみ目、顔や手の急なむくみ',
   },
   // 儿童与青少年
   childFeverLimp: {

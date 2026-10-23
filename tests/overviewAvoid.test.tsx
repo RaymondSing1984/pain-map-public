@@ -11,6 +11,10 @@ import { exerciseOverview } from '../src/exerciseOverview';
 import { REGION_MAP } from '../src/data/regions';
 import { MUSCLE_MAP } from '../src/data/muscles';
 import { EXERCISE_MAP } from '../src/data/exercises';
+import { loadEvidence } from '../src/evidenceStore';
+
+// 出处数据为按需分包；静态渲染前先加载
+await loadEvidence();
 
 const render = (regions: string[], open: string[]) =>
   renderToStaticMarkup(
@@ -32,7 +36,8 @@ describe('R5-01：总览直达路径可见相关避免事项', () => {
     const html = render(['kneeFront', 'kneeBack'], ['stationaryCycling']);
     const section = html.split('id="exercise-stationaryCycling"')[1].split('</details>')[0];
     expect(section).toContain(EXERCISE_MAP.stationaryCycling.caution!.zh);
-    expect(section).toContain(EXERCISE_MAP.stationaryCycling.sources![0]);
+    // 出处精确到原文句子：链接带文本片段
+    expect(section).toContain('href="https://www.nhs.uk/tests-and-treatments/knee-replacement/alternatives/#:~:text=');
     expect(section).toContain(REGION_MAP.kneeFront.label.zh);
     expect(section).toContain(REGION_MAP.kneeBack.label.zh);
     expect(section).not.toContain('related-avoid');
@@ -47,7 +52,7 @@ describe('R5-01：总览直达路径可见相关避免事项', () => {
   });
   it('跟腱区域的散步条目带出比目鱼肌的鞋类/步行限制，且无需展开肌肉卡片', () => {
     const html = render(['achilles'], ['walking']);
-    expect(html).toContain(EXERCISE_MAP.walking.steps.zh[2]);
+    for (const step of EXERCISE_MAP.walking.steps.zh) expect(html).toContain(step);
     for (const a of MUSCLE_MAP.soleus.avoid.zh) expect(html).toContain(a);
   });
 
@@ -68,7 +73,7 @@ describe('R5-01：总览直达路径可见相关避免事项', () => {
     for (const item of items) {
       const anchor = `id="exercise-${item.exercise}"`;
       expect(html.split(anchor).length - 1).toBe(1);
-      const muscles = new Set(item.refs.map(r => r.muscle));
+      const muscles = new Set(item.refs.map(r => r.muscle).filter(id => MUSCLE_MAP[id].avoid.zh.length > 0));
       const section = html.split(anchor)[1].split('</details>')[0];
       expect(section.split('related-avoid').length - 1).toBe(muscles.size ? 1 : 0);
       for (const id of muscles) {

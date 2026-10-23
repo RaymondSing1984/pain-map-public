@@ -12,6 +12,18 @@
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ],
   "description": "Tap where it hurts to learn which muscles may be involved, warning signs and self-care. 点击疼痛位置，了解可能相关的肌肉、危险信号与自我康复。痛い場所をタップして、関係しそうな筋肉・危険なサイン・セルフケアを確認。"

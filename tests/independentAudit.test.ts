@@ -44,11 +44,12 @@ describe('独立审核采纳项', () => {
     expect(t.ja).toContain('赤く腫れて熱をもつ');
   });
 
-  it('M-09 抱膝拉伸：椎间盘突出者先确认是否适合屈曲动作', () => {
+  it('M-09 抱膝拉伸：症状加重或出现新疼痛时停止，不通过动作自诊椎间盘', () => {
     const c = EXERCISE_MAP.kneeToChest.caution!;
-    expect(c.zh).toContain('腰椎间盘突出');
-    expect(c.en).toContain('disc problem');
-    expect(c.ja).toContain('ヘルニア');
+    expect(c.zh).toContain('请停止');
+    expect(c.en.toLowerCase()).toContain('stop');
+    expect(c.ja).toContain('中止');
+    expect(c.zh).not.toContain('腰椎间盘突出');
   });
 
   it('L-01 急救门控说明不得写成“尽快”，必须强调不能推迟急诊', () => {
@@ -64,6 +65,26 @@ describe('独立审核采纳项', () => {
     expect(both).toContain('需要立即急救');
     expect(both).not.toContain('需要当天就医的危险信号');
     expect(buildPrompt(base)).not.toContain('当天就医的危险信号');
+  });
+
+  it('AI 提示词：急救或当天就医项不再要练习方案；先说就医再提问；尽快就医项写入提示词', () => {
+    for (const lang of LANGS) {
+      const base = { lang, areas: ['X'], flags: ['x'], muscles: [] };
+      const plain = buildPrompt(base);
+      for (const gated of [buildPrompt({ ...base, emergency: true }), buildPrompt({ ...base, sameDay: true })]) {
+        expect(gated.split('\n').filter(l => /^\d+\. /.test(l)).length).toBe(plain.split('\n').filter(l => /^\d+\. /.test(l)).length - 1);
+      }
+      expect(buildPrompt({ ...base, urgent: true })).not.toBe(plain);
+      expect(buildPrompt({ ...base, sameDay: true, urgent: true })).toBe(buildPrompt({ ...base, sameDay: true }));
+    }
+    const zh = { lang: 'zh' as const, areas: ['X'], flags: ['x'], muscles: [] };
+    expect(buildPrompt(zh)).toContain('不要等我回答问题');
+    // 一般情况仍要练习次数和频率（产品方 2026-10-22 决定）；勾选当天就医项时不要
+    expect(buildPrompt(zh)).toContain('次数、频率');
+    expect(buildPrompt(zh)).toContain('不是指南规定');
+    expect(buildPrompt({ ...zh, sameDay: true })).toContain('在医生评估之前，不要给我练习方案');
+    expect(buildPrompt({ ...zh, sameDay: true })).not.toContain('次数、频率');
+    expect(buildPrompt({ ...zh, urgent: true })).toContain('需要尽快就医的危险信号，请先判断我应在多长时间内就医');
   });
 
   it('L-05 重新确认提示不再只指引不存在的按钮', () => {
