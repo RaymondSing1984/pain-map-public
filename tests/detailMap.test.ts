@@ -378,7 +378,7 @@ describe('影像报告对照（阶段 3.5）', () => {
     for (const id of ['kMeniscusTear', 'kCollateral', 'kOsteoarthritis', 'kBakersCyst', 'kPatellarTendonTear', 'kQuadTendonTear', 'kACL',
       'lbDiscHerniation', 'lbDegeneration', 'lbAnnularTear', 'lbFacetArthritis', 'lbStenosis', 'lbSpondylolisthesis',
       'lbCompressionFracture', 'lbCaudaCompression', 'nDegeneration', 'nDiscHerniation', 'nForaminalStenosis', 'nCordCompression',
-      'kPCL', 'kBoneMarrowEdema', 'lbSchmorl', 'nStraightening'])
+      'kPCL', 'kBoneMarrowEdema', 'lbSchmorl', 'nStraightening', 'lbModic'])
       expect(IMAGING_MAP[id], id).toBeDefined();
   });
 

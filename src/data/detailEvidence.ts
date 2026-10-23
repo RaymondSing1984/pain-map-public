@@ -724,6 +724,7 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'imaging/lbDiscHerniation/meaning': [
     d('aaos-hnp-low-back', 'Description', 'A herniated disk happens when the soft, jelly-like center of the disk pushes through the tough outer ring.'),
     d('nhs-slipped-disc', 'Page summary', "It's painful if it presses on nerves."),
+    d('nass-bulge-herniation', 'What is the difference between a disc bulge and a herniation?', "a herniation was defined as a localized displacement of disc material involving 25% or less of the disc circumference"),
   ],
   'imaging/lbDiscHerniation/asymptomatic': [
     d('nhs-slipped-disc', 'Symptoms of a slipped disc', 'Not all slipped discs cause symptoms.'),
@@ -738,8 +739,12 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'imaging/lbDegeneration/meaning': [
     d('aaos-low-back', 'Cause', 'Aging causes degenerative changes in the spine.'),
     d('aaos-low-back', 'Cause', 'These changes can start in our 30s'),
+    d('nass-bulge-herniation', 'What is the difference between a disc bulge and a herniation?', "In a disc bulge, there is a greater than or equal to 25% generalized displacement of the disc"),
+    d('nass-bulge-herniation', 'What is the difference between a disc bulge and a herniation?', "disc bulges are caused by normal wear and tear to the disc"),
   ],
   'imaging/lbDegeneration/asymptomatic': [
+    d('nass-bulge-herniation', 'What is the difference between a disc bulge and a herniation?', "disc bulges are caused by normal wear and tear to the disc and are commonly seen in normal people who have no pain"),
+    d('nass-bulge-herniation', 'What is the difference between a disc bulge and a herniation?', "even though disc bulges show larger portions of the disc abnormally displaced, they are less likely to be painful when compared to disc herniations"),
     d('aaos-lumbar-stenosis', 'Cause', 'By age 50, up to 95% of people have some wear and tear'),
     d('aaos-low-back', 'Cause', 'These aging-related changes do not keep most people from leading productive and generally pain-free lives.'),
     p('pubmed-brinjikji-2015', 'Abstract – Results', 'The prevalence of disk degeneration in asymptomatic individuals increased from 37% of 20-year-old individuals to 96% of 80-year-old individuals.', BRINJIKJI_NOTE),
@@ -943,4 +948,23 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
       ja: '出典は叙述的レビューの要旨で、この所見が症状にどの程度関係するかなどを問い、まだ結論は出せないとしています。症状のない人での割合は示していません。',
     }),
   ],
+  // ---------- 2026-10-23：椎间盘形态用语（NASS）与 Modic 改变（Rahme 2008 综述） ----------
+  'imaging/lbDiscHerniation/grade/0': [d('nass-bulge-herniation', 'What is the difference between a disc bulge and a herniation?', "In a protrusion the herniated disc material possesses a sizable connection to the disc space")],
+  'imaging/lbDiscHerniation/grade/1': [
+    d('nass-bulge-herniation', 'What is the difference between a disc bulge and a herniation?', "In an extrusion a large amount of disc material has extended beyond the disc space, connected only by a thin stalk"),
+    d('nass-bulge-herniation', 'What is the difference between a disc bulge and a herniation?', "Importantly, these are descriptions of disc-shape and do not match-up with pain or severity levels."),
+  ],
+  'imaging/lbModic/meaning': [
+    d('pmc-rahme-2008', 'Introduction', "Degenerative vertebral endplate and subchondral bone marrow changes were first noted on MR imaging"),
+    d('pmc-rahme-2008', 'Abstract', "These changes are closely related to the normal degenerative process affecting the lumbar spine, and their prevalence increases with age."),
+  ],
+  'imaging/lbModic/asymptomatic': [
+    d('pmc-rahme-2008', 'Epidemiology', "Modic changes are uncommon in asymptomatic individuals without DDD."),
+    d('pmc-rahme-2008', 'Abstract', "their relation to segmental instability of the lumbar spine and to low back pain remain unclear"),
+    d('pmc-rahme-2008', 'Abstract', "the significance of Modic vertebral endplate and marrow changes remains a matter of debate"),
+  ],
+  'imaging/lbModic/grade/0': [d('pmc-rahme-2008', 'Introduction', "were shown to represent bone marrow edema and inflammation")],
+  'imaging/lbModic/grade/1': [d('pmc-rahme-2008', 'Introduction', "were associated with conversion of normal red hemopoietic bone marrow into yellow fatty marrow as a result of marrow ischemia")],
+  'imaging/lbModic/grade/2': [d('pmc-rahme-2008', 'Introduction', "were thought to represent subchondral bone sclerosis")],
+  'imaging/lbModic/grade/3': [d('pmc-rahme-2008', 'Introduction', "Mixed-type 1/2 and 2/3 Modic changes have also been reported, suggesting that these changes can convert from one type to another")],
 };

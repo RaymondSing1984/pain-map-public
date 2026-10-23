@@ -1506,6 +1506,28 @@ export const SOURCES: EvidenceSource[] = [
     "title": "Lippa L, et al. Loss of cervical lordosis: What is the prognosis? J Craniovertebr Junction Spine. 2017;8(1):9-14",
     "publisher": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28250631/"
+  },
+  {
+    "kind": "web",
+    "id": "leeds-patellar-tendinopathy",
+    "title": "Patella tendinopathy",
+    "publisher": "Leeds Community Healthcare NHS Trust",
+    "url": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/"
+  },
+  {
+    "kind": "web",
+    "id": "nass-bulge-herniation",
+    "title": "What is the difference between a disc bulge and a herniation?",
+    "publisher": "North American Spine Society (NASS)",
+    "url": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation",
+    "date": "updated December 2016"
+  },
+  {
+    "kind": "web",
+    "id": "pmc-rahme-2008",
+    "title": "Rahme R, Moussa R. The Modic vertebral endplate and marrow changes: pathologic significance and relation to low back pain and segmental instability of the lumbar spine. AJNR Am J Neuroradiol. 2008;29(5):838-42",
+    "publisher": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/"
   }
 ];
 

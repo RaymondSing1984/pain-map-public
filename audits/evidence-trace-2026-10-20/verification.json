@@ -1,12 +1,12 @@
 {
   "summary": {
-    "checkedAt": "2026-10-23T06:42:38.127Z",
-    "total": 933,
-    "ok": 877,
+    "checkedAt": "2026-10-23T07:11:49.764Z",
+    "total": 939,
+    "ok": 883,
     "fail": 0,
     "blocked": 0,
     "skipped": 56,
-    "browser": 120
+    "browser": 121
   },
   "rows": [
     {
@@ -4211,6 +4211,48 @@
       "link": "https://www.nhs.uk/live-well/exercise/balance-exercises/#:~:text=Consider%20doing%20the%20exercises%20near%20a,you%20lose%20your%20balance."
     },
     {
+      "where": "exercise/wallSitPatellar/movement/1",
+      "source": "leeds-patellar-tendinopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=Squat%20down%20against%20a%20wall%2C%20stopping,are%20bent%2070%20degrees."
+    },
+    {
+      "where": "exercise/wallSitPatellar/movement/2",
+      "source": "leeds-patellar-tendinopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=Keep%20your%20back%20flat%20against%20the,prescribed%20amount%20of%20time."
+    },
+    {
+      "where": "exercise/wallSitPatellar/dose/1",
+      "source": "leeds-patellar-tendinopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=Reps%3A%205%20Frequency%3A%203%20to%205,2%20minutes%20between%20sets."
+    },
+    {
+      "where": "exercise/wallSitPatellar/caution/1",
+      "source": "leeds-patellar-tendinopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=This%20exercise%20is%20useful%20exercise%20to,with%20the%20patellar%20tendon"
+    },
+    {
+      "where": "exercise/wallSitPatellar/caution/2",
+      "source": "nhsinform-ex-knee",
+      "support": "partial",
+      "result": "ok",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
+      "method": "browser",
+      "browserCheckedAt": "2026-10-23T05:19:43.948Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
+    },
+    {
       "where": "muscle/upperTrapezius/where/1",
       "source": "ostax-upper-limb",
       "support": "partial",
@@ -7624,6 +7666,14 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.orthoinfo.org/recovery/knee-conditioning-program/#:~:text=warm%20up%20with%205%20to%2010,riding%20a%20stationary%20bicycle"
+    },
+    {
+      "where": "region/kneeFront/exercises/wallSitPatellar/1",
+      "source": "leeds-patellar-tendinopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=the%20tendon%20%28just%20below%20the%20knee%2Dcap%29%20may%20feel%20sore%20to%20touch"
     },
     {
       "where": "region/lowerBack/exercises/abdominalBrace/1",

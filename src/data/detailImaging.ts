@@ -268,10 +268,28 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     // 膨出（bulge）不属于突出，归在下面的“退变”用语里，附无症状人群中的比例
     name: { zh: '椎间盘突出 / 脱出', en: 'Disc herniation / protrusion / extrusion', ja: '椎間板ヘルニア・突出・脱出' },
     meaning: {
-      zh: '椎间盘中央的胶状髓核突破外层纤维环；压迫神经时会引起疼痛',
-      en: 'The soft, jelly-like centre of the disc pushes through the tough outer ring; it is painful if it presses on nerves',
-      ja: '椎間板の中心のゼリー状の部分が外側の丈夫な輪を押し出す状態。神経を圧迫すると痛む',
+      zh: '椎间盘中央的胶状髓核突破外层纤维环；压迫神经时会引起疼痛。按命名标准，突出（herniation）指椎间盘组织局部移位，范围不超过椎间盘周长的 25%',
+      en: 'The soft, jelly-like centre of the disc pushes through the tough outer ring; it is painful if it presses on nerves. In the standard terms, a herniation is a localised displacement of disc material involving 25% or less of the disc circumference',
+      ja: '椎間板の中心のゼリー状の部分が外側の丈夫な輪を押し出す状態。神経を圧迫すると痛む。用語の基準では、ヘルニアは椎間板の周囲の 25% 以下に限られた椎間板組織の局所的なずれを指す',
     },
+    grades: [
+      {
+        label: { zh: '突出（protrusion）', en: 'Protrusion', ja: '突出（プロトルージョン）' },
+        meaning: {
+          zh: '突出的椎间盘组织与椎间隙之间仍有较宽的连接',
+          en: 'The herniated disc material still has a sizable connection to the disc space',
+          ja: '飛び出した椎間板組織が、椎間板のすき間とまだ広くつながっている',
+        },
+      },
+      {
+        label: { zh: '脱出（extrusion）', en: 'Extrusion', ja: '脱出（エクストルージョン）' },
+        meaning: {
+          zh: '较多椎间盘组织超出椎间隙，只靠细窄的部分相连。突出和脱出描述的是形态，与疼痛或严重程度并不对应',
+          en: 'A large amount of disc material has extended beyond the disc space, connected only by a thin stalk. Protrusion and extrusion describe shape and do not match pain or severity',
+          ja: '多くの椎間板組織がすき間の外に出て、細い部分だけでつながっている。突出と脱出は形を表す言葉で、痛みや重症度とは対応しない',
+        },
+      },
+    ],
     asymptomatic: {
       zh: '并非所有椎间盘突出都会引起症状，很多人一辈子都不知道自己有椎间盘突出。一篇系统综述估计，无症状人群中椎间盘突出（protrusion）的比例从 20 岁约 29% 升到 80 岁约 43%',
       en: 'Not all slipped discs cause symptoms; many people will never know they have slipped a disc. A systematic review estimated disc protrusion in people without symptoms rising from about 29% at age 20 to 43% at 80',
@@ -297,14 +315,14 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     modality: ['xray', 'mri'],
     name: { zh: '退行性改变 / 椎间盘退变、膨出', en: 'Degenerative changes / disc degeneration or bulge', ja: '変性・椎間板の変性や膨隆' },
     meaning: {
-      zh: '随年龄增长出现的脊柱退变，可从 30 多岁甚至更早开始',
-      en: 'Ageing causes degenerative changes in the spine, which can start in our 30s or even younger',
-      ja: '加齢による背骨の変化で、30 代、あるいはもっと早くから始まることがある',
+      zh: '随年龄增长出现的脊柱退变，可从 30 多岁甚至更早开始。膨出（bulge）指椎间盘较大范围向外移位，范围达到或超过椎间盘周长的 25%，由正常的磨损引起；它不属于突出',
+      en: 'Ageing causes degenerative changes in the spine, which can start in our 30s or even younger. A disc bulge is a generalised displacement of the disc involving 25% or more of its circumference, caused by normal wear and tear; it is not a herniation',
+      ja: '加齢による背骨の変化で、30 代、あるいはもっと早くから始まることがある。膨隆（バルジ）は椎間板の周囲の 25% 以上にわたる広い範囲のずれで、普通のすり減りで起こり、ヘルニアには含まれない',
     },
     asymptomatic: {
-      zh: '50 岁时多达 95% 的人脊柱有一定退变；这些改变并不妨碍大多数人正常、基本无痛地生活。一篇汇总无症状人群脊柱影像研究的系统综述估计：椎间盘退变从 20 岁约 37% 升到 80 岁约 96%，椎间盘膨出从 20 岁约 30% 升到 80 岁约 84%',
-      en: 'By age 50, up to 95% of people have some wear and tear in the spine; these changes do not keep most people from leading productive, generally pain-free lives. A systematic review of spine imaging in people without symptoms estimated disc degeneration rising from about 37% at age 20 to 96% at 80, and disc bulge from about 30% at 20 to 84% at 80',
-      ja: '50 歳までに最大 95% の人に背骨の加齢変化がある。多くの人はこの変化があっても、ほぼ痛みなく普通に生活している。症状のない人の背骨の画像研究をまとめたシステマティックレビューでは、椎間板の変性は 20 歳の約 37% から 80 歳の約 96% へ、椎間板の膨隆は 20 歳の約 30% から 80 歳の約 84% へ増えると推定されている',
+      zh: '膨出常见于没有疼痛的正常人，虽然移位范围更大，但比突出更不容易引起疼痛。50 岁时多达 95% 的人脊柱有一定退变；这些改变并不妨碍大多数人正常、基本无痛地生活。一篇汇总无症状人群脊柱影像研究的系统综述估计：椎间盘退变从 20 岁约 37% 升到 80 岁约 96%，椎间盘膨出从 20 岁约 30% 升到 80 岁约 84%',
+      en: 'Disc bulges are common in people with no pain and, although more of the disc is displaced, are less likely to be painful than herniations. By age 50, up to 95% of people have some wear and tear in the spine; these changes do not keep most people from leading productive, generally pain-free lives. A systematic review of spine imaging in people without symptoms estimated disc degeneration rising from about 37% at age 20 to 96% at 80, and disc bulge from about 30% at 20 to 84% at 80',
+      ja: '膨隆は痛みのない人にもよく見られ、ずれの範囲は広くてもヘルニアより痛みを起こしにくい。50 歳までに最大 95% の人に背骨の加齢変化がある。多くの人はこの変化があっても、ほぼ痛みなく普通に生活している。症状のない人の背骨の画像研究をまとめたシステマティックレビューでは、椎間板の変性は 20 歳の約 37% から 80 歳の約 96% へ、椎間板の膨隆は 20 歳の約 30% から 80 歳の約 84% へ増えると推定されている',
     },
     hasLevel: true,
     verifyQuestions: {
@@ -438,6 +456,54 @@ export const IMAGING_TERMS: ImagingTerm[] = [
       zh: ['报告上{level}的许莫氏结节，和我现在的疼痛有关吗？'],
       en: ["Is the Schmorl's node at {level} related to my current pain?"],
       ja: ['報告書の{level}のシュモール結節は、今の痛みと関係がありますか？'],
+    },
+  },
+  {
+    id: 'lbModic',
+    map: 'lowBack',
+    modality: ['mri'],
+    name: { zh: 'Modic 改变（椎体终板和骨髓改变）', en: 'Modic changes (vertebral endplate and marrow changes)', ja: 'モディック変化（椎体終板と骨髄の変化）' },
+    meaning: {
+      zh: 'MRI 上看到的、椎间盘相邻的椎体终板和其下方骨髓的退变性改变；它与正常的腰椎退变过程密切相关，年龄越大越常见',
+      en: 'Degenerative changes in the vertebral endplate next to a disc and the bone marrow beneath it, seen on MRI; they are closely related to the normal degenerative process of the lumbar spine and become more common with age',
+      ja: 'MRI で見られる、椎間板に接する椎体終板とその下の骨髄の変性による変化。腰椎の普通の変性の過程と深く関係し、年齢とともに多くなる',
+    },
+    asymptomatic: {
+      zh: '在没有椎间盘退变的无症状人群中不常见。它与腰痛的关系目前仍不清楚，其意义仍有争议',
+      en: 'Uncommon in people without symptoms who have no disc degeneration. How they relate to low back pain is still unclear, and their significance is debated',
+      ja: '椎間板の変性がない症状のない人では少ない。腰痛との関係はまだはっきりせず、意味については議論が続いている',
+    },
+    grades: [
+      {
+        label: { zh: '1 型', en: 'Type 1', ja: '1 型' },
+        meaning: { zh: '代表骨髓水肿和炎症', en: 'Represents bone marrow oedema and inflammation', ja: '骨髄の浮腫と炎症を表す' },
+      },
+      {
+        label: { zh: '2 型', en: 'Type 2', ja: '2 型' },
+        meaning: {
+          zh: '正常的红骨髓转变为黄色脂肪骨髓，与骨髓缺血有关',
+          en: 'Normal red marrow has turned into yellow fatty marrow, linked to reduced blood supply to the marrow',
+          ja: '正常な赤い骨髄が黄色い脂肪の骨髄に変わった状態で、骨髄の血流不足と関係する',
+        },
+      },
+      {
+        label: { zh: '3 型', en: 'Type 3', ja: '3 型' },
+        meaning: { zh: '被认为代表软骨下骨硬化', en: 'Thought to represent hardening (sclerosis) of the bone beneath the endplate', ja: '終板の下の骨の硬化を表すと考えられている' },
+      },
+      {
+        label: { zh: '混合型', en: 'Mixed types', ja: '混合型' },
+        meaning: {
+          zh: '也有 1/2 型、2/3 型混合的报告，提示不同类型可以随时间相互转变',
+          en: 'Mixed type 1/2 and 2/3 changes have been reported, suggesting the types can convert from one to another over time',
+          ja: '1/2 型や 2/3 型の混合も報告されており、型が時間とともに移り変わりうることを示している',
+        },
+      },
+    ],
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}的 Modic 改变是哪一型？和我现在的腰痛有关吗？'],
+      en: ['What type are the Modic changes at {level}, and are they related to my current back pain?'],
+      ja: ['報告書の{level}のモディック変化は何型ですか？今の腰痛と関係がありますか？'],
     },
   },
   {

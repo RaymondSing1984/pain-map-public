@@ -1045,6 +1045,19 @@ export const REGION_EXERCISE_EVIDENCE: Record<string, Record<string, Citation[]>
           "ja": "AAOS の膝の運動プログラムは固定式自転車を運動前の5〜10分のウォームアップとして挙げているだけで、プログラムの運動には含めていません。プログラムはけがや手術後の回復が対象です。自転車が膝の痛みに適することや治療効果を示すものではなく、膝の前と後ろも区別しません。"
         }
       }
+    ],
+    "wallSitPatellar": [
+      {
+        "support": "partial",
+        "source": "leeds-patellar-tendinopathy",
+        "locator": "What are the symptoms?",
+        "quote": "the tendon (just below the knee-cap) may feel sore to touch",
+        "note": {
+          "zh": "资料针对已诊断的髌腱病；髌腱在膝盖骨正下方，属于膝前部位。不能根据疼痛位置判断是否是髌腱病，练习的动作、剂量和注意事项见练习本身的出处。",
+          "en": "The resource is about diagnosed patellar tendinopathy; the patellar tendon is just below the kneecap, at the front of the knee. Pain location alone cannot tell whether it is patellar tendinopathy; see the exercise citations for movement, dose and precautions.",
+          "ja": "資料は診断された膝蓋腱症についてのものです。膝蓋腱はひざの皿のすぐ下、ひざの前側にあります。痛む場所だけでは膝蓋腱症かどうか判断できません。動作・量・注意点は運動自体の出典を参照してください。"
+        }
+      }
     ]
   },
   "lowerBack": {

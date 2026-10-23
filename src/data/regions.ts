@@ -390,7 +390,8 @@ export const REGIONS: Region[] = [
     "miniSquat",
     "clamshell",
     "sideLegRaise",
-    "stationaryCycling"
+    "stationaryCycling",
+    "wallSitPatellar"
   ],
   "group": "knee",
   "label": {

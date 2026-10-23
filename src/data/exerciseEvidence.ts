@@ -1997,5 +1997,48 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         }
       }
     ]
+  },
+  "wallSitPatellar": {
+    "movement": [
+      {
+        "support": "direct",
+        "source": "leeds-patellar-tendinopathy",
+        "locator": "Recommended exercises – Isometric wall sit 70 degrees",
+        "quote": "Squat down against a wall, stopping the motion when your knees are bent 70 degrees."
+      },
+      {
+        "support": "direct",
+        "source": "leeds-patellar-tendinopathy",
+        "locator": "Recommended exercises – Isometric wall sit 70 degrees",
+        "quote": "Keep your back flat against the wall and hold the position for the prescribed amount of time."
+      }
+    ],
+    "dose": [
+      {
+        "support": "direct",
+        "source": "leeds-patellar-tendinopathy",
+        "locator": "Recommended exercises – Isometric wall sit 70 degrees",
+        "quote": "Reps: 5 Frequency: 3 to 5 per day. Hold: 30 to 45 seconds. Rest: 1 to 2 minutes between sets."
+      }
+    ],
+    "caution": [
+      {
+        "support": "direct",
+        "source": "leeds-patellar-tendinopathy",
+        "locator": "Recommended exercises – Isometric wall sit 70 degrees",
+        "quote": "This exercise is useful exercise to start with if you are in a lot of pain with the patellar tendon"
+      },
+      {
+        "support": "partial",
+        "source": "nhsinform-ex-knee",
+        "locator": "When to stop",
+        "quote": "Stop these exercises if they make your symptoms worse, or if they cause new pain.",
+        "note": {
+          "zh": "这句来自 NHS inform 的膝部练习通用停止条件，本项目用于这个动作。",
+          "en": "This is the general stopping rule from NHS inform's knee exercises; this project applies it to this exercise.",
+          "ja": "NHS inform の膝の運動に共通する中止の目安で、本プロジェクトがこの運動にも当てはめています。"
+        }
+      }
+    ]
   }
 };

@@ -88,7 +88,9 @@ async function load(src: WebSource): Promise<{ text: string; ids: Set<string>; s
     : pmc ? `https://www.ebi.ac.uk/europepmc/webservices/rest/${pmc}/fullTextXML` : src.url;
   if (!cache.has(fetchUrl)) {
     cache.set(fetchUrl, (async () => {
-      const res = pmid ? await ncbiQueued(fetchUrl) : await limitedFetch(fetchUrl);
+      let res = pmid ? await ncbiQueued(fetchUrl) : await limitedFetch(fetchUrl);
+      // Europe PMC 对个别文章返回 500（如 PMC8128601）：改读 PMC 原文页
+      if (pmc && res.status !== 200) res = await limitedFetch(src.url);
       const body = await res.text();
       const ids = new Set([...body.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
       return { text: norm(pmid ? body : htmlToText(body)), ids, status: `HTTP ${res.status}` };

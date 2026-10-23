@@ -1,8 +1,8 @@
 {
   "summary": {
-    "checkedAt": "2026-10-23T04:25:13.847Z",
-    "total": 477,
-    "ok": 477,
+    "checkedAt": "2026-10-23T07:40:51.484Z",
+    "total": 494,
+    "ok": 494,
     "fail": 0,
     "blocked": 0,
     "skipped": 0,
@@ -2988,6 +2988,14 @@
       "link": "https://www.nhs.uk/conditions/slipped-disc/#:~:text=It%27s%20painful%20if%20it%20presses%20on%20nerves."
     },
     {
+      "where": "detail/imaging/lbDiscHerniation/meaning/3",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=a%20herniation%20was%20defined%20as%20a,of%20the%20disc%20circumference"
+    },
+    {
       "where": "detail/imaging/lbDiscHerniation/asymptomatic/1",
       "source": "nhs-slipped-disc",
       "support": "direct",
@@ -3052,7 +3060,39 @@
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=These%20changes%20can%20start%20in%20our%2030s"
     },
     {
+      "where": "detail/imaging/lbDegeneration/meaning/3",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=In%20a%20disc%20bulge%2C%20there%20is,displacement%20of%20the%20disc"
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/meaning/4",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=disc%20bulges%20are%20caused%20by%20normal%20wear%20and%20tear%20to%20the%20disc"
+    },
+    {
       "where": "detail/imaging/lbDegeneration/asymptomatic/1",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=disc%20bulges%20are%20caused%20by%20normal,who%20have%20no%20pain"
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/2",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=even%20though%20disc%20bulges%20show%20larger,compared%20to%20disc%20herniations"
+    },
+    {
+      "where": "detail/imaging/lbDegeneration/asymptomatic/3",
       "source": "aaos-lumbar-stenosis",
       "support": "direct",
       "result": "ok",
@@ -3060,7 +3100,7 @@
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=By%20age%2050%2C%20up%20to%2095%25,some%20wear%20and%20tear"
     },
     {
-      "where": "detail/imaging/lbDegeneration/asymptomatic/2",
+      "where": "detail/imaging/lbDegeneration/asymptomatic/4",
       "source": "aaos-low-back",
       "support": "direct",
       "result": "ok",
@@ -3068,7 +3108,7 @@
       "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=These%20aging%2Drelated%20changes%20do%20not%20keep,and%20generally%20pain%2Dfree%20lives."
     },
     {
-      "where": "detail/imaging/lbDegeneration/asymptomatic/3",
+      "where": "detail/imaging/lbDegeneration/asymptomatic/5",
       "source": "pubmed-brinjikji-2015",
       "support": "partial",
       "result": "ok",
@@ -3076,7 +3116,7 @@
       "link": "https://pubmed.ncbi.nlm.nih.gov/25430861/#:~:text=The%20prevalence%20of%20disk%20degeneration%20in,96%25%20of%2080%2Dyear%2Dold%20individuals."
     },
     {
-      "where": "detail/imaging/lbDegeneration/asymptomatic/4",
+      "where": "detail/imaging/lbDegeneration/asymptomatic/6",
       "source": "pubmed-brinjikji-2015",
       "support": "partial",
       "result": "ok",
@@ -3834,6 +3874,102 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://pubmed.ncbi.nlm.nih.gov/28250631/#:~:text=we%20are%20still%20far%20from%20making%20any%20definite%20statements"
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/grade/0/1",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=In%20a%20protrusion%20the%20herniated%20disc,to%20the%20disc%20space"
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/grade/1/1",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=In%20an%20extrusion%20a%20large%20amount,by%20a%20thin%20stalk"
+    },
+    {
+      "where": "detail/imaging/lbDiscHerniation/grade/1/2",
+      "source": "nass-bulge-herniation",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.spine.org/KnowYourBack/Conditions/Degenerative-Conditions/Bulge-Herniation#:~:text=Importantly%2C%20these%20are%20descriptions%20of%20disc%2Dshape,pain%20or%20severity%20levels."
+    },
+    {
+      "where": "detail/imaging/lbModic/meaning/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=Degenerative%20vertebral%20endplate%20and%20subchondral%20bone,noted%20on%20MR%20imaging"
+    },
+    {
+      "where": "detail/imaging/lbModic/meaning/2",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=These%20changes%20are%20closely%20related%20to,prevalence%20increases%20with%20age."
+    },
+    {
+      "where": "detail/imaging/lbModic/asymptomatic/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=Modic%20changes%20are%20uncommon%20in%20asymptomatic%20individuals%20without%20DDD."
+    },
+    {
+      "where": "detail/imaging/lbModic/asymptomatic/2",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=their%20relation%20to%20segmental%20instability%20of,back%20pain%20remain%20unclear"
+    },
+    {
+      "where": "detail/imaging/lbModic/asymptomatic/3",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=the%20significance%20of%20Modic%20vertebral%20endplate,a%20matter%20of%20debate"
+    },
+    {
+      "where": "detail/imaging/lbModic/grade/0/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=were%20shown%20to%20represent%20bone%20marrow%20edema%20and%20inflammation"
+    },
+    {
+      "where": "detail/imaging/lbModic/grade/1/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=were%20associated%20with%20conversion%20of%20normal,result%20of%20marrow%20ischemia"
+    },
+    {
+      "where": "detail/imaging/lbModic/grade/2/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=were%20thought%20to%20represent%20subchondral%20bone%20sclerosis"
+    },
+    {
+      "where": "detail/imaging/lbModic/grade/3/1",
+      "source": "pmc-rahme-2008",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/#:~:text=Mixed%2Dtype%201%2F2%20and%202%2F3%20Modic%20changes,one%20type%20to%20another"
     }
   ]
 }

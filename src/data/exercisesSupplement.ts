@@ -259,4 +259,38 @@ export const SUPPLEMENT_EXERCISES: Exercise[] = [
     "ja": "症状の悪化、新たな痛み、体調不良が出たら中止し、危険なサインの案内に従って医療機関に相談してください。"
   }
 },
+  {
+  "id": "wallSitPatellar",
+  "kind": "strength",
+  "pose": "wallSit",
+  "name": {
+    "zh": "靠墙静蹲（髌腱）",
+    "en": "Isometric wall sit (patellar tendon)",
+    "ja": "壁にもたれた静止スクワット（膝蓋腱）"
+  },
+  "steps": {
+    "zh": [
+      "背靠墙沿墙下蹲，膝盖弯到约 70 度时停住。",
+      "背部保持平贴墙面，按下面的时间保持不动。"
+    ],
+    "en": [
+      "Squat down against a wall, stopping when your knees are bent about 70 degrees.",
+      "Keep your back flat against the wall and hold the position for the time below."
+    ],
+    "ja": [
+      "壁に背中をつけたまましゃがみ、ひざが約 70 度曲がったところで止めます。",
+      "背中を壁に平らにつけたまま、下の時間だけその姿勢を保ちます。"
+    ]
+  },
+  "dose": {
+    "zh": "所引 NHS 资料的起始方案：每次保持 30–45 秒，重复 5 次，组间休息 1–2 分钟，每天 3–5 次。这不是适合每个人的统一训练量，请按医生或物理治疗师的个别建议调整。",
+    "en": "Starting plan in the cited NHS resource: hold for 30–45 seconds, 5 repetitions, 1–2 minutes' rest between sets, 3–5 times a day. This is not a dose for everyone; adjust it with your doctor or physiotherapist.",
+    "ja": "引用した NHS 資料の開始時の方法：30〜45 秒保持を 5 回、セット間に 1〜2 分休み、1 日 3〜5 回。すべての人に当てはまる運動量ではないため、医師や理学療法士の個別の助言で調整してください。"
+  },
+  "caution": {
+    "zh": "用于已评估的髌腱病（膝盖骨正下方的肌腱疼痛）；资料说明疼痛明显时可以从这个动作开始。练习使症状加重或引起新的疼痛时，停止并咨询医生。",
+    "en": "For assessed patellar tendinopathy (pain in the tendon just below the kneecap); the resource says this is a useful exercise to start with when the tendon is very painful. Stop and seek advice if it makes your symptoms worse or causes new pain.",
+    "ja": "評価された膝蓋腱症（ひざの皿のすぐ下の腱の痛み）向けです。資料では、痛みが強いときに始めるのに適した運動とされています。症状が悪化したり新たな痛みが出たりしたら中止し、医師に相談してください。"
+  }
+},
 ];
