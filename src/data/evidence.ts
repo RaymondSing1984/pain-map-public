@@ -1470,6 +1470,73 @@ export const SOURCES: EvidenceSource[] = [
     "title": "Achilles tendon pain",
     "publisher": "Lincolnshire NHS physiotherapy",
     "url": "https://www.lincsphysio.nhs.uk/self-care/specific-conditions/achilles-tendon-pain"
+  },
+  {
+    "kind": "web",
+    "id": "cc-facet-arthropathy",
+    "title": "Facet Arthropathy",
+    "publisher": "Cleveland Clinic",
+    "url": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy",
+    "date": "last updated 18 November 2025"
+  },
+  {
+    "kind": "web",
+    "id": "cc-cervicogenic-headache",
+    "title": "Cervicogenic Headache",
+    "publisher": "Cleveland Clinic",
+    "url": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache",
+    "date": "last updated 11 July 2024"
+  },
+  {
+    "kind": "web",
+    "id": "cc-bone-marrow-edema",
+    "title": "Bone Marrow Edema",
+    "publisher": "Cleveland Clinic",
+    "url": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema",
+    "date": "last updated 3 January 2023"
+  },
+  {
+    "kind": "web",
+    "id": "aaos-pcl",
+    "title": "Posterior Cruciate Ligament Injuries",
+    "publisher": "AAOS OrthoInfo",
+    "url": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries"
+  },
+  {
+    "kind": "web",
+    "id": "msd-nerve-root",
+    "title": "Nerve Root Disorders",
+    "publisher": "MSD Manual Professional Version",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/nerve-root-disorders"
+  },
+  {
+    "kind": "web",
+    "id": "aapmr-cervical-radiculopathy",
+    "title": "Cervical Radiculopathy",
+    "publisher": "AAPM&R PM&R KnowledgeNow",
+    "url": "https://now.aapmr.org/cervical-radiculopathy/",
+    "date": "last updated 27 March 2024"
+  },
+  {
+    "kind": "web",
+    "id": "pmc-neupsig-2023",
+    "title": "Schmid AB, et al. Recommendations for terminology and the identification of neuropathic pain in people with spine-related leg pain. Outcomes from the NeuPSIG working group. Pain. 2023",
+    "publisher": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/"
+  },
+  {
+    "kind": "web",
+    "id": "pubmed-walters-1991",
+    "title": "Walters G, et al. Magnetic resonance imaging of acute symptomatic Schmorl's node formation. Pediatr Emerg Care. 1991;7(5):294-6",
+    "publisher": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1754491/"
+  },
+  {
+    "kind": "web",
+    "id": "pubmed-lippa-2017",
+    "title": "Lippa L, et al. Loss of cervical lordosis: What is the prognosis? J Craniovertebr Junction Spine. 2017;8(1):9-14",
+    "publisher": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28250631/"
   }
 ];
 

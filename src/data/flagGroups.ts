@@ -15,7 +15,7 @@ export const FLAG_GROUPS: FlagGroup[] = [
   {
     id: 'heart',
     title: { zh: '胸痛、呼吸与血管', en: 'Chest pain, breathing and blood vessels', ja: '胸痛・呼吸・血管' },
-    flags: ['chestPain', 'pe', 'cardiacExertion', 'aorta', 'coldLimb', 'dvt'],
+    flags: ['chestPain', 'pe', 'heartAttackSigns', 'cardiacExertion', 'aorta', 'coldLimb', 'dvt'],
   },
   {
     id: 'neuro',
@@ -85,10 +85,15 @@ export const FLAG_SHORT: Record<string, L> = {
     en: 'Sudden shortness of breath, chest pain or coughing up blood',
     ja: '突然の息苦しさ・胸痛・喀血',
   },
+  heartAttackSigns: {
+    zh: '肩、臂、颈、下颌、上背或上腹痛伴出汗、气短，或休息后不缓解',
+    en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain with sweating or breathlessness, or not stopping with rest',
+    ja: '汗や息切れを伴う、または休んでも治まらない肩・腕・首・あご・背中上部・みぞおちの痛み',
+  },
   cardiacExertion: {
-    zh: '活动时出现、休息后减轻的肩、臂、颈、下颌、上背或上腹痛',
-    en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain that comes on with exertion',
-    ja: '体を動かすと起こり休むと軽くなる肩・腕・首・あご・背中上部・みぞおちの痛み',
+    zh: '反复在活动时出现、休息几分钟后缓解的肩、臂、颈、下颌、上背或上腹痛',
+    en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain that keeps coming on with exertion and stops with rest',
+    ja: '体を動かすと繰り返し起こり、数分休むと治まる肩・腕・首・あご・背中上部・みぞおちの痛み',
   },
   aorta: {
     zh: '突然发生的撕裂样或刀割样胸、背、腹部剧痛',

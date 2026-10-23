@@ -7,7 +7,7 @@ import { REGION_MAP } from '../data/regions';
 import { UI } from '../data/ui';
 import type { L, Lang } from '../data/types';
 import { JOURNAL_UI as J, fmt } from './ui';
-import { findItem, type HandoffData } from './logic';
+import { findItem, NEXT_DAY_WORSE_STREAK, type HandoffData } from './logic';
 import { clinicianLabel, formatDose, generatedQuestionText, itemSummary } from './format';
 import type { Condition, Profile, UserText } from './types';
 
@@ -79,6 +79,10 @@ export function handoffText(h: HandoffData, condition: Condition, profile: Profi
   sec(J.hNextDayWorse);
   if (!h.nextDayWorse.length) none();
   else L.push(h.nextDayWorse.join(tt(J.sep)));
+  if (h.nextDayWorseStreaks.length) {
+    L.push(fmt(tt(J.hNextDayWorseStreaks), { n: NEXT_DAY_WORSE_STREAK }) + c);
+    h.nextDayWorseStreaks.forEach(run => L.push(`- ${run.join(tt(J.sep))}`));
+  }
 
   sec(J.hRechecks);
   if (!h.rechecks.length) none();

@@ -60,7 +60,7 @@ npm run verify:evidence  # 联网逐句核对 evidence.ts 的原文摘录与锚�
   - **页面请求**：网络优先，不写缓存；HTTP 错误或断网时回退到与资源同版本的预缓存页面；都没有时返回三语离线提示页。
   - 发布新版本无需任何手工改动。开发环境不注册 Service Worker。
   - 验收工具：`npm run build` 后运行 `node scripts/serve-subpath.mjs 5190`，把 `dist/` 同时挂载到 `/pain-map/` 和 `/other/`（响应 no-store；访问 `/__mode/500`、`/__mode/404` 模拟错误，`/__mode/ok` 恢复）。
-- `public/manifest.webmanifest` 支持“添加到主屏幕”。
+- `public/manifest.webmanifest` 支持“添加到主屏幕”；PNG 图标用 `node scripts/make-icons.mjs` 生成。
 - 本地验证生产构建：`npm run build && npm run preview`。
 - 开发辅助页：`/gallery.html` 一次性展示所有简笔画和正/背面人体图，用于检查姿势绘制（不会打包进生产构建）。
 
@@ -71,7 +71,7 @@ npm run verify:evidence  # 联网逐句核对 evidence.ts 的原文摘录与锚�
 | 人体图 | 改编自 [body-highlighter](https://github.com/lahaxearnaud/body-highlighter) / [react-body-highlighter](https://github.com/giavinh79/react-body-highlighter)（MIT） | 只复用其 SVG 多边形坐标；渲染与交互自写（原库不支持多选、侧别、键盘操作、就近吸附）。改动：按疼痛定位重新分组为 29 个体表区域；新增手、足背、足跟多边形；扩大 viewBox 修复原背面图比目鱼肌被裁切。许可证见 `THIRD_PARTY_NOTICES.md` |
 | 前端 | React 18 + TypeScript + Vite 5 | 无路由、无状态库、无 UI 库，依赖极少 |
 | 多语言 | 自写极简 i18n（`src/i18n.tsx`） | 内容以 `{zh, en, ja}` 对象存放在数据文件中，便于逐条三语对照审核 |
-| 配图 | 自绘参数化简笔画（`src/components/pictograms.ts`） | 未采用外部运动图片库：`free-exercise-db` 图片来源与授权不明；wger 为 CC BY-SA 需逐图署名。自绘可控、无版权风险、支持深色模式 |
+| 配图 | 自绘参数化人体剪影（姿势数据 `src/components/pictograms.ts`，渲染 `Pictogram.tsx`：四肢、躯干画成有粗细的圆头锥形） | 未采用外部运动图片库：`free-exercise-db` 图片来源与授权不明；wger 为 CC BY-SA 需逐图署名。自绘可控、无版权风险、支持深色模式 |
 | 3D | 本期未做 | 评估结论：3D 用于“点选输入”在手机上误触多、性能差、普通用户分不清深浅层肌肉；如后续需要“结果页 3D 展示”，可接入 [Human Atlas](https://github.com/ashemag/human-atlas)（MIT 代码 + BodyParts3D CC BY 4.0 数据，约 33MB） |
 
 ## 4. 目录结构
@@ -187,13 +187,13 @@ tests/authorityAudit.test.ts 权威来源核查后的分级与关键措辞回归
 
 1. **专业审核（可选）**：当前内容由模型编写和审核，未经执业医师审阅。产品方已决定以现有内容为准；如条件允许，日后请康复科医生 / 物理治疗师及日语母语医疗从业者通读 `src/data/` 会进一步降低风险。
 2. **合规**：页面定位为健康科普并有免责声明。若将来加入“根据症状给出诊断结论”或站内直接调用 AI 给建议，在日本可能涉及《医薬品医療機器等法》（プログラム医療機器）——届时需法务评估。
-3. **配图**：简笔画是示意性质。如有预算，建议委托插画师按 `pictograms.ts` 的姿势清单绘制统一风格的正式插图（替换 `Pictogram` 组件即可，数据结构不变）。
+3. **配图**：2026-10-23 起由线条简笔画改为有体积的人体剪影（同一套姿势数据，近侧肢体带背景色外框以区分躯干，目标部位高亮画在人体上方）。仍是示意图；如有预算，可委托插画师按 `pictograms.ts` 的姿势清单绘制正式插图（替换 `Pictogram` 组件即可，数据结构不变）。
 4. **人体图精度**：沿用开源多边形，区域较粗（符合“输入不能太细”的需求）。头面部、手、足没有再细分；侧面图（髋外侧、肩外侧）没有单独视图。
 5. **AI 推荐模型**：`prompt.ts` 的 `MODELS` 只写服务名与网址，不写版本号。各服务在不同地区的可用性会变化，建议每季度检查一次。
 6. **无数据统计**：目前不收集任何数据。如需了解哪些部位最常被点击，可接入隐私友好的统计（如自托管 Plausible / Umami），注意不要记录危险信号勾选等健康信息，或事先取得同意。
 7. **可访问性**：人体图多边形支持键盘（Tab + Enter）与读屏标签；未做完整的 WCAG 审计。
-8. **精细地图**：未经临床审阅（按设计文档决定 D3，每个部位公开发布前必须审阅）；只在浏览器模拟的手机尺寸下测试过，未上真机；因无来源未上线的内容（神经节段分布图、肩胛间区鉴别项、颈源性头痛、部分影像用语、膨出 / 突出 / 脱出分级等）见 [精细地图审计记录](audits/detail-map-2026-10-22/README.md)。
-9. **离线图标**：manifest 目前只提供 SVG 图标，部分旧版 Android / iOS 的“添加到主屏幕”可能显示默认图标；如需要可补 192×192、512×512 PNG。
+8. **精细地图**：未经临床审阅（设计文档决定 D3 原定审阅为发布门槛，产品方已于 2026-10-23 取消，与主站一样直接发布）；只在浏览器模拟的手机尺寸下测试过，未上真机；因无来源未上线的内容（神经节段分布图、肩胛间区鉴别项、颈源性头痛、部分影像用语、膨出 / 突出 / 脱出分级等）见 [精细地图审计记录](audits/detail-map-2026-10-22/README.md)。
+9. **图标**：manifest 提供 SVG 和 192×192、512×512 PNG（兼作 maskable），iOS 使用 180×180 的 `apple-touch-icon.png`（2026-10-23 补齐；此前 apple-touch-icon 指向 SVG，iOS 不支持）。PNG 由 `node scripts/make-icons.mjs` 按 `icon.svg` 的几何生成，改图标时两边一起改。未在真机上测试“添加到主屏幕”。
 
 ## 8. 联系与交接清单
 

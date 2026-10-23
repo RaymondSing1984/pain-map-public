@@ -12,7 +12,7 @@ import { groupedFlagsFor } from '../flagState';
 import { routeHash } from '../route';
 import { useJournal } from './JournalApp';
 import { JOURNAL_UI as J, fmt } from './ui';
-import { addDays, itemDayStatus, logOf, newBase, pendingNextDay, resolveToday, updateLogItem, type TodayItem } from './logic';
+import { addDays, itemDayStatus, logOf, newBase, NEXT_DAY_WORSE_STREAK, nextDayWorseTrend, pendingNextDay, resolveToday, updateLogItem, type TodayItem } from './logic';
 import { clinicianLabel, exerciseName, formatDose, hasDose } from './format';
 import type { Condition, DailyLog, DailyLogItem, WeeklyRecheck } from './types';
 import { CitedList } from '../components/Evidence';
@@ -28,6 +28,7 @@ export function Today({ condition }: { condition: Condition }) {
   const log = logOf(data, condition.id, today);
   const yesterday = pendingNextDay(data, condition.id, today);
   const yesterdayWorse = logOf(data, condition.id, addDays(today, -1))?.nextDayResponse === 'worse';
+  const worseTrend = nextDayWorseTrend(data, condition.id);
   const [recheckOpen, setRecheckOpen] = useState(false);
   const dismissed = new Set(meta.dismissed ?? []);
   const draft = view.drafts.find(d => !dismissed.has(`draft:${d.id}`));
@@ -103,7 +104,17 @@ export function Today({ condition }: { condition: Condition }) {
         </section>
       )}
 
-      {yesterdayWorse && view.safety.kind !== 'gated' && <p className="notice">{t(J.nextDayWorseNote)}</p>}
+      {worseTrend && view.safety.kind !== 'gated' && (
+        <section className="card next-day-trend">
+          <h3>{fmt(t(J.nextDayWorseTrendTitle), { n: NEXT_DAY_WORSE_STREAK })}</h3>
+          <p>{fmt(t(J.nextDayWorseTrendBody), { dates: worseTrend.join(t(J.sep)) })}</p>
+          <p className="small muted">{fmt(t(J.nextDayWorseTrendRule), { n: NEXT_DAY_WORSE_STREAK })}</p>
+          <a className="btn" href={routeHash('journal', 'visit', 'new')}>
+            {t(J.newVisit)}
+          </a>
+        </section>
+      )}
+      {!worseTrend && yesterdayWorse && view.safety.kind !== 'gated' && <p className="notice">{t(J.nextDayWorseNote)}</p>}
 
       {view.recheckDue && view.safety.kind !== 'gated' && (
         <section className="card recheck-due">

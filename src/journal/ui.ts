@@ -202,6 +202,22 @@ export const JOURNAL_UI = {
     en: 'Noted: you feel worse today after yesterday’s exercises. The exercise rules say pain should not be worse the next morning than before exercising. Ask the clinician who gave you the exercises how to continue; this day will be listed on your handoff sheet.',
     ja: '記録しました：昨日の運動のあと、今日は悪化しています。運動の注意には、翌朝が運動前より痛くならないこととあります。この先の進め方は運動を指示した医師に相談してください。この日は引き継ぎシートに記載されます。',
   },
+  // 连续“次日更差”的提醒：次数是产品约定（logic.ts NEXT_DAY_WORSE_STREAK），原则转述练习须知第 2、3 条和就医条；不暂停、不改方案
+  nextDayWorseTrendTitle: {
+    zh: '最近连续 {n} 次练完第二天都感觉更差',
+    en: 'You have felt worse the day after exercising {n} times in a row',
+    ja: '運動の翌日に悪化したという記録が {n} 回続いています',
+  },
+  nextDayWorseTrendBody: {
+    zh: '练习日期：{dates}。练习须知提到：练习后第二天早晨不应比练习前更痛；练习使症状加重时应停止；持续不改善或逐渐加重的疼痛应就医。请联系给你开练习的医生，或去就医。本应用不会替你暂停或调整练习。',
+    en: 'Exercise dates: {dates}. The exercise rules say pain should not be worse the next morning than before exercising, to stop if an exercise makes symptoms worse, and to seek care for persistent or worsening pain. Contact the clinician who gave you the exercises, or get medical care. This app does not pause or change your exercises for you.',
+    ja: '運動した日：{dates}。運動の注意には、翌朝が運動前より痛くならないこと、症状が悪化したら中止すること、改善しない・悪化する痛みは受診することとあります。運動を指示した医師に相談するか、受診してください。このアプリが運動を止めたり変更したりすることはありません。',
+  },
+  nextDayWorseTrendRule: {
+    zh: '“连续 {n} 次”是本应用设定的提醒条件，不是指南规定。之后回答“更好”或“差不多”，或记录一次新就诊，这条提醒就会消失；这几天已在交接单中标出。',
+    en: '“{n} times in a row” is a reminder rule set by this app, not a guideline. It goes away when you next answer “Better” or “About the same”, or record a new visit. These days are marked on your handoff sheet.',
+    ja: '「{n} 回続けて」はこのアプリが決めた通知の条件で、ガイドラインの基準ではありません。次に「良い」「変わらない」と答えるか、新しい受診を記録すると消えます。これらの日は引き継ぎシートに記載されます。',
+  },
   safetyPaused: {
     zh: '最近一次安全复查中勾选了需要就医的情况，练习已全部暂停。请按上面的提示就医。',
     en: 'Your latest safety check flagged something that needs medical care, so all exercises are paused. Follow the advice above to get care.',
@@ -367,6 +383,11 @@ export const JOURNAL_UI = {
   hDiscomfort: { zh: '不适或被迫停止的动作', en: 'Exercises that felt bad or had to be stopped', ja: 'つらかった・中止した運動' },
   hDiscomfortCounts: { zh: '不适 {mild} 次，停止 {stopped} 次', en: 'uncomfortable {mild}×, stopped {stopped}×', ja: 'つらい {mild}回、中止 {stopped}回' },
   hNextDayWorse: { zh: '练习后第二天感觉更差的日子（练习日期）', en: 'Days after which the patient felt worse the next day (exercise date)', ja: '翌日に悪化したと記録した日（運動した日）' },
+  hNextDayWorseStreaks: {
+    zh: '连续 {n} 次及以上回答“更差”（本应用设定的提醒条件，不是指南规定）',
+    en: 'Answered “worse” {n} or more times in a row (a reminder rule set by this app, not a guideline)',
+    ja: '「悪い」が {n} 回以上続いた期間（このアプリの通知条件で、ガイドラインの基準ではありません）',
+  },
   hRechecks: { zh: '安全复查中勾选的情况', en: 'Items ticked in safety checks', ja: '安全チェックでチェックされた項目' },
   hConflicts: { zh: '待澄清的矛盾', en: 'Conflicts to clarify', ja: '確認待ちの矛盾' },
   hQuestions: { zh: '患者想问的问题', en: 'Patient’s questions', ja: '患者からの質問' },

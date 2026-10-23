@@ -32,6 +32,18 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
       "source": "medlineplus-heart-attack",
       "locator": "Symptoms",
       "quote": "Or, they may have atypical symptoms such as shortness of breath, fatigue, and weakness."
+    },
+    {
+      "support": "direct",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "The pain can be severe or mild."
+    },
+    {
+      "support": "direct",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "Symptoms may also go away and come back."
     }
   ],
   "strokeSigns": [
@@ -668,16 +680,94 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
       }
     }
   ],
+  "heartAttackSigns": [
+    {
+      "support": "partial",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "You may feel the pain in only one part of your body",
+      "note": {
+        "zh": "MedlinePlus 说心梗的疼痛可能只在身体某一部位，或从胸部移到手臂、肩、颈、下颌、上腹或背部；把这些部位的疼痛和伴随症状合成一条是本项目的整理。",
+        "en": "MedlinePlus says heart attack pain may be felt in only one part of the body, or move from the chest to the arms, shoulder, neck, jaw, belly or back; combining these places and symptoms into one item is this project’s arrangement.",
+        "ja": "MedlinePlus は、心筋梗塞の痛みが体の一部だけに出ることや、胸から腕・肩・首・あご・おなか・背中へ移ることがあると述べています。これらの部位と症状を 1 つの項目にまとめたのは本プロジェクトの整理です。"
+      }
+    },
+    {
+      "support": "direct",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "Pain may move from your chest to your arms, shoulder, neck, teeth, jaw, belly area, or back"
+    },
+    {
+      "support": "direct",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "Sweating, which may be very heavy"
+    },
+    {
+      "support": "direct",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "Lightheadedness, dizziness"
+    },
+    {
+      "support": "direct",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "Rest and a medicine to relax the blood vessels (called nitroglycerin) may not completely relieve the pain of a heart attack."
+    },
+    {
+      "support": "direct",
+      "source": "nhs-angina",
+      "locator": "Immediate action required: Call 999 now if",
+      "quote": "you get pain that spreads to your left or right arm, or your neck, jaw, shoulder, stomach or back"
+    },
+    {
+      "support": "direct",
+      "source": "nhs-angina",
+      "locator": "Immediate action required: Call 999 now if",
+      "quote": "Do not drive yourself to A&E."
+    }
+  ],
   "cardiacExertion": [
+    {
+      "support": "direct",
+      "source": "nhs-angina",
+      "locator": "Symptoms of angina",
+      "quote": "The main symptom of angina is sudden pain in your chest, neck, shoulders, jaw or arms."
+    },
+    {
+      "support": "direct",
+      "source": "nhs-angina",
+      "locator": "Symptoms of angina",
+      "quote": "They are often brought on by exercise, stress, emotion or cold temperatures"
+    },
+    {
+      "support": "direct",
+      "source": "nhs-angina",
+      "locator": "Symptoms of angina",
+      "quote": "should stop after resting for a few minutes"
+    },
     {
       "support": "partial",
       "source": "nhs-angina",
-      "locator": "Immediate action required: Call 999 now if",
-      "quote": "you get pain that spreads to your left or right arm, or your neck, jaw, shoulder, stomach or back",
+      "locator": "Urgent advice: Get help from NHS 111 if",
+      "quote": "you have chest pain or other symptoms of angina that come and go",
       "note": {
-        "zh": "NHS 对首次出现的、时有时无的心绞痛样症状建议联系 111，持续不缓解才拨 999；本条对“伴气短或出汗”的情况按急救处理。",
-        "en": "For new angina-like symptoms that come and go NHS advises 111, and 999 when pain does not stop; this item treats the version \"with breathlessness or sweating\" as an emergency.",
-        "ja": "NHSは出たり消えたりする狭心症のような症状には111、治まらない場合は999としています。この項目は「息切れや発汗を伴う」場合を救急としています。"
+        "zh": "NHS 建议联系 NHS 111（英国的医疗咨询热线），本项目写作“当天就医”。NHS 列出的心绞痛部位是胸、颈、肩、下颌和手臂；“上背、上腹部”取自 MedlinePlus 心梗疼痛可能出现的部位。",
+        "en": "NHS advises getting help from NHS 111 (the UK medical advice line); this project says \"get medical advice today\". NHS lists the chest, neck, shoulders, jaw and arms for angina; \"upper back, upper belly\" come from where MedlinePlus says heart attack pain can be felt.",
+        "ja": "NHS は NHS 111（英国の医療相談窓口）への連絡を勧めており、本プロジェクトでは「その日のうちに受診」と表記しています。NHS が挙げる狭心症の部位は胸・首・肩・あご・腕で、「背中上部・みぞおち」は MedlinePlus が心筋梗塞の痛みが出る場所として挙げるものです。"
+      }
+    },
+    {
+      "support": "partial",
+      "source": "medlineplus-heart-attack",
+      "locator": "Symptoms",
+      "quote": "Pain may move from your chest to your arms, shoulder, neck, teeth, jaw, belly area, or back",
+      "note": {
+        "zh": "这句描述的是心梗疼痛可能出现的部位，用来补充上背、上腹部；不说明这些部位的活动相关疼痛就是心绞痛。",
+        "en": "This sentence describes where heart attack pain can be felt and is used to add the upper back and upper belly; it does not show that exertional pain there is angina.",
+        "ja": "この文は心筋梗塞の痛みが出る場所を述べたもので、背中上部とみぞおちを補うために使っています。これらの場所の運動時の痛みが狭心症であることを示すものではありません。"
       }
     }
   ],

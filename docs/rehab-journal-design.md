@@ -636,7 +636,7 @@ export interface JournalExport {
 | 练习中停止条件 | 每个动作卡和“今日”底部显示；来源 = `UI.exerciseRules` 中的停止项 + 模板 `stopConditions` | `ui.ts:276` 起的 `exerciseRules`；注意审计已指出“≤3/10”等数值“继续待补证”（原 10-19 初筛记录第 3 条，已删除；逐条溯源同样未找到“≤3/10”的出处，见 `audits/evidence-trace-2026-10-20/README.md`），界面需保留“通用参考”字样，医生给了 `painCeiling` 时以医生为准 |
 | 每周复查 | 按问题部位选一组红旗短标题（`FLAG_SHORT`）让用户勾选或“以上都没有” | 腰：`caudaEquina`、`rapidWeakness`、`neuroDeficit`、`nightPain`、`systemic`、`spinalInfection`、`spinalMets`、`cancerHistory`；膝：`dvt`、`hotJoint`、`kneeInjury`、`softTissueInfection`、`coldLimb`（ID 均已确认存在于 `redFlags.ts` / 区域列表；**具体选哪些需审核**） |
 | 触发后行为 | `gatesGeneralInfo` 为真（emergency/sameDay）→ 方案整体暂停，“今日”只显示警报（复用抽出的 `FlagAlert`），直到用户记录一次新就诊或主动选择“已就医，医生允许继续”（记录在案）；urgent → 显示“尽快就医”横幅，不暂停 | `flagState.ts:143` |
-| 疼痛趋势提示 | 例如连续 3 次“次日更差”或疼痛周均值上升 → 只提示“建议联系医生 / 在交接单中标出”，**不自动减量** | 阈值为产品约定，需在界面说明，并进审核 |
+| 疼痛趋势提示 | 产品方 2026-10-23 定：按日期排列的已回答记录中，连续 2 次“次日更差”（“更好 / 差不多”打断，没回答的日子不打断，不限间隔）→“今日”显示提醒卡，转述练习须知（第二天早晨不应更痛、加重时停止、持续或加重的疼痛应就医）并请用户联系医生；交接单标出这段日期。**不暂停、不自动减量**。之后回答“更好 / 差不多”或在最后一次“更差”之后记录新就诊，提醒消失。疼痛周均值上升暂不做 | 次数为产品约定，没有来源；界面和交接单都写明“本应用设定的提醒条件，不是指南规定”。`logic.ts` 的 `NEXT_DAY_WORSE_STREAK` / `nextDayWorseTrend` |
 
 不复用 `flagState.ts` 的 `reconcile/recheck` 状态机：康复期没有“改部位导致重新确认”的场景。
 
@@ -829,7 +829,7 @@ export interface JournalExport {
 | 就诊 / 处方 / 限制 | 录入、草稿、逐条确认（含“没提到”）、`ItemStatus` | 附件照片（D3） |
 | 今日 | `resolveToday`、动作卡、一键记录（含 `timesDone`）、次日反应、限制置顶 | — |
 | 冲突 | 用户标记 + 兜底机械检测、时间线连线、`ConflictResolution`、自动复诊问题 | — |
-| 安全层 | 练习中停止条件、每周红旗复查、emergency/sameDay 触发暂停、urgent 横幅 | 疼痛趋势提示（阈值未审定） |
+| 安全层 | 练习中停止条件、每周红旗复查、emergency/sameDay 触发暂停、urgent 横幅、连续 2 次“次日更差”提醒 | 疼痛周均值趋势提示 |
 | 交接单 | 计算函数、打印样式、纯文本复制、输出语言独立 | — |
 | 导出 / 导入 | 导出；导入只支持“全部替换”（写入前自动快照）；保留 `formatVersion` 字段 | 合并导入、多版本迁移函数（等到 v2 结构变化时再写） |
 | 备份提醒 | 首页常驻“上次备份：N 天前” | 超时弹窗 |

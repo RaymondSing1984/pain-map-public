@@ -9,6 +9,8 @@ import {
   daysBetween,
   itemDayStatus,
   localDate,
+  NEXT_DAY_WORSE_STREAK,
+  nextDayWorseTrend,
   pendingNextDay,
   resolveToday,
   saveVisit,
@@ -298,6 +300,41 @@ describe('每日记录', () => {
     expect(h.nextDayWorse).toEqual(['2026-10-16', '2026-10-18']);
     const zh = handoffText(h, condition(), data.profile, 'zh', '2026-10-20', data);
     expect(zh).toContain(`■ ${JOURNAL_UI.hNextDayWorse.zh}\n2026-10-16 · 2026-10-18`);
+  });
+
+  it('连续 2 次回答“更差”才提醒：“更好 / 差不多”打断，没回答的日子不打断，之后记录就诊解除', () => {
+    expect(NEXT_DAY_WORSE_STREAK).toBe(2);
+    const log = (date: string, nextDayResponse?: DailyLog['nextDayResponse']): DailyLog => ({ id: id('l'), createdAt: ts(date), updatedAt: ts(addDays(date, 1), '12'), conditionId: 'c1', date, items: [{ prescriptionId: 'p', timesDone: 1 }], nextDayResponse });
+    const trend = (logs: DailyLog[], visits: Visit[] = []) => nextDayWorseTrend(dataWith({ dailyLogs: logs, visits }), 'c1');
+    expect(trend([log('2026-10-18', 'worse')])).toBeUndefined();
+    expect(trend([log('2026-10-16', 'worse'), log('2026-10-17', 'same'), log('2026-10-18', 'worse')])).toBeUndefined();
+    // 中间一天没回答、隔了几天：仍算连续
+    expect(trend([log('2026-10-12', 'worse'), log('2026-10-14'), log('2026-10-18', 'worse')])).toEqual(['2026-10-12', '2026-10-18']);
+    // 之后答“更好”：提醒消失
+    expect(trend([log('2026-10-16', 'worse'), log('2026-10-17', 'worse'), log('2026-10-18', 'better')])).toBeUndefined();
+    // 其他病情的回答不计入
+    expect(trend([log('2026-10-16', 'worse'), { ...log('2026-10-17', 'better'), conditionId: 'c2' }, log('2026-10-18', 'worse')])).toEqual(['2026-10-16', '2026-10-18']);
+    // 最后一次回答（10-19 12:00）之后录入的就诊解除；之前录入的、补录的旧就诊不解除
+    const two = [log('2026-10-17', 'worse'), log('2026-10-18', 'worse')];
+    expect(trend(two, [visit('2026-10-19', { createdAt: ts('2026-10-19', '15') })])).toBeUndefined();
+    expect(trend(two, [visit('2026-10-19', { createdAt: ts('2026-10-19', '09') })])).toEqual(['2026-10-17', '2026-10-18']);
+    expect(trend(two, [visit('2026-10-10', { createdAt: ts('2026-10-20') })])).toEqual(['2026-10-17', '2026-10-18']);
+    // 解除后再答一次“更差”：重新提醒
+    expect(trend([...two, log('2026-10-20', 'worse')], [visit('2026-10-19', { createdAt: ts('2026-10-19', '15') })])).toEqual(['2026-10-17', '2026-10-18', '2026-10-20']);
+  });
+
+  it('交接单标出连续“更差”的段落，并写明是本应用的提醒条件', () => {
+    const log = (date: string, nextDayResponse?: DailyLog['nextDayResponse']): DailyLog => ({ id: id('l'), createdAt: ts(date), updatedAt: ts(date), conditionId: 'c1', date, items: [{ prescriptionId: 'p', timesDone: 1 }], nextDayResponse });
+    const data = dataWith({ visits: [visit('2026-10-05')], dailyLogs: [log('2026-10-01', 'worse'), log('2026-10-02', 'worse'), log('2026-10-13', 'worse'), log('2026-10-14', 'same'), log('2026-10-15', 'worse'), log('2026-10-16'), log('2026-10-18', 'worse')] });
+    const h = computeHandoff(data, condition(), { from: '2026-10-12', to: '2026-10-20' }, '2026-10-20');
+    // 跨过范围起点的段落整段列出；完全在范围外的不列
+    expect(h.nextDayWorseStreaks).toEqual([['2026-10-01', '2026-10-02', '2026-10-13'], ['2026-10-15', '2026-10-18']]);
+    const zh = handoffText(h, condition(), data.profile, 'zh', '2026-10-20', data);
+    expect(zh).toContain('连续 2 次及以上回答“更差”（本应用设定的提醒条件，不是指南规定）：\n- 2026-10-01 · 2026-10-02 · 2026-10-13\n- 2026-10-15 · 2026-10-18');
+    const later = computeHandoff(data, condition(), { from: '2026-10-14', to: '2026-10-20' }, '2026-10-20');
+    expect(later.nextDayWorseStreaks).toEqual([['2026-10-15', '2026-10-18']]);
+    const single = computeHandoff(dataWith({ dailyLogs: [log('2026-10-15', 'worse')] }), condition(), { from: '2026-10-12', to: '2026-10-20' }, '2026-10-20');
+    expect(handoffText(single, condition(), undefined, 'en', '2026-10-20', data)).not.toContain('in a row');
   });
 });
 

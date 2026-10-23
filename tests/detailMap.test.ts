@@ -151,7 +151,8 @@ describe('精细地图：三语与引用', () => {
   it('颈部：神经功能受损信号（手笨、走路不稳）对每个子区域都在前四条', () => {
     for (const z of NECK_MAP.zones) expect(orderFlags(NECK_MAP, [z]).indexOf('neuroDeficit'), z.id).toBeLessThan(4);
     const inter = NECK_MAP.zones.filter(z => z.id === 'neckInterscapular');
-    expect(orderFlags(NECK_MAP, inter)[1]).toBe('cardiacExertion');
+    expect(orderFlags(NECK_MAP, inter)[1]).toBe('heartAttackSigns');
+    expect(orderFlags(NECK_MAP, inter)).toContain('cardiacExertion');
   });
 
   it('没有鉴别项的子区域必须有说明，且有就医提示或“也可能不是这里”', () => {
@@ -376,7 +377,8 @@ describe('影像报告对照（阶段 3.5）', () => {
   it('已发布的影像术语 id 仍然存在（会写进用户数据）', () => {
     for (const id of ['kMeniscusTear', 'kCollateral', 'kOsteoarthritis', 'kBakersCyst', 'kPatellarTendonTear', 'kQuadTendonTear', 'kACL',
       'lbDiscHerniation', 'lbDegeneration', 'lbAnnularTear', 'lbFacetArthritis', 'lbStenosis', 'lbSpondylolisthesis',
-      'lbCompressionFracture', 'lbCaudaCompression', 'nDegeneration', 'nDiscHerniation', 'nForaminalStenosis', 'nCordCompression'])
+      'lbCompressionFracture', 'lbCaudaCompression', 'nDegeneration', 'nDiscHerniation', 'nForaminalStenosis', 'nCordCompression',
+      'kPCL', 'kBoneMarrowEdema', 'lbSchmorl', 'nStraightening'])
       expect(IMAGING_MAP[id], id).toBeDefined();
   });
 

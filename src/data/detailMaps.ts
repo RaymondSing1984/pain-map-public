@@ -841,14 +841,17 @@ const LOW_BACK_CONSIDERATIONS: Consideration[] = [
       zh: [
         '只有腰痛、没有腿部症状时，通常不是坐骨神经痛',
         '双侧坐骨神经痛、生殖器或肛门周围麻木、大小便控制异常：可能是严重的腰椎问题，需要立即急诊',
+        '只痛到臀部或大腿时，也可能是躯体牵涉痛：来自椎间盘、小关节、肌肉等结构，多为钝痛、酸痛，范围较广、难以定位，不按神经分布；神经根痛则常为电击样、烧灼样或刺痛，向腿部放射。单凭位置或疼痛性质不能区分，需要医生检查',
       ],
       en: [
         'With back pain only and no leg symptoms, it is probably not sciatica',
         'Sciatica on both sides, numbness around the genitals or anus, or problems controlling the bladder or bowels may be a serious back problem needing emergency care',
+        'Pain only in the buttock or thigh may also be somatic referred pain from structures such as discs, facet joints or muscles: usually dull and aching, spread over a wide area, hard to pinpoint and not following a nerve map. Nerve root pain is more often electric, burning or shooting and spreads down the leg. Location or type of pain alone cannot tell them apart; a doctor needs to examine you',
       ],
       ja: [
         '腰痛だけで脚の症状がなければ、たいてい坐骨神経痛ではない',
         '両側の坐骨神経痛、陰部や肛門のまわりのしびれ、排尿・排便のコントロールの異常は重い腰の病気の可能性があり、すぐに救急受診が必要',
+        'お尻や太ももだけの痛みは、椎間板・椎間関節・筋肉などから来る体性関連痛のこともある。鈍い痛み・うずく痛みが多く、範囲が広く場所を特定しにくく、神経の分布に沿わない。神経根の痛みは電気が走る・焼ける・刺すような痛みが多く、脚に広がる。場所や痛みの性質だけでは区別できず、医師の診察が必要',
       ],
     },
     clinicianTests: [
@@ -1144,6 +1147,77 @@ const LOW_BACK_CONSIDERATIONS: Consideration[] = [
       ja: ['骨折を除外するために X 線は必要ですか？', '骨密度を調べる必要はありますか？'],
     },
   },
+  {
+    id: 'facetArthropathy',
+    name: {
+      zh: '小关节关节病（脊柱小关节的关节炎）',
+      en: 'Facet arthropathy (arthritis in the small joints of the spine)',
+      ja: '椎間関節症（背骨の小さな関節の関節炎）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '主要症状是脊柱附近疼痛，通常在关节周围，也可扩散到附近部位',
+          en: 'Pain near the spine is the main symptom; it usually affects the area around the joint but can spread nearby',
+          ja: '主な症状は背骨の近くの痛みで、たいてい関節のまわりに出るが、近くに広がることもある',
+        },
+      },
+      {
+        text: {
+          zh: '酸痛或锐痛，向后仰（后伸）和转身（旋转）时加重',
+          en: 'Aching or sharp pain that gets worse with bending backwards (extension) and twisting (rotation)',
+          ja: '鈍い痛みや鋭い痛みがあり、後ろに反る（伸展）・体をひねる（回旋）と悪化する',
+        },
+      },
+      {
+        text: {
+          zh: '僵硬、活动受限，按压时有压痛',
+          en: 'Stiffness, limited movement and tenderness when pressed',
+          ja: 'こわばり、動かしにくさ、押すと痛む',
+        },
+      },
+      {
+        text: {
+          zh: '常见原因包括年龄、外伤、关节过度使用、超重，以及反复后伸、扭转或搬抬姿势不当',
+          en: 'Common reasons include age, injuries, joint overuse, excess weight, and repeated extension or twisting or poor lifting habits',
+          ja: 'よくある原因は年齢、けが、関節の使いすぎ、体重過多、反る・ひねる動作の繰り返しや持ち上げ方の癖',
+        },
+      },
+    ],
+    against: {
+      zh: ['少数情况下可引起脊髓受压或马尾综合征，表现可包括腿无力或大小便控制异常；出现时按上方危险信号处理'],
+      en: ['In rare cases it can cause spinal cord compression or cauda equina syndrome, with signs such as leg weakness or problems controlling the bladder or bowels; if these appear, follow the warning signs above'],
+      ja: ['まれに脊髄の圧迫や馬尾症候群を起こすことがあり、脚の脱力や排尿・排便のコントロールの異常が出ることがある。その場合は上の危険なサインに従う'],
+    },
+    clinicianTests: [
+      {
+        name: { zh: '查体：轻压脊柱', en: 'Examination: pressing gently on the spine', ja: '診察：背骨を軽く押す' },
+        purpose: {
+          zh: '询问症状和病史后，轻压脊柱寻找疼痛来源',
+          en: 'After asking about symptoms and medical history, the doctor presses gently on the spine to find the source of pain',
+          ja: '症状と病歴を聞いたあと、背骨を軽く押して痛みの出どころを探す',
+        },
+      },
+      {
+        name: { zh: '诊断性神经阻滞', en: 'Diagnostic nerve block', ja: '診断的神経ブロック' },
+        purpose: {
+          zh: '向支配该关节的神经注射麻醉药；药效期间疼痛减轻，说明疼痛来自小关节',
+          en: 'A numbing medicine is injected near the nerves supplying the joint; if pain improves while it works, the facet joint is the cause',
+          ja: 'その関節につながる神経に麻酔薬を注射する。効いている間に痛みが軽くなれば、椎間関節が原因と考えられる',
+        },
+      },
+    ],
+    imaging: {
+      zh: 'CT 或 MRI 可以更清楚地显示小关节；不同医生使用的分级标准不同，不清楚报告含义时可以直接问',
+      en: 'CT or MRI can show the joints more clearly; different doctors use different grading systems, so ask if you are not sure what the report means',
+      ja: 'CT や MRI で関節をより詳しく見られる。医師によって使うグレード分類が違うので、報告書の意味がわからなければ直接聞く',
+    },
+    verifyQuestions: {
+      zh: ['我的疼痛和小关节有关吗？是怎么判断的？', '向后仰、转身时更痛，和小关节有关吗？', '需要做影像检查或诊断性阻滞吗？'],
+      en: ['Is my pain related to the facet joints, and how was that judged?', 'Is it related to the facet joints that bending back or twisting makes it worse?', 'Do I need imaging or a diagnostic block?'],
+      ja: ['私の痛みは椎間関節と関係していますか？どのように判断しましたか？', '反る・ひねると痛みが強くなるのは椎間関節と関係がありますか？', '画像検査や診断的ブロックは必要ですか？'],
+    },
+  },
 ];
 
 const NECK_CONSIDERATIONS: Consideration[] = [
@@ -1289,6 +1363,13 @@ const NECK_CONSIDERATIONS: Consideration[] = [
           ja: '手を頭の上に置くと痛みが和らぐ人もいる',
         },
         matches: ['features:handOnHead'],
+      },
+      {
+        text: {
+          zh: '疼痛也可出现在肩胛骨附近或肩胛骨内侧缘，常同时有手臂疼痛或麻木；疼痛分布因人而异',
+          en: 'Pain can also be felt around the shoulder blade or along its inner edge, often with arm pain or numbness; where the pain goes varies from person to person',
+          ja: '肩甲骨のまわりや肩甲骨の内側のふちに痛みが出ることもあり、腕の痛みやしびれを伴うことが多い。痛みの広がり方には個人差が大きい',
+        },
       },
     ],
     against: { zh: [], en: [], ja: [] },
@@ -1475,6 +1556,74 @@ const NECK_CONSIDERATIONS: Consideration[] = [
       zh: ['我的头痛和颈部有关吗？', '我现在的止痛药用法合适吗？'],
       en: ['Is my headache related to my neck?', 'Is the way I am using painkillers appropriate?'],
       ja: ['私の頭痛は首と関係していますか？', '今の痛み止めの使い方は適切ですか？'],
+    },
+  },
+  {
+    id: 'cervicogenicHeadache',
+    name: {
+      zh: '颈源性头痛（由颈椎问题引起的头痛）',
+      en: 'Cervicogenic headache (head pain caused by a neck problem)',
+      ja: '頸原性頭痛（首の骨の問題から起こる頭痛）',
+    },
+    supporting: [
+      {
+        text: {
+          zh: '单侧头痛，可能从头的底部开始沿一侧向上放射，或从后脑勺放射到前额、眼后',
+          en: 'One-sided head pain that may start at the bottom of the head and spread up one side, or start at the back of the head and spread to the front, behind the eyes',
+          ja: '片側の頭痛。頭の付け根から片側を上に広がる、または後頭部から前のほう、目の奥へ広がることがある',
+        },
+        matches: ['features:headache'],
+      },
+      {
+        text: {
+          zh: '颈部活动范围受限；颈部活动时头痛可能加重',
+          en: 'Limited movement in the neck; the headache may get worse with neck movement',
+          ja: '首の動く範囲が狭くなる。首を動かすと頭痛が強くなることがある',
+        },
+        matches: ['features:turnWorse'],
+      },
+      {
+        text: {
+          zh: '可能同时有颈痛，也可能没有',
+          en: 'There may or may not be neck pain at the same time',
+          ja: '首の痛みを同時に伴うことも、伴わないこともある',
+        },
+      },
+      {
+        text: {
+          zh: '可能与关节炎、骨折、神经受压、椎间盘突出、肌肉扭伤等颈部问题有关',
+          en: 'It may be linked to neck problems such as arthritis, a fracture, a pinched nerve, a slipped disc or sprained muscles',
+          ja: '関節炎、骨折、神経の圧迫、椎間板ヘルニア、筋肉の捻挫などの首の問題と関係することがある',
+        },
+      },
+    ],
+    against: {
+      zh: ['症状容易和紧张型头痛、偏头痛混淆', '部分原因较严重，例如颈部外伤后的骨折；头痛加重或伴身体其他部位疼痛时，尽快告诉医生'],
+      en: [
+        'The symptoms are easily mistaken for other headaches such as tension-type headache or migraine',
+        'Some causes are serious, such as a broken bone in the neck after an injury; tell a doctor right away if the headaches get worse or come with pain elsewhere in the body',
+      ],
+      ja: ['症状は緊張型頭痛や片頭痛と間違えやすい', '原因の中には首のけがによる骨折など重いものもある。頭痛が悪化する、または体のほかの場所の痛みを伴う場合はすぐ医師に伝える'],
+    },
+    clinicianTests: [
+      {
+        name: { zh: '颈部手法检查', en: 'Hands-on examination of the neck', ja: '首の徒手検査' },
+        purpose: {
+          zh: '评估颈部的功能、活动度和活动范围；影像只看结构，看不出这些',
+          en: 'Assesses how the neck functions and moves and its range of movement, which scans showing only structure cannot assess',
+          ja: '首の機能・動き・可動域を評価する。画像は構造しか見ないため、これらはわからない',
+        },
+      },
+    ],
+    imaging: {
+      zh: 'X 光、CT 或 MRI 用于排除症状相似的其他情况；但影像没有异常，并不总能排除颈源性头痛',
+      en: 'X-ray, CT or MRI are used to rule out conditions with similar symptoms; but a normal scan does not always rule out a cervicogenic headache',
+      ja: 'X 線・CT・MRI は似た症状のほかの病気を除外するために使う。ただし画像に異常がなくても、頸原性頭痛を必ずしも否定できない',
+    },
+    verifyQuestions: {
+      zh: ['我的头痛来自颈部吗？是怎么判断的？', '和紧张型头痛、偏头痛怎么区分？', '需要做影像检查吗？如果影像正常，说明什么？'],
+      en: ['Is my headache coming from my neck, and how was that judged?', 'How is it told apart from tension-type headache or migraine?', 'Do I need imaging, and what would a normal scan mean?'],
+      ja: ['私の頭痛は首から来ていますか？どのように判断しましたか？', '緊張型頭痛や片頭痛とはどう見分けますか？', '画像検査は必要ですか？画像が正常なら何を意味しますか？'],
     },
   },
 ];
@@ -1717,7 +1866,7 @@ export const LOW_BACK_MAP: DetailMap = {
       id: 'lbParaspinal',
       label: { zh: '脊柱两旁', en: 'Either side of the spine', ja: '背骨の両わき' },
       parentRegions: ['lowerBack'],
-      considerations: ['nonspecificLBP', 'sciatica'],
+      considerations: ['nonspecificLBP', 'sciatica', 'facetArthropathy'],
     },
     {
       id: 'lbSide',
@@ -1874,7 +2023,7 @@ export const NECK_MAP: DetailMap = {
       id: 'neckSuboccipital',
       label: { zh: '后脑勺下缘（颅底）', en: 'Base of the skull', ja: '後頭部の下（頭蓋骨の付け根）' },
       parentRegions: ['neckBack'],
-      considerations: ['tensionHeadache', 'cervicalSpondylosis'],
+      considerations: ['tensionHeadache', 'cervicalSpondylosis', 'cervicogenicHeadache'],
     },
     {
       id: 'neckMidline',
@@ -1892,13 +2041,8 @@ export const NECK_MAP: DetailMap = {
       id: 'neckInterscapular',
       label: { zh: '两块肩胛骨之间', en: 'Between the shoulder blades', ja: '左右の肩甲骨の間' },
       parentRegions: ['neckBack'],
-      considerations: [],
-      considerationNote: {
-        zh: '这个位置目前没有核对过出处的鉴别资料。请先看下面的“也可能不是这里的问题”和“什么时候该看医生”。',
-        en: 'There is no source-checked differential information for this place yet. Please see "It may not be coming from here" and "When to see a doctor" below.',
-        ja: 'この場所には出典を確認した鑑別の資料がまだありません。下の「ここが原因ではないこともあります」と「受診の目安」をご覧ください。',
-      },
-      pinnedFlags: ['cardiacExertion'],
+      considerations: ['cervicalRadiculopathy'],
+      pinnedFlags: ['heartAttackSigns'],
       seeDoctor: {
         zh: ['颈部问题伴两肩胛骨之间疼痛：尽快就医'],
         en: ['Neck problems with pain between the shoulder blades: get urgent advice'],
@@ -2002,7 +2146,7 @@ export const NECK_MAP: DetailMap = {
     },
   ],
   // 颈部外伤排第一；神经功能受损（手笨、走路不稳等）不论选哪里都在前四条（设计文档 3.3，测试保证）
-  flags: ['neckTrauma', 'neckArtery', 'neuroDeficit', 'rapidWeakness', 'feverStiffNeck', 'cardiacExertion', 'neckInfection', 'spinalInfection', 'spinalMets', 'cancerHistory', 'nightPain'],
+  flags: ['neckTrauma', 'neckArtery', 'neuroDeficit', 'rapidWeakness', 'feverStiffNeck', 'heartAttackSigns', 'cardiacExertion', 'neckInfection', 'spinalInfection', 'spinalMets', 'cancerHistory', 'nightPain'],
   seeDoctor: {
     zh: [
       '颈痛或僵硬几周后仍不消失',

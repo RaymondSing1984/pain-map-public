@@ -810,4 +810,137 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
     d('nhs-tth', 'Causes of tension headaches', 'Taking painkillers for headaches too often or for a long time can also cause headaches.'),
     d('nhs-tth', 'Causes of tension headaches', 'These are known as overuse or rebound headaches.'),
   ],
+  // ---------- 2026-10-23：按 Codex 来源报告复核结论新增（audits/detail-map-2026-10-22/codex-source-review.md） ----------
+  // 小关节关节病
+  'consideration/facetArthropathy/name': [d('cc-facet-arthropathy', 'Overview', 'Facet arthropathy is arthritis in the small joints of your spine.')],
+  'consideration/facetArthropathy/supporting/0': [
+    p('cc-facet-arthropathy', 'Facet arthropathy symptoms', 'Pain near your spine is the main symptom.', {
+      zh: '来源说疼痛在脊柱附近；本项目把它放在“脊柱两旁”子区域，来源未验证这一分区。',
+      en: 'The source says the pain is near the spine; this project places it in the "either side of the spine" zone, which the source does not validate.',
+      ja: '出典は痛みが背骨の近くにあると述べています。本プロジェクトはこれを「背骨の両わき」区域に置いており、出典がこの区分を検証したものではありません。',
+    }),
+    d('cc-facet-arthropathy', 'Facet arthropathy symptoms', 'It usually affects the area around the joint but can spread to nearby areas.'),
+  ],
+  'consideration/facetArthropathy/supporting/1': [
+    d('cc-facet-arthropathy', 'Facet arthropathy symptoms', 'Aching or sharp pain'),
+    d('cc-facet-arthropathy', 'Facet arthropathy symptoms', 'Pain that gets worse with extension and rotation'),
+  ],
+  'consideration/facetArthropathy/supporting/2': [
+    d('cc-facet-arthropathy', 'Overview', 'It can lead to back or neck pain, stiffness and limited movement.'),
+    d('cc-facet-arthropathy', 'Facet arthropathy symptoms', 'Tenderness when pressed'),
+  ],
+  'consideration/facetArthropathy/supporting/3': [
+    d('cc-facet-arthropathy', 'Facet arthropathy causes', 'The most common reasons for this include: Age Injuries Joint overuse Overweight or obesity'),
+    d('cc-facet-arthropathy', 'Facet arthropathy causes', 'Repetitive extension/twisting or poor lifting habits'),
+  ],
+  'consideration/facetArthropathy/against/0': [
+    d('cc-facet-arthropathy', 'Complications of facet arthropathy', 'In rare cases, it may also cause spinal cord compression or cauda equina syndrome'),
+    p('cc-facet-arthropathy', 'Complications of facet arthropathy', 'Symptoms of these conditions can include arm or leg weakness or problems with bowel and bladder control.', {
+      zh: '“出现时按上方危险信号处理”是本项目的提示，指向同页已有出处的马尾综合征等危险信号。',
+      en: '"Follow the warning signs above" is this project’s pointer to the cauda equina and related warning signs, which have their own sources.',
+      ja: '「上の危険なサインに従う」は本プロジェクトの案内で、出典のある馬尾症候群などの危険なサインを指しています。',
+    }),
+  ],
+  'consideration/facetArthropathy/test/0': [
+    d('cc-facet-arthropathy', 'How doctors diagnose facet arthropathy', 'They’ll ask about your symptoms and medical history.'),
+    d('cc-facet-arthropathy', 'How doctors diagnose facet arthropathy', 'they’ll press gently on your spine to find the source of pain'),
+  ],
+  'consideration/facetArthropathy/test/1': [
+    d('cc-facet-arthropathy', 'How doctors diagnose facet arthropathy', 'your provider may inject a numbing medication into the nerves that supply the affected joint'),
+    d('cc-facet-arthropathy', 'How doctors diagnose facet arthropathy', 'If your pain improves while the medication is active, it shows that facet arthropathy is the cause.'),
+  ],
+  'consideration/facetArthropathy/imaging': [
+    d('cc-facet-arthropathy', 'How doctors diagnose facet arthropathy', 'To see the joints more clearly, they may order imaging tests, like a CT scan or MRI.'),
+    d('cc-facet-arthropathy', 'Stages of facet arthropathy', 'Different providers use different grading systems.'),
+  ],
+  // 坐骨神经痛：只痛到臀部 / 大腿时的牵涉痛说明
+  'consideration/sciatica/against/2': [
+    p('pmc-neupsig-2023', 'Table 1 – Somatic-referred pain', 'Noxious stimulation of nerve endings in somatic structures (eg, discs, facet joints, muscles, tendons, ligaments, fascia, and bones', {
+      zh: '来源是国际疼痛研究学会神经病理性疼痛特别兴趣组（NeuPSIG）工作组对腿痛类型的定义表；“单凭位置或性质不能区分、需要医生检查”是本项目据此给出的提示，不是诊断规则。',
+      en: 'The source is the NeuPSIG working group’s table defining types of spine-related leg pain; "location or type of pain alone cannot tell them apart; a doctor needs to examine you" is this project’s advice based on it, not a diagnostic rule.',
+      ja: '出典は NeuPSIG ワーキンググループによる脊椎関連の脚の痛みの種類の定義表です。「場所や痛みの性質だけでは区別できず、医師の診察が必要」は本プロジェクトがそこから導いた注意で、診断の基準ではありません。',
+    }),
+    d('pmc-neupsig-2023', 'Table 1 – Somatic-referred pain', 'Dull, aching, gnawing, and pressure'),
+    d('pmc-neupsig-2023', 'Table 1 – Somatic-referred pain', 'Wide area, difficult to localise, and nondermatomal.'),
+    d('pmc-neupsig-2023', 'Table 1 – Somatic-referred pain', 'Can be gluteal area, thigh, occasionally in lower leg, rarely in the foot'),
+    d('pmc-neupsig-2023', 'Table 1 – Radicular pain', 'Lancinating, shocking, electric, burning, sharp'),
+    d('pmc-neupsig-2023', 'Table 1 – Radicular pain', 'Pain radiating into the leg, in areas reminiscent of but not necessarily identical to dermatomes.'),
+  ],
+  // 颈神经根病：肩胛区（用于“两块肩胛骨之间”）
+  'consideration/cervicalRadiculopathy/supporting/5': [
+    p('msd-nerve-root', 'Symptoms of Common Radiculopathies by Cord Level – C7', 'Pain, paresthesias, and numbness in the shoulder blade and axilla, radiating to the middle finger', {
+      zh: '来源按神经根节段列出症状；本项目不写节段，只说明肩胛区可能出现疼痛。来源未说明“两块肩胛骨之间”这一分区。',
+      en: 'The source lists symptoms by nerve root level; this project does not give levels and only says pain can be felt around the shoulder blade. The source does not describe the "between the shoulder blades" zone.',
+      ja: '出典は神経根のレベルごとに症状を挙げています。本プロジェクトはレベルを示さず、肩甲骨のあたりに痛みが出ることがあるとだけ述べています。出典は「肩甲骨の間」という区域を説明していません。',
+    }),
+    p('aapmr-cervical-radiculopathy', 'Physical examination – C5 Radiculopathy', 'pain in the medial scapular border and lateral upper arm', {
+      zh: '同上：来源描述的是某一节段的典型表现；本项目只用它说明肩胛骨内侧缘可能疼痛。',
+      en: 'As above: the source describes the typical pattern of one level; this project uses it only to say pain can be felt along the inner edge of the shoulder blade.',
+      ja: '同上：出典はあるレベルの典型的な症状を述べており、本プロジェクトは肩甲骨の内側のふちに痛みが出ることがあると示すためだけに使っています。',
+    }),
+    d('aapmr-cervical-radiculopathy', 'Physical examination', 'pain referral patterns are highly variable from person to person'),
+  ],
+  // 颈源性头痛
+  'consideration/cervicogenicHeadache/name': [d('cc-cervicogenic-headache', 'What is a cervicogenic headache?', 'A cervicogenic headache is head pain caused by a cervical spine (neck) issue.')],
+  'consideration/cervicogenicHeadache/supporting/0': [
+    d('cc-cervicogenic-headache', 'What are the symptoms of a cervicogenic headache?', 'One-sided head pain.'),
+    d('cc-cervicogenic-headache', 'What are the symptoms of a cervicogenic headache?', 'It may start at the bottom of your head and radiate up one side or start at the back of your head and radiate to the front, behind your eyes.'),
+  ],
+  'consideration/cervicogenicHeadache/supporting/1': [
+    d('cc-cervicogenic-headache', 'What are the symptoms of a cervicogenic headache?', 'Limited movement or range of motion in your neck.'),
+    d('cc-cervicogenic-headache', 'What are the symptoms of a cervicogenic headache?', 'Your headache may get worse with neck movement.'),
+  ],
+  'consideration/cervicogenicHeadache/supporting/2': [d('cc-cervicogenic-headache', 'What are the symptoms of a cervicogenic headache?', 'You may or may not have neck pain at the same time as head pain.')],
+  'consideration/cervicogenicHeadache/supporting/3': [d('cc-cervicogenic-headache', 'What causes a cervicogenic headache?', 'Common conditions potentially associated with cervicogenic headaches include')],
+  'consideration/cervicogenicHeadache/against/0': [d('cc-cervicogenic-headache', 'How is a cervicogenic headache diagnosed?', 'symptoms can easily be mistaken for other types of headaches, like tension headaches or migraines')],
+  'consideration/cervicogenicHeadache/against/1': [
+    d('cc-cervicogenic-headache', 'Is a cervicogenic headache serious?', 'Some causes of a cervicogenic headache are serious.'),
+    d('cc-cervicogenic-headache', 'Is a cervicogenic headache serious?', 'They may happen after an injury, like a broken bone in your neck'),
+    d('cc-cervicogenic-headache', 'When should I see a healthcare provider?', 'Let your provider know right away if these headaches get worse or you experience other symptoms with headaches, like pain in another part of your body.'),
+  ],
+  'consideration/cervicogenicHeadache/test/0': [
+    d('cc-cervicogenic-headache', 'How is a cervicogenic headache diagnosed?', 'the scan only looks at structure and not function or mobility and range of movement'),
+    d('cc-cervicogenic-headache', 'How is a cervicogenic headache diagnosed?', 'Your provider will assess these factors by a manual (hands-on) examination.'),
+  ],
+  'consideration/cervicogenicHeadache/imaging': [
+    d('cc-cervicogenic-headache', 'How is a cervicogenic headache diagnosed?', 'Your provider will offer tests to rule out conditions with similar symptoms.'),
+    d('cc-cervicogenic-headache', 'How is a cervicogenic headache diagnosed?', 'an unremarkable scan doesn’t always rule out a potential cervicogenic contribution to your headache'),
+  ],
+  // 影像用语
+  'imaging/kPCL/meaning': [
+    d('aaos-pcl', 'Anatomy', 'The posterior cruciate ligament keeps the shinbone from moving backward too far.'),
+    d('aaos-pcl', 'Anatomy', 'It is stronger than the anterior cruciate ligament and is injured far less often.'),
+  ],
+  'imaging/kPCL/typical': [
+    d('aaos-pcl', 'Symptoms', 'Pain with swelling that occurs steadily and quickly after the injury'),
+    d('aaos-pcl', 'Symptoms', 'Swelling that makes the knee stiff and may cause a limp'),
+    d('aaos-pcl', 'Symptoms', 'Difficulty walking'),
+    d('aaos-pcl', 'Symptoms', 'The knee feels unstable'),
+  ],
+  'imaging/kBoneMarrowEdema/meaning': [
+    d('cc-bone-marrow-edema', 'What is bone marrow edema?', 'Bone marrow edema (BME) happens when fluid builds up in the soft tissue inside your bones (bone marrow).'),
+    d('cc-bone-marrow-edema', 'What is bone marrow edema?', 'Certain health conditions, such as osteoarthritis or osteoporosis.'),
+    d('cc-bone-marrow-edema', 'Overview', 'Underlying health conditions, injury or infection cause it.'),
+  ],
+  'imaging/kBoneMarrowEdema/asymptomatic': [
+    d('cc-bone-marrow-edema', 'What is bone marrow edema?', 'Bone marrow edema is one of the most common findings during an MRI investigating another condition.'),
+    d('cc-bone-marrow-edema', 'What are the types of bone marrow edema?', 'This type can be symptomatic or asymptomatic'),
+  ],
+  'imaging/kBoneMarrowEdema/typical': [d('cc-bone-marrow-edema', 'What is bone marrow edema?', 'BME may be very painful, but it usually goes away over time.')],
+  'imaging/lbSchmorl/meaning': [
+    p('pubmed-walters-1991', 'Abstract', 'The intraspongious herniation of intervertebral disk material into the endplate of a vertebral body', {
+      zh: '这是一篇急性有症状病例报告的摘要，只用其中的定义句；不能据此推断许莫氏结节是否常见或是否引起疼痛。',
+      en: 'This is the abstract of a report on an acute symptomatic case; only its definition is used. It cannot show how common Schmorl’s nodes are or whether they cause pain.',
+      ja: '急性で症状のある症例報告の要旨で、定義の文だけを使っています。シュモール結節がどのくらい多いか、痛みの原因になるかはここからは判断できません。',
+    }),
+    d('pubmed-walters-1991', 'Abstract', 'Any process which weakens the cartilaginous endplate or the subchondral cancellous bone may predispose to the development of Schmorl’s nodes.'),
+  ],
+  'imaging/nStraightening/meaning': [
+    d('pubmed-lippa-2017', 'Abstract', 'loss of cervical lordosis either under the form of a simple straightening of the spine or even an inversion of the normal curvature into a kyphosis'),
+    p('pubmed-lippa-2017', 'Abstract', 'we are still far from making any definite statements', {
+      zh: '来源是叙述性综述的摘要，提出“这一表现在多大程度上与症状有关”等问题，结论是目前还不能下定论；没有给出无症状人群中的比例。',
+      en: 'The source is the abstract of a narrative review that asks, among other things, how far this finding contributes to symptoms, and concludes that no definite statements can yet be made; it gives no figures for people without symptoms.',
+      ja: '出典は叙述的レビューの要旨で、この所見が症状にどの程度関係するかなどを問い、まだ結論は出せないとしています。症状のない人での割合は示していません。',
+    }),
+  ],
 };

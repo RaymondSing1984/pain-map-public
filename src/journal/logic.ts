@@ -331,6 +331,41 @@ export function pendingNextDay(data: JournalData, conditionId: string, today: Lo
   return y && !y.nextDayResponse && y.items.some(i => i.timesDone > 0) ? y : undefined;
 }
 
+/**
+ * 连续几次“次日更差”后提醒：产品约定（2026-10-23），没有来源给出次数，界面写明这一点。
+ * 只提示、不暂停、不调整方案（设计文档 5.3）。
+ */
+export const NEXT_DAY_WORSE_STREAK = 2;
+
+/** 按日期排列的已回答记录中，连续回答“更差”的段落（“更好 / 差不多”打断；没回答的日子不打断） */
+export function nextDayWorseStreaks(data: JournalData, conditionId: string): DailyLog[][] {
+  const answered = alive(data.dailyLogs)
+    .filter(l => l.conditionId === conditionId && l.nextDayResponse)
+    .sort((a, b) => a.date.localeCompare(b.date));
+  const runs: DailyLog[][] = [];
+  let run: DailyLog[] = [];
+  for (const l of answered) {
+    if (l.nextDayResponse === 'worse') run.push(l);
+    else run = [];
+    if (run.length === 1) runs.push(run);
+  }
+  return runs.filter(r => r.length >= NEXT_DAY_WORSE_STREAK);
+}
+
+/**
+ * 今日页的趋势提醒：最近的回答构成连续“更差”时返回这一段的练习日期。
+ * 之后回答“更好 / 差不多”，或在最后一次回答“更差”之后记录了新就诊，提醒消失。
+ */
+export function nextDayWorseTrend(data: JournalData, conditionId: string): LocalDate[] | undefined {
+  const answered = alive(data.dailyLogs).filter(l => l.conditionId === conditionId && l.nextDayResponse);
+  const latest = last(answered.sort((a, b) => a.date.localeCompare(b.date)));
+  const run = last(nextDayWorseStreaks(data, conditionId));
+  if (!run || !latest || last(run) !== latest) return undefined;
+  const answeredAt = latest.updatedAt;
+  if (visitsOf(data, conditionId).some(v => v.date >= latest.date && v.createdAt > answeredAt)) return undefined;
+  return run.map(l => l.date);
+}
+
 // ===================== 交接单 =====================
 
 export interface WeekAdherence {
@@ -357,6 +392,8 @@ export interface HandoffData {
   discomfort: { entry: PrescriptionEntry; mild: number; stopped: number }[];
   /** 练习日期：用户第二天回答“更差”的那些天（只列出，不判断趋势、不调整方案） */
   nextDayWorse: LocalDate[];
+  /** 连续回答“更差”达到提醒次数的段落（练习日期），只列与范围有交集的 */
+  nextDayWorseStreaks: LocalDate[][];
   rechecks: WeeklyRecheck[];
   conflicts: Conflict[];
   questions: Question[];
@@ -426,6 +463,9 @@ export function computeHandoff(data: JournalData, condition: Condition, range: {
     pain,
     discomfort,
     nextDayWorse: logs.filter(l => l.nextDayResponse === 'worse').map(l => l.date).sort(),
+    nextDayWorseStreaks: nextDayWorseStreaks(data, condition.id)
+      .map(run => run.map(l => l.date))
+      .filter(dates => dates[dates.length - 1] >= from && dates[0] <= to),
     rechecks: alive(data.rechecks).filter(r => r.conditionId === condition.id && r.date >= from && r.date <= to && r.checkedFlagIds.length > 0),
     conflicts: liveConflicts(data, condition.id, today),
     questions: alive(data.questions).filter(q => (!q.conditionId || q.conditionId === condition.id) && !q.answeredAt),

@@ -240,12 +240,21 @@ export const RED_FLAGS: RedFlag[] = [
     },
   },
   {
-    id: 'cardiacExertion',
+    id: 'heartAttackSigns',
     level: 'emergency',
     text: {
-      zh: '肩、手臂、颈部、下颌、上背或上腹部的疼痛在活动/用力时出现、休息后减轻，或伴气短、出汗',
-      en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain that comes on with exertion and eases with rest, or comes with breathlessness or sweating',
-      ja: '肩・腕・首・あご・背中上部・みぞおちの痛みが体を動かすと起こり休むと軽くなる、または息切れや発汗を伴う',
+      zh: '肩、手臂、颈部、下颌、上背或上腹部疼痛，伴出汗、恶心、头晕或气短；或活动时出现的这类疼痛休息几分钟后仍不缓解。可能是心脏病发作，请立即呼叫急救，不要自己开车去医院',
+      en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain with sweating, nausea, light-headedness or breathlessness; or such pain that comes on with exertion and does not stop after a few minutes of rest. This could be a heart attack: call your emergency number right away and do not drive yourself to hospital',
+      ja: '肩・腕・首・あご・背中上部・みぞおちの痛みに、汗、吐き気、ふらつき、息切れを伴う。または体を動かすと起こるこうした痛みが、数分休んでも治まらない。心筋梗塞の可能性があるため、すぐに救急車を呼び、自分で運転して病院へ行かないでください',
+    },
+  },
+  {
+    id: 'cardiacExertion',
+    level: 'sameDay',
+    text: {
+      zh: '肩、手臂、颈部、下颌、上背或上腹部的疼痛反复在活动、用力、情绪激动或受冷时出现，休息几分钟后缓解。这可能是心绞痛，请当天就医；疼痛休息后不缓解，或伴出汗、气短时，按上一条立即呼叫急救',
+      en: 'Shoulder, arm, neck, jaw, upper back or upper belly pain that keeps coming on with exertion, stress, emotion or cold and stops after a few minutes of rest. This could be angina: get medical advice today. If the pain does not stop with rest, or comes with sweating or breathlessness, call your emergency number as in the item above',
+      ja: '肩・腕・首・あご・背中上部・みぞおちの痛みが、体を動かしたとき、ストレスや感情の高ぶり、寒さで繰り返し起こり、数分休むと治まる。狭心症の可能性があるため、その日のうちに受診してください。休んでも治まらない、または汗や息切れを伴うときは、上の項目のとおりすぐに救急車を呼んでください',
     },
   },
   {

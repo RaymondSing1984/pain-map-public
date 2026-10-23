@@ -644,25 +644,30 @@ button {
   fill: var(--prop);
   stroke: none;
 }
-.pg-near path,
-.pg-far path {
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 4.2;
-}
 .pg-near path {
-  stroke: var(--fig);
+  fill: var(--fig);
 }
 .pg-far path {
-  stroke: var(--fig-far);
+  fill: var(--fig-far);
 }
-.pg-head {
-  fill: var(--fig);
+/* 正面躯干是四边形，用同色描边把四角变圆 */
+.pg-near .pg-torso {
+  stroke: var(--fig);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+/* 近侧肢体外框：背景色，比肢体宽一圈 */
+.pg-near .pg-gap {
+  fill: var(--surface);
+  stroke: var(--surface);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
 }
 .pg-target-halo {
   fill: var(--accent);
-  opacity: 0.28;
+  fill-opacity: 0.35;
+  stroke: var(--accent);
+  stroke-width: 0.8;
 }
 .pg-target-dot {
   fill: var(--accent);
@@ -1501,7 +1506,11 @@ a.btn.primary {
 .recheck-due {
   border-color: var(--accent);
 }
+.next-day-trend {
+  border-color: var(--emergency);
+}
 .recheck-due h3,
+.next-day-trend h3,
 .next-day p {
   margin-top: 0;
 }

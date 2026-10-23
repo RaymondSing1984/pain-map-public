@@ -211,6 +211,55 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     },
   },
 
+  {
+    id: 'kPCL',
+    map: 'knee',
+    modality: ['mri', 'xray'],
+    name: { zh: '后交叉韧带损伤（PCL）', en: 'Posterior cruciate ligament (PCL) injury', ja: '後十字靱帯（PCL）損傷' },
+    meaning: {
+      zh: '后交叉韧带在膝关节后部，防止胫骨过度向后移动；它比前交叉韧带更强壮，受伤也少得多',
+      en: 'The PCL at the back of the knee keeps the shinbone from moving backward too far; it is stronger than the ACL and injured far less often',
+      ja: 'PCL は膝の後ろ側にあり、すねの骨が後ろへずれすぎるのを防ぐ。ACL より強く、けがははるかに少ない',
+    },
+    typical: {
+      zh: '受伤后很快出现疼痛和肿胀，膝盖僵硬、可能跛行、走路困难，感觉膝盖不稳',
+      en: 'Pain and swelling coming on quickly after the injury, a stiff knee that may cause a limp, difficulty walking, and a feeling that the knee is unstable',
+      ja: 'けがの後すぐに痛みと腫れが出て、膝がこわばり足を引きずることがあり、歩きにくく、膝が不安定に感じる',
+    },
+    typicalZones: ['kneeDiffuse'],
+    verifyQuestions: {
+      zh: ['报告上{side}的后交叉韧带是部分撕裂还是完全撕裂？膝关节稳定吗？', '有没有合并软骨、其他韧带或骨的损伤？'],
+      en: ['Is the {side} PCL tear partial or complete, and is my knee stable?', 'Is there related cartilage, ligament or bone damage?'],
+      ja: ['報告書の{side}PCL は部分断裂ですか、完全断裂ですか？膝は安定していますか？', '軟骨・ほかの靱帯・骨の損傷を合併していますか？'],
+    },
+  },
+  {
+    id: 'kBoneMarrowEdema',
+    map: 'knee',
+    modality: ['mri'],
+    name: { zh: '骨髓水肿', en: 'Bone marrow edema', ja: '骨髄浮腫' },
+    meaning: {
+      zh: '骨头内部的软组织（骨髓）里积聚了液体；原因可以是骨关节炎、骨质疏松等疾病，也可以是损伤或感染',
+      en: 'Fluid has built up in the soft tissue inside the bone (bone marrow); it can be caused by conditions such as osteoarthritis or osteoporosis, or by injury or infection',
+      ja: '骨の内部の柔らかい組織（骨髄）に液体がたまった状態。変形性関節症や骨粗しょう症などの病気、けが、感染が原因になる',
+    },
+    asymptomatic: {
+      zh: '是在 MRI 检查其他问题时最常见的发现之一；可以有症状，也可以没有症状',
+      en: 'It is one of the most common findings when an MRI is done for another condition, and it can occur with or without symptoms',
+      ja: 'ほかの病気を調べる MRI で最もよく見つかる所見の一つで、症状がある場合もない場合もある',
+    },
+    typical: {
+      zh: '可能很痛，但通常会随时间消退',
+      en: 'It may be very painful, but it usually goes away over time',
+      ja: 'とても痛むことがあるが、たいてい時間とともに治まる',
+    },
+    verifyQuestions: {
+      zh: ['报告上{side}的骨髓水肿可能是什么原因引起的？和我的症状有关吗？', '需要复查或进一步检查吗？'],
+      en: ['What might be causing the {side} bone marrow edema, and is it related to my symptoms?', 'Do I need a follow-up scan or further tests?'],
+      ja: ['報告書の{side}骨髄浮腫の原因は何が考えられますか？症状と関係がありますか？', '再検査や追加の検査は必要ですか？'],
+    },
+  },
+
   // ================= 腰部 =================
   {
     id: 'lbDiscHerniation',
@@ -375,6 +424,23 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     },
   },
   {
+    id: 'lbSchmorl',
+    map: 'lowBack',
+    modality: ['mri'],
+    name: { zh: '许莫氏结节（Schmorl 结节）', en: "Schmorl's node", ja: 'シュモール結節' },
+    meaning: {
+      zh: '椎间盘组织突入椎体的终板；凡是使终板或其下方骨质变弱的情况，都可能促成它的形成',
+      en: 'Disc material has pushed into the endplate of a vertebra; anything that weakens the endplate or the bone beneath it may make this more likely',
+      ja: '椎間板の組織が椎体の終板に入り込んだ状態。終板やその下の骨を弱めるものは何でも、できやすくする可能性がある',
+    },
+    hasLevel: true,
+    verifyQuestions: {
+      zh: ['报告上{level}的许莫氏结节，和我现在的疼痛有关吗？'],
+      en: ["Is the Schmorl's node at {level} related to my current pain?"],
+      ja: ['報告書の{level}のシュモール結節は、今の痛みと関係がありますか？'],
+    },
+  },
+  {
     id: 'lbCaudaCompression',
     map: 'lowBack',
     modality: ['mri'],
@@ -462,6 +528,22 @@ export const IMAGING_TERMS: ImagingTerm[] = [
       zh: ['报告上{level}{side}的椎间孔狭窄，和我手臂症状的一侧对得上吗？'],
       en: ['Does the {side} foraminal narrowing at {level} match the side of my arm symptoms?'],
       ja: ['報告書の{level}{side}の椎間孔狭窄は、腕の症状の側と合っていますか？'],
+    },
+  },
+  {
+    id: 'nStraightening',
+    map: 'neck',
+    modality: ['xray', 'mri'],
+    name: { zh: '颈椎生理曲度变直（颈椎前凸减少）', en: 'Straightening of the neck curve (loss of cervical lordosis)', ja: '頸椎の生理的前弯の消失（ストレートネック）' },
+    meaning: {
+      zh: '颈椎正常向前的弧度变小，表现为颈椎变直，甚至弧度反向；这一表现在多大程度上与症状有关，目前还没有定论',
+      en: 'The normal forward curve of the neck is reduced, so the neck looks straight or the curve is even reversed; how far this finding contributes to symptoms is still uncertain',
+      ja: '首の骨の本来の前向きのカーブが小さくなり、まっすぐに見える、あるいはカーブが逆になっている状態。この所見が症状にどの程度関係するかは、まだはっきりしていない',
+    },
+    verifyQuestions: {
+      zh: ['报告上的颈椎曲度变直，和我的症状有关吗？', '需要因为这一点做什么处理吗？'],
+      en: ['Is the straightening of my neck curve related to my symptoms?', 'Does it need any treatment on its own?'],
+      ja: ['報告書のストレートネックは、私の症状と関係がありますか？', 'これ自体に治療は必要ですか？'],
     },
   },
   {

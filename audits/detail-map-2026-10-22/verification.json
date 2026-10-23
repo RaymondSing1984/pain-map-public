@@ -1,8 +1,8 @@
 {
   "summary": {
-    "checkedAt": "2026-10-22T13:52:19.192Z",
-    "total": 420,
-    "ok": 420,
+    "checkedAt": "2026-10-23T04:25:13.847Z",
+    "total": 477,
+    "ok": 477,
     "fail": 0,
     "blocked": 0,
     "skipped": 0,
@@ -944,7 +944,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=are%2045%20or%20over%20and",
       "method": "browser",
-      "browserCheckedAt": "2026-10-22T02:48:41.399Z",
+      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -954,7 +954,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes",
       "method": "browser",
-      "browserCheckedAt": "2026-10-22T02:48:41.399Z",
+      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1004,7 +1004,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
       "method": "browser",
-      "browserCheckedAt": "2026-10-22T02:48:41.399Z",
+      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1470,7 +1470,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_1_4:~:text=Do%20not%20routinely%20offer%20imaging%20in%20a%20non%2Dspecialist%20setting",
       "method": "browser",
-      "browserCheckedAt": "2026-10-22T03:11:03.345Z",
+      "browserCheckedAt": "2026-10-23T04:24:39.589Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2784,7 +2784,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
       "method": "browser",
-      "browserCheckedAt": "2026-10-22T02:48:41.399Z",
+      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3378,6 +3378,462 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.nhs.uk/conditions/tension-headaches/#:~:text=These%20are%20known%20as%20overuse%20or%20rebound%20headaches."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/name/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Facet%20arthropathy%20is%20arthritis%20in%20the%20small%20joints%20of%20your%20spine."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/0/1",
+      "source": "cc-facet-arthropathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Pain%20near%20your%20spine%20is%20the%20main%20symptom."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/0/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=It%20usually%20affects%20the%20area%20around,spread%20to%20nearby%20areas."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/1/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Aching%20or%20sharp%20pain"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/1/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Pain%20that%20gets%20worse%20with%20extension%20and%20rotation"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/2/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=It%20can%20lead%20to%20back%20or%20neck%20pain%2C%20stiffness%20and%20limited%20movement."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/2/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Tenderness%20when%20pressed"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/3/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=The%20most%20common%20reasons%20for%20this,overuse%20Overweight%20or%20obesity"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/supporting/3/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Repetitive%20extension%2Ftwisting%20or%20poor%20lifting%20habits"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/against/0/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=In%20rare%20cases%2C%20it%20may%20also,or%20cauda%20equina%20syndrome"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/against/0/2",
+      "source": "cc-facet-arthropathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Symptoms%20of%20these%20conditions%20can%20include,bowel%20and%20bladder%20control."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/test/0/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=They%E2%80%99ll%20ask%20about%20your%20symptoms%20and%20medical%20history."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/test/0/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=they%E2%80%99ll%20press%20gently%20on%20your%20spine%20to%20find%20the%20source%20of%20pain"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/test/1/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=your%20provider%20may%20inject%20a%20numbing,supply%20the%20affected%20joint"
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/test/1/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=If%20your%20pain%20improves%20while%20the,arthropathy%20is%20the%20cause."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/imaging/1",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=To%20see%20the%20joints%20more%20clearly%2C,CT%20scan%20or%20MRI."
+    },
+    {
+      "where": "detail/consideration/facetArthropathy/imaging/2",
+      "source": "cc-facet-arthropathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy#:~:text=Different%20providers%20use%20different%20grading%20systems."
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/1",
+      "source": "pmc-neupsig-2023",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Noxious%20stimulation%20of%20nerve%20endings%20in,ligaments%2C%20fascia%2C%20and%20bones"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/2",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Dull%2C%20aching%2C%20gnawing%2C%20and%20pressure"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/3",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Wide%20area%2C%20difficult%20to%20localise%2C%20and%20nondermatomal."
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/4",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Can%20be%20gluteal%20area%2C%20thigh%2C%20occasionally,rarely%20in%20the%20foot"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/5",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Lancinating%2C%20shocking%2C%20electric%2C%20burning%2C%20sharp"
+    },
+    {
+      "where": "detail/consideration/sciatica/against/2/6",
+      "source": "pmc-neupsig-2023",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/#:~:text=Pain%20radiating%20into%20the%20leg%2C%20in,necessarily%20identical%20to%20dermatomes."
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/5/1",
+      "source": "msd-nerve-root",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/nerve-root-disorders#:~:text=Pain%2C%20paresthesias%2C%20and%20numbness%20in%20the,to%20the%20middle%20finger"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/5/2",
+      "source": "aapmr-cervical-radiculopathy",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://now.aapmr.org/cervical-radiculopathy/#:~:text=pain%20in%20the%20medial%20scapular%20border%20and%20lateral%20upper%20arm"
+    },
+    {
+      "where": "detail/consideration/cervicalRadiculopathy/supporting/5/3",
+      "source": "aapmr-cervical-radiculopathy",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://now.aapmr.org/cervical-radiculopathy/#:~:text=pain%20referral%20patterns%20are%20highly%20variable%20from%20person%20to%20person"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/name/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=A%20cervicogenic%20headache%20is%20head%20pain,cervical%20spine%20%28neck%29%20issue."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/0/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=One%2Dsided%20head%20pain."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/0/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=It%20may%20start%20at%20the%20bottom,front%2C%20behind%20your%20eyes."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/1/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Limited%20movement%20or%20range%20of%20motion%20in%20your%20neck."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/1/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Your%20headache%20may%20get%20worse%20with%20neck%20movement."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/2/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=You%20may%20or%20may%20not%20have,time%20as%20head%20pain."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/supporting/3/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Common%20conditions%20potentially%20associated%20with%20cervicogenic%20headaches%20include"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/against/0/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=symptoms%20can%20easily%20be%20mistaken%20for,tension%20headaches%20or%20migraines"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/against/1/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Some%20causes%20of%20a%20cervicogenic%20headache%20are%20serious."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/against/1/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=They%20may%20happen%20after%20an%20injury%2C,bone%20in%20your%20neck"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/against/1/3",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Let%20your%20provider%20know%20right%20away,part%20of%20your%20body."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/test/0/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=the%20scan%20only%20looks%20at%20structure,and%20range%20of%20movement"
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/test/0/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Your%20provider%20will%20assess%20these%20factors%20by%20a%20manual%20%28hands%2Don%29%20examination."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/imaging/1",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=Your%20provider%20will%20offer%20tests%20to%20rule%20out%20conditions%20with%20similar%20symptoms."
+    },
+    {
+      "where": "detail/consideration/cervicogenicHeadache/imaging/2",
+      "source": "cc-cervicogenic-headache",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache#:~:text=an%20unremarkable%20scan%20doesn%E2%80%99t%20always%20rule,contribution%20to%20your%20headache"
+    },
+    {
+      "where": "detail/imaging/kPCL/meaning/1",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=The%20posterior%20cruciate%20ligament%20keeps%20the%20shinbone%20from%20moving%20backward%20too%20far."
+    },
+    {
+      "where": "detail/imaging/kPCL/meaning/2",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=It%20is%20stronger%20than%20the%20anterior,injured%20far%20less%20often."
+    },
+    {
+      "where": "detail/imaging/kPCL/typical/1",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=Pain%20with%20swelling%20that%20occurs%20steadily%20and%20quickly%20after%20the%20injury"
+    },
+    {
+      "where": "detail/imaging/kPCL/typical/2",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=Swelling%20that%20makes%20the%20knee%20stiff%20and%20may%20cause%20a%20limp"
+    },
+    {
+      "where": "detail/imaging/kPCL/typical/3",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=Difficulty%20walking"
+    },
+    {
+      "where": "detail/imaging/kPCL/typical/4",
+      "source": "aaos-pcl",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries#:~:text=The%20knee%20feels%20unstable"
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/meaning/1",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=Bone%20marrow%20edema%20%28BME%29%20happens%20when,your%20bones%20%28bone%20marrow%29."
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/meaning/2",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=Certain%20health%20conditions%2C%20such%20as%20osteoarthritis%20or%20osteoporosis."
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/meaning/3",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=Underlying%20health%20conditions%2C%20injury%20or%20infection%20cause%20it."
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/asymptomatic/1",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=Bone%20marrow%20edema%20is%20one%20of,MRI%20investigating%20another%20condition."
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/asymptomatic/2",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=This%20type%20can%20be%20symptomatic%20or%20asymptomatic"
+    },
+    {
+      "where": "detail/imaging/kBoneMarrowEdema/typical/1",
+      "source": "cc-bone-marrow-edema",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema#:~:text=BME%20may%20be%20very%20painful%2C%20but%20it%20usually%20goes%20away%20over%20time."
+    },
+    {
+      "where": "detail/imaging/lbSchmorl/meaning/1",
+      "source": "pubmed-walters-1991",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/1754491/#:~:text=The%20intraspongious%20herniation%20of%20intervertebral%20disk,of%20a%20vertebral%20body"
+    },
+    {
+      "where": "detail/imaging/lbSchmorl/meaning/2",
+      "source": "pubmed-walters-1991",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/1754491/#:~:text=Any%20process%20which%20weakens%20the%20cartilaginous,development%20of%20Schmorl%E2%80%99s%20nodes."
+    },
+    {
+      "where": "detail/imaging/nStraightening/meaning/1",
+      "source": "pubmed-lippa-2017",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28250631/#:~:text=loss%20of%20cervical%20lordosis%20either%20under,curvature%20into%20a%20kyphosis"
+    },
+    {
+      "where": "detail/imaging/nStraightening/meaning/2",
+      "source": "pubmed-lippa-2017",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28250631/#:~:text=we%20are%20still%20far%20from%20making%20any%20definite%20statements"
     }
   ]
 }

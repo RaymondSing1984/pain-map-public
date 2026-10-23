@@ -32,6 +32,7 @@ export const REGIONS: Region[] = [
     "preeclampsia",
     "progressiveHeadache",
     "shinglesEye",
+    "heartAttackSigns",
     "cardiacExertion"
   ],
   "notMuscle": {
@@ -63,6 +64,7 @@ export const REGIONS: Region[] = [
     "neckArtery",
     "neckInfection",
     "feverStiffNeck",
+    "heartAttackSigns",
     "cardiacExertion"
   ],
   "notMuscle": {
@@ -90,6 +92,7 @@ export const REGIONS: Region[] = [
     }
   ],
   "redFlags": [
+    "heartAttackSigns",
     "cardiacExertion",
     "aorta",
     "shingles"
@@ -127,6 +130,7 @@ export const REGIONS: Region[] = [
     }
   ],
   "redFlags": [
+    "heartAttackSigns",
     "cardiacExertion",
     "aorta",
     "shoulderInjury",
@@ -159,6 +163,7 @@ export const REGIONS: Region[] = [
     }
   ],
   "redFlags": [
+    "heartAttackSigns",
     "cardiacExertion",
     "shoulderInjury",
     "bicepsRupture",
@@ -249,6 +254,7 @@ export const REGIONS: Region[] = [
   "redFlags": [
     "appendicitis",
     "aorta",
+    "heartAttackSigns",
     "cardiacExertion",
     "gallbladder",
     "kidney",
@@ -530,6 +536,7 @@ export const REGIONS: Region[] = [
     "neckTrauma",
     "neckArtery",
     "feverStiffNeck",
+    "heartAttackSigns",
     "cardiacExertion",
     "spinalInfection",
     "spinalMets"
@@ -584,6 +591,7 @@ export const REGIONS: Region[] = [
     }
   ],
   "redFlags": [
+    "heartAttackSigns",
     "cardiacExertion",
     "aorta",
     "gallbladder",
@@ -619,6 +627,7 @@ export const REGIONS: Region[] = [
   "redFlags": [
     "shoulderInjury",
     "shoulderWeakAfterInjury",
+    "heartAttackSigns",
     "cardiacExertion",
     "coldLimb"
   ],

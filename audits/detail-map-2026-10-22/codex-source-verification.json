@@ -1,0 +1,204 @@
+{
+  "checkedAt": "2026-10-23T03:03:06.784Z",
+  "method": "Repository normalization; exact quote match; section labels manually reviewed",
+  "results": [
+    {
+      "id": "root-l4",
+      "url": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/nerve-root-disorders",
+      "section": "Symptoms of Common Radiculopathies by Cord Level / L4",
+      "quote": "Pain, numbness, and paresthesias in the medial lower leg and ankle",
+      "fetchUrl": "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/nerve-root-disorders",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "cervical-variability",
+      "url": "https://now.aapmr.org/cervical-radiculopathy/",
+      "section": "Physical examination",
+      "quote": "pain referral patterns are highly variable from person to person",
+      "fetchUrl": "https://now.aapmr.org/cervical-radiculopathy/",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "scapular-referral",
+      "url": "https://now.aapmr.org/cervical-radiculopathy/",
+      "section": "Physical examination / C5 Radiculopathy",
+      "quote": "pain in the medial scapular border and lateral upper arm",
+      "fetchUrl": "https://now.aapmr.org/cervical-radiculopathy/",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "somatic-referral",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/",
+      "section": "Table 1 / Somatic-referred pain",
+      "quote": "Wide area, difficult to localise, and nondermatomal.",
+      "fetchUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10348639/fullTextXML",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "radicular-quality",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10348639/",
+      "section": "Table 1 / Radicular pain",
+      "quote": "Lancinating, shocking, electric, burning",
+      "fetchUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10348639/fullTextXML",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "facet-symptom",
+      "url": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy",
+      "section": "Facet arthropathy symptoms",
+      "quote": "Pain that gets worse with extension and rotation",
+      "fetchUrl": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "facet-diagnosis",
+      "url": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy",
+      "section": "How doctors diagnose facet arthropathy",
+      "quote": "A healthcare provider diagnoses facet arthropathy with a physical exam and tests.",
+      "fetchUrl": "https://my.clevelandclinic.org/health/diseases/facet-arthropathy",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "cervicogenic-definition",
+      "url": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache",
+      "section": "What is a cervicogenic headache?",
+      "quote": "A cervicogenic headache is head pain caused by a cervical spine (neck) issue.",
+      "fetchUrl": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "cervicogenic-feature",
+      "url": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache",
+      "section": "What are the symptoms of a cervicogenic headache?",
+      "quote": "Your headache may get worse with neck movement.",
+      "fetchUrl": "https://my.clevelandclinic.org/health/diseases/cervicogenic-headache",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "knee-locking",
+      "url": "https://www.nhs.uk/symptoms/knee-pain/",
+      "section": "Urgent advice: Get advice from 111 now if:",
+      "quote": "your knee locks, gives way or painfully clicks",
+      "fetchUrl": "https://www.nhs.uk/symptoms/knee-pain/",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "modic",
+      "url": "https://www.aofoundation.org/spine/about-aospine/blog/2025/udby-modic-changes-in-spine-surgery",
+      "section": "Introduction",
+      "quote": "Modic changes (MC) denote a clinically meaningful vertebral endplate–marrow phenotype",
+      "fetchUrl": "https://www.aofoundation.org/spine/about-aospine/blog/2025/udby-modic-changes-in-spine-surgery",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "schmorl",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1754491/",
+      "section": "Abstract",
+      "quote": "The intraspongious herniation of intervertebral disk material into the endplate of a vertebral body",
+      "fetchUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=1754491&rettype=abstract&retmode=text",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "marrow-edema",
+      "url": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema",
+      "section": "Overview",
+      "quote": "Bone marrow edema (BME) occurs when fluid builds up in your bone marrow.",
+      "fetchUrl": "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "effusion",
+      "url": "https://my.clevelandclinic.org/health/symptoms/21908-joint-effusion",
+      "section": "What is joint effusion?",
+      "quote": "Joint effusion (a swollen joint) happens when extra fluids flood the tissues around your joint.",
+      "fetchUrl": "https://my.clevelandclinic.org/health/symptoms/21908-joint-effusion",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "pcl",
+      "url": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries",
+      "section": "Anatomy",
+      "quote": "The posterior cruciate ligament keeps the shinbone from moving backward too far.",
+      "fetchUrl": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "pcl-partial",
+      "url": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries",
+      "section": "Description",
+      "quote": "Many posterior cruciate ligament tears are partial tears",
+      "fetchUrl": "https://www.orthoinfo.org/diseases--conditions/posterior-cruciate-ligament-injuries",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "lordosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28250631/",
+      "section": "Abstract",
+      "quote": "loss of cervical lordosis either under the form of a simple straightening of the spine or even an inversion of the normal curvature",
+      "fetchUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28250631&rettype=abstract&retmode=text",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "infection-care",
+      "url": "https://www.aans.org/patients/conditions-treatments/spinal-infections/",
+      "section": "When & How to Seek Medical Care",
+      "quote": "Seek medical care if symptoms of a spinal infection are present.",
+      "fetchUrl": "https://www.aans.org/patients/conditions-treatments/spinal-infections/",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "cancer-compression",
+      "url": "https://www.cancerresearchuk.org/about-cancer/coping/physically/spinal-cord-compression",
+      "section": "What is spinal cord compression?",
+      "quote": "Spinal cord compression is an emergency and needs to be treated quickly.",
+      "fetchUrl": "https://www.cancerresearchuk.org/about-cancer/coping/physically/spinal-cord-compression",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "patellar-exercise",
+      "url": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/",
+      "section": "Recommended exercises / Isometric wall sit 70 degrees",
+      "quote": "Squat down against a wall, stopping the motion when your knees are bent 70 degrees.",
+      "fetchUrl": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "patellar-dose",
+      "url": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/",
+      "section": "Recommended exercises / Isometric wall sit 70 degrees",
+      "quote": "Hold: 30 to 45 seconds.",
+      "fetchUrl": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/",
+      "status": 200,
+      "result": "ok"
+    },
+    {
+      "id": "self-exam",
+      "url": "https://swanseabay.nhs.wales/hospitals/a-z-services/physiotherapy/musculoskeletal-physiotherapy/knee-pain/knee-ligament-injuries/",
+      "section": "Knee Ligament Injuries / before Injury management",
+      "quote": "Please seek a medical assessment to ensure accurate diagnosis and prevent delays in appropriate management.",
+      "fetchUrl": "https://swanseabay.nhs.wales/hospitals/a-z-services/physiotherapy/musculoskeletal-physiotherapy/knee-pain/knee-ligament-injuries/",
+      "status": 200,
+      "result": "ok"
+    }
+  ]
+}
