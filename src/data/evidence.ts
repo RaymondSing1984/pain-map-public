@@ -272,30 +272,6 @@ export const SOURCES: EvidenceSource[] = [
   },
   {
     "kind": "web",
-    "id": "jospt-neck-2017",
-    "title": "Blanpied PR et al. Neck Pain: Revision 2017 (JOSPT CPG)",
-    "publisher": "JOSPT",
-    "url": "https://www.jospt.org/doi/10.2519/jospt.2017.0302",
-    "access": "botCheck"
-  },
-  {
-    "kind": "web",
-    "id": "jospt-achilles-2024",
-    "title": "Chimenti RL et al. Midportion Achilles Tendinopathy Revision 2024 (JOSPT CPG)",
-    "publisher": "JOSPT",
-    "url": "https://www.jospt.org/doi/10.2519/jospt.2024.0302",
-    "access": "botCheck"
-  },
-  {
-    "kind": "web",
-    "id": "jospt-ankle-2021",
-    "title": "Martin RL et al. Lateral Ankle Ligament Sprains Revision 2021 (JOSPT CPG)",
-    "publisher": "JOSPT",
-    "url": "https://www.jospt.org/doi/10.2519/jospt.2021.0302",
-    "access": "botCheck"
-  },
-  {
-    "kind": "web",
     "id": "nhs-stroke",
     "title": "Stroke – Symptoms",
     "publisher": "NHS",
@@ -854,13 +830,6 @@ export const SOURCES: EvidenceSource[] = [
     "publisher": "NHS",
     "url": "https://www.nhs.uk/conditions/teeth-grinding/",
     "date": "reviewed 8 April 2026"
-  },
-  {
-    "kind": "web",
-    "id": "nhs-cough",
-    "title": "Cough",
-    "publisher": "NHS",
-    "url": "https://www.nhs.uk/symptoms/cough/"
   },
   {
     "kind": "web",
@@ -1577,13 +1546,10 @@ export const GUIDANCE_EVIDENCE: Record<GuidanceGroupId, Citation[][]> = {
         "quote": "put heat or cold packs on your neck"
       },
       {
-        "support": "guideline",
-        "source": "jospt-neck-2017",
-        "note": {
-          "zh": "“运动训练是指南推荐的核心方法”依据该临床实践指南。NHS 页面仅写“尝试颈部柔韧性练习”。",
-          "en": "\"Exercise is the core treatment recommended by guidelines\" rests on this guideline. The NHS page only says to try neck flexibility exercises.",
-          "ja": "「運動がガイドラインの推奨する中心的な方法」はこの診療ガイドラインに基づきます。NHSのページは首の柔軟運動を勧めるのみです。"
-        }
+        "support": "direct",
+        "source": "nhs-neck",
+        "locator": "How you can ease neck pain yourself – Do",
+        "quote": "try neck flexibility exercises"
       }
     ],
     [
@@ -2270,8 +2236,28 @@ export const GUIDANCE_EVIDENCE: Record<GuidanceGroupId, Citation[][]> = {
         }
       },
       {
-        "support": "guideline",
-        "source": "jospt-achilles-2024"
+        "support": "direct",
+        "source": "aaos-achilles-tendinitis",
+        "locator": "Description",
+        "quote": "There are two types of Achilles tendinitis, based on which part of the tendon is inflamed."
+      },
+      {
+        "support": "direct",
+        "source": "aaos-achilles-tendinitis",
+        "locator": "Nonsurgical Treatment – Eccentric Strengthening",
+        "quote": "Eccentric strengthening can be beneficial for noninsertional Achilles tendinitis."
+      },
+      {
+        "support": "direct",
+        "source": "aaos-achilles-tendinitis",
+        "locator": "Nonsurgical Treatment – Eccentric Strengthening",
+        "quote": "These exercises can cause damage to the Achilles tendon if they are not done correctly."
+      },
+      {
+        "support": "direct",
+        "source": "aaos-achilles-tendinitis",
+        "locator": "Nonsurgical Treatment – Eccentric Strengthening",
+        "quote": "At first, they should be performed under the supervision of a physical therapist."
       }
     ],
     [
@@ -2288,13 +2274,28 @@ export const GUIDANCE_EVIDENCE: Record<GuidanceGroupId, Citation[][]> = {
         "quote": "Proprioception (balance) retraining exercises"
       },
       {
-        "support": "guideline",
-        "source": "jospt-ankle-2021",
-        "note": {
-          "zh": "“功能性支撑优于长期石膏固定”依据该指南；AAOS 页面提到重度（3 级）扭伤可能需要短期石膏或支具 10–14 天。",
-          "en": "\"Functional support rather than a long period in a cast\" rests on this guideline; the AAOS page notes a severe (grade 3) sprain may need a short cast or cast-brace for 10–14 days.",
-          "ja": "「長期のギプス固定ではなく機能的な支え」はこのガイドラインに基づきます。AAOSのページは重度（3度）の捻挫では10〜14日の短期ギプスや装具が必要な場合があるとしています。"
-        }
+        "support": "direct",
+        "source": "aaos-ankle",
+        "locator": "Nonsurgical Treatment – Phase 1",
+        "quote": "For a Grade 2 sprain, a removable plastic device, such as a walking boot or aircast brace, can provide support."
+      },
+      {
+        "support": "direct",
+        "source": "aaos-ankle",
+        "locator": "Nonsurgical Treatment – Phase 1",
+        "quote": "Grade 3 sprains may require a short leg cast or cast-brace for 10 to 14 days."
+      },
+      {
+        "support": "direct",
+        "source": "aaos-ankle",
+        "locator": "Nonsurgical Treatment – Phase 2",
+        "quote": "It is important to end ankle immobilization during this phase to avoid stiffness."
+      },
+      {
+        "support": "direct",
+        "source": "aaos-ankle",
+        "locator": "Preventing Ankle Sprains",
+        "quote": "The best way to prevent ankle sprains is to maintain good muscle strength, balance, and flexibility."
       }
     ],
     [

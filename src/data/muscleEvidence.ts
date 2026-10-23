@@ -234,14 +234,6 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "source": "nhs-neck",
           "locator": "What can cause neck pain",
           "quote": "an injury – for example, whiplash from a traffic accident or fall"
-        },
-        {
-          "support": "none",
-          "note": {
-            "zh": "“长期咳嗽”是本项目的补充，所引来源没有写到；咳嗽超过 3 周请按卡片上的提示就医。",
-            "en": "\"A long-lasting cough\" is this project’s addition and is not in the cited source; see a doctor about a cough lasting more than 3 weeks, as the card advises.",
-            "ja": "「長引くせき」は本プロジェクトの補足で、引用した出典には書かれていません。3週間以上続くせきはカードの案内のとおり受診してください。"
-          }
         }
       ]
     ],
@@ -252,14 +244,6 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
           "source": "hse-dse-posture",
           "locator": "Standard workstation setup",
           "quote": "Top of screen level with eyes, about an arm"
-        }
-      ],
-      [
-        {
-          "support": "direct",
-          "source": "nhs-cough",
-          "locator": "See a GP if",
-          "quote": "had a cough for more than 3 weeks"
         }
       ]
     ],

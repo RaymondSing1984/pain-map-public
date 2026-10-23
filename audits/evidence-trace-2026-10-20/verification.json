@@ -1,11 +1,11 @@
 {
   "summary": {
-    "checkedAt": "2026-10-23T06:12:06.286Z",
-    "total": 929,
-    "ok": 869,
+    "checkedAt": "2026-10-23T06:42:38.127Z",
+    "total": 933,
+    "ok": 877,
     "fail": 0,
     "blocked": 0,
-    "skipped": 60,
+    "skipped": 56,
     "browser": 120
   },
   "rows": [
@@ -43,11 +43,11 @@
     },
     {
       "where": "guidance/headNeck/2.3",
-      "source": "jospt-neck-2017",
-      "support": "guideline",
-      "result": "skipped",
-      "detail": "页面有机器人验证，未自动核对",
-      "link": "https://www.jospt.org/doi/10.2519/jospt.2017.0302"
+      "source": "nhs-neck",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=try%20neck%20flexibility%20exercises"
     },
     {
       "where": "guidance/headNeck/3.1",
@@ -711,11 +711,35 @@
     },
     {
       "where": "guidance/legFoot/2.2",
-      "source": "jospt-achilles-2024",
-      "support": "guideline",
-      "result": "skipped",
-      "detail": "页面有机器人验证，未自动核对",
-      "link": "https://www.jospt.org/doi/10.2519/jospt.2024.0302"
+      "source": "aaos-achilles-tendinitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=There%20are%20two%20types%20of%20Achilles,the%20tendon%20is%20inflamed."
+    },
+    {
+      "where": "guidance/legFoot/2.3",
+      "source": "aaos-achilles-tendinitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=Eccentric%20strengthening%20can%20be%20beneficial%20for%20noninsertional%20Achilles%20tendinitis."
+    },
+    {
+      "where": "guidance/legFoot/2.4",
+      "source": "aaos-achilles-tendinitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=These%20exercises%20can%20cause%20damage%20to,are%20not%20done%20correctly."
+    },
+    {
+      "where": "guidance/legFoot/2.5",
+      "source": "aaos-achilles-tendinitis",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/#:~:text=At%20first%2C%20they%20should%20be%20performed,of%20a%20physical%20therapist."
     },
     {
       "where": "guidance/legFoot/3.1",
@@ -735,11 +759,35 @@
     },
     {
       "where": "guidance/legFoot/3.3",
-      "source": "jospt-ankle-2021",
-      "support": "guideline",
-      "result": "skipped",
-      "detail": "页面有机器人验证，未自动核对",
-      "link": "https://www.jospt.org/doi/10.2519/jospt.2021.0302"
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=For%20a%20Grade%202%20sprain%2C%20a,brace%2C%20can%20provide%20support."
+    },
+    {
+      "where": "guidance/legFoot/3.4",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=Grade%203%20sprains%20may%20require%20a,10%20to%2014%20days."
+    },
+    {
+      "where": "guidance/legFoot/3.5",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=It%20is%20important%20to%20end%20ankle,phase%20to%20avoid%20stiffness."
+    },
+    {
+      "where": "guidance/legFoot/3.6",
+      "source": "aaos-ankle",
+      "support": "direct",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/#:~:text=The%20best%20way%20to%20prevent%20ankle,strength%2C%20balance%2C%20and%20flexibility."
     },
     {
       "where": "guidance/legFoot/4.1",
@@ -4330,27 +4378,12 @@
       "link": "https://www.nhs.uk/conditions/neck-pain/#:~:text=an%20injury%20%E2%80%93%20for%20example%2C%20whiplash%20from%20a%20traffic%20accident%20or%20fall"
     },
     {
-      "where": "muscle/sternocleidomastoid/causes2/2",
-      "source": "-",
-      "support": "none",
-      "result": "skipped",
-      "detail": "无出处（support=none）"
-    },
-    {
       "where": "muscle/sternocleidomastoid/tips1/1",
       "source": "hse-dse-posture",
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.hse.gov.uk/msd/dse/good-posture.htm#:~:text=Top%20of%20screen%20level%20with%20eyes%2C%20about%20an%20arm"
-    },
-    {
-      "where": "muscle/sternocleidomastoid/tips2/1",
-      "source": "nhs-cough",
-      "support": "direct",
-      "result": "ok",
-      "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/symptoms/cough/#:~:text=had%20a%20cough%20for%20more%20than%203%20weeks"
     },
     {
       "where": "muscle/scalenes/where/1",

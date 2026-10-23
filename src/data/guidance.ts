@@ -12,21 +12,21 @@ export const GUIDANCE: GuidanceGroup[] = [
   "advice": {
     "zh": [
       "颈痛通常在数周内好转；紧张型头痛可持续数天。持续、改变或令人担心的头痛需要评估。",
-      "在不明显加重疼痛的范围内保持颈部活动；颈部和肩部的运动训练是指南推荐的核心方法；热敷可能短期缓解不适。",
+      "在不明显加重疼痛的范围内保持颈部活动，可以尝试颈部柔韧性练习；热敷可能短期缓解不适。",
       "紧张型头痛的自我处理可包括规律睡眠、放松和管理压力。",
       "止痛药请按说明书或药师建议短期使用；每月服用单一成分止痛药（如布洛芬、对乙酰氨基酚）15 天以上，或复方止痛药、含可待因的药、曲坦类偏头痛药 10 天以上，持续超过 3 个月，反而可能导致头痛加重（药物过度使用性头痛）。",
       "颈痛数周仍不改善，或头痛模式、性质发生改变时，应就医；危险信号出现时按提示立即行动。"
     ],
     "en": [
       "Neck pain often improves within weeks; tension-type headache may last for days. Persistent, changed or concerning headaches need assessment.",
-      "Keep your neck moving within a range that does not clearly worsen the pain. Neck and shoulder exercise is the core treatment recommended by guidelines; heat may ease discomfort in the short term.",
+      "Keep your neck moving within a range that does not clearly worsen the pain, and try neck flexibility exercises; heat may ease discomfort in the short term.",
       "Self-care for tension-type headache may include regular sleep, relaxation and managing stress.",
       "Use painkillers short-term as directed on the leaflet or by a pharmacist. Taking simple painkillers (such as ibuprofen or paracetamol) on 15 or more days a month, or combination painkillers, codeine-containing products or triptans on 10 or more days a month, for over 3 months, can itself make headaches worse (medication-overuse headache).",
       "Seek care if neck pain does not improve after a few weeks or the pattern or nature of a headache changes. Act promptly on warning signs."
     ],
     "ja": [
       "首の痛みは数週間で改善することが多く、緊張型頭痛は数日続くことがあります。持続・変化する頭痛や心配な頭痛は診察を受けてください。",
-      "痛みがはっきり悪化しない範囲で首を動かし続けましょう。首と肩の運動はガイドラインが推奨する中心的な方法です。温めると一時的に楽になることがあります。",
+      "痛みがはっきり悪化しない範囲で首を動かし続け、首の柔軟運動を試してみてください。温めると短期的に不快感が和らぐことがあります。",
       "緊張型頭痛のセルフケアには規則的な睡眠、リラックス、ストレスへの対処などがあります。",
       "痛み止めは添付文書や薬剤師の指示に従って短期間使います。単一成分の痛み止め（イブプロフェン、アセトアミノフェンなど）を月15日以上、または配合剤・コデイン入りの薬・トリプタン系の片頭痛薬を月10日以上、3か月を超えて使うと、かえって頭痛が悪化することがあります（薬剤の使用過多による頭痛＝薬物乱用頭痛）。",
       "首の痛みが数週間改善しない、頭痛のパターンや性質が変化した場合は受診し、危険なサインがあればその案内に従ってください。"
@@ -265,22 +265,22 @@ export const GUIDANCE: GuidanceGroup[] = [
   "advice": {
     "zh": [
       "足底筋膜炎可采用相应拉伸、支撑性鞋和鞋垫等简单处理。AAOS 报道超过九成患者在开始简单治疗后 10 个月内改善；这不是个人恢复期限。",
-      "已评估的跟腱病可采用渐进式小腿力量训练；方案需区分跟腱中段和止点问题，并按个人情况调整，不能把研究中的 12 周方案用于所有跟腱痛。",
-      "踝关节扭伤：在可承受的范围内尽早负重行走，用护踝等功能性支撑而不是长期石膏固定，并做平衡训练预防再次扭伤。",
+      "已评估的跟腱病可采用小腿力量训练。跟腱病分中段（非止点）和止点两类，离心训练主要对中段问题有帮助；做法不对可能损伤跟腱，开始时应在物理治疗师指导下进行。不能把研究中的 12 周方案用于所有跟腱痛。",
+      "踝关节扭伤：在可承受的范围内尽早负重行走。2 级扭伤可用助行靴或护踝等可拆卸支具支撑，3 级扭伤可能需要短期石膏或石膏支具 10–14 天，之后要尽早结束固定以免僵硬。康复中做平衡训练；保持肌力、平衡和柔韧性有助预防再次扭伤。",
       "跑步引起的小腿前侧痛：先减量，再循序渐进恢复；骨头上一个点持续压痛要排除疲劳性骨折。",
       "走一段路就小腿痛、休息后缓解（尤其吸烟或糖尿病患者），可能是血液循环问题，应就医。"
     ],
     "en": [
       "Plantar fasciitis may be managed with appropriate stretches, supportive footwear and inserts. AAOS reports improvement within 10 months of simple treatment in over 90% of patients; this is not an individual deadline.",
-      "Assessed Achilles tendinopathy may be managed with progressive calf strengthening. Distinguish midportion from insertional problems and individualize the plan rather than applying a study’s 12-week regimen to all Achilles pain.",
-      "Ankle sprain: start walking on it early within comfort, use functional support such as a brace rather than a long period in a cast, and do balance training to prevent re-injury.",
+      "Assessed Achilles tendinopathy may be managed with calf strengthening. There are two types, midportion (noninsertional) and insertional; eccentric strengthening mainly helps midportion problems. Done incorrectly it can damage the tendon, so start under the supervision of a physical therapist. Do not apply a study’s 12-week regimen to all Achilles pain.",
+      "Ankle sprain: start walking on it early within comfort. A grade 2 sprain can be supported with a removable walking boot or ankle brace; a grade 3 sprain may need a short leg cast or cast-brace for 10–14 days, then immobilization should end early to avoid stiffness. Include balance training in rehabilitation; keeping good strength, balance and flexibility helps prevent further sprains.",
       "Shin pain from running: cut back, then return gradually; constant tenderness on one spot of the bone needs a stress fracture ruled out.",
       "Calf pain that comes on after walking a certain distance and eases with rest (especially in smokers or people with diabetes) may be a circulation problem — see a doctor."
     ],
     "ja": [
       "足底腱膜炎では適切なストレッチや支えのある靴・中敷きなどを用います。AAOSでは9割以上が簡単な治療開始後10か月以内に改善としていますが、個人の期限ではありません。",
-      "評価されたアキレス腱症では段階的な下腿筋力強化を用います。中央部と付着部の問題を区別し、研究の12週間の計画をすべての腱の痛みに当てはめず個別に調整します。",
-      "足首の捻挫：無理のない範囲で早めに体重をかけて歩き、長期のギプス固定ではなくサポーターなどの機能的な支えを使い、再発予防にバランス練習をします。",
+      "評価されたアキレス腱症では下腿の筋力強化を用います。アキレス腱症には中央部（非付着部）と付着部の2種類があり、エキセントリック運動は主に中央部の問題に役立ちます。やり方を誤ると腱を傷めることがあるため、最初は理学療法士の指導のもとで行います。研究の12週間の計画をすべてのアキレス腱の痛みに当てはめないでください。",
+      "足首の捻挫：無理のない範囲で早めに体重をかけて歩きます。2度の捻挫は歩行用ブーツや足首装具など取り外せる装具で支え、3度の捻挫は10〜14日の短いギプスやギプス装具が必要なことがあり、その後はこわばりを防ぐため早めに固定を終えます。リハビリにはバランス練習を含め、筋力・バランス・柔軟性を保つことが再発予防に役立ちます。",
       "ランニングによるすねの痛み：まず量を減らし、少しずつ戻します。骨の一点を押すと痛むのが続く場合は疲労骨折を除外する必要があります。",
       "ある程度歩くとふくらはぎが痛み、休むと治まる場合（特に喫煙者や糖尿病の人）は血流の問題の可能性があり受診してください。"
     ]

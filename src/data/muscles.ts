@@ -156,15 +156,15 @@ export const MUSCLES: Muscle[] = [
   "causes": {
     "zh": [
       "NHS 颈痛资料列出不良姿势，例如长时间坐在桌前。",
-      "挥鞭样损伤、长期咳嗽"
+      "挥鞭样损伤"
     ],
     "en": [
       "NHS neck-pain information lists poor posture, for example sitting at a desk for a long time.",
-      "Whiplash or a long-lasting cough"
+      "Whiplash"
     ],
     "ja": [
       "NHSの首の痛みの資料には、長時間机に向かうなどの不良姿勢が挙げられています。",
-      "むち打ち、長引くせき"
+      "むち打ち"
     ]
   },
   "exercises": [
@@ -174,16 +174,13 @@ export const MUSCLES: Muscle[] = [
   ],
   "tips": {
     "zh": [
-      "调整屏幕高度，减少仰头和低头",
-      "咳嗽超过 3 周要就医查明原因"
+      "调整屏幕高度，减少仰头和低头"
     ],
     "en": [
-      "Adjust screen height to reduce looking up or down",
-      "See a doctor about a cough that lasts more than 3 weeks"
+      "Adjust screen height to reduce looking up or down"
     ],
     "ja": [
-      "画面の高さを調整し、見上げる・見下ろす時間を減らす",
-      "3週間以上続くせきは受診して原因を調べる"
+      "画面の高さを調整し、見上げる・見下ろす時間を減らす"
     ]
   },
   "avoid": {
