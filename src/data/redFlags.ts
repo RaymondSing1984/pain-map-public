@@ -88,9 +88,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'rhabdo',
     level: 'emergency',
     text: {
-      zh: '剧烈或不习惯的运动、高温环境或挤压伤之后，出现远超预期的严重肌肉痛或肿胀、明显无力，或浓茶色/可乐色尿、尿量减少——出现其中任何一项都要尽快就医（没有深色尿也不能排除）',
-      en: 'After hard or unaccustomed exercise, heat exposure or a crush injury: severe muscle pain or swelling far beyond what you would expect, marked weakness, or tea- or cola-coloured urine or passing little urine — any one of these needs prompt medical care (normal-coloured urine does not rule it out)',
-      ja: '激しい・慣れない運動、暑い環境、重い物に挟まれる・下敷きになるけがの後に、予想をはるかに超える強い筋肉痛や腫れ、明らかな脱力、紅茶やコーラのような色の尿・尿量の減少のいずれかがある（どれか1つでも早急に受診。尿の色が普通でも否定できません）',
+      zh: '剧烈或不习惯的运动、高温环境或挤压伤之后，出现远超预期的严重肌肉痛或肿胀、明显无力，或浓茶色/可乐色尿、尿量减少——出现其中任何一项都请立即去急诊（没有深色尿也不能排除）',
+      en: 'After hard or unaccustomed exercise, heat exposure or a crush injury: severe muscle pain or swelling far beyond what you would expect, marked weakness, or tea- or cola-coloured urine or passing little urine — any one of these needs emergency care now (normal-coloured urine does not rule it out)',
+      ja: '激しい・慣れない運動、暑い環境、重い物に挟まれる・下敷きになるけがの後に、予想をはるかに超える強い筋肉痛や腫れ、明らかな脱力、紅茶やコーラのような色の尿・尿量の減少のいずれかがある（どれか1つでもすぐに救急受診。尿の色が普通でも否定できません）',
     },
   },
   {
@@ -304,11 +304,11 @@ export const RED_FLAGS: RedFlag[] = [
   },
   {
   "id": "handInfection",
-  "level": "emergency",
+  "level": "sameDay",
   "text": {
-    "zh": "手指或手掌红肿、发热、剧痛，或红肿明显加重、伴发热或寒战（可能是感染，需要及时就医）",
-    "en": "Red, hot, swollen and very painful fingers or palm, or worsening swelling with fever or shivering (possible infection needing prompt medical care)",
-    "ja": "指や手のひらが赤く熱をもち腫れて強く痛む、または腫れの悪化に発熱・悪寒を伴う（感染の可能性があり早めの受診が必要）"
+    "zh": "手指或手掌红肿、发烫、疼痛（可能是感染，需当天就医；如伴高热或发冷寒战、心跳或呼吸很快、头晕，或意识不清，请立即急诊）",
+    "en": "Red, hot, swollen and painful fingers or palm (possible infection: get medical advice today; go to the emergency department now if there is a very high temperature or shivering, a fast heartbeat or fast breathing, dizziness, or confusion)",
+    "ja": "指や手のひらが赤く熱をもち腫れて痛む（感染の可能性があり、その日のうちに受診。高熱や寒気・震え、速い脈や呼吸、めまい、意識の混乱を伴う場合はすぐに救急受診）"
   }
 },
   {

@@ -91,9 +91,9 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
       "anchor": "cg150-1_1_1",
       "quote": "headache reaching maximum intensity within 5 minutes",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "NICE 用“5 分钟内达到最痛”描述需要立即评估的头痛；“不要等满 5 分钟才求助”是本项目的补充提示。",
+        "en": "NICE uses \"reaching maximum intensity within 5 minutes\" to describe a headache needing immediate assessment; \"do not wait 5 minutes before seeking help\" is this project’s added advice.",
+        "ja": "NICE は「5 分以内に最も強くなる」頭痛をすぐに評価が必要なものとして挙げています。「5 分たつまで待たない」は本プロジェクトが加えた注意です。"
       }
     }
   ],
@@ -273,10 +273,16 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Causes",
       "quote": "Severe exertion, such as marathon running or calisthenics",
       "note": {
-        "zh": "MedlinePlus 列出剧烈运动、挤压伤、极端体温等原因，并建议出现症状时联系医生；“需要及时就医”的急救级别和“尿色正常不能排除”是本项目的保守表述。",
-        "en": "MedlinePlus lists severe exertion, crush injuries and extremes of body temperature as causes and says to contact a provider with symptoms; the emergency level and \"normal-coloured urine does not rule it out\" are this project’s cautious wording.",
-        "ja": "MedlinePlusは激しい運動、挟まれ外傷、極端な体温などを原因に挙げ、症状があれば受診するよう述べています。救急の扱いと「尿の色が正常でも否定できない」は本プロジェクトの慎重な表現です。"
+        "zh": "MedlinePlus 列出剧烈运动、挤压伤、极端体温等原因，只写“出现症状时联系医生”。本项目按急救级别处理，比来源更严：同页说明治疗需要静脉补液，有的人需要透析，这些都要在医院进行。“尿色正常不能排除”也是本项目的保守表述。",
+        "en": "MedlinePlus lists severe exertion, crush injuries and extremes of body temperature as causes and only says to contact a provider with symptoms. This project treats it as an emergency, which is stricter than the source: the same page says treatment needs fluids through a vein and some people need dialysis, both done in hospital. \"Normal-coloured urine does not rule it out\" is also this project’s cautious wording.",
+        "ja": "MedlinePlus は激しい運動、挟まれ外傷、極端な体温などを原因に挙げ、「症状があれば医療者に連絡」とだけ述べています。本プロジェクトは出典より厳しく救急として扱っています。同じページに、治療には点滴が必要で透析が必要な人もいるとあり、いずれも病院で行うためです。「尿の色が正常でも否定できない」も本プロジェクトの慎重な表現です。"
       }
+    },
+    {
+      "support": "direct",
+      "source": "medlineplus-rhabdo",
+      "locator": "Treatment",
+      "quote": "You may need to get fluids through a vein (IV). Some people may need kidney dialysis."
     }
   ],
   "softTissueInfection": [
@@ -879,19 +885,43 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
     {
       "support": "partial",
       "source": "nhs-cellulitis",
-      "locator": "Symptoms of cellulitis",
-      "quote": "You can get cellulitis on your hands, which causes swelling in your fingers or on the back of your hands.",
+      "locator": "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if",
+      "quote": "your skin is painful, hot and swollen",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "NHS 建议尽快预约全科医生或联系 NHS 111（英国的医疗咨询热线）；本项目写作“当天就医”。",
+        "en": "NHS advises an urgent GP appointment or getting help from NHS 111 (the UK medical advice line); this project says \"get medical advice today\".",
+        "ja": "NHS はかかりつけ医の緊急予約か NHS 111（英国の医療相談窓口）への連絡を勧めています。本プロジェクトでは「その日のうちに受診」と表記しています。"
       }
+    },
+    {
+      "support": "direct",
+      "source": "nhs-cellulitis",
+      "locator": "Symptoms of cellulitis",
+      "quote": "You can get cellulitis on your hands, which causes swelling in your fingers or on the back of your hands."
     },
     {
       "support": "direct",
       "source": "nhs-cellulitis",
       "locator": "Immediate action required: Call 999 or go to A&E if",
       "quote": "a very high temperature, or you feel hot, cold or shivery"
+    },
+    {
+      "support": "direct",
+      "source": "nhs-cellulitis",
+      "locator": "Immediate action required: Call 999 or go to A&E if",
+      "quote": "a fast heartbeat or fast breathing"
+    },
+    {
+      "support": "direct",
+      "source": "nhs-cellulitis",
+      "locator": "Immediate action required: Call 999 or go to A&E if",
+      "quote": "feeling dizzy or faint"
+    },
+    {
+      "support": "direct",
+      "source": "nhs-cellulitis",
+      "locator": "Immediate action required: Call 999 or go to A&E if",
+      "quote": "confusion or disorientation"
     }
   ],
   "handBite": [

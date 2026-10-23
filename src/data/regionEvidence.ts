@@ -30,9 +30,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Page summary",
       "quote": "Swollen glands are usually a sign the body is fighting an infection.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -47,9 +47,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "See a GP if",
       "quote": "you have a swelling on the side of your neck, armpit or groin that does not go down within 2 weeks",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -72,9 +72,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Chest pain symptoms and possible causes",
       "quote": "In most cases, chest pain is not caused by a heart problem.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -97,9 +97,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Page summary",
       "quote": "Frozen shoulder means your shoulder is painful and stiff for months, sometimes years.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -114,9 +114,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms of polymyalgia rheumatica",
       "quote": "The main symptom is muscle stiffness in the morning that lasts longer than 45 minutes.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -131,9 +131,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms of angina",
       "quote": "The main symptom of angina is sudden pain in your chest, neck, shoulders, jaw or arms.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -144,9 +144,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Description",
       "quote": "occurs when a nerve in the neck is compressed or irritated where it branches away from the spinal cord",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -163,9 +163,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms of carpal tunnel syndrome (CTS)",
       "quote": "numb hands",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -174,9 +174,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Description",
       "quote": "occurs when a nerve in the neck is compressed or irritated where it branches away from the spinal cord",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -219,9 +219,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Other causes of stomach ache",
       "quote": "Do not self-diagnose.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -264,9 +264,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms",
       "quote": "Pain often occurs in the groin area, although it may occur toward the outside of the hip.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -277,9 +277,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Page summary",
       "quote": "Sciatica happens when the sciatic nerve, which runs from your lower back to your feet, is irritated or compressed.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -290,9 +290,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "quote": "Sciatica happens when the sciatic nerve, which runs from your lower back to your feet, is irritated or compressed.",
       "locator": "Patient information",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -317,9 +317,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Description",
       "quote": "Although it is more common in runners, it is often referred to as \"jumper",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -348,9 +348,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Page summary",
       "quote": "Sciatica happens when the sciatic nerve, which runs from your lower back to your feet, is irritated or compressed.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -387,9 +387,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "quote": "Most headaches go away on their own and are not a sign of something more serious.",
       "locator": "Patient information",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -400,9 +400,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "What can cause neck pain",
       "quote": "a pinched nerve",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -411,9 +411,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Description",
       "quote": "occurs when a nerve in the neck is compressed or irritated where it branches away from the spinal cord",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -430,9 +430,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Description",
       "quote": "occurs when a nerve in the neck is compressed or irritated where it branches away from the spinal cord",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -447,9 +447,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms of polymyalgia rheumatica",
       "quote": "The main symptom is muscle stiffness in the morning that lasts longer than 45 minutes.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -458,9 +458,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms of angina",
       "quote": "The main symptom of angina is sudden pain in your chest, neck, shoulders, jaw or arms.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -471,9 +471,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Urgent advice",
       "quote": "pain between your shoulder blades",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -482,9 +482,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms of angina",
       "quote": "The main symptom of angina is sudden pain in your chest, neck, shoulders, jaw or arms.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -499,9 +499,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms of osteoporosis",
       "quote": "Sometimes a cough or sneeze can cause a broken rib or the partial collapse of one of the bones of the spine.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -512,9 +512,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Description",
       "quote": "occurs when a nerve in the neck is compressed or irritated where it branches away from the spinal cord",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -537,9 +537,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Non-urgent advice: See a GP if",
       "quote": "you have a high temperature, or you feel hot, cold or shivery",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -550,9 +550,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Causes of back pain",
       "quote": "It's not always obvious what causes it, and it often gets better on its own.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -561,9 +561,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Page summary",
       "quote": "Sciatica happens when the sciatic nerve, which runs from your lower back to your feet, is irritated or compressed.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -572,9 +572,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Causes of ankylosing spondylitis",
       "quote": "AS and non-radiographic axial spondyloarthritis tend to first develop in teenagers and young adults.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -585,9 +585,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Page summary",
       "quote": "Sciatica happens when the sciatic nerve, which runs from your lower back to your feet, is irritated or compressed.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -604,9 +604,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Page summary",
       "quote": "Sciatica happens when the sciatic nerve, which runs from your lower back to your feet, is irritated or compressed.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -615,9 +615,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms of DVT (deep vein thrombosis)",
       "quote": "throbbing pain in 1 leg (rarely both legs), usually in the calf or thigh",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -628,9 +628,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Page summary",
       "quote": "Sciatica happens when the sciatic nerve, which runs from your lower back to your feet, is irritated or compressed.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -655,9 +655,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Symptoms of DVT (deep vein thrombosis)",
       "quote": "throbbing pain in 1 leg (rarely both legs), usually in the calf or thigh",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -678,9 +678,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Page summary",
       "quote": "Sciatica happens when the sciatic nerve, which runs from your lower back to your feet, is irritated or compressed.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -691,9 +691,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Description",
       "quote": "Achilles tendinitis pain can occur within the tendon itself or at the point where it attaches to the heel bone",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {
@@ -708,9 +708,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Advice for healthcare professionals to provide to patients",
       "quote": "rest the painful area until you can see your doctor",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     }
   ],
@@ -721,9 +721,9 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "locator": "Possible causes of heel pain",
       "quote": "Heel fracture or ruptured Achilles tendon",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
+        "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
+        "ja": "出典はこの病気そのものを説明しています。本プロジェクトはこれをこの部位の痛みのほかの原因として示しており、あなたの痛みの出どころを判断するものではありません。"
       }
     },
     {

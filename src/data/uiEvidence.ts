@@ -19,9 +19,9 @@ export const EXERCISE_RULES_EVIDENCE: Citation[][] = [
       "quote": "Exercise should not make your existing knee pain worse overall.",
       "locator": "Pain after exercise",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     },
     {
@@ -30,9 +30,9 @@ export const EXERCISE_RULES_EVIDENCE: Citation[][] = [
       "quote": "your pain should be no worse the morning after you’ve exercised",
       "locator": "Pain after exercise",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     }
   ],
@@ -67,9 +67,9 @@ export const EXERCISE_RULES_EVIDENCE: Citation[][] = [
       "locator": "How long it takes for a sprain or strain to heal",
       "quote": "After 2 weeks, most sprains and strains will feel better.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     },
     {
@@ -78,9 +78,9 @@ export const EXERCISE_RULES_EVIDENCE: Citation[][] = [
       "locator": "Nonsurgical Treatment",
       "quote": "it may take several weeks to months for complete recovery",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     },
     {
@@ -89,9 +89,9 @@ export const EXERCISE_RULES_EVIDENCE: Citation[][] = [
       "locator": "Treatment",
       "quote": "More than 90% of patients with plantar fasciitis will improve within 10 months of starting simple treatment methods.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     },
     {
@@ -108,9 +108,9 @@ export const EXERCISE_RULES_EVIDENCE: Citation[][] = [
       "locator": "Exercise tips when you’re pregnant",
       "quote": "In later pregnancy, try to avoid any activity that involves lying flat on your back for more than a few minutes.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     },
     {
@@ -119,9 +119,9 @@ export const EXERCISE_RULES_EVIDENCE: Citation[][] = [
       "locator": "Physical activity guidelines for adults",
       "quote": "Speak to your GP first if you have not exercised for some time, or if you have medical conditions or concerns.",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     }
   ],
@@ -132,9 +132,9 @@ export const EXERCISE_RULES_EVIDENCE: Citation[][] = [
       "locator": "Non-urgent advice: See a GP if",
       "quote": "it does not improve after treating it at home for a few weeks",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     }
   ]
@@ -208,9 +208,9 @@ export const NOTE_EVIDENCE: Record<NoteKey, Citation[]> = {
       "locator": "Recommendation 1.2.1",
       "quote": "Offer a supervised group exercise programme to people aged 16 years and over to manage chronic primary pain",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     },
     {
@@ -219,9 +219,9 @@ export const NOTE_EVIDENCE: Record<NoteKey, Citation[]> = {
       "locator": "Get some gentle exercise",
       "quote": "if you become more active gradually, it",
       "note": {
-        "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-        "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-        "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+        "zh": "来源针对某一病症或特定情况；本项目把它概括为一般提示，不针对个人情况。",
+        "en": "The source concerns a specific condition or situation; this project summarises it as a general note, not advice for an individual.",
+        "ja": "出典は特定の病気や状況についての資料です。本プロジェクトはこれを一般的な注意としてまとめており、個人向けの助言ではありません。"
       }
     },
     {

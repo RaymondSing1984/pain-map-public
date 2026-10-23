@@ -264,9 +264,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '首の前の痛みと腫れに発熱、飲み込みにくい・よだれ・息がしにくい',
   },
   handInfection: {
-    zh: '手指或手掌红肿、发热、剧痛，或伴发烧',
-    en: 'A red, hot, very painful swollen finger or palm, or associated fever',
-    ja: '指や手のひらの赤み・熱感・激痛・腫れ、または発熱を伴う',
+    zh: '手指或手掌红肿、发烫、疼痛（可能是感染）',
+    en: 'A red, hot, swollen and painful finger or palm (possible infection)',
+    ja: '指や手のひらの赤み・熱感・腫れ・痛み（感染の可能性）',
   },
   hotJoint: {
     zh: '关节红、肿、发热，或痛到无法活动',

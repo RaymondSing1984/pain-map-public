@@ -16,9 +16,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "Phase 1 video transcript – static quads",
         "quote": "hold the contraction for 5 to 8 seconds and",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -700,9 +700,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "2. Crossover Arm Stretch",
         "quote": "gently pull one arm across your chest as far as possible, holding at your upper arm",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       },
       {
@@ -776,9 +776,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "Exercise 2",
         "quote": "Gently lean backwards so that the area of your spine above the back of the chair extends.",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -815,9 +815,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "Exercise 7",
         "quote": "Let your arms slide along the floor as far as possible.",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -854,9 +854,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "Exercises for golfers elbow",
         "quote": "use your other hand to passively bend the wrist up as far as you can",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -1048,9 +1048,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "quote": "a hot water bottle wrapped in a tea towel for 20 minutes, 2 to 3 times a day",
         "locator": "Patient information",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -1089,9 +1089,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "Exercise 6",
         "quote": "Arch your spine upwards while letting your head relax down between your arms.",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -1326,9 +1326,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "Gluteus medius exercises (image 4)",
         "quote": "Keep your heels together and lift the top knee up off the other one",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -1363,9 +1363,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "5. Hip Abduction",
         "quote": "The outside of your thigh should be lifted toward the ceiling.",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -1552,9 +1552,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "3. Supine Hamstring Stretch",
         "quote": "loop a towel around your thigh",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -1631,9 +1631,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "8. Vastus Medialis Oblique (VMO) activation",
         "quote": "Sit with ball between your knees.",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -1919,9 +1919,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "Recovery exercises",
         "quote": "rock back onto your heels, lifting your toes off the ground",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
@@ -1944,9 +1944,9 @@ export const EXERCISE_EVIDENCE: Record<string, ExerciseEvidence> = {
         "locator": "Exercises using an exercise band (image D)",
         "quote": "slowly turn your injured foot upward and outward",
         "note": {
-          "zh": "来源提供该病症或一般活动的资料；不能据此确定疼痛来自本卡片所列的肌肉，也不构成个人训练方案。",
-          "en": "The source concerns this condition or general activity. It does not identify this muscle as the source of pain or provide a personal exercise plan.",
-          "ja": "出典はこの病気や一般的な活動の資料です。この筋が痛みの原因であることや、個人の運動計画を示すものではありません。"
+          "zh": "来源是某一病症或康复计划中的说明；本项目把它作为一般动作资料列出，不构成个人训练方案。",
+          "en": "The source comes from guidance for a specific condition or rehabilitation programme; this project lists it as general exercise information, not a personal exercise plan.",
+          "ja": "出典は特定の病気やリハビリ計画の中の説明です。本プロジェクトは一般的な運動の資料として挙げており、個人の運動計画ではありません。"
         }
       }
     ],
