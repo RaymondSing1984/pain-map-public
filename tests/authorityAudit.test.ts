@@ -7,7 +7,8 @@ import { MUSCLES } from '../src/data/muscles';
 import { GUIDANCE_MAP } from '../src/data/guidance';
 import { LANGS } from '../src/data/types';
 
-const spinal = ['lowerBack', 'shoulderBlade', 'neckBack', 'buttock'];
+// 臀部 2026-10-23 移出：脊柱感染、脊柱转移瘤的出处没有臀部依据（见 tests/traceability.test.ts）
+const spinal = ['lowerBack', 'shoulderBlade', 'neckBack'];
 
 describe('高优先级：就医时效', () => {
   it('1. 肩部受伤变形 / 完全不能活动 → 立即急诊，并提示不要自行复位（三语）', () => {

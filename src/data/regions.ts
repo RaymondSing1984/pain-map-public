@@ -132,7 +132,6 @@ export const REGIONS: Region[] = [
   "redFlags": [
     "heartAttackSigns",
     "cardiacExertion",
-    "aorta",
     "shoulderInjury",
     "shoulderWeakAfterInjury",
     "bicepsRupture",
@@ -557,7 +556,7 @@ export const REGIONS: Region[] = [
       { muscle: 'tricepsBrachii', kind: 'local' },
       { muscle: 'latissimusDorsi', kind: 'local' },
     ],
-    redFlags: ['shoulderInjury', 'shoulderWeakAfterInjury', 'cardiacExertion'],
+    redFlags: ['shoulderInjury', 'shoulderWeakAfterInjury', 'heartAttackSigns', 'cardiacExertion'],
     notMuscle: {
       zh: '肩后疼痛也可能来自颈椎神经根（伴手臂麻木刺痛时）、冻结肩或肩关节本身；50 岁以上双肩同时疼痛、晨僵超过 45 分钟可能是风湿性多肌痛；与活动用力相关的肩背痛要警惕心脏问题。',
       en: 'Pain at the back of the shoulder can also come from a nerve root in the neck (if there is arm numbness or tingling), a frozen shoulder or the joint itself. Pain in both shoulders after age 50 with morning stiffness over 45 minutes may be polymyalgia rheumatica. Shoulder or upper-back pain linked to exertion can be a heart warning sign.',
@@ -689,7 +688,6 @@ export const REGIONS: Region[] = [
     "kidney",
     "fragility",
     "shingles",
-    "pregnancy",
     "spinalInfection",
     "spinalMets"
   ],
@@ -723,9 +721,7 @@ export const REGIONS: Region[] = [
   ],
   "redFlags": [
     "hipFracture",
-    "hipFractureWalk",
-    "spinalInfection",
-    "spinalMets"
+    "hipFractureWalk"
   ],
   "notMuscle": {
     "zh": "臀部疼痛可能与腰部神经、髋关节或尾骨等有关，不能从肌肉图确定是哪一处组织。",

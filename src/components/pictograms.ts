@@ -582,3 +582,42 @@ export const POSES: Record<string, Pose> = {
     target: [[56, 76]],
   },
 };
+
+/**
+ * 每个练习配图的红圈标的是哪块肌肉（只列练习库实际用到的姿势）。
+ * 'movement'：所标部位不在关联肌肉里，依据是练习自己有出处的动作说明（例如“收紧腹部”）。
+ * tests/traceability.test.ts 检查这里的肌肉都是该练习有出处的关联肌肉。
+ */
+export const POSE_TARGETS: Record<string, string[] | 'movement'> = {
+  quadSet: ['quadriceps'],
+  seatedKneeExtension: ['quadriceps'],
+  miniSquat: ['quadriceps'],
+  hamstringCurl: ['hamstrings'],
+  scapularSqueeze: ['rhomboidsMidTrap'],
+  pendulum: ['rotatorCuff'],
+  externalRotation: ['rotatorCuff'],
+  crossBody: ['deltoid'],
+  wristCurl: ['wristExtensors', 'wristFlexors'],
+  catCow: ['erectorSpinae'],
+  kneeToChest: ['gluteusMaximus'],
+  pelvicTilt: ['erectorSpinae'],
+  birdDog: ['erectorSpinae'],
+  bridge: ['gluteusMaximus'],
+  clamshell: ['gluteusMediusMinimus'],
+  sideLegRaise: ['gluteusMediusMinimus'],
+  figure4: ['piriformis'],
+  hipFlexorStretch: ['iliopsoas'],
+  tflStretch: ['tensorFasciaeLatae'],
+  quadStretch: ['quadriceps'],
+  butterflyStretch: ['adductors'],
+  straightLegRaise: ['quadriceps'],
+  sitToStand: ['quadriceps'],
+  calfStretchStraight: ['gastrocnemius'],
+  calfStretchBent: ['soleus'],
+  heelRaise: ['gastrocnemius'],
+  plantarStretch: ['plantarFascia'],
+  bandEversion: ['fibularis'],
+  singleLegBalance: ['fibularis'],
+  abdominalBrace: 'movement',
+  chinTuck: 'movement',
+};

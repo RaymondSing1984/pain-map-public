@@ -325,9 +325,9 @@ export const FLAG_SHORT: Record<string, L> = {
     ja: '右上腹部や右肩甲骨の激しい痛みが数時間続く',
   },
   kidney: {
-    zh: '腰侧痛伴发热、尿痛、血尿，或阵发性剧烈绞痛',
-    en: 'Flank pain with fever, painful urination, blood in the urine, or waves of severe cramping pain',
-    ja: 'わき腹の痛みに発熱・排尿痛・血尿を伴う、または波のように来る激痛',
+    zh: '腰侧或下腹痛伴发热、尿痛、血尿，或阵发性剧烈绞痛',
+    en: 'Flank or lower tummy pain with fever, painful urination, blood in the urine, or waves of severe cramping pain',
+    ja: 'わき腹や下腹部の痛みに発熱・排尿痛・血尿を伴う、または波のように来る激痛',
   },
   // 怀孕或产后
   pregnancy: {

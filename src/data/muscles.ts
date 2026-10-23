@@ -1421,8 +1421,7 @@ export const MUSCLES: Muscle[] = [
   },
   "latin": "Gluteus medius, gluteus minimus",
   "showOn": [
-    "buttock",
-    "thighOuter"
+    "buttock"
   ],
   "where": {
     "zh": "臀部外上方、髋关节外侧，负责单腿站立时稳定骨盆。",
@@ -2042,8 +2041,7 @@ export const MUSCLES: Muscle[] = [
   },
   "latin": "Aponeurosis plantaris, intrinsic foot muscles",
   "showOn": [
-    "heel",
-    "footFront"
+    "heel"
   ],
   "where": {
     "zh": "脚底从脚跟连到脚趾的一层坚韧筋膜，以及足底的小肌肉。",

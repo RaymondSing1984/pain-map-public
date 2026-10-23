@@ -610,6 +610,15 @@ button {
     align-items: start;
   }
 }
+.pose-figure {
+  margin: 0;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+}
+.pose-figure figcaption {
+  text-align: center;
+}
 .pictogram {
   width: 100%;
   max-width: 240px;

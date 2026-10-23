@@ -972,6 +972,12 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
       "quote": "may come and go – there may be periods when it's very severe"
     },
     {
+      "support": "direct",
+      "source": "nhs-kidney-stones",
+      "locator": "Symptoms of kidney stones",
+      "quote": "may spread to the area at the top of your inner thigh (groin)"
+    },
+    {
       "support": "partial",
       "source": "nhs-kidney-infection",
       "locator": "Urgent advice: Ask for an urgent GP appointment or get help from NHS 111 if",
@@ -1361,6 +1367,17 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
       "source": "aaos-achilles",
       "locator": "Symptoms",
       "quote": "You may find you are unable to stand up on the toes of the injured leg."
+    },
+    {
+      "support": "partial",
+      "source": "aaos-achilles",
+      "locator": "Anatomy",
+      "quote": "The Achilles tendon can be thought of as a continuation of the calf muscles.",
+      "note": {
+        "zh": "这是解剖说明，用来解释本条为什么也列在“小腿后侧”部位；来源没有说跟腱断裂的疼痛在小腿。",
+        "en": "This is an anatomy description, used to explain why this item is also listed for the back of the calf; the source does not say the pain of a rupture is felt in the calf.",
+        "ja": "これは解剖の説明で、この項目を「ふくらはぎの後ろ」にも挙げている理由を示すために使っています。出典は断裂の痛みがふくらはぎに出るとは述べていません。"
+      }
     },
     {
       "support": "partial",

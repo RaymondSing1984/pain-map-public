@@ -8,6 +8,7 @@ import type { Exercise, Muscle, RegionMuscle } from '../data/types';
 import type { OverviewItem } from '../exerciseOverview';
 import { BodyMap, viewsOf } from './BodyMap';
 import { Pictogram } from './Pictogram';
+import { POSES } from './pictograms';
 import { CiteMarks, EvidenceList, numberCitations, useEvidencePanel } from './Evidence';
 
 /** 练习总览中某个练习条目的 DOM id（肌肉卡片里的练习名称链接到这里） */
@@ -51,7 +52,12 @@ export function ExerciseItem({
         <span className="exercise-name">{t(ex.name)}</span>
       </summary>
       <div className={ex.pose ? 'exercise-body has-pose' : 'exercise-body'}>
-        {ex.pose &&<Pictogram pose={ex.pose} label={t(ex.name)} />}
+        {ex.pose && (
+          <figure className="pose-figure">
+            <Pictogram pose={ex.pose} label={t(ex.name)} />
+            {POSES[ex.pose]?.target?.length ? <figcaption className="small muted">{t(UI.pictogramTargetNote)}</figcaption> : null}
+          </figure>
+        )}
         <div>
           {(related || regionRefs.length > 0) && (
             <p className="related small muted">

@@ -18,17 +18,17 @@ export const UI = {
   "disclaimer": {
     "zh": [
       "本工具仅提供健康科普信息，不能诊断疾病，也不能代替医生面诊。",
-      "它列出的是“可能”相关的肌肉。同一个部位的疼痛可能来自肌肉、关节、神经或内脏。",
+      "它列出的是“可能”相关的肌肉。同一个部位的疼痛不一定来自肌肉，也可能来自关节、神经或内脏；各部位的例子和出处见结果页“也可能不是肌肉”。",
       "如果出现下面任何一条，请不要使用本工具，立即拨打急救电话或去最近的急诊："
     ],
     "en": [
       "This tool provides health information only. It cannot diagnose any condition and does not replace seeing a doctor.",
-      "It lists muscles that \"may\" be involved. Pain in one place can come from muscles, joints, nerves or internal organs.",
+      "It lists muscles that \"may\" be involved. Pain in one place does not always come from muscles; it can also come from joints, nerves or internal organs. Examples for each area, with sources, are under \"It may not be a muscle\" on the results page.",
       "If you have any of the following, do not use this tool — call your local emergency number or go to the nearest emergency department now:"
     ],
     "ja": [
       "このツールは健康に関する情報提供のみを目的としており、病気の診断や医師の診察の代わりにはなりません。",
-      "表示されるのは関係している「可能性がある」筋肉です。同じ場所の痛みでも、筋肉・関節・神経・内臓など原因はさまざまです。",
+      "表示されるのは関係している「可能性がある」筋肉です。同じ場所の痛みでも筋肉が原因とは限らず、関節・神経・内臓から来ることもあります。部位ごとの例と出典は結果ページの「筋肉以外の可能性」にあります。",
       "次のいずれかに当てはまる場合は、このツールを使わず、すぐに救急車を呼ぶか最寄りの救急外来を受診してください："
     ]
   },
@@ -455,9 +455,9 @@ export const UI = {
     "ja": "今日中に受診してください"
   },
   "alertSameDay": {
-    "zh": "你勾选的情况需要在今天内由医生当面评估。在就医前，不要做会加重疼痛的练习。如果你勾选的条目中括号里写的“请去急诊”的情况也符合，请按急诊处理。",
-    "en": "What you ticked needs to be assessed in person by a doctor today. Until then, avoid any exercise that makes the pain worse. If the part in brackets that says \"go to the emergency department\" also applies to you, treat it as an emergency.",
-    "ja": "チェックした内容は、今日中に医師による直接の診察が必要です。受診するまでは、痛みが悪化する運動は行わないでください。チェックした項目のかっこ内にある「救急へ」の条件にも当てはまる場合は、救急として対応してください。"
+    "zh": "你勾选的情况需要在今天内由医生当面评估（依据见各条目详情里的出处）。在就医前，不要做会加重疼痛的练习。如果你勾选的条目中括号里写的“请去急诊”的情况也符合，请按急诊处理。",
+    "en": "What you ticked needs to be assessed in person by a doctor today (the sources are in each item's details). Until then, avoid any exercise that makes the pain worse. If the part in brackets that says \"go to the emergency department\" also applies to you, treat it as an emergency.",
+    "ja": "チェックした内容は、今日中に医師による直接の診察が必要です（根拠は各項目の詳細にある出典を参照）。受診するまでは、痛みが悪化する運動は行わないでください。チェックした項目のかっこ内にある「救急へ」の条件にも当てはまる場合は、救急として対応してください。"
   },
   "cannotReachDoctor": {
     "zh": "如果无法在建议时间内看医生，可先电话咨询医院、社区医生或药师；一旦症状加重，或出现发热寒战、气短、意识改变、无法行走，请直接去急诊。",
@@ -470,9 +470,9 @@ export const UI = {
     "ja": "早めの受診をおすすめします"
   },
   "alertUrgent": {
-    "zh": "你勾选的情况需要医生当面评估，建议在几天内就医。在就医前可以先阅读下面的信息，但不要做会加重疼痛的练习。",
-    "en": "What you ticked needs to be assessed in person by a doctor — please go within the next few days. Until then you can read the information below, but avoid any exercise that makes the pain worse.",
-    "ja": "チェックした内容は医師による直接の診察が必要です。数日以内に受診してください。それまでは下の情報を読んでもかまいませんが、痛みが悪化する運動は行わないでください。"
+    "zh": "你勾选的情况需要医生当面评估，请尽快就医；多快就医以所勾选条目详情里的说明为准。在就医前可以先阅读下面的信息，但不要做会加重疼痛的练习。",
+    "en": "What you ticked needs to be assessed in person by a doctor — please go soon; how soon is given in the details of each item you ticked. Until then you can read the information below, but avoid any exercise that makes the pain worse.",
+    "ja": "チェックした内容は医師による直接の診察が必要です。早めに受診してください。どのくらい早くかは、チェックした項目の詳細の説明に従ってください。それまでは下の情報を読んでもかまいませんが、痛みが悪化する運動は行わないでください。"
   },
   "severeNote": {
     "zh": "你选择了“重度疼痛”。疼痛剧烈、影响睡眠时，建议尽早就医评估。",
@@ -811,6 +811,11 @@ export const UI = {
     "zh": "语言",
     "en": "Language",
     "ja": "言語"
+  },
+  "pictogramTargetNote": {
+    "zh": "红圈：这个动作主要作用部位的示意",
+    "en": "Red circle: roughly where this exercise mainly works",
+    "ja": "赤い丸：この運動が主に働く部位の目安"
   },
   "muscleOn": {
     "zh": "肌肉位置示意",

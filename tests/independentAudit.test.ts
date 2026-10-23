@@ -84,7 +84,7 @@ describe('独立审核采纳项', () => {
     expect(buildPrompt(zh)).toContain('不是指南规定');
     expect(buildPrompt({ ...zh, sameDay: true })).toContain('在医生评估之前，不要给我练习方案');
     expect(buildPrompt({ ...zh, sameDay: true })).not.toContain('次数、频率');
-    expect(buildPrompt({ ...zh, urgent: true })).toContain('需要尽快（几天内）就医');
+    expect(buildPrompt({ ...zh, urgent: true })).toContain('需要尽快就医的危险信号，请先判断我应在多长时间内就医');
   });
 
   it('L-05 重新确认提示不再只指引不存在的按钮', () => {

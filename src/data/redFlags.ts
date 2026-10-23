@@ -333,9 +333,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'kidney',
     level: 'sameDay',
     text: {
-      zh: '腰侧（肋骨下方）痛伴发热、尿痛、尿中带血，或阵发性剧烈绞痛（发热伴寒战、精神很差、无法排尿、只有一个肾或正在怀孕时请去急诊；50 岁以上第一次出现这种剧痛，也请去急诊排除主动脉问题）',
-      en: 'Flank pain (below the ribs at the side of the back) with fever, painful urination, blood in the urine, or waves of severe cramping pain (go to the emergency department if there is fever with shivering, you feel very unwell, cannot pass urine, have only one kidney or are pregnant; if you are over 50 and this is the first time, also go to the emergency department to rule out an aortic problem)',
-      ja: 'わき腹〜腰の横（肋骨の下）の痛みに、発熱・排尿痛・血尿を伴う、または波のように来る激痛（悪寒を伴う発熱、ぐったりしている、尿が出ない、腎臓が1つしかない、妊娠中の場合は救急へ。50歳以上で初めてこのような激痛が起きた場合も、大動脈の病気を除外するため救急へ）',
+      zh: '腰侧（肋骨下方）或下腹痛（可放射到腹股沟）伴发热、尿痛、尿中带血，或阵发性剧烈绞痛（发热伴寒战、精神很差、无法排尿、只有一个肾或正在怀孕时请去急诊；50 岁以上第一次出现这种剧痛，也请去急诊排除主动脉问题）',
+      en: 'Pain in the flank (below the ribs at the side of the back) or lower tummy, which may spread to the groin, with fever, painful urination, blood in the urine, or waves of severe cramping pain (go to the emergency department if there is fever with shivering, you feel very unwell, cannot pass urine, have only one kidney or are pregnant; if you are over 50 and this is the first time, also go to the emergency department to rule out an aortic problem)',
+      ja: 'わき腹〜腰の横（肋骨の下）や下腹部の痛み（足のつけ根に広がることもある）に、発熱・排尿痛・血尿を伴う、または波のように来る激痛（悪寒を伴う発熱、ぐったりしている、尿が出ない、腎臓が1つしかない、妊娠中の場合は救急へ。50歳以上で初めてこのような激痛が起きた場合も、大動脈の病気を除外するため救急へ）',
     },
   },
   {
@@ -378,9 +378,9 @@ export const RED_FLAGS: RedFlag[] = [
     id: 'pregnancy',
     level: 'emergency',
     text: {
-      zh: '怀孕或可能怀孕（月经推迟）时出现腹痛、阴道出血，或肩尖痛伴头晕、晕厥；或怀孕期间胎动明显减少',
-      en: 'Abdominal pain, vaginal bleeding, or shoulder-tip pain with dizziness or fainting when you are or might be pregnant (late period); or the baby moving much less during pregnancy',
-      ja: '妊娠中または妊娠の可能性（生理の遅れ）があるときの腹痛・性器出血、または肩先の痛みとめまい・失神。または妊娠中に胎動が明らかに減った',
+      zh: '怀孕或可能怀孕（月经推迟）时出现腹痛（常在下腹一侧）、阴道出血，或肩尖痛伴头晕、晕厥；或怀孕期间胎动明显减少',
+      en: 'Tummy pain (often low down on one side), vaginal bleeding, or shoulder-tip pain with dizziness or fainting when you are or might be pregnant (late period); or the baby moving much less during pregnancy',
+      ja: '妊娠中または妊娠の可能性（生理の遅れ）があるときの腹痛（下腹部の片側に多い）・性器出血、または肩先の痛みとめまい・失神。または妊娠中に胎動が明らかに減った',
     },
   },
   {
