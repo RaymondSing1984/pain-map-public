@@ -164,7 +164,7 @@ tests/authorityAudit.test.ts 权威来源核查后的分级与关键措辞回归
 - 影像并排对照只列两边，不输出“一致 / 不一致”；应用内不解读报告原文。
 
 **新增一个子区域或影像用语**：
-1. 在 `detailMaps.ts` / `detailImaging.ts` 添加三语内容（鉴别项可复用已有的 `CONSIDERATIONS`）；子区域还要在 `detailShapes.ts` 画出点击区域（手机上至少 44×44 px）。
+1. 在 `detailMaps.ts` / `detailImaging.ts` 添加三语内容（鉴别项可复用已有的 `CONSIDERATIONS`）；子区域还要在 `detailShapes.ts` 按解剖位置画出点击区域，不为手机点击放大图形；测试要求放大到最大倍数（`DETAIL_ZOOM_LEVELS`）时手机上至少 44×44 px。子区域要与说明文字和 `ANATOMY` 中的骨性标志对得上，新增或改动图形时在测试的“子区域与骨性标志的位置一致”一组里补检查。
 2. 在 `detailEvidence.ts` 为每个新键写原文逐字摘录；新来源加到 `evidence.ts` 的 `SOURCES`。
 3. 运行 `npm test`，再运行 `npm run verify:evidence -- --only detail/ --out audits/detail-map-2026-10-22/verification.json --browser-results audits/detail-map-2026-10-22/browser-verification.json`；NICE 等对脚本返回 403 的页面需要在浏览器中补核（见 `audits/evidence-trace-2026-10-20/browser-verification.md`）。
 4. 新 id 加入测试里的冻结清单；更新审计记录。

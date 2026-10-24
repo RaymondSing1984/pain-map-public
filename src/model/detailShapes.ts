@@ -4,7 +4,8 @@
  * 坐标约定（膝部）：
  *   - 正面、背面视图按“内侧在左”绘制，渲染时按所选左右腿镜像（见 mirrorFor）。
  *   - 内侧、外侧视图都把膝前方画在右边，不镜像。
- *   - 点击区域可以略超出皮肤轮廓，保证手机上单指可点中（约 44 CSS 像素以上）。
+ *   - 点击区域可以略超出皮肤轮廓（只超出到图外空白处，不盖到相邻结构）。
+ * 图形大小按解剖位置画，不为手机点击放大；手机上点不准时由图上的放大按钮解决（DETAIL_ZOOM_LEVELS）。
  * 坐标约定（腰部）：从背后看，人的左侧在观看者左边，不镜像；左右两侧对称的子区域画成两块同 id 的图形，
  *   左右侧由“哪一侧”问题另行记录。
  */
@@ -51,6 +52,41 @@ const NECK_SIDE_OUTLINE =
 const LOW_BACK_OUTLINE =
   'M52 0 L148 0 C150 30 154 60 152 85 C160 105 166 125 164 150 C166 180 160 205 150 222 L104 222 L100 212 L96 222 L50 222 C40 205 34 180 36 150 C34 125 40 105 48 85 C46 60 50 30 52 0 Z';
 
+/** 局部图的放大倍数（第一个是不放大）。点击区域测试按最大倍数检查手机上能否点中 */
+export const DETAIL_ZOOM_LEVELS = [1, 1.5, 2, 3] as const;
+
+/**
+ * 骨性标志的坐标，画线稿和测试共用（tests/detailMap.test.ts 用它们检查子区域没有画错位置）。
+ * 膝部比例按髌骨长约 5 厘米估算（画稿髌骨高 44 单位，约 8.8 单位 / 厘米），只是近似。
+ */
+export const ANATOMY = {
+  kneeFront: {
+    patella: { cx: 100, cy: 112, rx: 18, ry: 22 },
+    jointLineY: 138,
+    tuberosity: { cx: 100, cy: 172 },
+    unitsPerCm: 8.8,
+  },
+  kneeSide: {
+    patella: { cx: 135, cy: 114, rx: 6, ry: 17 },
+    /** 关节线从 (80, 138) 到 (134, 140) */
+    jointLineY: 139,
+    /** 侧面髌骨画得较小（高 34 单位），比例另算 */
+    unitsPerCm: 6.8,
+  },
+  lowBack: {
+    /** 骶骨三角：上缘两端和下端；左右两条外缘即骶髂关节的位置 */
+    sacrum: { left: [84, 116], right: [116, 116], apex: [100, 156] } as Record<'left' | 'right' | 'apex', [number, number]>,
+    /** 髂后上棘（腰窝） */
+    psis: [[88, 126], [112, 126]] as [number, number][],
+  },
+  neckSide: {
+    /** 肩峰的大致前后位置：躯干侧面后缘（约 x 42）与前缘（约 x 164）的中点 */
+    shoulderMidX: 103,
+  },
+};
+
+const SACRUM = ANATOMY.lowBack.sacrum;
+
 const ellipse = (cx: number, cy: number, rx: number, ry: number) =>
   `M${cx} ${cy - ry} A${rx} ${ry} 0 1 1 ${cx} ${cy + ry} A${rx} ${ry} 0 1 1 ${cx} ${cy - ry} Z`;
 
@@ -65,16 +101,19 @@ export const DETAIL_SHAPES: Record<DetailMapId, Record<string, ViewShapes>> = {
       ],
       landmarks: [
         { kind: 'outline', d: KNEE_FRONT_OUTLINE },
-        { kind: 'bone', d: ellipse(100, 112, 18, 22) },
-        { kind: 'line', d: 'M60 138 L140 138' },
-        { kind: 'bone', d: ellipse(100, 172, 4, 4) },
+        { kind: 'bone', d: ellipse(ANATOMY.kneeFront.patella.cx, ANATOMY.kneeFront.patella.cy, ANATOMY.kneeFront.patella.rx, ANATOMY.kneeFront.patella.ry) },
+        { kind: 'line', d: `M60 ${ANATOMY.kneeFront.jointLineY} L140 ${ANATOMY.kneeFront.jointLineY}` },
+        { kind: 'bone', d: ellipse(ANATOMY.kneeFront.tuberosity.cx, ANATOMY.kneeFront.tuberosity.cy, 4, 4) },
       ],
       zones: [
-        { zone: 'kneeAntPatella', d: ellipse(100, 112, 27, 31) },
-        { zone: 'kneeSuprapatellar', d: 'M74 50 L126 50 L126 79 L74 79 Z' },
-        { zone: 'kneeInfrapatellar', d: 'M84 145 L116 145 L113 180 L87 180 Z' },
+        // 髌骨上、下缘（股四头肌腱和髌腱附着处）划给上下两块肌腱区，“膝盖骨周围”只向两侧放宽
+        { zone: 'kneeAntPatella', d: ellipse(100, 112, 27, 19) },
+        { zone: 'kneeSuprapatellar', d: 'M76 60 L124 60 L124 92 L76 92 Z' },
+        // 从髌骨下缘到胫骨结节（髌腱全长）
+        { zone: 'kneeInfrapatellar', d: 'M84 133 L116 133 L113 180 L87 180 Z' },
         { zone: 'kneeMedialLine', d: 'M42 124 L71 126 L73 151 L44 155 Z' },
-        { zone: 'kneeMedialBelow', d: 'M47 160 L75 155 L84 184 L55 192 Z' },
+        // 鹅足：关节缝下方约 5–7.5 厘米、胫骨结节内侧
+        { zone: 'kneeMedialBelow', d: 'M58 178 L86 180 L86 210 L60 212 Z' },
         { zone: 'kneeLateralLine', d: 'M158 124 L129 126 L127 151 L156 155 Z' },
         { zone: 'kneeLateralUpper', d: 'M158 82 L130 88 L128 120 L158 120 Z' },
       ],
@@ -88,13 +127,13 @@ export const DETAIL_SHAPES: Record<DetailMapId, Record<string, ViewShapes>> = {
       ],
       landmarks: [
         { kind: 'outline', d: KNEE_SIDE_OUTLINE },
-        { kind: 'bone', d: ellipse(135, 114, 6, 17) },
+        { kind: 'bone', d: ellipse(ANATOMY.kneeSide.patella.cx, ANATOMY.kneeSide.patella.cy, ANATOMY.kneeSide.patella.rx, ANATOMY.kneeSide.patella.ry) },
         { kind: 'line', d: 'M80 138 L134 140' },
       ],
       zones: [
-        { zone: 'kneeAntPatella', d: ellipse(136, 114, 15, 27) },
+        { zone: 'kneeAntPatella', d: ellipse(136, 114, 15, 16) },
         { zone: 'kneeMedialLine', d: 'M88 126 L119 126 L119 152 L88 152 Z' },
-        { zone: 'kneeMedialBelow', d: 'M100 156 L130 154 L130 186 L100 188 Z' },
+        { zone: 'kneeMedialBelow', d: 'M98 171 L128 170 L127 193 L99 194 Z' },
         { zone: 'kneePopliteal', d: 'M56 114 L86 114 L86 158 L56 162 Z' },
       ],
     },
@@ -107,13 +146,13 @@ export const DETAIL_SHAPES: Record<DetailMapId, Record<string, ViewShapes>> = {
       ],
       landmarks: [
         { kind: 'outline', d: KNEE_SIDE_OUTLINE },
-        { kind: 'bone', d: ellipse(135, 114, 6, 17) },
+        { kind: 'bone', d: ellipse(ANATOMY.kneeSide.patella.cx, ANATOMY.kneeSide.patella.cy, ANATOMY.kneeSide.patella.rx, ANATOMY.kneeSide.patella.ry) },
         { kind: 'line', d: 'M80 138 L134 140' },
         // 腓骨头
         { kind: 'bone', d: ellipse(98, 160, 5, 5) },
       ],
       zones: [
-        { zone: 'kneeAntPatella', d: ellipse(136, 114, 15, 27) },
+        { zone: 'kneeAntPatella', d: ellipse(136, 114, 15, 16) },
         { zone: 'kneeLateralUpper', d: 'M88 92 L119 92 L119 122 L88 122 Z' },
         { zone: 'kneeLateralLine', d: 'M88 126 L119 126 L119 152 L88 152 Z' },
         { zone: 'kneePopliteal', d: 'M56 114 L86 114 L86 158 L56 162 Z' },
@@ -155,12 +194,10 @@ export const DETAIL_SHAPES: Record<DetailMapId, Record<string, ViewShapes>> = {
         { kind: 'bone', d: 'M80 116 L52 120 L74 184 Z M120 116 L148 120 L126 184 Z' },
       ],
       zones: [
-        // 颅底和颈后正中都较窄，点击区域向上、向两侧放宽到 375px 手机上约 47px
-        { zone: 'neckSuboccipital', d: 'M72 40 C86 44 114 44 128 40 L124 68 L76 68 Z' },
-        { zone: 'neckMidline', d: 'M87 70 L113 70 L113 108 L87 108 Z' },
-        // 斜方肌带在肩上加厚，盖到肩胛骨上缘，保证手机上能放下一根手指
-        { zone: 'neckUpperTrap', d: 'M87 70 L87 110 L64 125 L38 126 L28 100 L76 84 L76 70 Z' },
-        { zone: 'neckUpperTrap', d: 'M113 70 L113 110 L136 125 L162 126 L172 100 L124 84 L124 70 Z' },
+        { zone: 'neckSuboccipital', d: 'M72 44 C86 54 114 54 128 44 L124 64 L76 64 Z' },
+        { zone: 'neckMidline', d: 'M90 66 L110 66 L110 104 L90 104 Z' },
+        { zone: 'neckUpperTrap', d: 'M88 66 L88 104 L40 118 L32 104 L76 88 L76 66 Z' },
+        { zone: 'neckUpperTrap', d: 'M112 66 L112 104 L160 118 L168 104 L124 88 L124 66 Z' },
         { zone: 'neckInterscapular', d: 'M84 112 L116 112 L116 174 L84 174 Z' },
       ],
     },
@@ -178,9 +215,10 @@ export const DETAIL_SHAPES: Record<DetailMapId, Record<string, ViewShapes>> = {
         { kind: 'bone', d: 'M112 60 L118 66 L132 62' },
       ],
       zones: [
-        { zone: 'neckSuboccipital', d: 'M52 40 L82 46 L82 72 L54 72 Z' },
-        { zone: 'neckMidline', d: 'M56 74 L82 74 L82 102 L58 106 Z' },
-        { zone: 'neckUpperTrap', d: 'M62 110 L100 106 L146 114 L142 136 L62 134 Z' },
+        { zone: 'neckSuboccipital', d: 'M54 44 L80 52 L78 70 L56 66 Z' },
+        { zone: 'neckMidline', d: 'M58 72 L82 72 L82 100 L60 104 Z' },
+        // 斜方肌从颈后到肩顶，前端不超过肩峰附近
+        { zone: 'neckUpperTrap', d: 'M64 108 L100 104 L116 108 L114 128 L62 126 Z' },
         { zone: 'neckAnterolateral', d: 'M90 70 L118 72 L122 102 L94 100 Z' },
       ],
     },
@@ -203,19 +241,19 @@ export const DETAIL_SHAPES: Record<DetailMapId, Record<string, ViewShapes>> = {
         // 髂嵴
         { kind: 'bone', d: 'M48 104 C70 92 130 92 152 104' },
         // 骶骨与骶髂“腰窝”
-        { kind: 'bone', d: 'M84 116 L116 116 L100 156 Z' },
-        { kind: 'bone', d: ellipse(88, 126, 3, 3) },
-        { kind: 'bone', d: ellipse(112, 126, 3, 3) },
+        { kind: 'bone', d: `M${SACRUM.left.join(' ')} L${SACRUM.right.join(' ')} L${SACRUM.apex.join(' ')} Z` },
+        ...ANATOMY.lowBack.psis.map(([x, y]) => ({ kind: 'bone' as const, d: ellipse(x, y, 3, 3) })),
         { kind: 'line', d: 'M100 158 L100 214' },
       ],
       zones: [
         { zone: 'lbMidline', d: 'M88 24 L112 24 L112 112 L88 112 Z' },
-        { zone: 'lbParaspinal', d: 'M60 34 L86 30 L86 112 L62 112 Z' },
-        { zone: 'lbParaspinal', d: 'M140 34 L114 30 L114 112 L138 112 Z' },
-        { zone: 'lbSide', d: 'M32 50 L58 40 L60 98 L36 104 Z' },
-        { zone: 'lbSide', d: 'M168 50 L142 40 L140 98 L164 104 Z' },
-        { zone: 'lbSacroiliac', d: 'M64 116 L90 116 L90 146 L66 144 Z' },
-        { zone: 'lbSacroiliac', d: 'M136 116 L110 116 L110 146 L134 144 Z' },
+        { zone: 'lbParaspinal', d: 'M62 34 L86 30 L86 112 L64 112 Z' },
+        { zone: 'lbParaspinal', d: 'M138 34 L114 30 L114 112 L136 112 Z' },
+        { zone: 'lbSide', d: 'M34 50 L60 40 L62 98 L38 104 Z' },
+        { zone: 'lbSide', d: 'M166 50 L140 40 L138 98 L162 104 Z' },
+        // 沿骶骨外缘（骶髂关节）的斜带，从腰窝往下
+        { zone: 'lbSacroiliac', d: 'M74 114 L92 114 L99 146 L84 148 Z' },
+        { zone: 'lbSacroiliac', d: 'M126 114 L108 114 L101 146 L116 148 Z' },
         { zone: 'lbButtock', d: 'M44 152 L96 152 L96 210 L52 208 Z' },
         { zone: 'lbButtock', d: 'M156 152 L104 152 L104 210 L148 208 Z' },
       ],
