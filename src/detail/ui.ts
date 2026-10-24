@@ -34,6 +34,14 @@ export const DETAIL_UI = {
     en: 'Up to 2 places; the first is the main one. Switch views if there are several; if unsure, use the "not sure" button below the diagram.',
     ja: '2 か所まで、最初が主な場所です。視点が複数ある場合は切り替えられます。わからない場合は図の下の「よくわからない」ボタンを押してください。',
   },
+  zoomIn: { zh: '放大', en: 'Zoom in', ja: '拡大' },
+  zoomOut: { zh: '缩小', en: 'Zoom out', ja: '縮小' },
+  zoomReset: { zh: '还原', en: 'Reset', ja: '元に戻す' },
+  zoomHint: {
+    zh: '放大后可以拖动图片查看各处，点得更准。',
+    en: 'When zoomed in, drag the picture to move around and tap more precisely.',
+    ja: '拡大すると図をドラッグして動かせるので、より正確にタップできます。',
+  },
 
   orientation: {
     medial: { zh: '内侧', en: 'Inner', ja: '内側' },

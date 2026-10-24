@@ -4,7 +4,7 @@ import {
   CONSIDERATIONS, CONSIDERATION_MAP, DETAIL_MAPS, KNEE_MAP, LOW_BACK_MAP, NECK_MAP, RETIRED_DETAIL_ZONES, ZONE_MAP, zoneLabelFor,
 } from '../src/data/detailMaps';
 import { DETAIL_EVIDENCE } from '../src/data/detailEvidence';
-import { DETAIL_SHAPES, RADIATION_FIGURES, mirrorAxis, mirrorFor } from '../src/model/detailShapes';
+import { ANATOMY, DETAIL_SHAPES, DETAIL_ZOOM_LEVELS, RADIATION_FIGURES, mirrorAxis, mirrorFor } from '../src/model/detailShapes';
 import { REGION_MAP } from '../src/data/regions';
 import { RED_FLAG_MAP } from '../src/data/redFlags';
 import { FLAG_SHORT } from '../src/data/flagGroups';
@@ -216,10 +216,62 @@ describe('精细地图：图形', () => {
       }
   });
 
-  it('375px 宽手机上每块点击区域里都能放下 44×44px 的方块（设计文档 5.1）', () => {
+  it('375px 宽手机上放大到最大倍数时，每块点击区域里都能放下 44×44px 的方块（设计文档 5.1）', () => {
+    const maxZoom = Math.max(...DETAIL_ZOOM_LEVELS);
     for (const [m, views] of Object.entries(DETAIL_SHAPES))
       for (const [view, v] of Object.entries(views))
-        for (const z of v.zones) expect(squareFits(z.d, 44 / phoneScale(v.viewBox)), `${m}/${view}/${z.zone}`).toBe(true);
+        for (const z of v.zones) expect(squareFits(z.d, 44 / (phoneScale(v.viewBox) * maxZoom)), `${m}/${view}/${z.zone}`).toBe(true);
+  });
+
+  describe('子区域与骨性标志的位置一致（防止为点击方便画偏）', () => {
+    const polys = (map: string, view: string, zone: string) =>
+      DETAIL_SHAPES[map as keyof typeof DETAIL_SHAPES][view].zones.filter(z => z.zone === zone).map(z => flattenPath(z.d));
+    const inZone = (map: string, view: string, zone: string, p: [number, number]) => polys(map, view, zone).some(q => insidePoly(p, q));
+
+    it('髌骨上缘属于“膝盖骨正上方”，下缘到胫骨结节属于“膝盖骨正下方”，都不属于“膝盖骨周围”', () => {
+      const { patella: pa, tuberosity: tu } = ANATOMY.kneeFront;
+      const upper: [number, number] = [pa.cx, pa.cy - pa.ry];
+      const lower: [number, number] = [pa.cx, pa.cy + pa.ry];
+      expect(inZone('knee', 'front', 'kneeSuprapatellar', upper)).toBe(true);
+      expect(inZone('knee', 'front', 'kneeInfrapatellar', lower)).toBe(true);
+      expect(inZone('knee', 'front', 'kneeInfrapatellar', [tu.cx, tu.cy])).toBe(true);
+      expect(inZone('knee', 'front', 'kneeAntPatella', [pa.cx, pa.cy])).toBe(true);
+      for (const p of [upper, lower]) expect(inZone('knee', 'front', 'kneeAntPatella', p), `front ${p}`).toBe(false);
+      const sp = ANATOMY.kneeSide.patella;
+      for (const view of ['medial', 'lateral'])
+        for (const p of [[sp.cx, sp.cy - sp.ry], [sp.cx, sp.cy + sp.ry]] as [number, number][])
+          expect(inZone('knee', view, 'kneeAntPatella', p), `${view} ${p}`).toBe(false);
+    });
+
+    it('鹅足区在关节缝下方约 5–7.5 厘米（区域说明），上缘不高于关节缝下 4 厘米', () => {
+      const cases = [
+        { view: 'front', jointY: ANATOMY.kneeFront.jointLineY, perCm: ANATOMY.kneeFront.unitsPerCm, x: ANATOMY.kneeFront.tuberosity.cx - 2 * ANATOMY.kneeFront.unitsPerCm },
+        { view: 'medial', jointY: ANATOMY.kneeSide.jointLineY, perCm: ANATOMY.kneeSide.unitsPerCm, x: 113 },
+      ];
+      for (const c of cases) {
+        for (const cm of [5, 6.25, 7.5]) expect(inZone('knee', c.view, 'kneeMedialBelow', [c.x, c.jointY + cm * c.perCm]), `${c.view} ${cm}cm`).toBe(true);
+        const top = Math.min(...polys('knee', c.view, 'kneeMedialBelow').flat().map(([, y]) => y));
+        expect(top, c.view).toBeGreaterThanOrEqual(c.jointY + 4 * c.perCm);
+      }
+    });
+
+    it('骶髂关节区沿骶骨外缘：包含外缘上、中、下三点，且不向外偏出太远', () => {
+      const { left, right, apex } = ANATOMY.lowBack.sacrum;
+      const edgeX = (top: [number, number], y: number) => top[0] + ((apex[0] - top[0]) * (Math.min(Math.max(y, top[1]), apex[1]) - top[1])) / (apex[1] - top[1]);
+      const zones = polys('lowBack', 'back', 'lbSacroiliac');
+      for (const top of [left, right]) {
+        const pts = [0.25, 0.5, 0.75].map(t => [top[0] + (apex[0] - top[0]) * t, top[1] + (apex[1] - top[1]) * t] as [number, number]);
+        expect(zones.some(q => pts.every(p => insidePoly(p, q))), `edge from ${top}`).toBe(true);
+      }
+      for (const q of zones)
+        for (const [x, y] of q) expect(Math.min(Math.abs(x - edgeX(left, y)), Math.abs(x - edgeX(right, y))), `${x},${y}`).toBeLessThanOrEqual(16);
+      for (const p of ANATOMY.lowBack.psis) expect(zones.some(q => insidePoly(p, q)), `PSIS ${p}`).toBe(true);
+    });
+
+    it('颈部侧面的斜方肌区前端不超过肩峰附近', () => {
+      const maxX = Math.max(...polys('neck', 'side', 'neckUpperTrap').flat().map(([x]) => x));
+      expect(maxX).toBeLessThanOrEqual(ANATOMY.neckSide.shoulderMidX + 15);
+    });
   });
 
   it('同一视角内不同子区域的图形互不重叠', () => {

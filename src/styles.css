@@ -1653,6 +1653,34 @@ a.btn.primary {
   max-width: 340px;
   max-height: 60vh;
 }
+/* 放大后外框可滚动，图形不再受高度上限约束 */
+.zoom-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+.zoom-bar .btn {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.2rem;
+}
+.zoom-level {
+  min-width: 3em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.detail-map-wrap.zoomed {
+  display: block;
+  overflow: auto;
+  max-height: 60vh;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.detail-map-wrap.zoomed .body-map.detail-map {
+  display: block;
+  max-height: none;
+}
 .detail-map .landmark {
   fill: none;
   stroke: var(--fig-far);

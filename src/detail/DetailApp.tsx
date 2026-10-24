@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNod
 import { useLang } from '../i18n';
 import { UI } from '../data/ui';
 import { DETAIL_MAPS, ZONE_MAP } from '../data/detailMaps';
-import { DETAIL_SHAPES, RADIATION_FIGURES, mirrorAxis, mirrorFor } from '../model/detailShapes';
+import { DETAIL_SHAPES, DETAIL_ZOOM_LEVELS, RADIATION_FIGURES, mirrorAxis, mirrorFor } from '../model/detailShapes';
 import { RED_FLAG_MAP } from '../data/redFlags';
 import { FLAG_SHORT } from '../data/flagGroups';
 import { REGION_MAP } from '../data/regions';
@@ -158,10 +158,8 @@ function DetailFlow({ map }: { map: DetailMap }) {
               </button>
             ))}
           </div>}
-          <div className="map-wrap">
-            <ZoneMap mapId={map.id} view={view} leg={leg === 'left' ? 'left' : 'right'} selected={zones} onPick={pick}
-              label={`${t(map.title)} – ${t(map.views.find(v => v.id === view)!.label)}`} />
-          </div>
+          <ZoneMap mapId={map.id} view={view} leg={leg === 'left' ? 'left' : 'right'} selected={zones} onPick={pick}
+            label={`${t(map.title)} – ${t(map.views.find(v => v.id === view)!.label)}`} />
           {diffuse && (
             <button type="button" className={`btn ${zones.includes(diffuse.id) ? 'on' : ''}`} aria-pressed={zones.includes(diffuse.id)} onClick={() => pick(diffuse.id)}>
               {t(diffuse.label)}
@@ -259,11 +257,17 @@ function DetailFlow({ map }: { map: DetailMap }) {
   );
 }
 
-/** 局部图：子区域可点击、可用键盘选择；正面 / 背面按左右腿镜像，方位文字不镜像 */
+/**
+ * 局部图：子区域可点击、可用键盘选择；正面 / 背面按左右腿镜像，方位文字不镜像。
+ * 子区域按解剖位置画，手机上点不准时用放大按钮；放大后外框可滚动（单指拖动）。
+ */
 function ZoneMap({ mapId, view, leg, selected, onPick, label }: {
   mapId: DetailMapId; view: string; leg: 'left' | 'right'; selected: string[]; onPick: (zone: string) => void; label: string;
 }) {
   const { t } = useLang();
+  const [zoomIdx, setZoomIdx] = useState(0);
+  const zoom = DETAIL_ZOOM_LEVELS[zoomIdx];
+  const max = DETAIL_ZOOM_LEVELS.length - 1;
   const shapes = DETAIL_SHAPES[mapId][view];
   const mirrored = shapes.mirrorable && mirrorFor(view, leg);
   const axis = mirrorAxis(shapes.viewBox);
@@ -271,26 +275,38 @@ function ZoneMap({ mapId, view, leg, selected, onPick, label }: {
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPick(zone); }
   };
   return (
-    <svg className="body-map detail-map is-interactive" viewBox={shapes.viewBox} role="group" aria-label={label}>
-      <g transform={mirrored ? `translate(${axis} 0) scale(-1 1)` : undefined}>
-        {shapes.landmarks.map((l, i) => <path key={i} className={`landmark ${l.kind}`} d={l.d} />)}
-        {shapes.zones.map((z, i) => {
-          const on = selected.includes(z.zone);
-          const name = t(ZONE_MAP[z.zone].label);
-          return (
-            <path key={i} d={z.d} className={`zone ${on ? 'on' : ''}`} role="button" tabIndex={0}
-              aria-pressed={on} aria-label={name} onClick={() => onPick(z.zone)} onKeyDown={onKey(z.zone)}>
-              <title>{name}</title>
-            </path>
-          );
-        })}
-      </g>
-      {shapes.labels.map(l => (
-        <text key={l.key} className="orientation" x={mirrored ? axis - l.x : l.x} y={l.y} textAnchor="middle">
-          {t(DETAIL_UI.orientation[l.key])}
-        </text>
-      ))}
-    </svg>
+    <>
+      <div className="zoom-bar" role="group" aria-label={`${t(DETAIL_UI.zoomIn)} / ${t(DETAIL_UI.zoomOut)}`}>
+        <button type="button" className="btn" aria-label={t(DETAIL_UI.zoomOut)} disabled={zoomIdx === 0} onClick={() => setZoomIdx(i => i - 1)}>−</button>
+        <span className="zoom-level" aria-live="polite">{zoom}×</span>
+        <button type="button" className="btn" aria-label={t(DETAIL_UI.zoomIn)} disabled={zoomIdx === max} onClick={() => setZoomIdx(i => i + 1)}>+</button>
+        {zoomIdx > 0 && <button type="button" className="link-btn" onClick={() => setZoomIdx(0)}>{t(DETAIL_UI.zoomReset)}</button>}
+      </div>
+      {zoomIdx > 0 && <p className="muted small">{t(DETAIL_UI.zoomHint)}</p>}
+      <div className={`map-wrap detail-map-wrap ${zoomIdx > 0 ? 'zoomed' : ''}`}>
+        <svg className="body-map detail-map is-interactive" viewBox={shapes.viewBox} role="group" aria-label={label}
+          style={zoomIdx > 0 ? { width: `${zoom * 100}%`, maxWidth: `${zoom * 340}px` } : undefined}>
+          <g transform={mirrored ? `translate(${axis} 0) scale(-1 1)` : undefined}>
+            {shapes.landmarks.map((l, i) => <path key={i} className={`landmark ${l.kind}`} d={l.d} />)}
+            {shapes.zones.map((z, i) => {
+              const on = selected.includes(z.zone);
+              const name = t(ZONE_MAP[z.zone].label);
+              return (
+                <path key={i} d={z.d} className={`zone ${on ? 'on' : ''}`} role="button" tabIndex={0}
+                  aria-pressed={on} aria-label={name} onClick={() => onPick(z.zone)} onKeyDown={onKey(z.zone)}>
+                  <title>{name}</title>
+                </path>
+              );
+            })}
+          </g>
+          {shapes.labels.map(l => (
+            <text key={l.key} className="orientation" x={mirrored ? axis - l.x : l.x} y={l.y} textAnchor="middle">
+              {t(DETAIL_UI.orientation[l.key])}
+            </text>
+          ))}
+        </svg>
+      </div>
+    </>
   );
 }
 
