@@ -331,7 +331,7 @@ describe('精细地图：不诊断、不排序', () => {
     const c = buildChecklist(KNEE_MAP, 'right', zones, { onset: 'gradual', features: ['stairsSquat'], age: 'under18' }, [], 'zh');
     expect(b.considerations).toEqual(a.considerations);
     expect(c.considerations).toEqual(a.considerations);
-    expect(a.considerations).toHaveLength(4);
+    expect(a.considerations).toHaveLength(5);
   });
 
   it('特征标记只看单条特征是否与回答一致', () => {

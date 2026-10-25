@@ -377,7 +377,7 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     name: { zh: '椎管狭窄 / 侧隐窝狭窄 / 椎间孔狭窄', en: 'Spinal canal / lateral recess / foraminal stenosis', ja: '脊柱管狭窄・外側陥凹狭窄・椎間孔狭窄' },
     meaning: {
       zh: '脊柱磨损使椎管内空间变小，空间太紧时神经可能受压',
-      en: 'Wear and tear can make the space inside the spinal canal smaller; when it gets too tight the nerves can be squeezed',
+      en: 'Wear and tear can make the space inside the spinal canal smaller; when it gets too tight the nerves can be squeezed. Central canal stenosis more often causes bilateral leg heaviness or walking limits; foraminal stenosis pressing on a nerve root more often causes unilateral radiating leg pain',
       ja: '背骨のすり減りで脊柱管の中のすき間が狭くなり、狭くなりすぎると神経が圧迫されることがある',
     },
     typical: {
@@ -530,7 +530,7 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     id: 'nDegeneration',
     map: 'neck',
     modality: ['xray', 'mri'],
-    name: { zh: '颈椎退行性改变 / 骨赘 / 椎间盘膨出（颈椎病改变）', en: 'Cervical degenerative changes / bone spurs / disc bulge (spondylosis)', ja: '頸椎の変性・骨棘・椎間板の膨隆（頸椎症の変化）' },
+    name: { zh: '颈椎退行性改变 / 骨赘 / 椎间盘膨出（颈椎退变，无症状时不等于临床颈椎病）', en: 'Cervical degenerative changes / bone spurs / disc bulge (spondylosis findings; asymptomatic findings do not equal clinical disease)', ja: '頸椎の変性・骨棘・椎間板の膨隆（画像上の変化、無症状なら臨床的頸椎症とは限らない）' },
     meaning: {
       zh: '随年龄增长，椎间盘高度降低并开始膨出；椎间盘的退行性改变常被称为关节炎或颈椎病，是正常老化的一部分',
       en: 'As discs age they lose height and begin to bulge; degenerative changes in the discs are often called arthritis or spondylosis, and are a normal part of ageing',

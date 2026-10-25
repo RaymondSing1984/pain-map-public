@@ -53,6 +53,13 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'map/knee/seeDoctor/1': [p('nhs-knee', 'Urgent advice', 'you cannot move your knee or put any weight on it', NHS111_NOTE)],
   'map/knee/seeDoctor/2': [p('nhs-knee', 'Urgent advice', 'your knee is badly swollen or has changed shape', NHS111_NOTE)],
   'map/knee/seeDoctor/3': [d('nhs-knee', 'Non-urgent advice: See a GP', 'knee pain does not improve within a few weeks')],
+  'map/knee/seeDoctor/4': [
+    p('nhs-knee', 'Common causes of knee pain', 'Swelling, warmth, bruising, more likely while taking anticoagulants', {
+      zh: '来源常见原因表列出：肿胀、发热、淤青，服用抗凝药时更可能发生，对应关节内出血；NHS 列为需就医评估的情况。',
+      en: 'The source common causes table lists swelling, warmth and bruising as more likely while taking anticoagulants, corresponding to bleeding in the joint.',
+      ja: '出典の一般的な原因の表では、腫れ・熱感・あざは抗凝固薬服用中により起こりやすいとされ、関節内出血に対応しています。',
+    }),
+  ],
   'map/knee/notHere/0': [
     p('aaos-hip-oa', 'Symptoms', 'Pain in your groin (most common) or thigh that radiates (spreads out) to your buttocks or your knee', {
       zh: '来源说明髋骨关节炎的疼痛可放射到膝部；“请医生一并检查髋部”是本项目据此给出的提示。',

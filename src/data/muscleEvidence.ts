@@ -1597,8 +1597,8 @@ export const MUSCLE_EVIDENCE: Record<string, MuscleEvidence> = {
         {
           "support": "direct",
           "source": "nhs-stomach",
-          "locator": "Urgent advice: Ask for an urgent GP appointment",
-          "quote": "it does not go away or keeps coming back"
+          "locator": "See a GP if:",
+          "quote": "does not go away or keeps coming back"
         }
       ]
     ]

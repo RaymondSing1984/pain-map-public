@@ -1,8 +1,8 @@
 {
   "summary": {
-    "checkedAt": "2026-10-23T07:40:51.484Z",
-    "total": 494,
-    "ok": 494,
+    "checkedAt": "2026-10-24T16:42:44.959Z",
+    "total": 495,
+    "ok": 495,
     "fail": 0,
     "blocked": 0,
     "skipped": 0,
@@ -40,6 +40,14 @@
       "result": "ok",
       "detail": "摘录逐字匹配",
       "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=knee%20pain%20does%20not%20improve%20within%20a%20few%20weeks"
+    },
+    {
+      "where": "detail/map/knee/seeDoctor/4/1",
+      "source": "nhs-knee",
+      "support": "partial",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
+      "link": "https://www.nhs.uk/conditions/knee-pain/#:~:text=Swelling%2C%20warmth%2C%20bruising%2C%20more%20likely%20while%20taking%20anticoagulants"
     },
     {
       "where": "detail/map/knee/notHere/0/1",
@@ -944,7 +952,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=are%2045%20or%20over%20and",
       "method": "browser",
-      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
+      "browserCheckedAt": "2026-10-24T16:40:46.029Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -954,7 +962,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes",
       "method": "browser",
-      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
+      "browserCheckedAt": "2026-10-24T16:40:46.029Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1004,7 +1012,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
       "method": "browser",
-      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
+      "browserCheckedAt": "2026-10-24T16:40:46.029Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1470,7 +1478,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_1_4:~:text=Do%20not%20routinely%20offer%20imaging%20in%20a%20non%2Dspecialist%20setting",
       "method": "browser",
-      "browserCheckedAt": "2026-10-23T04:24:39.589Z",
+      "browserCheckedAt": "2026-10-24T16:40:46.029Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2784,7 +2792,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
       "method": "browser",
-      "browserCheckedAt": "2026-10-23T04:24:20.000Z",
+      "browserCheckedAt": "2026-10-24T16:40:46.029Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {

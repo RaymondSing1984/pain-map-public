@@ -1901,8 +1901,8 @@ export const GUIDANCE_EVIDENCE: Record<GuidanceGroupId, Citation[][]> = {
       {
         "support": "direct",
         "source": "nhs-stomach",
-        "locator": "Urgent advice: Ask for an urgent GP appointment",
-        "quote": "it does not go away or keeps coming back"
+        "locator": "See a GP if:",
+        "quote": "does not go away or keeps coming back"
       }
     ]
   ],
