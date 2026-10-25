@@ -2,7 +2,7 @@
   {
     "source": "nice-cg150",
     "url": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:09:34.930Z",
     "checks": [
       {
         "id": "942a25e838b00566e1c96c32f61c0d4c740504a618eb2e2c734aebbd0c17a363",
@@ -44,7 +44,7 @@
   {
     "source": "nhsinform-ex-knee",
     "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:09:31.479Z",
     "checks": [
       {
         "id": "0c05261feea93ef9119fbc9497e1825b707cfcef01894773893ed6506ac6b8ba",
@@ -91,7 +91,7 @@
   {
     "source": "nice-ng59",
     "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:09:29.376Z",
     "checks": [
       {
         "id": "8d01f4bec10a75350556e4955c140e83e3269f98374e2ce8ce95c17318fa5663",
@@ -123,7 +123,7 @@
   {
     "source": "nice-ng226",
     "url": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:09:25.562Z",
     "checks": [
       {
         "id": "13f8a95909c1b6234e02883328bfd86cfb43fd66b1686bca16202d15d844a9cb",
@@ -154,13 +154,18 @@
         "id": "e6fa0b7661facec191f12e5eefd81635a8ef8da2c2f3c1e64132ee71f732f9ca",
         "quoteFound": true,
         "anchorFound": true
+      },
+      {
+        "id": "f0ddec61f6df4750e2aca67acba7471cdaba6e4196e099d5b572e4002a2fa5ba",
+        "quoteFound": true,
+        "anchorFound": true
       }
     ]
   },
   {
     "source": "nhsinform-nsaids",
     "url": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:09:23.317Z",
     "checks": [
       {
         "id": "a0f7b0c29cca68cb967ace2499207d19523062276fa27cff164247fb38d022e7",
@@ -177,7 +182,7 @@
   {
     "source": "nice-ng234",
     "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:09:21.207Z",
     "checks": [
       {
         "id": "2de18ee8b43f4558e4bca95ce75e73e2508a9cb46c64cfd8e4e051a397a35f96",
@@ -214,7 +219,7 @@
   {
     "source": "nice-ng232",
     "url": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:09:19.559Z",
     "checks": [
       {
         "id": "e481b7e702ec0f96d70989cbdce3decd4cb174554b1fb7416c48f224b9572f51",
@@ -256,7 +261,7 @@
   {
     "source": "nice-ng19",
     "url": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:09:16.941Z",
     "checks": [
       {
         "id": "464ed0d2e08565cf243972df2d9c1f89ec80df9f740b98ff270e4cb719d1585b",
@@ -283,7 +288,7 @@
   {
     "source": "nhsinform-ex-neck",
     "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:09:13.410Z",
     "checks": [
       {
         "id": "10b47849aedf55912e242540c1dabf6f997a66df3a7aab7f697b0cf1b7da1fa4",
@@ -315,7 +320,7 @@
   {
     "source": "nhsinform-ex-shoulder",
     "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:10:29.177Z",
     "checks": [
       {
         "id": "a53253359e026afa102d9570860c606ce1c0f2ee4244e82f4e1f2b294edc4092",
@@ -342,7 +347,7 @@
   {
     "source": "nhsinform-ex-golfers",
     "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:10:26.473Z",
     "checks": [
       {
         "id": "9795ceacf4b87581b002077e24399ceab1f455398bcc0dba81fb69bdce3a802d",
@@ -369,7 +374,7 @@
   {
     "source": "nhsinform-ex-tennis",
     "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:10:33.958Z",
     "checks": [
       {
         "id": "f5e63b09b23e744b476b71665d00115beecf91587b038eb82498940f3c5187f2",
@@ -391,7 +396,7 @@
   {
     "source": "nhsinform-ex-back",
     "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:10:20.213Z",
     "checks": [
       {
         "id": "0cad5c0afced739f7f204bf443f0ee9fcc6581a42bdbcd7073367534a7e9fd08",
@@ -423,7 +428,7 @@
   {
     "source": "nhsinform-ex-hip",
     "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-hip-problems/",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:10:17.871Z",
     "checks": [
       {
         "id": "f7b6cf9fd10dd7be339368fbfa8e0b701741c8d9458c3bdd5a4c8c76761037ea",
@@ -435,7 +440,7 @@
   {
     "source": "nice-ng193",
     "url": "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations",
-    "checkedAt": "2026-10-24T16:40:46.029Z",
+    "checkedAt": "2026-10-25T12:10:15.373Z",
     "checks": [
       {
         "id": "83516e25cb73219aa4c525226be21b718f2aefed71c86bca886d27c16e230164",

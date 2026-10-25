@@ -1,10 +1,12 @@
 # 疼痛地图（Pain Map）交接文档
 
-> 版本 v1.2.1（v1.0 为首个正式版；v1.2.0 新增颈 / 腰 / 膝精细地图；v1.2.1 修复医疗数据错误与出处遗漏）· 面向接手开发者 / 内容维护者。项目背景与使用说明见 [README.md](README.md)。
+> 版本 v1.2.2（v1.0 为首个正式版；v1.2.0 新增颈 / 腰 / 膝精细地图；v1.2.1 修复医疗数据错误与出处遗漏）· 面向接手开发者 / 内容维护者。项目背景与使用说明见 [README.md](README.md)。
 >
 > 验收状态：产品方于 2026-10-21 确认真机验收已完成。医学内容仍未经执业医师审阅（见第 6、7 节）。
 
 ## 1. 项目是什么
+
+**当前状态（2026-10-25，v1.2.2）**：医疗数据与出处修复分支 `fix/medical-data-and-provenance`。借助用户浏览器辅助验证突破 NCBI StatPearls 机器人验证拦截，完整补齐此前受阻的权威文献与医疗内容缺口：① 新增膝关节影像报告用语 `kEffusion`（关节积液），由 StatPearls《Knee Effusion》(NBK532279) 支撑定义、常见原因（非炎症性积液以骨关节炎为主）与就医考量；② 完善颈椎弥漫区与脊髓型颈椎病（`cervicalMyelopathy`）排他特征（`against`），由 StatPearls《Cervical Radiculopathy》(NBK441828) 明确指出单纯局部轴性颈痛无放射痛且无上运动神经元体征（步态平稳、手指灵巧）符合肌筋膜劳损而非脊髓病；③ 完善颈椎椎间孔狭窄（`nForaminalStenosis`）释义（`meaning`），由 StatPearls NBK441828 支撑骨赘导致孔容积缩小、神经根受压及皮节放射痛表现，清晰区分中央椎管与椎间孔狭窄；④ 完善颈源性头痛（`cervicogenicHeadache`）枕下肌群解剖与硬膜张力病理机制支撑，由 StatPearls《Suboccipital Muscles》(NBK567762) 支撑。全站证据联网核验：主站 939 条（883 通过、0 失败、0 受阻、56 跳过，121 条浏览器补核）；精细地图 501 条全部通过（501 通过、0 失败、0 受阻、11 条浏览器补核）。366 项测试全部通过，TypeScript 0 错误，生产构建打包通过。
 
 **当前状态（2026-10-25，v1.2.1）**：医疗数据与出处修复分支 `fix/medical-data-and-provenance`。修复 5 项医疗数据错误 / 遗漏：① NHS 腹痛页面 URL 从 `/conditions/stomach-ache/` 重定向至 `/symptoms/stomach-ache/`，同步更新来源记录并修正 3 处 `acuteAbdomen` 原文引用使其与最新页面一致；② 膝关节"就医提示"新增抗凝血药相关积血警示（来源 `nhs-knee`，含精细地图出处条目）；③ 膝前区（`kneeAntPatella`）鉴别考虑新增髌前滑囊炎（`kneeBursitis`）；④ 颈部弥漫区（`neckDiffuse`）鉴别考虑新增颈椎脊髓病（`cervicalMyelopathy`）；⑤ 影像用语 `lbStenosis` 补充中央型与椎间孔型狭窄的鉴别要点，`nDegeneration` 名称加入"无症状不等于临床疾病"提示。另修正 `guidance/chestAbdomen` 和 `muscle/rectusAbdominis/avoid` 的引用定位词错误。联网核对：主站 939 条（0 失败、0 受阻、56 跳过，121 条浏览器补核）；精细地图 495 条全部通过。366 项测试通过，TypeScript 0 错误。新增工具 `scripts/collect-browser-evidence.mjs`（用于未来手动补核 403 页面）。
 

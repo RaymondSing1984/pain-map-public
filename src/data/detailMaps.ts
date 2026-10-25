@@ -1440,9 +1440,18 @@ const NECK_CONSIDERATIONS: Consideration[] = [
       },
     ],
     against: {
-      zh: ['新出现走路困难、突然动作不协调（如扣扣子困难）或大小便失控：需要立即急救'],
-      en: ['New problems walking, a sudden lack of co-ordination (such as buttoning a shirt) or loss of bladder or bowel control need emergency help'],
-      ja: ['新たな歩行の問題、急な協調運動の障害（ボタンをとめられないなど）、排尿・排便のコントロールの喪失は、すぐに救急が必要'],
+      zh: [
+        '新出现走路困难、突然动作不协调（如扣扣子困难）或大小便失控：需要立即急救',
+        '单纯颈后部或斜方肌负重相关酸痛，无手臂放射痛，步态完全正常且无手部笨拙等上运动神经元体征，更符合轴性肌筋膜劳损而非脊髓病',
+      ],
+      en: [
+        'New problems walking, a sudden lack of co-ordination (such as buttoning a shirt) or loss of bladder or bowel control need emergency help',
+        'Axial discomfort localized to the neck without arm radiation or upper motor neuron signs, with normal gait and fine hand coordination, points to axial neck pain rather than myelopathy',
+      ],
+      ja: [
+        '新たな歩行の問題、急な協調運動の障害（ボタンをとめられないなど）、排尿・排便のコントロールの喪失は、すぐに救急が必要',
+        '首の後ろに限局した負荷に伴う筋肉痛で、腕への放散痛がなく、歩行が正常で手指の巧緻運動障害がない場合は、脊髄症ではなく軸性頸部痛（筋膜性）に合致する',
+      ],
     },
     clinicianTests: [
       {
@@ -1594,6 +1603,13 @@ const NECK_CONSIDERATIONS: Consideration[] = [
           zh: '可能与关节炎、骨折、神经受压、椎间盘突出、肌肉扭伤等颈部问题有关',
           en: 'It may be linked to neck problems such as arthritis, a fracture, a pinched nerve, a slipped disc or sprained muscles',
           ja: '関節炎、骨折、神経の圧迫、椎間板ヘルニア、筋肉の捻挫などの首の問題と関係することがある',
+        },
+      },
+      {
+        text: {
+          zh: '枕下肌群（后脑勺深层肌肉）痉挛或劳损，可引起局部张力增加并牵涉硬膜，诱发特征性的颈源性头痛',
+          en: 'Spasm or strain of the suboccipital muscles (deep muscles below the skull) can increase dural tension, precipitating characteristic cervicogenic headache pain',
+          ja: '後頭下筋群（後頭部の深層筋）の攣縮や過緊張は、硬膜の緊張を高め、特徴的な頸原性頭痛を誘発することがある',
         },
       },
     ],

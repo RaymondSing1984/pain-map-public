@@ -812,6 +812,11 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'imaging/nForaminalStenosis/meaning': [
     d('aaos-cervical-radiculopathy', 'Anatomy', 'Nerve roots branch out from the spinal cord through openings (called foramen) in the sides of the spinal vertebrae.'),
     d('aaos-cervical-radiculopathy', 'Imaging Tests', 'It can also reveal whether there is any narrowing of the foramen and damage to the disks.'),
+    p('statpearls-cervical-radiculopathy', 'Pathophysiology', 'disc-osteophyte complexes, or facet joint hypertrophy reduce foraminal volume, leading to direct root compression', {
+      zh: 'StatPearls 颈神经根病文献：骨赘增生或小关节肥大退变导致椎间孔容积减少，压迫单侧神经根引起放射痛，区别于中央椎管狭窄压迫脊髓',
+      en: 'StatPearls Cervical Radiculopathy: osteophytes or facet hypertrophy reduce foraminal volume leading to direct root compression, distinct from central canal cord compression',
+      ja: 'StatPearls 頸神経根症文献：骨棘や関節肥大が椎間孔の容積を減らし、神経根の直接圧迫と放散痛を引き起こす（脊髄が圧迫される中心性狭窄とは異なる）',
+    }),
   ],
   'imaging/nCordCompression/meaning': [
     d('aaos-cervical-myelopathy', 'Overview', 'Cervical spondylotic myelopathy (CSM) is a neck condition that arises when the spinal cord becomes compressed'),
@@ -974,4 +979,26 @@ export const DETAIL_EVIDENCE: Record<string, Citation[]> = {
   'imaging/lbModic/grade/1': [d('pmc-rahme-2008', 'Introduction', "were associated with conversion of normal red hemopoietic bone marrow into yellow fatty marrow as a result of marrow ischemia")],
   'imaging/lbModic/grade/2': [d('pmc-rahme-2008', 'Introduction', "were thought to represent subchondral bone sclerosis")],
   'imaging/lbModic/grade/3': [d('pmc-rahme-2008', 'Introduction', "Mixed-type 1/2 and 2/3 Modic changes have also been reported, suggesting that these changes can convert from one type to another")],
+  // ---------- 2026-10-25：StatPearls 权威文献补充（积液、枕下肌群、脊髓病排他、椎间孔狭窄） ----------
+  'consideration/cervicalMyelopathy/against/1': [
+    p('statpearls-cervical-radiculopathy', 'Differential Diagnosis', 'Axial neck pain typically presents as load-dependent discomfort localized to the neck, often exacerbated by movement or posture.', {
+      zh: 'StatPearls 颈神经根病文献对轴性颈痛与脊髓病的鉴别：单纯轴性颈痛为颈部局限性负重酸痛，无手臂放射痛，无上运动神经元体征；脊髓病则常伴手部笨拙或步态不稳',
+      en: 'StatPearls Cervical Radiculopathy differential notes that axial neck pain typically presents as load-dependent discomfort localized to the neck without arm radiation or upper motor neuron signs, whereas myelopathy features hand clumsiness or gait instability',
+      ja: 'StatPearls 頸神経根症文献の鑑別要点：純粋な軸性頸部痛は首に限局した負荷依存性の痛みで腕への放散痛や上位運動ニューロン徴候がなく、脊髄症は手指の巧緻運動障害や歩行障害を伴う',
+    }),
+  ],
+  'consideration/cervicogenicHeadache/supporting/4': [
+    d('statpearls-suboccipital', 'Structure and Function', 'The 4 muscles have been implicated in the pathogenesis of cervicogenic headaches due to their connections with the dura mater.'),
+  ],
+  'imaging/kEffusion/meaning': [
+    d('statpearls-knee-effusion', 'Introduction', 'A knee effusion refers to an abnormal fluid accumulation within the knee joint.'),
+    p('statpearls-knee-effusion', 'Etiology', 'The most common cause of noninflammatory knee effusions of the knee, with synovial fluid WBC count typically less than 2000 cells/mL, is osteoarthritis.', {
+      zh: 'StatPearls 膝关节积液病因：非炎症性积液最常见原因为骨关节炎；外伤（韧带半月板撕裂或骨折）与感染炎症也是常见原因',
+      en: 'StatPearls Knee Effusion etiology: most common cause of noninflammatory effusion is osteoarthritis; trauma (ligament/meniscal tears, fractures) and infection/inflammation are also common',
+      ja: 'StatPearls 膝関節水症の病因：非炎症性水症の最も多い原因は変形性膝関節症。外傷（靭帯・半月板損傷、骨折）や感染・炎症も原因となる',
+    }),
+  ],
+  'imaging/kEffusion/typical': [
+    d('statpearls-knee-effusion', 'Etiology', 'The condition often presents with knee swelling, pain, stiffness, and limited range of motion.'),
+  ],
 };

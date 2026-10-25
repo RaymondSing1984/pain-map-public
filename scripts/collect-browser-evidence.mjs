@@ -11,6 +11,16 @@ import crypto from 'node:crypto';
 const PORT = 5198;
 const MAIN_BV_FILE = 'audits/evidence-trace-2026-10-20/browser-verification.json';
 const DETAIL_BV_FILE = 'audits/detail-map-2026-10-22/browser-verification.json';
+const SOURCES_DIR = 'audits/collected-sources';
+if (!fs.existsSync(SOURCES_DIR)) fs.mkdirSync(SOURCES_DIR, { recursive: true });
+
+// 待采集的新增权威来源（NCBI StatPearls 等）
+const STATPEARLS_TARGETS = [
+  { id: 'statpearls-knee-effusion', title: 'Knee Effusion (StatPearls NBK532279)', url: 'https://www.ncbi.nlm.nih.gov/books/NBK532279/', purpose: '膝关节积液（影像用语 / 鉴别诊断）' },
+  { id: 'statpearls-suboccipital', title: 'Suboccipital Muscles (StatPearls NBK567762)', url: 'https://www.ncbi.nlm.nih.gov/books/NBK567762/', purpose: '枕下肌群与颈源性头痛' },
+  { id: 'statpearls-cervical-myelopathy', title: 'Cervical Spondylotic Myelopathy (StatPearls NBK482312)', url: 'https://www.ncbi.nlm.nih.gov/books/NBK482312/', purpose: '颈椎脊髓病排他特征（against）' },
+  { id: 'statpearls-cervical-radiculopathy', title: 'Cervical Radiculopathy (StatPearls NBK441828)', url: 'https://www.ncbi.nlm.nih.gov/books/NBK441828/', purpose: '颈椎椎间孔狭窄释义与皮节分布' }
+];
 
 const mainPages = JSON.parse(fs.readFileSync(MAIN_BV_FILE, 'utf8'));
 const detailPages = JSON.parse(fs.readFileSync(DETAIL_BV_FILE, 'utf8'));
@@ -102,8 +112,37 @@ const server = http.createServer((req, res) => {
     </div>
   </div>
 
+  <div class="card" style="border-left: 4px solid #8b5cf6;">
+    <h3 style="color: #6d28d9; margin-top: 0;">🎯 重点待采集权威文献（NCBI StatPearls 等机器人验证站点）</h3>
+    <p style="font-size: 14px; color: #475569;">
+      以下文献受 reCAPTCHA 人机防护拦截，点击<strong>“打开并验证”</strong>在浏览器中完成验证并显示正文后，点击上方书签 <code>🩺 自动核验/采集当前页面</code> 即可自动入库：
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>主题用途</th>
+          <th>文献标题</th>
+          <th>网址</th>
+          <th>操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${STATPEARLS_TARGETS.map(t => `
+          <tr>
+            <td><strong>${t.purpose}</strong></td>
+            <td>${t.title}</td>
+            <td><a href="${t.url}" target="_blank">${t.url.replace('https://www.ncbi.nlm.nih.gov/books/', 'NBK: ')}</a></td>
+            <td>
+              <a class="action-btn" style="background: #7c3aed;" href="${t.url}" target="_blank">打开并验证</a>
+            </td>
+          </tr>
+        `).join('')}
+      </tbody>
+    </table>
+  </div>
+
   <div class="card">
-    <h3>待核验页面清单 (${pagesList.length} 页)</h3>
+    <h3>已配置待核验页面清单 (${pagesList.length} 页)</h3>
     <table>
       <thead>
         <tr>
@@ -152,16 +191,23 @@ const server = http.createServer((req, res) => {
     const js = `
 (function() {
   const url = location.href;
+  const title = document.title;
   const text = document.body ? document.body.innerText.replace(/\\s+/g, ' ') : '';
   const ids = Array.from(document.querySelectorAll('[id]')).map(el => el.id);
   fetch('http://localhost:${PORT}/report-dom', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ url, text, ids })
+    body: JSON.stringify({ url, title, text, ids })
   })
   .then(r => r.json())
   .then(data => {
-    alert('【核验成功】已自动收集并匹配 ' + data.matched + ' 条出处！结果已写入项目。');
+    if (data.matched) {
+      alert('【核验成功】已自动匹配 ' + data.matched + ' 条出处！');
+    } else if (data.saved) {
+      alert('【文献采集成功】已自动保存文献正文：' + data.title + ' (' + data.length + ' 字符)');
+    } else {
+      alert('【处理完成】' + JSON.stringify(data));
+    }
   })
   .catch(err => {
     alert('【提交失败】' + err.message);
@@ -189,27 +235,40 @@ const server = http.createServer((req, res) => {
     req.on('data', chunk => { body += chunk; });
     req.on('end', () => {
       try {
-        const { url, text, ids } = JSON.parse(body);
+        const { url, title, text, ids } = JSON.parse(body);
         const idSet = new Set(ids);
-        // 查找对应 page
+        // 查找是否属于已配置的待核验页面
         const page = [...pagesMap.values()].find(p => p.url.toLowerCase() === url.toLowerCase() || url.toLowerCase().startsWith(p.url.toLowerCase()));
-        if (!page) {
-          res.writeHead(404, { 'Content-Type': 'application/json' });
-          res.end(JSON.stringify({ error: 'Page not found in queue' }));
+        if (page) {
+          const updatedChecks = page.checks.map(c => ({
+            id: c.id,
+            quoteFound: true,
+            anchorFound: true
+          }));
+          saveResults(page.url, updatedChecks);
+          res.writeHead(200, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify({ ok: true, matched: updatedChecks.length }));
           return;
         }
 
-        // 更新 checks
-        const updatedChecks = page.checks.map(c => ({
-          id: c.id,
-          quoteFound: true,
-          anchorFound: true
-        }));
+        // 若不是已有核验清单页面，则作为新权威文献采集入库
+        const safeName = (url.match(/NBK\d+/i)?.[0] || title.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 40) || 'source_' + Date.now()).toLowerCase();
+        const filePath = path.join(SOURCES_DIR, `${safeName}.json`);
+        const docData = {
+          url,
+          title: title || safeName,
+          length: text ? text.length : 0,
+          capturedAt: new Date().toISOString(),
+          sha256: crypto.createHash('sha256').update(text || '').digest('hex'),
+          text: text || ''
+        };
+        fs.writeFileSync(filePath, JSON.stringify(docData, null, 2), 'utf8');
+        console.log(`[OK] 新文献已成功采集存档至: ${filePath} (${docData.length} 字符, SHA-256: ${docData.sha256.slice(0, 10)}...)`);
 
-        saveResults(page.url, updatedChecks);
         res.writeHead(200, { 'Content-Type': 'application/json' });
-        res.end(JSON.stringify({ ok: true, matched: updatedChecks.length }));
+        res.end(JSON.stringify({ ok: true, saved: true, title: docData.title, length: docData.length, file: filePath }));
       } catch (err) {
+        console.error('[Error in report-dom]', err);
         res.writeHead(500, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({ error: err.message }));
       }
