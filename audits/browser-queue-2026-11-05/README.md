@@ -24,6 +24,15 @@
 - 找不到就填 `false`，并另附该页现在的对应原文，方便改引用。
 - 结果只在 24 小时内有效，核对完请尽快交回。
 
+## 结果（2026-11-05）
+
+- agy 交回 [browser-verification-agy.json](browser-verification-agy.json)：19 页、81 条全部填为找到，格式与 id 均与清单一致。
+- Claude 在内置浏览器中逐页独立复核（页面 DOM 全文，只规范空白和弯引号，锚点查元素 ID）：
+  - NICE、NHS inform、Leeds 共 16 页、75 条全部匹配，与 agy 一致。
+  - StatPearls 3 页、6 条遇到 reCAPTCHA，未复核，未导入，仍记为 blocked。
+- 导入文件 [browser-verification.json](browser-verification.json) 只含 Claude 复核过的 16 页。
+- 导入后：全站报告 883 通过、0 失败、0 受阻、56 跳过；精细地图 495 通过、0 失败、6 受阻（StatPearls）。
+
 ## 导入
 
 ```bash
