@@ -485,5 +485,56 @@
         "anchorFound": false
       }
     ]
+  },
+  {
+    "source": "statpearls-cervical-radiculopathy",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK441828/",
+    "checkedAt": "2026-11-05T07:37:49.943Z",
+    "checks": [
+      {
+        "id": "22f264f57fa6aa713b53f52238e27c922e179a9123f3e5a88a6f0ebc472c9634",
+        "quoteFound": true,
+        "anchorFound": false
+      },
+      {
+        "id": "417617916cf98d79cc43f38703777c35431e88e6b43e7470ec3c63adcd34ecf3",
+        "quoteFound": true,
+        "anchorFound": false
+      }
+    ]
+  },
+  {
+    "source": "statpearls-suboccipital",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK567762/",
+    "checkedAt": "2026-11-05T07:37:49.943Z",
+    "checks": [
+      {
+        "id": "950c8112579513e06241cb32fd1aeb7505ab0f2ae8924d2da4925b8165b03d02",
+        "quoteFound": true,
+        "anchorFound": false
+      }
+    ]
+  },
+  {
+    "source": "statpearls-knee-effusion",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532279/",
+    "checkedAt": "2026-11-05T07:37:49.943Z",
+    "checks": [
+      {
+        "id": "debeb6fb565c222718aae9c74e628873506211d15a25cbcc1a14a9fa59514c79",
+        "quoteFound": true,
+        "anchorFound": false
+      },
+      {
+        "id": "b9c0279cda02230f952523c6d8f8a9440dcd52ffc2ec071217d81130e5fdce90",
+        "quoteFound": true,
+        "anchorFound": false
+      },
+      {
+        "id": "cac6bf5ebe90d8c8d0c2277f415a71518e75715a67899f3ab5b46b5eb62213c7",
+        "quoteFound": true,
+        "anchorFound": false
+      }
+    ]
   }
 ]
