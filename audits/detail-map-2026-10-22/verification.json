@@ -1,6 +1,6 @@
 {
   "summary": {
-    "checkedAt": "2026-10-25T12:25:24.059Z",
+    "checkedAt": "2026-11-05T07:38:17.196Z",
     "total": 501,
     "ok": 501,
     "fail": 0,
@@ -952,7 +952,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=are%2045%20or%20over%20and",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -962,7 +962,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1012,7 +1012,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1478,7 +1478,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_1_4:~:text=Do%20not%20routinely%20offer%20imaging%20in%20a%20non%2Dspecialist%20setting",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:29.376Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2792,7 +2792,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3402,7 +3402,7 @@
       "result": "ok",
       "link": "https://www.ncbi.nlm.nih.gov/books/NBK441828/#:~:text=disc%2Dosteophyte%20complexes%2C%20or%20facet%20joint%20hypertrophy,to%20direct%20root%20compression",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:23:46.836Z",
+      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
     },
     {
@@ -3996,7 +3996,7 @@
       "result": "ok",
       "link": "https://www.ncbi.nlm.nih.gov/books/NBK441828/#:~:text=Axial%20neck%20pain%20typically%20presents%20as,by%20movement%20or%20posture.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:23:46.836Z",
+      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
     },
     {
@@ -4006,7 +4006,7 @@
       "result": "ok",
       "link": "https://www.ncbi.nlm.nih.gov/books/NBK567762/#:~:text=The%204%20muscles%20have%20been%20implicated,with%20the%20dura%20mater.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:23:46.836Z",
+      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
     },
     {
@@ -4016,7 +4016,7 @@
       "result": "ok",
       "link": "https://www.ncbi.nlm.nih.gov/books/NBK532279/#:~:text=A%20knee%20effusion%20refers%20to%20an,within%20the%20knee%20joint.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:23:46.836Z",
+      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
     },
     {
@@ -4026,7 +4026,7 @@
       "result": "ok",
       "link": "https://www.ncbi.nlm.nih.gov/books/NBK532279/#:~:text=The%20most%20common%20cause%20of%20noninflammatory,2000%20cells%2FmL%2C%20is%20osteoarthritis.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:23:46.836Z",
+      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
     },
     {
@@ -4036,7 +4036,7 @@
       "result": "ok",
       "link": "https://www.ncbi.nlm.nih.gov/books/NBK532279/#:~:text=The%20condition%20often%20presents%20with%20knee,limited%20range%20of%20motion.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:23:46.836Z",
+      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
     }
   ]

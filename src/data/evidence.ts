@@ -126,7 +126,7 @@ export const SOURCES: EvidenceSource[] = [
     "title": "Peripheral arterial disease (PAD)",
     "publisher": "NHS",
     "url": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/",
-    "date": "reviewed 10 April 2026"
+    "date": "reviewed 29 October 2026"
   },
   {
     "kind": "web",
@@ -1347,7 +1347,8 @@ export const SOURCES: EvidenceSource[] = [
     "id": "nhs-osteoporosis",
     "title": "Osteoporosis",
     "publisher": "NHS",
-    "url": "https://www.nhs.uk/conditions/osteoporosis/"
+    "url": "https://www.nhs.uk/conditions/osteoporosis/",
+    "date": "reviewed 29 October 2026"
   },
   {
     "kind": "web",
@@ -2362,20 +2363,25 @@ export const GUIDANCE_EVIDENCE: Record<GuidanceGroupId, Citation[][]> = {
       {
         "support": "direct",
         "source": "nhs-pad",
-        "locator": "Symptoms of peripheral arterial disease",
-        "quote": "painful ache in their legs when they walk"
+        "locator": "Symptoms of peripheral arterial disease (PAD)",
+        "quote": "pain in your legs when walking that goes away when you stop and rest for a few minutes"
+      },
+      {
+        "support": "partial",
+        "source": "nhs-pad",
+        "locator": "Things you can do to help with peripheral arterial disease (PAD)",
+        "quote": "do not smoke because it can make your symptoms worse",
+        "note": {
+          "zh": "NHS 现在只说吸烟会使外周动脉病症状加重，此页已不再称吸烟为风险因素；“尤其吸烟或糖尿病患者”是本项目的提示。",
+          "en": "NHS now says only that smoking can make PAD symptoms worse; this page no longer calls smoking a risk factor. \"Especially in smokers or people with diabetes\" is this project's prompt.",
+          "ja": "NHS は現在、喫煙で末梢動脈疾患の症状が悪化するとだけ述べ、このページでは喫煙を危険因子と呼んでいません。「特に喫煙者や糖尿病の人」は本プロジェクトによる注意書きです。"
+        }
       },
       {
         "support": "direct",
         "source": "nhs-pad",
-        "locator": "Causes of peripheral arterial disease",
-        "quote": "smoking – the most significant risk factor"
-      },
-      {
-        "support": "direct",
-        "source": "nhs-pad",
-        "locator": "When to see a GP",
-        "quote": "You should see a GP if you experience recurring leg pain when exercising."
+        "locator": "Non-urgent advice: See a GP if",
+        "quote": "the pain is in your calves, thighs, feet or bottom when walking and goes away after resting for a few minutes"
       }
     ]
   ]

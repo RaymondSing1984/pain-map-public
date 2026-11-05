@@ -1,12 +1,12 @@
 {
   "summary": {
-    "checkedAt": "2026-10-25T12:26:38.253Z",
+    "checkedAt": "2026-11-05T07:28:02.247Z",
     "total": 939,
     "ok": 883,
     "fail": 0,
     "blocked": 0,
     "skipped": 56,
-    "browser": 121
+    "browser": 126
   },
   "rows": [
     {
@@ -80,7 +80,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_2_7:~:text=triptans%2C%20opioids%2C%20ergots%20or%20combination%20analgesic,per%20month%20or%20more",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:34.930Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -90,7 +90,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_2_7:~:text=either%20alone%20or%20in%20any%20combination%2C,per%20month%20or%20more",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:34.930Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -108,7 +108,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=a%20substantial%20change%20in%20the%20characteristics%20of%20their%20headache",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:34.930Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -150,7 +150,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -160,7 +160,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -378,7 +378,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_2:~:text=specific%20needs%2C%20preferences%20and%20capabilities%20into,the%20type%20of%20exercise",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:29.376Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -388,7 +388,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_1_4:~:text=Do%20not%20routinely%20offer%20imaging%20in%20a%20non%2Dspecialist%20setting",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:29.376Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -398,7 +398,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_1:~:text=encouragement%20to%20continue%20with%20normal%20activities",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:29.376Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -440,7 +440,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_26:~:text=Do%20not%20offer%20paracetamol%20alone%20for%20managing%20low%20back%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:29.376Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -450,7 +450,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_22:~:text=Consider%20oral%20NSAIDs%20for%20managing%20low%20back%20pain",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:29.376Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -516,7 +516,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=are%2045%20or%20over%20and",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -526,7 +526,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_2_2:~:text=the%20core%20treatments%20for%20the%20condition%20are%20therapeutic%20exercise%20and%20weight%20management",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -568,7 +568,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_3_1:~:text=offer%20therapeutic%20exercise%20tailored%20to%20their,strengthening%2C%20general%20aerobic%20fitness%29",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -578,7 +578,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -588,7 +588,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -598,7 +598,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -608,7 +608,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_2_2:~:text=the%20core%20treatments%20for%20the%20condition%20are%20therapeutic%20exercise%20and%20weight%20management",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -626,7 +626,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_4_2:~:text=Offer%20a%20topical%20non%2Dsteroidal%20anti%2Dinflammatory%20drug%20%28NSAID%29%20to%20people%20with%20knee%20osteoarthritis.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -811,15 +811,15 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=painful%20ache%20in%20their%20legs%20when%20they%20walk"
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=pain%20in%20your%20legs%20when%20walking,for%20a%20few%20minutes"
     },
     {
       "where": "guidance/legFoot/5.2",
       "source": "nhs-pad",
-      "support": "direct",
+      "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=smoking%20%E2%80%93%20the%20most%20significant%20risk%20factor"
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=do%20not%20smoke%20because%20it%20can%20make%20your%20symptoms%20worse"
     },
     {
       "where": "guidance/legFoot/5.3",
@@ -827,7 +827,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=You%20should%20see%20a%20GP%20if,leg%20pain%20when%20exercising."
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=the%20pain%20is%20in%20your%20calves%2C,for%20a%20few%20minutes"
     },
     {
       "where": "medSafety/1.1",
@@ -836,7 +836,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/#:~:text=Ask%20a%20pharmacist%20or%20doctor%20for,an%20NSAID%20if%20you",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:23.317Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -846,7 +846,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/nsaids/#:~:text=are%20over%2065%20years%20of%20age",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:23.317Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -999,7 +999,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=headache%20reaching%20maximum%20intensity%20within%205%20minutes",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:34.930Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1065,7 +1065,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_2:~:text=Treat%20this%20as%20an%20oncological%20emergency.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:21.207Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1251,7 +1251,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=past%20or%20current%20diagnosis%20of%20cancer",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:21.207Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1261,7 +1261,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=night%2Dtime%20back%20pain%20disturbing%20sleep",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:21.207Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1271,7 +1271,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=severe%20unremitting%20back%20pain",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:21.207Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1281,7 +1281,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_3:~:text=Seek%20advice%20through%20the%20MSCC%20coordinator%20%28within%2024%20hours%29",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:21.207Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1291,7 +1291,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=night%2Dtime%20back%20pain%20disturbing%20sleep",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:21.207Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1301,7 +1301,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations#ng234-1_3_1:~:text=progressive%20back%20pain",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:21.207Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1358,7 +1358,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=taking%20high%2Ddose%20steroid%20tablets%20for%20more%20than%203%20months"
+      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=taking%20steroid%20tablets"
     },
     {
       "where": "redFlag/headInjury/1",
@@ -1367,7 +1367,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=any%20loss%20of%20consciousness%20because%20of%20the%20injury",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:19.559Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1377,7 +1377,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=a%20persistent%20headache%20since%20the%20injury",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:19.559Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1387,7 +1387,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=use%20clinical%20judgement%20about%20the%20cause,the%20need%20for%20referral",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:19.559Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1397,7 +1397,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=any%20seizure%20since%20the%20injury",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:19.559Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1407,7 +1407,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_2_4:~:text=current%20anticoagulant%20or%20antiplatelet%20%28except%20aspirin%20monotherapy%29%20treatment",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:19.559Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1441,7 +1441,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=change%20in%20personality",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:34.930Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1451,7 +1451,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=valsalva%20%28trying%20to%20breathe%20out%20with%20nose%20and%20mouth%20blocked%29%20or%20sneeze",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:34.930Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1461,7 +1461,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_1_1:~:text=orthostatic%20headache%20%28headache%20that%20changes%20with%20posture%29",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:34.930Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1495,7 +1495,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_6_2:~:text=age%2065%20or%20over",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:19.559Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1505,7 +1505,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations#ng232-1_6_2:~:text=paraesthesia%20in%20the%20upper%20or%20lower%20limbs",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:19.559Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1930,7 +1930,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=Sometimes%20a%20cough%20or%20sneeze%20can,bones%20of%20the%20spine."
+      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=Often%2C%20the%20first%20symptom%20will%20be,minor%20fall%20or%20injury."
     },
     {
       "where": "redFlag/fragility/2",
@@ -1938,7 +1938,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=often%20only%20diagnosed%20when%20a%20fall,a%20bone%20to%20break"
+      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=There%20are%20usually%20no%20obvious%20symptoms%2C,you%20break%20a%20bone."
     },
     {
       "where": "redFlag/fragility/3",
@@ -1946,7 +1946,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=taking%20high%2Ddose%20steroid%20tablets%20for%20more%20than%203%20months"
+      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=taking%20steroid%20tablets"
     },
     {
       "where": "redFlag/spinalInfection/1",
@@ -2194,7 +2194,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=If%20your%20symptoms%20develop%20quickly%2C%20or,problem%20requiring%20immediate%20treatment."
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=weakness%20or%20numbness%20in%20your%20legs,feel%20cold%20to%20touch"
     },
     {
       "where": "redFlag/kneeInjury/1",
@@ -2299,7 +2299,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_7_2:~:text=Think%20about%20acute%20Charcot%20arthropathy%20even,pain%20is%20not%20reported.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:16.941Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2309,7 +2309,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_7_2:~:text=Suspect%20acute%20Charcot%20arthropathy%20if%20there%20is%20redness%2C%20warmth%2C%20swelling%20or%20deformity",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:16.941Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2319,7 +2319,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_7_3:~:text=Offer%20non%2Dweight%2Dbearing%20treatment%20until%20definitive%20treatment%20can%20be%20started",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:16.941Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2329,7 +2329,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations#ng19-1_4_1:~:text=Ulceration%20with%20fever%20or%20any%20signs%20of%20sepsis.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:16.941Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2339,7 +2339,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Tighten%20your%20thigh%20muscle%20and%20gently,knee%20into%20the%20bed.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2380,7 +2380,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2390,7 +2390,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2439,7 +2439,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2449,7 +2449,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2506,7 +2506,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Aim%20to%20keep%20your%20pain%20within%20a%20rating%20of%200%20to%205.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2516,7 +2516,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2580,7 +2580,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2590,7 +2590,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2623,7 +2623,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2633,7 +2633,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2651,7 +2651,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#:~:text=offer%20therapeutic%20exercise%20tailored%20to%20their,strengthening%2C%20general%20aerobic%20fitness%29",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2669,7 +2669,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2679,7 +2679,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2759,7 +2759,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=slowly%20turn%20your%20head%20to%20one%20side%20as%20far%20as%20is%20comfortable",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:13.410Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2769,7 +2769,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=slowly%20tilt%20your%20head%20towards%20one%20shoulder%20as%20far%20as%20is%20comfortable",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:13.410Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2779,7 +2779,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=Facing%20forwards%2C%20bring%20your%20chin%20down%20towards%20your%20chest.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:13.410Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2789,7 +2789,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=It%E2%80%99s%20better%20to%20do%20small%20amounts%20throughout%20the%20day.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:13.410Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2799,7 +2799,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-neck-problems/#:~:text=Over%20time%20you%20can%20try%20to,do%20to%20around%2010.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:13.410Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2809,7 +2809,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2819,7 +2819,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2907,7 +2907,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=lean%20forward%20so%20that%20one%20arm%20hangs%20straight%20down",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:29.177Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2917,7 +2917,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=Place%20your%20other%20hand%20on%20the%20table%20or%20chair%20for%20support.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:29.177Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3004,7 +3004,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3014,7 +3014,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3024,7 +3024,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=Stand%20facing%20a%20wall%20with%20your,angles%20out%20in%20front.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:29.177Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3034,7 +3034,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/#:~:text=then%20slowly%20raise%20both%20arms%20upwards",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:29.177Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3066,7 +3066,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3076,7 +3076,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3101,7 +3101,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3111,7 +3111,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3121,7 +3121,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=use%20your%20other%20hand%20to%20passively,far%20as%20you%20can",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:26.473Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3138,7 +3138,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=Hold%20a%20small%20weight%20such%20as,hand%20you%20are%20exercising",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:33.958Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3148,7 +3148,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=Use%20your%20opposite%20hand%20raise%20your,far%20as%20you%20can.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:33.958Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3158,7 +3158,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-tennis-elbow#:~:text=slowly%20bend%2Fcontrol%20your%20wrist%20down%20as,of%20the%20other%20hand",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:33.958Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3175,7 +3175,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3185,7 +3185,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3195,7 +3195,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Start%20with%20your%20arm%20supported%20on,facing%20towards%20the%20ceiling",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:26.473Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3205,7 +3205,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Hold%20a%20small%20weight%20such%20as,hand%20you%20are%20exercising",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:26.473Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3215,7 +3215,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-golfers-elbow#:~:text=Then%20slowly%20bend%2Fcontrol%20your%20wrist%20down,of%20the%20other%20hand.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:26.473Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3232,7 +3232,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3242,7 +3242,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3332,7 +3332,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3342,7 +3342,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3352,7 +3352,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Gently%20pull%20your%20spine%20upwards.%20Tilt,at%20the%20same%20time.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:20.213Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3362,7 +3362,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Now%20push%20your%20chest%20towards%20the,gently%20towards%20the%20ceiling.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:20.213Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3387,7 +3387,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:20.213Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3405,7 +3405,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=Lying%20on%20your%20back%2C%20bring%20one%20knee%20up%20towards%20your%20chest.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:20.213Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3415,7 +3415,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/#:~:text=You%20can%20place%20the%20hands%20over,stretch%20a%20little%20deeper.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:20.213Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3440,7 +3440,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3450,7 +3450,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3522,7 +3522,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3532,7 +3532,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3557,7 +3557,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-hip-problems/#:~:text=Using%20your%20arms%20for%20support%2C%20slowly,up%20towards%20the%20ceiling.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:17.871Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3675,7 +3675,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3685,7 +3685,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3741,7 +3741,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3751,7 +3751,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3839,7 +3839,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3849,7 +3849,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3882,7 +3882,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3892,7 +3892,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3917,7 +3917,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=With%20one%20leg%20straight%2C%20and%20the,of%20the%20surface%20below.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3981,7 +3981,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -3991,7 +3991,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -4095,7 +4095,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -4105,7 +4105,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -4215,32 +4215,40 @@
       "source": "leeds-patellar-tendinopathy",
       "support": "direct",
       "result": "ok",
-      "detail": "摘录逐字匹配",
-      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=Squat%20down%20against%20a%20wall%2C%20stopping,are%20bent%2070%20degrees."
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=Squat%20down%20against%20a%20wall%2C%20stopping,are%20bent%2070%20degrees.",
+      "method": "browser",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：TypeError: fetch failed"
     },
     {
       "where": "exercise/wallSitPatellar/movement/2",
       "source": "leeds-patellar-tendinopathy",
       "support": "direct",
       "result": "ok",
-      "detail": "摘录逐字匹配",
-      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=Keep%20your%20back%20flat%20against%20the,prescribed%20amount%20of%20time."
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=Keep%20your%20back%20flat%20against%20the,prescribed%20amount%20of%20time.",
+      "method": "browser",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：TypeError: fetch failed"
     },
     {
       "where": "exercise/wallSitPatellar/dose/1",
       "source": "leeds-patellar-tendinopathy",
       "support": "direct",
       "result": "ok",
-      "detail": "摘录逐字匹配",
-      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=Reps%3A%205%20Frequency%3A%203%20to%205,2%20minutes%20between%20sets."
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=Reps%3A%205%20Frequency%3A%203%20to%205,2%20minutes%20between%20sets.",
+      "method": "browser",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：TypeError: fetch failed"
     },
     {
       "where": "exercise/wallSitPatellar/caution/1",
       "source": "leeds-patellar-tendinopathy",
       "support": "direct",
       "result": "ok",
-      "detail": "摘录逐字匹配",
-      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=This%20exercise%20is%20useful%20exercise%20to,with%20the%20patellar%20tendon"
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=This%20exercise%20is%20useful%20exercise%20to,with%20the%20patellar%20tendon",
+      "method": "browser",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：TypeError: fetch failed"
     },
     {
       "where": "exercise/wallSitPatellar/caution/2",
@@ -4249,7 +4257,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -5276,7 +5284,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_2_1:~:text=encouragement%20to%20continue%20with%20normal%20activities",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:29.376Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6113,7 +6121,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=you%20should%20be%20able%20to%20feel%20a%20gentle%20stretch",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6123,7 +6131,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Exercise%20should%20not%20make%20your%20existing%20knee%20pain%20worse%20overall.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6133,7 +6141,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=your%20pain%20should%20be%20no%20worse%20the%20morning%20after%20you%E2%80%99ve%20exercised",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6143,7 +6151,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=Stop%20these%20exercises%20if%20they%20make,they%20cause%20new%20pain.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6153,7 +6161,7 @@
       "result": "ok",
       "link": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/exercises-for-knee-problems/#:~:text=If%20you%20start%20to%20feel%20unwell%20stop%20these%20exercises%20immediately.",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:31.479Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6346,7 +6354,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations#:~:text=pain%20that%20persists%20or%20recurs%20for%20more%20than%203%20months",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:15.373Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6356,7 +6364,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng193/chapter/Recommendations#:~:text=Offer%20a%20supervised%20group%20exercise%20programme,manage%20chronic%20primary%20pain",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:10:15.373Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6428,7 +6436,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations#cg150-1_2_7:~:text=triptans%2C%20opioids%2C%20ergots%20or%20combination%20analgesic,per%20month%20or%20more",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:34.930Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6686,7 +6694,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6696,7 +6704,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_2_2:~:text=the%20core%20treatments%20for%20the%20condition%20are%20therapeutic%20exercise%20and%20weight%20management",
       "method": "browser",
-      "browserCheckedAt": "2026-10-25T12:09:25.562Z",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -6865,7 +6873,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=Sometimes%20a%20cough%20or%20sneeze%20can,bones%20of%20the%20spine."
+      "link": "https://www.nhs.uk/conditions/osteoporosis/#:~:text=These%20symptoms%20can%20be%20caused%20by,bones%20of%20your%20spine."
     },
     {
       "where": "region/upperArmBack/notMuscle/1",
@@ -6993,15 +7001,15 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=painful%20ache%20in%20their%20legs%20when%20they%20walk"
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=pain%20in%20your%20legs%20when%20walking,for%20a%20few%20minutes"
     },
     {
       "where": "region/calf/notMuscle/3",
       "source": "nhs-pad",
-      "support": "direct",
+      "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=smoking%20%E2%80%93%20the%20most%20significant%20risk%20factor"
+      "link": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/#:~:text=do%20not%20smoke%20because%20it%20can%20make%20your%20symptoms%20worse"
     },
     {
       "where": "region/calf/notMuscle/4",
@@ -7672,8 +7680,10 @@
       "source": "leeds-patellar-tendinopathy",
       "support": "partial",
       "result": "ok",
-      "detail": "摘录逐字匹配",
-      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=the%20tendon%20%28just%20below%20the%20knee%2Dcap%29%20may%20feel%20sore%20to%20touch"
+      "link": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/knee-problems/known-diagnosed-knee-problems/patella-tendonopathy/#:~:text=the%20tendon%20%28just%20below%20the%20knee%2Dcap%29%20may%20feel%20sore%20to%20touch",
+      "method": "browser",
+      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：TypeError: fetch failed"
     },
     {
       "where": "region/lowerBack/exercises/abdominalBrace/1",

@@ -488,12 +488,12 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
     {
       "support": "partial",
       "source": "nhs-osteoporosis",
-      "locator": "Causes of osteoporosis",
-      "quote": "taking high-dose steroid tablets for more than 3 months",
+      "locator": "Check if you're at risk of osteoporosis",
+      "quote": "taking steroid tablets",
       "note": {
-        "zh": "NHS 把长期大剂量口服激素列为骨质疏松的风险因素。",
-        "en": "NHS lists long-term high-dose steroid tablets as a risk factor for osteoporosis.",
-        "ja": "NHS は長期・高用量のステロイド内服を骨粗しょう症の危険因子に挙げています。"
+        "zh": "NHS 把口服激素列为骨质疏松的风险因素；“长期”是本项目的表述。",
+        "en": "NHS lists taking steroid tablets as a risk factor for osteoporosis; \"long-term\" is this project's wording.",
+        "ja": "NHS はステロイドの内服を骨粗しょう症の危険因子に挙げています。「長期」は本プロジェクトの表現です。"
       }
     }
   ],
@@ -1027,28 +1027,28 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
       "support": "partial",
       "source": "nhs-osteoporosis",
       "locator": "Symptoms of osteoporosis",
-      "quote": "Sometimes a cough or sneeze can cause a broken rib or the partial collapse of one of the bones of the spine.",
+      "quote": "Often, the first symptom will be breaking a bone after a minor fall or injury.",
       "note": {
-        "zh": "NHS 支持咳嗽、喷嚏等轻微外力可导致脊椎压缩骨折；“65 岁以上”“突然剧烈背痛”是本项目的具体化。",
-        "en": "NHS supports that minor forces such as a cough or sneeze can collapse a spinal bone; \"over 65\" and \"sudden severe back pain\" are this project’s specifics.",
-        "ja": "NHS は、せきやくしゃみなどの小さな力で背骨がつぶれることがあるとしています。「65歳以上」「突然の激しい背部痛」は本プロジェクトによる具体化です。"
+        "zh": "NHS 支持骨质疏松常在轻微摔倒或受伤后以骨折首次表现；“咳嗽”“65 岁以上”“突然剧烈背痛”是本项目的具体化。",
+        "en": "NHS supports that osteoporosis often first shows as a bone broken after a minor fall or injury; \"cough\", \"over 65\" and \"sudden severe back pain\" are this project’s specifics.",
+        "ja": "NHS は、骨粗しょう症は軽い転倒やけがの後の骨折で初めてわかることが多いとしています。「せき」「65歳以上」「突然の激しい背部痛」は本プロジェクトによる具体化です。"
       }
     },
     {
       "support": "direct",
       "source": "nhs-osteoporosis",
-      "locator": "Page summary",
-      "quote": "often only diagnosed when a fall or sudden impact causes a bone to break"
+      "locator": "Check if you're at risk of osteoporosis",
+      "quote": "There are usually no obvious symptoms, so you may not realise you have it unless you break a bone."
     },
     {
       "support": "partial",
       "source": "nhs-osteoporosis",
-      "locator": "Causes of osteoporosis",
-      "quote": "taking high-dose steroid tablets for more than 3 months",
+      "locator": "Check if you're at risk of osteoporosis",
+      "quote": "taking steroid tablets",
       "note": {
-        "zh": "长期大剂量口服激素是骨质疏松的风险因素。",
-        "en": "Long-term high-dose steroid tablets are a risk factor for osteoporosis.",
-        "ja": "長期・高用量のステロイド内服は骨粗しょう症の危険因子です。"
+        "zh": "NHS 把口服激素列为骨质疏松的风险因素；“长期”是本项目的表述。",
+        "en": "NHS lists taking steroid tablets as a risk factor for osteoporosis; \"long-term\" is this project's wording.",
+        "ja": "NHS はステロイドの内服を骨粗しょう症の危険因子に挙げています。「長期」は本プロジェクトの表現です。"
       }
     }
   ],
@@ -1302,12 +1302,12 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
     {
       "support": "partial",
       "source": "nhs-pad",
-      "locator": "Symptoms of peripheral arterial disease",
-      "quote": "If your symptoms develop quickly, or get suddenly worse, it could be a sign of a serious problem requiring immediate treatment.",
+      "locator": "Symptoms of peripheral arterial disease (PAD)",
+      "quote": "weakness or numbness in your legs – your legs and feet may also feel cold to touch",
       "note": {
-        "zh": "NHS 外周动脉病页面提示症状突然加重需立即治疗；“突然变冷、苍白、麻木伴剧痛”（急性肢体缺血）未在本次核对的来源中逐字找到。",
-        "en": "The NHS PAD page says sudden worsening needs immediate treatment; \"suddenly cold, pale and numb with severe pain\" (acute limb ischaemia) was not found word for word in the sources checked.",
-        "ja": "NHSの末梢動脈疾患のページは急な悪化には直ちに治療が必要としています。「急に冷たく青白くしびれ、激痛」（急性下肢虚血）は照合した資料に同じ記述がありませんでした。"
+        "zh": "NHS 外周动脉病页面只把腿脚麻木、发凉列为逐渐出现的症状，2026 年 10 月改版后已不再写“症状突然加重需立即治疗”；“突然变冷、苍白、麻木伴剧痛”（急性肢体缺血）及其急诊级别未在本次核对的来源中逐字找到，是本项目的规则。",
+        "en": "The NHS PAD page lists numb or cold legs and feet only as gradual symptoms; since its October 2026 revision it no longer says sudden worsening needs immediate treatment. \"Suddenly cold, pale and numb with severe pain\" (acute limb ischaemia) and its emergency level were not found word for word in the sources checked; they are this project's rule.",
+        "ja": "NHSの末梢動脈疾患のページは、脚や足のしびれ・冷えを徐々に現れる症状として挙げるだけで、2026年10月の改訂後は「急な悪化には直ちに治療が必要」という記述がなくなりました。「急に冷たく青白くしびれ、激痛」（急性下肢虚血）とその救急レベルは照合した資料に同じ記述がなく、本プロジェクトの規則です。"
       }
     }
   ],
