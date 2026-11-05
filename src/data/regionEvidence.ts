@@ -497,7 +497,7 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
       "support": "partial",
       "source": "nhs-osteoporosis",
       "locator": "Symptoms of osteoporosis",
-      "quote": "Sometimes a cough or sneeze can cause a broken rib or the partial collapse of one of the bones of the spine.",
+      "quote": "These symptoms can be caused by small breaks in the bones of your spine.",
       "note": {
         "zh": "来源描述的是这一病症本身；本项目用它提示这个部位疼痛还可能有哪些原因，不能据此判断你的疼痛来自哪里。",
         "en": "The source describes this condition itself; this project uses it to point out other possible causes of pain in this area. It cannot tell where your pain comes from.",
@@ -663,14 +663,19 @@ export const REGION_EVIDENCE: Record<string, Citation[]> = {
     {
       "support": "direct",
       "source": "nhs-pad",
-      "locator": "Symptoms of peripheral arterial disease",
-      "quote": "painful ache in their legs when they walk"
+      "locator": "Symptoms of peripheral arterial disease (PAD)",
+      "quote": "pain in your legs when walking that goes away when you stop and rest for a few minutes"
     },
     {
-      "support": "direct",
+      "support": "partial",
       "source": "nhs-pad",
-      "locator": "Causes of peripheral arterial disease",
-      "quote": "smoking – the most significant risk factor"
+      "locator": "Things you can do to help with peripheral arterial disease (PAD)",
+      "quote": "do not smoke because it can make your symptoms worse",
+      "note": {
+        "zh": "NHS 现在只说吸烟会使外周动脉病症状加重，此页已不再称吸烟为风险因素；“尤其吸烟或糖尿病患者”是本项目的提示。",
+        "en": "NHS now says only that smoking can make PAD symptoms worse; this page no longer calls smoking a risk factor. \"Especially in smokers or people with diabetes\" is this project's prompt.",
+        "ja": "NHS は現在、喫煙で末梢動脈疾患の症状が悪化するとだけ述べ、このページでは喫煙を危険因子と呼んでいません。「特に喫煙者や糖尿病の人」は本プロジェクトによる注意書きです。"
+      }
     },
     {
       "support": "partial",
