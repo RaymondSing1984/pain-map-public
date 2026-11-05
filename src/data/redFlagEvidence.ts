@@ -227,30 +227,30 @@ export const RED_FLAG_EVIDENCE: Record<string, Citation[]> = {
     {
       "support": "direct",
       "source": "nhs-stomach",
-      "locator": "Immediate action required: Call 999 or go to A&E if",
-      "quote": "it hurts when you touch your stomach"
+      "locator": "Immediate action required: Call 999 or go to A&E now if:",
+      "quote": "it started suddenly and is severe"
     },
     {
       "support": "direct",
       "source": "nhs-stomach",
-      "locator": "Immediate action required: Call 999 or go to A&E if",
-      "quote": "you're vomiting blood or your vomit looks like ground coffee"
+      "locator": "Immediate action required: Call 999 or go to A&E now if:",
+      "quote": "you're vomiting blood or your vomit looks green or like ground coffee"
     },
     {
       "support": "direct",
       "source": "nhs-stomach",
-      "locator": "Immediate action required: Call 999 or go to A&E if",
-      "quote": "your poo is bloody or black and sticky and extremely smelly"
+      "locator": "Immediate action required: Call 999 or go to A&E now if:",
+      "quote": "there is a lot of blood coming from your bottom or your poo is black and sticky"
     },
     {
       "support": "partial",
       "source": "nhs-stomach",
-      "locator": "Immediate action required: Call 999 or go to A&E if",
+      "locator": "Immediate action required: Call 999 or go to A&E now if:",
       "quote": "you cannot poo or fart",
       "note": {
-        "zh": "NHS 单列“排不出大便或排气”；“腹胀、反复呕吐”和“晕厥”未在此列表中逐字出现。",
-        "en": "NHS lists not being able to poo or fart; a swollen belly, repeated vomiting and fainting are not listed word for word here.",
-        "ja": "NHSは便やおならが出ないことを挙げています。お腹の張り、繰り返す嘔吐、失神はこの一覧に同じ言葉では載っていません。"
+        "zh": "NHS 原文为“you cannot poo or fart at all”；“硬如板状、腹胀、晕厥”为急腹症严重临床特征，本项目一并列为急救。",
+        "en": "NHS lists 'you cannot poo or fart at all'; a rigid belly and fainting are severe acute abdomen signs that this item treats as an emergency.",
+        "ja": "NHSは「便やおならが全く出ない」と挙げています。板状硬・腹部膨満・失神は重篤な急性腹症徴候であり、本項目で救急としています。"
       }
     }
   ],

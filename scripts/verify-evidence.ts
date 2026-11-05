@@ -120,6 +120,7 @@ async function check(where: string, c: Citation): Promise<Row> {
     const page = await load(src);
     if (page.status === 'HTTP 403' || page.status === 'HTTP 401' || page.status === 'HTTP 429') return blocked(page.status);
     if (!page.status.endsWith('200')) return { ...base, result: 'fail', detail: page.status, link };
+    if (page.text.includes('Checking your browser') || page.text.includes('reCAPTCHA') || page.text.includes('Cloudflare')) return blocked('reCAPTCHA challenge');
     if (c.quote && !page.text.includes(norm(c.quote))) return { ...base, result: 'fail', detail: `未找到摘录：${c.quote}`, link };
     if (c.anchor && !page.ids.has(c.anchor)) return { ...base, result: 'fail', detail: `未找到锚点 #${c.anchor}`, link };
     return { ...base, result: 'ok', detail: c.quote ? '摘录逐字匹配' : '页面可访问', link };

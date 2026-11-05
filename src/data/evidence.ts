@@ -1528,6 +1528,30 @@ export const SOURCES: EvidenceSource[] = [
     "title": "Rahme R, Moussa R. The Modic vertebral endplate and marrow changes: pathologic significance and relation to low back pain and segmental instability of the lumbar spine. AJNR Am J Neuroradiol. 2008;29(5):838-42",
     "publisher": "PubMed Central",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8128601/"
+  },
+  {
+    "kind": "web",
+    "id": "statpearls-cervical-radiculopathy",
+    "title": "Cervical Radiculopathy",
+    "publisher": "StatPearls - NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK441828/",
+    "date": "updated 6 August 2025"
+  },
+  {
+    "kind": "web",
+    "id": "statpearls-knee-effusion",
+    "title": "Knee Effusion",
+    "publisher": "StatPearls - NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532279/",
+    "date": "updated 26 February 2024"
+  },
+  {
+    "kind": "web",
+    "id": "statpearls-suboccipital",
+    "title": "Anatomy, Head and Neck, Suboccipital Muscles",
+    "publisher": "StatPearls - NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK567762/",
+    "date": "updated 1 January 2023"
   }
 ];
 
@@ -1901,8 +1925,8 @@ export const GUIDANCE_EVIDENCE: Record<GuidanceGroupId, Citation[][]> = {
       {
         "support": "direct",
         "source": "nhs-stomach",
-        "locator": "Urgent advice: Ask for an urgent GP appointment",
-        "quote": "it does not go away or keeps coming back"
+        "locator": "See a GP if:",
+        "quote": "does not go away or keeps coming back"
       }
     ]
   ],

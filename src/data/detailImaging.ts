@@ -260,6 +260,29 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     },
   },
 
+  {
+    id: 'kEffusion',
+    map: 'knee',
+    modality: ['xray', 'mri'],
+    name: { zh: '关节积液', en: 'Joint effusion / knee effusion', ja: '関節水症・関節液貯留' },
+    meaning: {
+      zh: '膝关节腔或滑囊内液体异常积聚；原因可从急性外伤（如韧带或半月板撕裂、骨折）到慢性退行性改变（最常见为骨关节炎）或感染/炎症性疾病',
+      en: 'An abnormal fluid accumulation within the knee joint or bursae; causes range from acute trauma (such as ligament or meniscal tears, or fractures) to chronic degenerative changes (most commonly osteoarthritis) or infection/inflammatory arthritis',
+      ja: '膝関節腔や滑液包内に異常に液体がたまった状態。急性外傷（靭帯や半月板の断裂、骨折）から慢性の変形性変化（最も多いのは変形性膝関節症）、感染や炎症性疾患まで様々な原因で生じる',
+    },
+    typical: {
+      zh: '表现为膝盖明显肿胀、酸胀饱满、活动受限或下蹲困难；若伴发热、剧痛发红，需立即排查化脓性关节炎',
+      en: 'Presents as knee swelling, fullness, pain, and restricted motion or squatting; fever, severe warmth, or redness requires urgent evaluation to rule out septic arthritis',
+      ja: '膝の腫れ、張り感、痛み、曲げ伸ばしやしゃがみ込みの制限が現れる。発熱や激痛、赤みを伴う場合は化膿性関節炎の緊急精査が必要',
+    },
+    typicalZones: ['kneeAntPatella', 'kneeSuprapatellar', 'kneePopliteal', 'kneeDiffuse'],
+    verifyQuestions: {
+      zh: ['报告上的关节积液量是多少？主要位于哪个部位（如髌上囊）？', '积液是由骨关节炎、运动劳损还是韧带半月板损伤引起的？需要穿刺抽液吗？'],
+      en: ['How significant is the knee effusion on the scan, and where is it located (e.g. suprapatellar pouch)?', 'Is the fluid caused by osteoarthritis, overuse, or internal ligament/meniscal injury? Does it require joint aspiration?'],
+      ja: ['報告書の関節水症の量はどの程度ですか？どの部位（膝蓋上嚢など）にたまっていますか？', '水がたまる原因は変形性膝関節症、使いすぎ、靭帯や半月板の損傷のどれですか？関節穿刺（水を抜く）は必要ですか？'],
+    },
+  },
+
   // ================= 腰部 =================
   {
     id: 'lbDiscHerniation',
@@ -377,7 +400,7 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     name: { zh: '椎管狭窄 / 侧隐窝狭窄 / 椎间孔狭窄', en: 'Spinal canal / lateral recess / foraminal stenosis', ja: '脊柱管狭窄・外側陥凹狭窄・椎間孔狭窄' },
     meaning: {
       zh: '脊柱磨损使椎管内空间变小，空间太紧时神经可能受压',
-      en: 'Wear and tear can make the space inside the spinal canal smaller; when it gets too tight the nerves can be squeezed',
+      en: 'Wear and tear can make the space inside the spinal canal smaller; when it gets too tight the nerves can be squeezed. Central canal stenosis more often causes bilateral leg heaviness or walking limits; foraminal stenosis pressing on a nerve root more often causes unilateral radiating leg pain',
       ja: '背骨のすり減りで脊柱管の中のすき間が狭くなり、狭くなりすぎると神経が圧迫されることがある',
     },
     typical: {
@@ -530,7 +553,7 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     id: 'nDegeneration',
     map: 'neck',
     modality: ['xray', 'mri'],
-    name: { zh: '颈椎退行性改变 / 骨赘 / 椎间盘膨出（颈椎病改变）', en: 'Cervical degenerative changes / bone spurs / disc bulge (spondylosis)', ja: '頸椎の変性・骨棘・椎間板の膨隆（頸椎症の変化）' },
+    name: { zh: '颈椎退行性改变 / 骨赘 / 椎间盘膨出（颈椎退变，无症状时不等于临床颈椎病）', en: 'Cervical degenerative changes / bone spurs / disc bulge (spondylosis findings; asymptomatic findings do not equal clinical disease)', ja: '頸椎の変性・骨棘・椎間板の膨隆（画像上の変化、無症状なら臨床的頸椎症とは限らない）' },
     meaning: {
       zh: '随年龄增长，椎间盘高度降低并开始膨出；椎间盘的退行性改变常被称为关节炎或颈椎病，是正常老化的一部分',
       en: 'As discs age they lose height and begin to bulge; degenerative changes in the discs are often called arthritis or spondylosis, and are a normal part of ageing',
@@ -584,9 +607,9 @@ export const IMAGING_TERMS: ImagingTerm[] = [
     modality: ['xray', 'ct', 'mri'],
     name: { zh: '椎间孔狭窄', en: 'Foraminal narrowing', ja: '椎間孔狭窄' },
     meaning: {
-      zh: '神经根从脊髓分出后，经椎骨侧方的开口（椎间孔）穿出；X 线可显示椎间孔是否变窄',
-      en: 'Nerve roots branch out from the spinal cord through openings (foramen) in the sides of the vertebrae; an X-ray can show whether the foramen are narrowed',
-      ja: '神経根は脊髄から分かれ、椎骨の横の開口部（椎間孔）を通って出ていく。X 線で椎間孔が狭くなっているかがわかる',
+      zh: '神经根从脊髓分出后，经椎骨侧方的开口（椎间孔）穿出；骨赘增生或退行性改变导致椎间孔容积减少，压迫单侧神经根，可引起沿手臂单侧放射的疼痛、麻木或肌无力（根性痛），与中央椎管狭窄导致脊髓受压不同',
+      en: 'Nerve roots branch out from the spinal cord through openings (foramen) in the sides of the vertebrae; arthritic change or osteophytes reduce foraminal volume, leading to direct root compression and dermatomal radiating pain, numbness, or weakness in the arm, distinct from central canal stenosis which compresses the spinal cord',
+      ja: '神経根は脊髄から分かれ、椎骨の横の開口部（椎間孔）を通って出ます。骨棘や加齢性変化で椎間孔が狭くなると神経根が圧迫され、片側の腕に放散する痛みやしびれ、脱力（神経根症）を生じます。脊髄そのものが圧迫される中心性脊柱管狭窄とは異なります',
     },
     typicalRadiation: ['upperArm', 'forearm', 'fingers'],
     hasLevel: true,

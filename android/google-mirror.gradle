@@ -1,0 +1,13 @@
+// dl.google.com 在国内网络常常不可达：把所有 Google Maven 仓库改走阿里云镜像（含 node_modules 里的 Capacitor 模块）
+def mirror = 'https://maven.aliyun.com/repository/google'
+def redirect = { RepositoryHandler repos ->
+    repos.withType(MavenArtifactRepository).configureEach { r ->
+        def u = r.url.toString()
+        if (u.contains('dl.google.com') || u.contains('maven.google.com')) r.url = mirror
+    }
+}
+settingsEvaluated { s -> redirect(s.pluginManagement.repositories) }
+allprojects { p ->
+    redirect(p.buildscript.repositories)
+    redirect(p.repositories)
+}
