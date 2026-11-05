@@ -10,6 +10,8 @@ import { JOURNAL_UI } from './journal/ui';
 import { DETAIL_UI } from './detail/ui';
 import { routeHash, useHashRoute } from './route';
 import { useOfflineReady } from './useOfflineReady';
+import { UpdatesPage } from './UpdatesPage';
+import { UPDATES_UI } from './data/updates';
 
 const JournalApp = lazy(() => import('./journal/JournalApp'));
 const DetailApp = lazy(() => import('./detail/DetailApp'));
@@ -55,6 +57,9 @@ export default function App() {
           {t(DETAIL_UI.navDetail)}
           <span className="badge trial-badge">{t(DETAIL_UI.trialBadge)}</span>
         </a>
+        <a href={routeHash('updates')} className={route.top === 'updates' ? 'on' : ''} aria-current={route.top === 'updates' ? 'page' : undefined}>
+          {t(UPDATES_UI.nav)}
+        </a>
       </nav>
 
       <main>
@@ -75,6 +80,7 @@ export default function App() {
             </Suspense>
           </div>
         )}
+        {route.top === 'updates' && <UpdatesPage />}
       </main>
 
       <footer className="footer">

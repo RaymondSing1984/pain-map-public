@@ -2,7 +2,7 @@
 // 与 Service Worker 的页面请求处理（网络优先，回退 index.html）完全兼容。
 import { useEffect, useState } from 'react';
 
-export type Top = 'triage' | 'journal' | 'detail';
+export type Top = 'triage' | 'journal' | 'detail' | 'updates';
 
 export interface Route {
   top: Top;
@@ -15,6 +15,7 @@ export function parseHash(hash: string): Route | null {
   if (parts[0] === 'triage') return { top: 'triage', path: [] };
   if (parts[0] === 'journal') return { top: 'journal', path: parts.slice(1) };
   if (parts[0] === 'detail') return { top: 'detail', path: parts.slice(1) };
+  if (parts[0] === 'updates') return { top: 'updates', path: [] };
   return null;
 }
 
@@ -44,8 +45,8 @@ export function useHashRoute(): Route {
     return () => window.removeEventListener('hashchange', onChange);
   }, []);
   useEffect(() => {
-    // 精细地图不记忆：重新打开时仍回到分诊或康复
-    if (route.top === 'detail') return;
+    // 精细地图和更新记录不记忆：重新打开时仍回到分诊或康复
+    if (route.top === 'detail' || route.top === 'updates') return;
     try {
       localStorage.setItem(lastTopKey(), route.top);
     } catch {
