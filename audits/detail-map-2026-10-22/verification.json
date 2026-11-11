@@ -1,12 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-11-05T07:38:17.196Z",
+    "checkedAt": "2026-11-11T15:31:58.267Z",
     "total": 501,
     "ok": 501,
     "fail": 0,
     "blocked": 0,
     "skipped": 0,
-    "browser": 11
+    "scope": 0,
+    "browser": 5
   },
   "rows": [
     {
@@ -55,7 +56,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/#:~:text=Pain%20in%20your%20groin%20%28most%20common%29,buttocks%20or%20your%20knee"
+      "link": "https://www.orthoinfo.org/bodypart/hip-thigh/osteoarthritis-of-the-hip/#:~:text=Pain%20in%20your%20groin%20%28most%20common%29,buttocks%20or%20your%20knee"
     },
     {
       "where": "detail/map/knee/notHere/0/2",
@@ -63,7 +64,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/#:~:text=Stiffness%20in%20the%20hip%20joint%20that,to%20walk%20or%20bend"
+      "link": "https://www.orthoinfo.org/bodypart/hip-thigh/osteoarthritis-of-the-hip/#:~:text=Stiffness%20in%20the%20hip%20joint%20that,to%20walk%20or%20bend"
     },
     {
       "where": "detail/zone/kneeAntPatella/hint/1",
@@ -71,7 +72,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=pain%20in%20the%20front%20of%20the,the%20patella%2C%20or%20kneecap"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/#:~:text=pain%20in%20the%20front%20of%20the,the%20patella%2C%20or%20kneecap"
     },
     {
       "where": "detail/zone/kneeSuprapatellar/hint/1",
@@ -79,7 +80,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=The%20four%20quadriceps%20muscles%20meet%20just,form%20the%20quadriceps%20tendon."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=The%20four%20quadriceps%20muscles%20meet%20just,form%20the%20quadriceps%20tendon."
     },
     {
       "where": "detail/zone/kneeInfrapatellar/hint/1",
@@ -87,7 +88,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20attaches%20the%20bottom,of%20the%20tibia%20%28shinbone%29."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20attaches%20the%20bottom,of%20the%20tibia%20%28shinbone%29."
     },
     {
       "where": "detail/zone/kneeMedialLine/hint/1",
@@ -95,7 +96,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,where%20the%20meniscus%20sits."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,where%20the%20meniscus%20sits."
     },
     {
       "where": "detail/zone/kneeMedialBelow/hint/1",
@@ -103,7 +104,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20and%20tenderness%20on%20the%20inner%2Fmedial,of%20pes%20anserine%20bursitis."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20and%20tenderness%20on%20the%20inner%2Fmedial,of%20pes%20anserine%20bursitis."
     },
     {
       "where": "detail/zone/kneeLateralLine/hint/1",
@@ -111,7 +112,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,where%20the%20meniscus%20sits."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,where%20the%20meniscus%20sits."
     },
     {
       "where": "detail/zone/kneeLateralUpper/hint/1",
@@ -119,7 +120,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=helps%20the%20IT%20band%20glide%20over,outside%20of%20the%20knee"
+      "link": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/#:~:text=helps%20the%20IT%20band%20glide%20over,outside%20of%20the%20knee"
     },
     {
       "where": "detail/zone/kneePopliteal/hint/1",
@@ -135,7 +136,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Without%20this%20attachment%2C%20you%20cannot%20straighten%20your%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Without%20this%20attachment%2C%20you%20cannot%20straighten%20your%20knee."
     },
     {
       "where": "detail/zone/kneeInfrapatellar/seeDoctor/0/2",
@@ -143,7 +144,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=People%20who%20require%20surgery%20do%20better,soon%20after%20the%20injury."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=People%20who%20require%20surgery%20do%20better,soon%20after%20the%20injury."
     },
     {
       "where": "detail/zone/kneeSuprapatellar/seeDoctor/0/1",
@@ -151,7 +152,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Without%20this%20attachment%2C%20the%20knee%20cannot%20straighten%20when%20the%20quadriceps%20muscles%20contract."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Without%20this%20attachment%2C%20the%20knee%20cannot%20straighten%20when%20the%20quadriceps%20muscles%20contract."
     },
     {
       "where": "detail/zone/kneeSuprapatellar/seeDoctor/0/2",
@@ -159,7 +160,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=People%20who%20require%20surgery%20do%20better,soon%20after%20the%20injury."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=People%20who%20require%20surgery%20do%20better,soon%20after%20the%20injury."
     },
     {
       "where": "detail/zone/kneePopliteal/seeDoctor/0/1",
@@ -207,7 +208,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Patellofemoral%20pain%20syndrome%20%28PFPS%29%20is%20a,the%20patella%2C%20or%20kneecap."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/#:~:text=Patellofemoral%20pain%20syndrome%20%28PFPS%29%20is%20a,the%20patella%2C%20or%20kneecap."
     },
     {
       "where": "detail/consideration/pfps/name/2",
@@ -223,7 +224,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=The%20most%20common%20symptom%20of%20PFPS,front%20of%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/#:~:text=The%20most%20common%20symptom%20of%20PFPS,front%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/pfps/supporting/0/2",
@@ -231,7 +232,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=which%20usually%20begins%20gradually%20and%20is%20frequently%20activity%2Drelated"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/#:~:text=which%20usually%20begins%20gradually%20and%20is%20frequently%20activity%2Drelated"
     },
     {
       "where": "detail/consideration/pfps/supporting/1/1",
@@ -239,7 +240,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Pain%20during%20exercise%20and%20activities%20that,running%2C%20jumping%2C%20or%20squatting"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/#:~:text=Pain%20during%20exercise%20and%20activities%20that,running%2C%20jumping%2C%20or%20squatting"
     },
     {
       "where": "detail/consideration/pfps/supporting/2/1",
@@ -247,7 +248,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=Pain%20on%20the%20front%20of%20the,with%20your%20knees%20bent"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/#:~:text=Pain%20on%20the%20front%20of%20the,with%20your%20knees%20bent"
     },
     {
       "where": "detail/consideration/pfps/against/0/1",
@@ -271,7 +272,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=To%20determine%20the%20exact%20location%20of,your%20knees%20and%20kneecaps."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/#:~:text=To%20determine%20the%20exact%20location%20of,your%20knees%20and%20kneecaps."
     },
     {
       "where": "detail/consideration/pfps/test/0/2",
@@ -279,7 +280,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/#:~:text=The%20doctor%20may%20also%20ask%20you,and%20core%20body%20strength."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/#:~:text=The%20doctor%20may%20also%20ask%20you,and%20core%20body%20strength."
     },
     {
       "where": "detail/consideration/patellarTendinitis/name/1",
@@ -287,7 +288,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Inflammation%20of%20the%20patellar%20tendon%2C%20called%20patellar%20tendinitis%2C%20weakens%20the%20tendon."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Inflammation%20of%20the%20patellar%20tendon%2C%20called%20patellar%20tendinitis%2C%20weakens%20the%20tendon."
     },
     {
       "where": "detail/consideration/patellarTendinitis/name/2",
@@ -295,7 +296,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Patellar%20tendinitis%20is%20most%20common%20in,require%20running%20or%20jumping."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Patellar%20tendinitis%20is%20most%20common%20in,require%20running%20or%20jumping."
     },
     {
       "where": "detail/consideration/patellarTendinitis/supporting/0/1",
@@ -311,7 +312,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=When%20a%20patellar%20tendon%20tears%2C%20you,tearing%20or%20popping%20sensation."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=When%20a%20patellar%20tendon%20tears%2C%20you,tearing%20or%20popping%20sensation."
     },
     {
       "where": "detail/consideration/patellarTendinitis/against/0/2",
@@ -319,7 +320,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
     },
     {
       "where": "detail/consideration/osgood/name/1",
@@ -343,7 +344,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Patellar%20tendon%20tears%20can%20be%20either%20partial%20or%20complete."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Patellar%20tendon%20tears%20can%20be%20either%20partial%20or%20complete."
     },
     {
       "where": "detail/consideration/patellarTendonTear/supporting/0/1",
@@ -351,7 +352,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=When%20a%20patellar%20tendon%20tears%2C%20you,tearing%20or%20popping%20sensation."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=When%20a%20patellar%20tendon%20tears%2C%20you,tearing%20or%20popping%20sensation."
     },
     {
       "where": "detail/consideration/patellarTendonTear/supporting/0/2",
@@ -359,7 +360,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
     },
     {
       "where": "detail/consideration/patellarTendonTear/supporting/1/1",
@@ -367,7 +368,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Direct%20impact%20to%20the%20front%20of,common%20cause%20of%20tears."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Direct%20impact%20to%20the%20front%20of,common%20cause%20of%20tears."
     },
     {
       "where": "detail/consideration/patellarTendonTear/supporting/1/2",
@@ -375,7 +376,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20may%20tear%20when,or%20when%20jumping%20up."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20may%20tear%20when,or%20when%20jumping%20up."
     },
     {
       "where": "detail/consideration/patellarTendonTear/test/0/1",
@@ -383,7 +384,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Doctors%20use%20the%20knee%20extension%20test,a%20patellar%20tendon%20tear."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Doctors%20use%20the%20knee%20extension%20test,a%20patellar%20tendon%20tear."
     },
     {
       "where": "detail/consideration/patellarTendonTear/imaging/1",
@@ -391,7 +392,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20kneecap%20moves%20out%20of%20place%20when%20the%20patellar%20tendon%20tears."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=The%20kneecap%20moves%20out%20of%20place%20when%20the%20patellar%20tendon%20tears."
     },
     {
       "where": "detail/consideration/patellarTendonTear/imaging/2",
@@ -399,7 +400,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=This%20is%20often%20very%20obvious%20on,X%2Dray%20of%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=This%20is%20often%20very%20obvious%20on,X%2Dray%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/patellarTendonTear/imaging/3",
@@ -407,7 +408,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
     },
     {
       "where": "detail/consideration/patellarTendonTear/imaging/4",
@@ -415,7 +416,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20MRI%20can%20show%20the%20amount,location%20of%20the%20tear."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=The%20MRI%20can%20show%20the%20amount,location%20of%20the%20tear."
     },
     {
       "where": "detail/consideration/quadTendonTear/name/1",
@@ -423,7 +424,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Quadriceps%20tendon%20tears%20can%20be%20either%20partial%20or%20complete."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Quadriceps%20tendon%20tears%20can%20be%20either%20partial%20or%20complete."
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/0/1",
@@ -431,7 +432,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=When%20a%20quadriceps%20tendon%20tears%2C%20there,tearing%20or%20popping%20sensation."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=When%20a%20quadriceps%20tendon%20tears%2C%20there,tearing%20or%20popping%20sensation."
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/0/2",
@@ -439,7 +440,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/1/1",
@@ -447,7 +448,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=A%20quadriceps%20tear%20often%20occurs%20when,the%20knee%20partially%20bent."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=A%20quadriceps%20tear%20often%20occurs%20when,the%20knee%20partially%20bent."
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/1/2",
@@ -455,7 +456,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Tears%20can%20also%20be%20caused%20by,knee%2C%20and%20lacerations%20%28cuts%29."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Tears%20can%20also%20be%20caused%20by,knee%2C%20and%20lacerations%20%28cuts%29."
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/2/1",
@@ -463,7 +464,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20indentation%20at%20the%20top%20of%20your%20kneecap%20where%20the%20tendon%20tore"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=An%20indentation%20at%20the%20top%20of%20your%20kneecap%20where%20the%20tendon%20tore"
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/2/2",
@@ -471,7 +472,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Your%20kneecap%20may%20sag%20or%20droop%20because%20the%20tendon%20is%20torn"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Your%20kneecap%20may%20sag%20or%20droop%20because%20the%20tendon%20is%20torn"
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/3/1",
@@ -479,7 +480,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Difficulty%20walking%20due%20to%20the%20knee%20buckling%20or%20giving%20way"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Difficulty%20walking%20due%20to%20the%20knee%20buckling%20or%20giving%20way"
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/4/1",
@@ -487,7 +488,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=They%20most%20often%20occur%20among%20middle%2Daged,running%20or%20jumping%20sports."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=They%20most%20often%20occur%20among%20middle%2Daged,running%20or%20jumping%20sports."
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/5/1",
@@ -495,7 +496,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Inflammation%20of%20the%20quadriceps%20tendon%2C%20called%20quadriceps%20tendinitis%2C%20weakens%20the%20tendon."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Inflammation%20of%20the%20quadriceps%20tendon%2C%20called%20quadriceps%20tendinitis%2C%20weakens%20the%20tendon."
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/5/2",
@@ -503,7 +504,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Using%20corticosteroids%20has%20been%20linked%20to%20increased%20muscle%20and%20tendon%20weakness."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Using%20corticosteroids%20has%20been%20linked%20to%20increased%20muscle%20and%20tendon%20weakness."
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/5/3",
@@ -511,7 +512,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=This%20special%20type%20of%20antibiotic%20has%20been%20associated%20with%20quadriceps%20tendon%20tears."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=This%20special%20type%20of%20antibiotic%20has%20been%20associated%20with%20quadriceps%20tendon%20tears."
     },
     {
       "where": "detail/consideration/quadTendonTear/supporting/5/4",
@@ -519,7 +520,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Chronic%20diseases%20that%20may%20weaken%20the%20tendon%20include%3A"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Chronic%20diseases%20that%20may%20weaken%20the%20tendon%20include%3A"
     },
     {
       "where": "detail/consideration/quadTendonTear/against/0/1",
@@ -527,7 +528,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=The%20patella%20is%20attached%20to%20the%20tibia%20%28shinbone%29%20by%20the%20patellar%20tendon."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=The%20patella%20is%20attached%20to%20the%20tibia%20%28shinbone%29%20by%20the%20patellar%20tendon."
     },
     {
       "where": "detail/consideration/quadTendonTear/test/0/1",
@@ -535,7 +536,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Doctors%20use%20the%20knee%20extension%20test,a%20quadriceps%20tendon%20tear."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Doctors%20use%20the%20knee%20extension%20test,a%20quadriceps%20tendon%20tear."
     },
     {
       "where": "detail/consideration/quadTendonTear/imaging/1",
@@ -543,7 +544,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=The%20kneecap%20moves%20out%20of%20place,the%20quadriceps%20tendon%20tears."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=The%20kneecap%20moves%20out%20of%20place,the%20quadriceps%20tendon%20tears."
     },
     {
       "where": "detail/consideration/quadTendonTear/imaging/2",
@@ -551,7 +552,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=This%20is%20often%20very%20obvious%20on,X%2Dray%20of%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=This%20is%20often%20very%20obvious%20on,X%2Dray%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/quadTendonTear/imaging/3",
@@ -559,7 +560,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Complete%20tears%20can%20often%20be%20identified%20with%20these%20X%2Drays%20alone."
     },
     {
       "where": "detail/consideration/quadTendonTear/imaging/4",
@@ -567,7 +568,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20MRI%20is%20not%20typically%20necessary,examination%20is%20usually%20telling."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=An%20MRI%20is%20not%20typically%20necessary,examination%20is%20usually%20telling."
     },
     {
       "where": "detail/consideration/quadTendonTear/imaging/5",
@@ -575,7 +576,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=An%20MRI%20can%20show%20the%20amount,location%20of%20the%20tear"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=An%20MRI%20can%20show%20the%20amount,location%20of%20the%20tear"
     },
     {
       "where": "detail/consideration/quadTendonTear/imaging/6",
@@ -583,7 +584,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Sometimes%2C%20an%20MRI%20is%20required%20to,from%20a%20complete%20tear."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Sometimes%2C%20an%20MRI%20is%20required%20to,from%20a%20complete%20tear."
     },
     {
       "where": "detail/consideration/quadTendinitis/name/1",
@@ -591,7 +592,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Inflammation%20of%20the%20quadriceps%20tendon%2C%20called%20quadriceps%20tendinitis%2C%20weakens%20the%20tendon."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Inflammation%20of%20the%20quadriceps%20tendon%2C%20called%20quadriceps%20tendinitis%2C%20weakens%20the%20tendon."
     },
     {
       "where": "detail/consideration/quadTendinitis/name/2",
@@ -599,7 +600,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=It%20may%20also%20cause%20small%20tears."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=It%20may%20also%20cause%20small%20tears."
     },
     {
       "where": "detail/consideration/quadTendinitis/supporting/0/1",
@@ -607,7 +608,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Quadriceps%20tendinitis%20is%20most%20common%20in,sports%20that%20involve%20jumping."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Quadriceps%20tendinitis%20is%20most%20common%20in,sports%20that%20involve%20jumping."
     },
     {
       "where": "detail/consideration/quadTendinitis/against/0/1",
@@ -615,7 +616,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=When%20a%20quadriceps%20tendon%20tears%2C%20there,tearing%20or%20popping%20sensation."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=When%20a%20quadriceps%20tendon%20tears%2C%20there,tearing%20or%20popping%20sensation."
     },
     {
       "where": "detail/consideration/quadTendinitis/against/0/2",
@@ -623,7 +624,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Pain%20and%20swelling%20typically%20follow%2C%20and,to%20straighten%20your%20knee."
     },
     {
       "where": "detail/consideration/aclTear/name/1",
@@ -631,7 +632,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ACL%20runs%20diagonally%20in%20the,stability%20to%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ACL%20runs%20diagonally%20in%20the,stability%20to%20the%20knee."
     },
     {
       "where": "detail/consideration/aclTear/supporting/0/1",
@@ -639,7 +640,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Changing%20direction%20rapidly"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Changing%20direction%20rapidly"
     },
     {
       "where": "detail/consideration/aclTear/supporting/0/2",
@@ -647,7 +648,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Stopping%20suddenly"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Stopping%20suddenly"
     },
     {
       "where": "detail/consideration/aclTear/supporting/0/3",
@@ -655,7 +656,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Landing%20from%20a%20jump%20incorrectly"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Landing%20from%20a%20jump%20incorrectly"
     },
     {
       "where": "detail/consideration/aclTear/supporting/0/4",
@@ -663,7 +664,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Direct%20contact%20or%20collision%2C%20such%20as%20a%20football%20tackle"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Direct%20contact%20or%20collision%2C%20such%20as%20a%20football%20tackle"
     },
     {
       "where": "detail/consideration/aclTear/supporting/0/5",
@@ -671,7 +672,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Interestingly%2C%20most%20ACL%20injuries%20happen%20without%20direct%20impact%20to%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Interestingly%2C%20most%20ACL%20injuries%20happen%20without%20direct%20impact%20to%20the%20knee."
     },
     {
       "where": "detail/consideration/aclTear/supporting/1/1",
@@ -679,7 +680,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20you%20injure%20your%20anterior%20cruciate,out%20from%20under%20you."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20you%20injure%20your%20anterior%20cruciate,out%20from%20under%20you."
     },
     {
       "where": "detail/consideration/aclTear/supporting/2/1",
@@ -687,7 +688,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Within%2024%20hours%2C%20your%20knee%20will%20swell."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Within%2024%20hours%2C%20your%20knee%20will%20swell."
     },
     {
       "where": "detail/consideration/aclTear/supporting/3/1",
@@ -695,7 +696,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=returning%20to%20normal%20activities%20often%20worsens%20the%20feeling%20of%20instability"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=returning%20to%20normal%20activities%20often%20worsens%20the%20feeling%20of%20instability"
     },
     {
       "where": "detail/consideration/aclTear/against/0/1",
@@ -703,7 +704,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Injuries%20to%20the%20ACL%20often%20occur,meniscus%2C%20and%20medial%20meniscus."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Injuries%20to%20the%20ACL%20often%20occur,meniscus%2C%20and%20medial%20meniscus."
     },
     {
       "where": "detail/consideration/aclTear/test/0/1",
@@ -711,7 +712,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=the%20physician%20will%20check%20all%20the,to%20your%20non%2Dinjured%20knee"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=the%20physician%20will%20check%20all%20the,to%20your%20non%2Dinjured%20knee"
     },
     {
       "where": "detail/consideration/aclTear/test/0/2",
@@ -719,7 +720,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Often%2C%20this%20will%20be%20enough%20to%20diagnose%20your%20injury"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Often%2C%20this%20will%20be%20enough%20to%20diagnose%20your%20injury"
     },
     {
       "where": "detail/consideration/aclTear/imaging/1",
@@ -727,7 +728,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=X%2Drays%20do%20not%20specifically%20show%20ligament%20injuries."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=X%2Drays%20do%20not%20specifically%20show%20ligament%20injuries."
     },
     {
       "where": "detail/consideration/aclTear/imaging/2",
@@ -735,7 +736,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20an%20ACL%20tears%20at%20the,small%20piece%20of%20bone."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20an%20ACL%20tears%20at%20the,small%20piece%20of%20bone."
     },
     {
       "where": "detail/consideration/aclTear/imaging/3",
@@ -743,7 +744,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=An%20MRI%20is%20not%20required%20to,of%20a%20torn%20ACL"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=An%20MRI%20is%20not%20required%20to,of%20a%20torn%20ACL"
     },
     {
       "where": "detail/consideration/aclTear/imaging/4",
@@ -751,7 +752,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=it%20allows%20your%20doctor%20to%20look,knee%20%28e.g.%2C%20meniscus%2C%20cartilage%29"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=it%20allows%20your%20doctor%20to%20look,knee%20%28e.g.%2C%20meniscus%2C%20cartilage%29"
     },
     {
       "where": "detail/consideration/aclTear/imaging/5",
@@ -759,7 +760,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=It%20also%20offers%20better%20insight%20into%20the%20severity%20of%20the%20ACL%20injury."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=It%20also%20offers%20better%20insight%20into%20the%20severity%20of%20the%20ACL%20injury."
     },
     {
       "where": "detail/consideration/meniscusTear/name/1",
@@ -767,7 +768,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Two%20wedge%2Dshaped%20pieces%20of%20fibrocartilage%20act,the%20femur%20and%20tibia."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=Two%20wedge%2Dshaped%20pieces%20of%20fibrocartilage%20act,the%20femur%20and%20tibia."
     },
     {
       "where": "detail/consideration/meniscusTear/supporting/0/1",
@@ -775,7 +776,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Acute%20meniscus%20tears%20often%20happen%20during%20sports."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=Acute%20meniscus%20tears%20often%20happen%20during%20sports."
     },
     {
       "where": "detail/consideration/meniscusTear/supporting/0/2",
@@ -783,7 +784,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=for%20example%2C%20a%20pivoting%20or%20cutting%20injury"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=for%20example%2C%20a%20pivoting%20or%20cutting%20injury"
     },
     {
       "where": "detail/consideration/meniscusTear/supporting/1/1",
@@ -791,7 +792,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Catching%20or%20locking%20of%20your%20knee"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=Catching%20or%20locking%20of%20your%20knee"
     },
     {
       "where": "detail/consideration/meniscusTear/supporting/2/1",
@@ -799,7 +800,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=The%20sensation%20of%20your%20knee%20giving%20way"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=The%20sensation%20of%20your%20knee%20giving%20way"
     },
     {
       "where": "detail/consideration/meniscusTear/supporting/3/1",
@@ -807,7 +808,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Over%202%20to%203%20days%2C%20however%2C,stiffer%20and%20more%20swollen."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=Over%202%20to%203%20days%2C%20however%2C,stiffer%20and%20more%20swollen."
     },
     {
       "where": "detail/consideration/meniscusTear/supporting/4/1",
@@ -815,7 +816,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=As%20people%20age%2C%20they%20are%20more%20likely%20to%20have%20degenerative%20meniscus%20tears."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=As%20people%20age%2C%20they%20are%20more%20likely%20to%20have%20degenerative%20meniscus%20tears."
     },
     {
       "where": "detail/consideration/meniscusTear/supporting/4/2",
@@ -823,7 +824,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=An%20awkward%20twist%20when%20getting%20up,in%20an%20aging%20meniscus."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=An%20awkward%20twist%20when%20getting%20up,in%20an%20aging%20meniscus."
     },
     {
       "where": "detail/consideration/meniscusTear/test/0/1",
@@ -831,7 +832,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,often%20indicates%20a%20tear."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=They%20will%20check%20for%20tenderness%20along,often%20indicates%20a%20tear."
     },
     {
       "where": "detail/consideration/meniscusTear/test/1/1",
@@ -839,7 +840,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=This%20puts%20tension%20on%20a%20torn%20meniscus."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=This%20puts%20tension%20on%20a%20torn%20meniscus."
     },
     {
       "where": "detail/consideration/meniscusTear/test/1/2",
@@ -847,7 +848,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=If%20you%20have%20a%20meniscus%20tear%2C,sensation%20within%20the%20joint."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=If%20you%20have%20a%20meniscus%20tear%2C,sensation%20within%20the%20joint."
     },
     {
       "where": "detail/consideration/meniscusTear/imaging/1",
@@ -855,7 +856,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Although%20an%20X%2Dray%20will%20not%20show,pain%2C%20such%20as%20osteoarthritis."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=Although%20an%20X%2Dray%20will%20not%20show,pain%2C%20such%20as%20osteoarthritis."
     },
     {
       "where": "detail/consideration/meniscusTear/imaging/2",
@@ -863,7 +864,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=MRI%20is%20the%20preferred%20method%20of%20diagnosing%20acute%20meniscus%20tears"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=MRI%20is%20the%20preferred%20method%20of%20diagnosing%20acute%20meniscus%20tears"
     },
     {
       "where": "detail/consideration/collateralLigament/name/1",
@@ -871,7 +872,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Collateral%20ligament%20injuries%20involve%20stretching%20or,sides%20of%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=Collateral%20ligament%20injuries%20involve%20stretching%20or,sides%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/collateralLigament/supporting/0/1",
@@ -879,7 +880,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=When%20you%20twist%20too%20quickly%20or,in%20the%20wrong%20direction."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=When%20you%20twist%20too%20quickly%20or,in%20the%20wrong%20direction."
     },
     {
       "where": "detail/consideration/collateralLigament/supporting/1/1",
@@ -887,7 +888,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=When%20you%20injure%20your%20MCL%20or,hear%20or%20feel%20a"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=When%20you%20injure%20your%20MCL%20or,hear%20or%20feel%20a"
     },
     {
       "where": "detail/consideration/collateralLigament/supporting/1/2",
@@ -895,7 +896,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=you%20may%20feel%20your%20knee%20give%20out%20from%20under%20you"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=you%20may%20feel%20your%20knee%20give%20out%20from%20under%20you"
     },
     {
       "where": "detail/consideration/collateralLigament/supporting/2/1",
@@ -903,7 +904,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=If%20there%20is%20an%20MCL%20injury%2C,outside%20of%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=If%20there%20is%20an%20MCL%20injury%2C,outside%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/collateralLigament/test/0/1",
@@ -911,7 +912,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20doctor%20will%20check%20all%20the,to%20your%20non%2Dinjured%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=The%20doctor%20will%20check%20all%20the,to%20your%20non%2Dinjured%20knee."
     },
     {
       "where": "detail/consideration/collateralLigament/test/0/2",
@@ -919,7 +920,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Most%20ligament%20injuries%20can%20be%20diagnosed,examination%20of%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=Most%20ligament%20injuries%20can%20be%20diagnosed,examination%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/collateralLigament/imaging/1",
@@ -927,7 +928,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Although%20X%2Drays%20do%20not%20explicitly%20show,when%20it%20was%20injured."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=Although%20X%2Drays%20do%20not%20explicitly%20show,when%20it%20was%20injured."
     },
     {
       "where": "detail/consideration/collateralLigament/imaging/2",
@@ -935,7 +936,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=An%20MRI%20scan%20offers%20the%20best%20view%20of%20your%20injured%20ligaments."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=An%20MRI%20scan%20offers%20the%20best%20view%20of%20your%20injured%20ligaments."
     },
     {
       "where": "detail/consideration/kneeOA/name/1",
@@ -943,7 +944,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Osteoarthritis%20is%20the%20most%20common%20form%20of%20arthritis%20in%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/arthritis-of-the-knee/#:~:text=Osteoarthritis%20is%20the%20most%20common%20form%20of%20arthritis%20in%20the%20knee."
     },
     {
       "where": "detail/consideration/kneeOA/supporting/0/1",
@@ -952,7 +953,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=are%2045%20or%20over%20and",
       "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "browserCheckedAt": "2026-11-11T14:34:49.075Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -962,7 +963,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_1:~:text=morning%20stiffness%20that%20lasts%20no%20longer%20than%2030%20minutes",
       "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "browserCheckedAt": "2026-11-11T14:34:49.075Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -971,7 +972,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Osteoarthritis%20usually%20develops%20slowly%2C%20and%20the%20pain%20it%20causes%20worsens%20over%20time."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/arthritis-of-the-knee/#:~:text=Osteoarthritis%20usually%20develops%20slowly%2C%20and%20the%20pain%20it%20causes%20worsens%20over%20time."
     },
     {
       "where": "detail/consideration/kneeOA/against/0/1",
@@ -995,7 +996,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Joint%20swelling%2C%20warmth%2C%20or%20redness"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/arthritis-of-the-knee/#:~:text=Joint%20swelling%2C%20warmth%2C%20or%20redness"
     },
     {
       "where": "detail/consideration/kneeOA/test/0/2",
@@ -1003,7 +1004,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Pain%20when%20weight%20is%20placed%20on%20the%20knee"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/arthritis-of-the-knee/#:~:text=Pain%20when%20weight%20is%20placed%20on%20the%20knee"
     },
     {
       "where": "detail/consideration/kneeOA/imaging/1",
@@ -1012,7 +1013,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
       "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "browserCheckedAt": "2026-11-11T14:34:49.075Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1021,7 +1022,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=X%2Drays%20of%20an%20arthritic%20knee%20may,of%20bone%20spurs%20%28osteophytes%29."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/arthritis-of-the-knee/#:~:text=X%2Drays%20of%20an%20arthritic%20knee%20may,of%20bone%20spurs%20%28osteophytes%29."
     },
     {
       "where": "detail/consideration/pesAnserine/name/1",
@@ -1029,7 +1030,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pes%20anserine%20bursitis%20is%20an%20inflammation,of%20the%20hamstring%20muscle"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/pes-anserine-knee-tendon-bursitis/#:~:text=Pes%20anserine%20bursitis%20is%20an%20inflammation,of%20the%20hamstring%20muscle"
     },
     {
       "where": "detail/consideration/pesAnserine/supporting/0/1",
@@ -1037,7 +1038,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20slowly%20developing%20on%20the%20inner%2Fmedial,below%20your%20knee%20joint"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20slowly%20developing%20on%20the%20inner%2Fmedial,below%20your%20knee%20joint"
     },
     {
       "where": "detail/consideration/pesAnserine/supporting/1/1",
@@ -1045,7 +1046,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20increasing%20with%20exercise%20or%20climbing%20stairs"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/pes-anserine-knee-tendon-bursitis/#:~:text=Pain%20increasing%20with%20exercise%20or%20climbing%20stairs"
     },
     {
       "where": "detail/consideration/pesAnserine/supporting/2/1",
@@ -1053,7 +1054,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Stiffness%20or%20pain%20after%20sitting%20with,long%20period%20of%20time"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/pes-anserine-knee-tendon-bursitis/#:~:text=Stiffness%20or%20pain%20after%20sitting%20with,long%20period%20of%20time"
     },
     {
       "where": "detail/consideration/pesAnserine/against/0/1",
@@ -1061,7 +1062,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=Symptoms%20of%20pes%20anserine%20bursitis%20may,medial%20collateral%20ligament%20sprain."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/pes-anserine-knee-tendon-bursitis/#:~:text=Symptoms%20of%20pes%20anserine%20bursitis%20may,medial%20collateral%20ligament%20sprain."
     },
     {
       "where": "detail/consideration/pesAnserine/test/0/1",
@@ -1069,7 +1070,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/#:~:text=your%20doctor%20will%20examine%20your%20knee,you%20about%20your%20symptoms"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/pes-anserine-knee-tendon-bursitis/#:~:text=your%20doctor%20will%20examine%20your%20knee,you%20about%20your%20symptoms"
     },
     {
       "where": "detail/consideration/itbSyndrome/name/1",
@@ -1077,7 +1078,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20occurs%20when%20the,side%29%20of%20the%20knee."
+      "link": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20occurs%20when%20the,side%29%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/itbSyndrome/supporting/0/1",
@@ -1085,7 +1086,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20is%20an%20overuse,flexing%20of%20the%20knee."
+      "link": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20is%20an%20overuse,flexing%20of%20the%20knee."
     },
     {
       "where": "detail/consideration/itbSyndrome/supporting/1/1",
@@ -1093,7 +1094,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20is%20often%20associated,gets%20better%20after%20rest."
+      "link": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/#:~:text=IT%20band%20syndrome%20is%20often%20associated,gets%20better%20after%20rest."
     },
     {
       "where": "detail/consideration/itbSyndrome/supporting/1/2",
@@ -1101,7 +1102,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=Stiffness%2C%20aching%2C%20and%20burning%20on%20the%20outside%20of%20the%20knee%20and%20hip"
+      "link": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/#:~:text=Stiffness%2C%20aching%2C%20and%20burning%20on%20the%20outside%20of%20the%20knee%20and%20hip"
     },
     {
       "where": "detail/consideration/itbSyndrome/supporting/2/1",
@@ -1109,7 +1110,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=Sudden%20increase%20in%20volume%20and%20intensity%20of%20training"
+      "link": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/#:~:text=Sudden%20increase%20in%20volume%20and%20intensity%20of%20training"
     },
     {
       "where": "detail/consideration/itbSyndrome/test/0/1",
@@ -1117,7 +1118,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=This%20test%2C%20called%20the%20Ober%20test%2C,in%20the%20IT%20band."
+      "link": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/#:~:text=This%20test%2C%20called%20the%20Ober%20test%2C,in%20the%20IT%20band."
     },
     {
       "where": "detail/consideration/itbSyndrome/imaging/1",
@@ -1125,7 +1126,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=Your%20doctor%20may%20order%20an%20X%2Dray,be%20causing%20similar%20symptoms."
+      "link": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/#:~:text=Your%20doctor%20may%20order%20an%20X%2Dray,be%20causing%20similar%20symptoms."
     },
     {
       "where": "detail/consideration/itbSyndrome/imaging/2",
@@ -1133,7 +1134,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/#:~:text=your%20doctor%20may%20also%20have%20you,out%20other%20soft%2Dtissue%20conditions"
+      "link": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/#:~:text=your%20doctor%20may%20also%20have%20you,out%20other%20soft%2Dtissue%20conditions"
     },
     {
       "where": "detail/consideration/bakersCyst/name/1",
@@ -1365,7 +1366,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=One%20of%20the%20more%20common%20causes,muscle%20soreness%20from%20activity."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=One%20of%20the%20more%20common%20causes,muscle%20soreness%20from%20activity."
     },
     {
       "where": "detail/consideration/nonspecificLBP/name/2",
@@ -1381,7 +1382,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=It%20sometimes%20occurs%20after%20a%20specific%20movement%20such%20as%20lifting%20or%20bending."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=It%20sometimes%20occurs%20after%20a%20specific%20movement%20such%20as%20lifting%20or%20bending."
     },
     {
       "where": "detail/consideration/nonspecificLBP/supporting/1/1",
@@ -1389,7 +1390,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=One%20of%20the%20more%20common%20causes,muscle%20soreness%20from%20activity."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=One%20of%20the%20more%20common%20causes,muscle%20soreness%20from%20activity."
     },
     {
       "where": "detail/consideration/nonspecificLBP/supporting/1/2",
@@ -1397,7 +1398,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Muscles%20and%20ligament%20fibers%20can%20be%20overstretched%20or%20injured."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Muscles%20and%20ligament%20fibers%20can%20be%20overstretched%20or%20injured."
     },
     {
       "where": "detail/consideration/nonspecificLBP/supporting/2/1",
@@ -1405,7 +1406,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Back%20pain%20that%20comes%20and%20goes%2C,days%20and%20bad%20days."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Back%20pain%20that%20comes%20and%20goes%2C,days%20and%20bad%20days."
     },
     {
       "where": "detail/consideration/nonspecificLBP/supporting/2/2",
@@ -1413,7 +1414,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Pain%20that%20extends%20from%20the%20back,not%20down%20the%20leg."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Pain%20that%20extends%20from%20the%20back,not%20down%20the%20leg."
     },
     {
       "where": "detail/consideration/nonspecificLBP/supporting/3/1",
@@ -1429,7 +1430,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=This%20is%20pain%20that%20includes%20buttock,down%20to%20the%20foot."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=This%20is%20pain%20that%20includes%20buttock,down%20to%20the%20foot."
     },
     {
       "where": "detail/consideration/nonspecificLBP/against/1/1",
@@ -1453,7 +1454,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Looking%20at%20your%20back%20and%20pushing,see%20if%20it%20hurts."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Looking%20at%20your%20back%20and%20pushing,see%20if%20it%20hurts."
     },
     {
       "where": "detail/consideration/nonspecificLBP/test/0/2",
@@ -1461,7 +1462,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Having%20you%20bend%20forward%2C%20backward%2C%20and,for%20limitations%20or%20pain."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Having%20you%20bend%20forward%2C%20backward%2C%20and,for%20limitations%20or%20pain."
     },
     {
       "where": "detail/consideration/nonspecificLBP/test/0/3",
@@ -1469,7 +1470,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Measuring%20the%20nerve%20function%20in%20your,testing%20strength%20and%20sensation."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Measuring%20the%20nerve%20function%20in%20your,testing%20strength%20and%20sensation."
     },
     {
       "where": "detail/consideration/nonspecificLBP/imaging/1",
@@ -1478,7 +1479,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations#ng59-1_1_4:~:text=Do%20not%20routinely%20offer%20imaging%20in%20a%20non%2Dspecialist%20setting",
       "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "browserCheckedAt": "2026-11-11T14:34:49.068Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -1487,7 +1488,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=They%20will%20show%20broken%20bones%2C%20aging,disks%2C%20muscles%2C%20or%20nerves."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=They%20will%20show%20broken%20bones%2C%20aging,disks%2C%20muscles%2C%20or%20nerves."
     },
     {
       "where": "detail/consideration/nonspecificLBP/imaging/3",
@@ -1495,7 +1496,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Conditions%20such%20as%20a%20herniated%20disk,on%20an%20MRI%20scan."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Conditions%20such%20as%20a%20herniated%20disk,on%20an%20MRI%20scan."
     },
     {
       "where": "detail/consideration/sciatica/name/1",
@@ -1511,7 +1512,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Disk%20herniation%20is%20a%20common%20cause,pain%2C%20also%20called%20sciatica."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=Disk%20herniation%20is%20a%20common%20cause,pain%2C%20also%20called%20sciatica."
     },
     {
       "where": "detail/consideration/sciatica/supporting/0/1",
@@ -1535,7 +1536,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Numbness%20or%20a%20tingling%20sensation%20in%20the%20leg%20and%2For%20foot."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=Numbness%20or%20a%20tingling%20sensation%20in%20the%20leg%20and%2For%20foot."
     },
     {
       "where": "detail/consideration/sciatica/supporting/2/1",
@@ -1559,7 +1560,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=A%20herniated%20disk%20may%20occur%20after%20lifting%2C%20pulling%2C%20bending%2C%20or%20twisting%20activities."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=A%20herniated%20disk%20may%20occur%20after%20lifting%2C%20pulling%2C%20bending%2C%20or%20twisting%20activities."
     },
     {
       "where": "detail/consideration/sciatica/against/0/1",
@@ -1607,7 +1608,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=A%20neurological%20examination%20will%20help%20your,loss%20of%20sensation%20%28numbness%29."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=A%20neurological%20examination%20will%20help%20your,loss%20of%20sensation%20%28numbness%29."
     },
     {
       "where": "detail/consideration/sciatica/test/0/2",
@@ -1615,7 +1616,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Test%20your%20reflexes%20at%20the%20knee%20and%20ankle."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=Test%20your%20reflexes%20at%20the%20knee%20and%20ankle."
     },
     {
       "where": "detail/consideration/sciatica/test/0/3",
@@ -1623,7 +1624,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=These%20may%20sometimes%20be%20absent%20if,root%20in%20your%20spine."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=These%20may%20sometimes%20be%20absent%20if,root%20in%20your%20spine."
     },
     {
       "where": "detail/consideration/sciatica/test/1/1",
@@ -1631,7 +1632,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=This%20is%20a%20specialized%20test%20to,especially%20in%20younger%20patients."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=This%20is%20a%20specialized%20test%20to,especially%20in%20younger%20patients."
     },
     {
       "where": "detail/consideration/sciatica/test/1/2",
@@ -1639,7 +1640,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=If%20you%20feel%20pain%20in%20your,have%20a%20herniated%20disk."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=If%20you%20feel%20pain%20in%20your,have%20a%20herniated%20disk."
     },
     {
       "where": "detail/consideration/sciatica/imaging/1",
@@ -1647,7 +1648,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Your%20doctor%20may%20order%20an%20MRI,spinal%20nerves%20are%20affected."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=Your%20doctor%20may%20order%20an%20MRI,spinal%20nerves%20are%20affected."
     },
     {
       "where": "detail/consideration/sciatica/imaging/2",
@@ -1663,7 +1664,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Lumbar%20spinal%20stenosis%20is%20a%20common,leg%20pain%2C%20or%20sciatica."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=Lumbar%20spinal%20stenosis%20is%20a%20common,leg%20pain%2C%20or%20sciatica."
     },
     {
       "where": "detail/consideration/spinalStenosis/supporting/0/1",
@@ -1671,7 +1672,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Spinal%20stenosis%20happens%20most%20often%20in,men%20and%20women%20equally."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=Spinal%20stenosis%20happens%20most%20often%20in,men%20and%20women%20equally."
     },
     {
       "where": "detail/consideration/spinalStenosis/supporting/1/1",
@@ -1679,7 +1680,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=People%20with%20spinal%20stenosis%20often%20feel,forward%20or%20sit%20down."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=People%20with%20spinal%20stenosis%20often%20feel,forward%20or%20sit%20down."
     },
     {
       "where": "detail/consideration/spinalStenosis/supporting/1/2",
@@ -1687,7 +1688,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Standing%20up%20straight%20or%20walking%20usually%20make%20the%20pain%20worse."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=Standing%20up%20straight%20or%20walking%20usually%20make%20the%20pain%20worse."
     },
     {
       "where": "detail/consideration/spinalStenosis/supporting/2/1",
@@ -1695,7 +1696,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Numbness%20or%20tingling%20in%20buttocks%20or%20legs."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=Numbness%20or%20tingling%20in%20buttocks%20or%20legs."
     },
     {
       "where": "detail/consideration/spinalStenosis/supporting/2/2",
@@ -1703,7 +1704,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=The%20pain%20may%20be%20described%20as%20an%20ache%20or%20a%20burning%20feeling."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=The%20pain%20may%20be%20described%20as%20an%20ache%20or%20a%20burning%20feeling."
     },
     {
       "where": "detail/consideration/spinalStenosis/test/0/1",
@@ -1711,7 +1712,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=This%20will%20include%20looking%20at%20your,see%20if%20it%20hurts."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=This%20will%20include%20looking%20at%20your,see%20if%20it%20hurts."
     },
     {
       "where": "detail/consideration/spinalStenosis/test/0/2",
@@ -1719,7 +1720,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Your%20doctor%20may%20have%20you%20bend,for%20limitations%20or%20pain."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=Your%20doctor%20may%20have%20you%20bend,for%20limitations%20or%20pain."
     },
     {
       "where": "detail/consideration/spinalStenosis/imaging/1",
@@ -1727,7 +1728,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=By%20age%2050%2C%20up%20to%2095%25,some%20wear%20and%20tear"
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=By%20age%2050%2C%20up%20to%2095%25,some%20wear%20and%20tear"
     },
     {
       "where": "detail/consideration/spinalStenosis/imaging/2",
@@ -1735,7 +1736,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=They%20will%20show%20aging%2Drelated%20changes%2C%20like,height%20or%20bone%20spurs."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=They%20will%20show%20aging%2Drelated%20changes%2C%20like,height%20or%20bone%20spurs."
     },
     {
       "where": "detail/consideration/spinalStenosis/imaging/3",
@@ -1743,7 +1744,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=An%20MRI%20helps%20doctors%20visualize%20soft,and%20the%20spinal%20cord."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=An%20MRI%20helps%20doctors%20visualize%20soft,and%20the%20spinal%20cord."
     },
     {
       "where": "detail/consideration/axialSpA/name/1",
@@ -1983,7 +1984,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
     },
     {
       "where": "detail/consideration/vertebralFracture/supporting/0/1",
@@ -1991,7 +1992,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
     },
     {
       "where": "detail/consideration/vertebralFracture/supporting/1/1",
@@ -1999,7 +2000,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=In%20people%20with%20osteoporosis%2C%20minor%20trauma"
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=In%20people%20with%20osteoporosis%2C%20minor%20trauma"
     },
     {
       "where": "detail/consideration/vertebralFracture/supporting/1/2",
@@ -2007,7 +2008,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=such%20as%20sitting%20forcefully%20on%20a,or%20a%20ground%2Dlevel%20fall"
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=such%20as%20sitting%20forcefully%20on%20a,or%20a%20ground%2Dlevel%20fall"
     },
     {
       "where": "detail/consideration/vertebralFracture/supporting/1/3",
@@ -2015,7 +2016,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=can%20cause%20bones%20in%20the%20spine,in%20a%20compression%20fracture"
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=can%20cause%20bones%20in%20the%20spine,in%20a%20compression%20fracture"
     },
     {
       "where": "detail/consideration/vertebralFracture/imaging/1",
@@ -2023,7 +2024,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=They%20will%20show%20broken%20bones%2C%20aging%20changes%2C%20curves%2C%20or%20deformities."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=They%20will%20show%20broken%20bones%2C%20aging%20changes%2C%20curves%2C%20or%20deformities."
     },
     {
       "where": "detail/map/neck/seeDoctor/0/1",
@@ -2271,7 +2272,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/name/1",
@@ -2279,7 +2280,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=occurs%20when%20a%20nerve%20in%20the,from%20the%20spinal%20cord"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=occurs%20when%20a%20nerve%20in%20the,from%20the%20spinal%20cord"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/supporting/0/1",
@@ -2287,7 +2288,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=In%20most%20cases%2C%20the%20pain%20of,by%20the%20damaged%20nerve."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=In%20most%20cases%2C%20the%20pain%20of,by%20the%20damaged%20nerve."
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/supporting/0/2",
@@ -2295,7 +2296,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=This%20pain%20is%20usually%20described%20as%20burning%20or%20sharp"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=This%20pain%20is%20usually%20described%20as%20burning%20or%20sharp"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/supporting/1/1",
@@ -2303,7 +2304,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=in%20the%20fingers%20or%20hand%2C%20also%20known%20as%20paresthesia"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=in%20the%20fingers%20or%20hand%2C%20also%20known%20as%20paresthesia"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/supporting/2/1",
@@ -2311,7 +2312,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Weakness%20in%20the%20muscles%20of%20the%20arm%2C%20shoulder%2C%20or%20hand"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Weakness%20in%20the%20muscles%20of%20the%20arm%2C%20shoulder%2C%20or%20hand"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/supporting/2/2",
@@ -2319,7 +2320,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Loss%20of%20sensation%20or%20numbness"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Loss%20of%20sensation%20or%20numbness"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/supporting/3/1",
@@ -2327,7 +2328,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=like%20extending%20or%20straining%20the%20neck%20or%20turning%20the%20head"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=like%20extending%20or%20straining%20the%20neck%20or%20turning%20the%20head"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/supporting/3/2",
@@ -2335,7 +2336,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=may%20increase%20the%20pain"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=may%20increase%20the%20pain"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/supporting/4/1",
@@ -2343,7 +2344,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Some%20patients%20report%20that%20pain%20decreases,top%20of%20their%20head"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Some%20patients%20report%20that%20pain%20decreases,top%20of%20their%20head"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/test/0/1",
@@ -2351,7 +2352,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=looking%20for%20muscle%20weakness%2C%20loss%20of,change%20in%20your%20reflexes"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=looking%20for%20muscle%20weakness%2C%20loss%20of,change%20in%20your%20reflexes"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/test/0/2",
@@ -2359,7 +2360,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Possibly%20ask%20you%20to%20perform%20certain,and%2For%20relieve%20your%20symptoms"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Possibly%20ask%20you%20to%20perform%20certain,and%2For%20relieve%20your%20symptoms"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/test/1/1",
@@ -2367,7 +2368,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Together%2C%20these%20electrodiagnostic%20tests%20can%20help,on%20spinal%20nerve%20roots."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Together%2C%20these%20electrodiagnostic%20tests%20can%20help,on%20spinal%20nerve%20roots."
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/test/1/2",
@@ -2375,7 +2376,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nerve%20roots%20can%20also%20be%20compressed,damaged%20for%20other%20reasons."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Nerve%20roots%20can%20also%20be%20compressed,damaged%20for%20other%20reasons."
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/test/1/3",
@@ -2383,7 +2384,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=These%20studies%20help%20distinguish%20between%20cervical%20radiculopathy%20and%20other%20common%20diseases."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=These%20studies%20help%20distinguish%20between%20cervical%20radiculopathy%20and%20other%20common%20diseases."
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/imaging/1",
@@ -2391,7 +2392,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=An%20MRI%20of%20the%20neck%20can,damage%20to%20soft%20tissues"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=An%20MRI%20of%20the%20neck%20can,damage%20to%20soft%20tissues"
     },
     {
       "where": "detail/consideration/cervicalRadiculopathy/imaging/2",
@@ -2399,7 +2400,7 @@
       "support": "partial",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/name/1",
@@ -2407,7 +2408,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Cervical%20spondylotic%20myelopathy%20%28CSM%29%20is%20a,spinal%20cord%20becomes%20compressed"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Cervical%20spondylotic%20myelopathy%20%28CSM%29%20is%20a,spinal%20cord%20becomes%20compressed"
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/supporting/0/1",
@@ -2415,7 +2416,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=The%20condition%20commonly%20occurs%20in%20patients%20over%20the%20age%20of%2040"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=The%20condition%20commonly%20occurs%20in%20patients%20over%20the%20age%20of%2040"
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/supporting/1/1",
@@ -2423,7 +2424,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Tingling%20or%20numbness%20in%20the%20arms%2C%20fingers%2C%20or%20hands."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Tingling%20or%20numbness%20in%20the%20arms%2C%20fingers%2C%20or%20hands."
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/supporting/2/1",
@@ -2431,7 +2432,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=You%20may%20have%20trouble%20with%20tasks,clothes%2C%20or%20feeding%20yourself."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=You%20may%20have%20trouble%20with%20tasks,clothes%2C%20or%20feeding%20yourself."
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/supporting/3/1",
@@ -2439,7 +2440,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=You%20may%20have%20trouble%20walking%2C%20or%20you%20may%20fall%20down."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=You%20may%20have%20trouble%20walking%2C%20or%20you%20may%20fall%20down."
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/supporting/3/2",
@@ -2447,7 +2448,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=With%20myelopathy%2C%20there%20is%20no%20sensation%20of%20spinning%2C%20or%20vertigo."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=With%20myelopathy%2C%20there%20is%20no%20sensation%20of%20spinning%2C%20or%20vertigo."
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/against/0/1",
@@ -2487,7 +2488,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=including%20the%20presence%20of%20hyper%2Dreflexia%2C%20a,are%20exaggerated%20or%20overactive"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=including%20the%20presence%20of%20hyper%2Dreflexia%2C%20a,are%20exaggerated%20or%20overactive"
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/test/0/2",
@@ -2495,7 +2496,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Numbness%20and%20weakness%20in%20the%20arms%2C%20hands%2C%20and%20fingers"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Numbness%20and%20weakness%20in%20the%20arms%2C%20hands%2C%20and%20fingers"
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/test/0/3",
@@ -2503,7 +2504,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Trouble%20walking%2C%20loss%20of%20balance%2C%20or%20weakness%20in%20the%20legs"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Trouble%20walking%2C%20loss%20of%20balance%2C%20or%20weakness%20in%20the%20legs"
     },
     {
       "where": "detail/consideration/cervicalMyelopathy/imaging/1",
@@ -2511,7 +2512,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=An%20MRI%20scan%20can%20show%20spinal,damage%20to%20soft%20tissues"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=An%20MRI%20scan%20can%20show%20spinal,damage%20to%20soft%20tissues"
     },
     {
       "where": "detail/consideration/whiplash/name/1",
@@ -2647,7 +2648,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Two%20wedge%2Dshaped%20pieces%20of%20fibrocartilage%20act,the%20femur%20and%20tibia."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=Two%20wedge%2Dshaped%20pieces%20of%20fibrocartilage%20act,the%20femur%20and%20tibia."
     },
     {
       "where": "detail/imaging/kMeniscusTear/meaning/2",
@@ -2655,7 +2656,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=The%20meniscus%20can%20tear%20from%20acute,that%20happen%20over%20time."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=The%20meniscus%20can%20tear%20from%20acute,that%20happen%20over%20time."
     },
     {
       "where": "detail/imaging/kMeniscusTear/typical/1",
@@ -2663,7 +2664,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Stiffness%20and%20swelling"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=Stiffness%20and%20swelling"
     },
     {
       "where": "detail/imaging/kMeniscusTear/typical/2",
@@ -2671,7 +2672,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Catching%20or%20locking%20of%20your%20knee"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=Catching%20or%20locking%20of%20your%20knee"
     },
     {
       "where": "detail/imaging/kMeniscusTear/typical/3",
@@ -2679,7 +2680,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=The%20sensation%20of%20your%20knee%20giving%20way"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=The%20sensation%20of%20your%20knee%20giving%20way"
     },
     {
       "where": "detail/imaging/kMeniscusTear/typical/4",
@@ -2687,7 +2688,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=Inability%20to%20move%20your%20knee%20through%20its%20full%20range%20of%20motion"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=Inability%20to%20move%20your%20knee%20through%20its%20full%20range%20of%20motion"
     },
     {
       "where": "detail/imaging/kMeniscusTear/grade/0/1",
@@ -2695,7 +2696,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=The%20outer%20one%2Dthird%20of%20the%20meniscus%20has%20a%20rich%20blood%20supply."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=The%20outer%20one%2Dthird%20of%20the%20meniscus%20has%20a%20rich%20blood%20supply."
     },
     {
       "where": "detail/imaging/kMeniscusTear/grade/0/2",
@@ -2703,7 +2704,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=may%20heal%20on%20its%20own%20or%20can%20often%20be%20repaired%20with%20surgery"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=may%20heal%20on%20its%20own%20or%20can%20often%20be%20repaired%20with%20surgery"
     },
     {
       "where": "detail/imaging/kMeniscusTear/grade/1/1",
@@ -2711,7 +2712,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=the%20inner%20two%2Dthirds%20of%20the%20meniscus%20lacks%20a%20significant%20blood%20supply"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=the%20inner%20two%2Dthirds%20of%20the%20meniscus%20lacks%20a%20significant%20blood%20supply"
     },
     {
       "where": "detail/imaging/kMeniscusTear/grade/1/2",
@@ -2719,7 +2720,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/#:~:text=zone%20with%20limited%20blood%20flow%20cannot%20heal"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/#:~:text=zone%20with%20limited%20blood%20flow%20cannot%20heal"
     },
     {
       "where": "detail/imaging/kCollateral/meaning/1",
@@ -2727,7 +2728,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=Collateral%20ligament%20injuries%20involve%20stretching%20or,sides%20of%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=Collateral%20ligament%20injuries%20involve%20stretching%20or,sides%20of%20the%20knee."
     },
     {
       "where": "detail/imaging/kCollateral/meaning/2",
@@ -2735,7 +2736,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20medial%20collateral%20ligament%20%28MCL%29%2C%20located%20on%20the%20inner%20side"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=The%20medial%20collateral%20ligament%20%28MCL%29%2C%20located%20on%20the%20inner%20side"
     },
     {
       "where": "detail/imaging/kCollateral/meaning/3",
@@ -2743,7 +2744,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20lateral%20collateral%20ligament%20%28LCL%29%2C%20located%20on%20the%20outer%20side"
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=The%20lateral%20collateral%20ligament%20%28LCL%29%2C%20located%20on%20the%20outer%20side"
     },
     {
       "where": "detail/imaging/kCollateral/grade/0/1",
@@ -2751,7 +2752,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20ligament%20is%20mildly%20damaged.%20It,the%20knee%20joint%20stable."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=The%20ligament%20is%20mildly%20damaged.%20It,the%20knee%20joint%20stable."
     },
     {
       "where": "detail/imaging/kCollateral/grade/1/1",
@@ -2759,7 +2760,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=A%20Grade%202%20sprain%20stretches%20the,tear%20of%20the%20ligament."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=A%20Grade%202%20sprain%20stretches%20the,tear%20of%20the%20ligament."
     },
     {
       "where": "detail/imaging/kCollateral/grade/2/1",
@@ -2767,7 +2768,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=This%20type%20of%20sprain%20is%20most,tear%20of%20the%20ligament."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=This%20type%20of%20sprain%20is%20most,tear%20of%20the%20ligament."
     },
     {
       "where": "detail/imaging/kCollateral/grade/2/2",
@@ -2775,7 +2776,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/#:~:text=The%20knee%20joint%20is%20unstable."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/#:~:text=The%20knee%20joint%20is%20unstable."
     },
     {
       "where": "detail/imaging/kOsteoarthritis/meaning/1",
@@ -2783,7 +2784,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=X%2Drays%20of%20an%20arthritic%20knee%20may,of%20bone%20spurs%20%28osteophytes%29."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/arthritis-of-the-knee/#:~:text=X%2Drays%20of%20an%20arthritic%20knee%20may,of%20bone%20spurs%20%28osteophytes%29."
     },
     {
       "where": "detail/imaging/kOsteoarthritis/meaning/2",
@@ -2792,7 +2793,7 @@
       "result": "ok",
       "link": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations#ng226-1_1_2:~:text=Do%20not%20routinely%20use%20imaging%20to,there%20are%20atypical%20features",
       "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:26:38.916Z",
+      "browserCheckedAt": "2026-11-11T14:34:49.075Z",
       "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：HTTP 403"
     },
     {
@@ -2801,7 +2802,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/#:~:text=Osteoarthritis%20usually%20develops%20slowly%2C%20and%20the%20pain%20it%20causes%20worsens%20over%20time."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/arthritis-of-the-knee/#:~:text=Osteoarthritis%20usually%20develops%20slowly%2C%20and%20the%20pain%20it%20causes%20worsens%20over%20time."
     },
     {
       "where": "detail/imaging/kBakersCyst/meaning/1",
@@ -2865,7 +2866,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20attaches%20the%20bottom,of%20the%20tibia%20%28shinbone%29."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=The%20patellar%20tendon%20attaches%20the%20bottom,of%20the%20tibia%20%28shinbone%29."
     },
     {
       "where": "detail/imaging/kPatellarTendonTear/grade/0/1",
@@ -2873,7 +2874,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Many%20tears%20do%20not%20completely%20disrupt%20the%20tendon."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Many%20tears%20do%20not%20completely%20disrupt%20the%20tendon."
     },
     {
       "where": "detail/imaging/kPatellarTendonTear/grade/1/1",
@@ -2881,7 +2882,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=When%20the%20patellar%20tendon%20is%20completely,separated%20from%20the%20kneecap."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=When%20the%20patellar%20tendon%20is%20completely,separated%20from%20the%20kneecap."
     },
     {
       "where": "detail/imaging/kPatellarTendonTear/grade/1/2",
@@ -2889,7 +2890,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/#:~:text=Without%20this%20attachment%2C%20you%20cannot%20straighten%20your%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/#:~:text=Without%20this%20attachment%2C%20you%20cannot%20straighten%20your%20knee."
     },
     {
       "where": "detail/imaging/kQuadTendonTear/meaning/1",
@@ -2897,7 +2898,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=It%20connects%20the%20quadriceps%20muscle%20to%20the%20top%20of%20the%20kneecap."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=It%20connects%20the%20quadriceps%20muscle%20to%20the%20top%20of%20the%20kneecap."
     },
     {
       "where": "detail/imaging/kQuadTendonTear/grade/0/1",
@@ -2905,7 +2906,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=Many%20tears%20do%20not%20completely%20disrupt%20the%20tendon."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=Many%20tears%20do%20not%20completely%20disrupt%20the%20tendon."
     },
     {
       "where": "detail/imaging/kQuadTendonTear/grade/1/1",
@@ -2913,7 +2914,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/#:~:text=A%20complete%20tear%20will%20split%20the,separate%20from%20the%20bone."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/#:~:text=A%20complete%20tear%20will%20split%20the,separate%20from%20the%20bone."
     },
     {
       "where": "detail/imaging/kACL/meaning/1",
@@ -2921,7 +2922,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ACL%20runs%20diagonally%20in%20the,stability%20to%20the%20knee."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ACL%20runs%20diagonally%20in%20the,stability%20to%20the%20knee."
     },
     {
       "where": "detail/imaging/kACL/typical/1",
@@ -2929,7 +2930,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20you%20injure%20your%20anterior%20cruciate,out%20from%20under%20you."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=When%20you%20injure%20your%20anterior%20cruciate,out%20from%20under%20you."
     },
     {
       "where": "detail/imaging/kACL/typical/2",
@@ -2937,7 +2938,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Within%2024%20hours%2C%20your%20knee%20will%20swell."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Within%2024%20hours%2C%20your%20knee%20will%20swell."
     },
     {
       "where": "detail/imaging/kACL/grade/0/1",
@@ -2945,7 +2946,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=Your%20doctor%20will%20use%20a%20magnetic,ligament%20damage%20there%20is."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=Your%20doctor%20will%20use%20a%20magnetic,ligament%20damage%20there%20is."
     },
     {
       "where": "detail/imaging/kACL/grade/0/2",
@@ -2953,7 +2954,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ligament%20is%20mildly%20damaged.%20It,the%20knee%20joint%20stable."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ligament%20is%20mildly%20damaged.%20It,the%20knee%20joint%20stable."
     },
     {
       "where": "detail/imaging/kACL/grade/1/1",
@@ -2961,7 +2962,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=A%20Grade%202%20sprain%20stretches%20the,tear%20of%20the%20ligament."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=A%20Grade%202%20sprain%20stretches%20the,tear%20of%20the%20ligament."
     },
     {
       "where": "detail/imaging/kACL/grade/2/1",
@@ -2969,7 +2970,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=This%20type%20of%20sprain%20is%20most,tear%20of%20the%20ligament."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=This%20type%20of%20sprain%20is%20most,tear%20of%20the%20ligament."
     },
     {
       "where": "detail/imaging/kACL/grade/2/2",
@@ -2977,7 +2978,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ligament%20has%20been%20torn%20in,knee%20joint%20is%20unstable."
+      "link": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/#:~:text=The%20ligament%20has%20been%20torn%20in,knee%20joint%20is%20unstable."
     },
     {
       "where": "detail/imaging/lbDiscHerniation/meaning/1",
@@ -2985,7 +2986,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=A%20herniated%20disk%20happens%20when%20the,the%20tough%20outer%20ring."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=A%20herniated%20disk%20happens%20when%20the,the%20tough%20outer%20ring."
     },
     {
       "where": "detail/imaging/lbDiscHerniation/meaning/2",
@@ -3033,7 +3034,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=This%20is%20a%20sharp%2C%20often%20shooting,back%20of%20one%20leg."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=This%20is%20a%20sharp%2C%20often%20shooting,back%20of%20one%20leg."
     },
     {
       "where": "detail/imaging/lbDiscHerniation/typical/2",
@@ -3041,7 +3042,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Numbness%20or%20a%20tingling%20sensation%20in%20the%20leg%20and%2For%20foot."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=Numbness%20or%20a%20tingling%20sensation%20in%20the%20leg%20and%2For%20foot."
     },
     {
       "where": "detail/imaging/lbDiscHerniation/typical/3",
@@ -3049,7 +3050,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/#:~:text=Weakness%20in%20the%20leg%20and%2For%20foot."
+      "link": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/#:~:text=Weakness%20in%20the%20leg%20and%2For%20foot."
     },
     {
       "where": "detail/imaging/lbDegeneration/meaning/1",
@@ -3057,7 +3058,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Aging%20causes%20degenerative%20changes%20in%20the%20spine."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Aging%20causes%20degenerative%20changes%20in%20the%20spine."
     },
     {
       "where": "detail/imaging/lbDegeneration/meaning/2",
@@ -3065,7 +3066,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=These%20changes%20can%20start%20in%20our%2030s"
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=These%20changes%20can%20start%20in%20our%2030s"
     },
     {
       "where": "detail/imaging/lbDegeneration/meaning/3",
@@ -3105,7 +3106,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=By%20age%2050%2C%20up%20to%2095%25,some%20wear%20and%20tear"
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=By%20age%2050%2C%20up%20to%2095%25,some%20wear%20and%20tear"
     },
     {
       "where": "detail/imaging/lbDegeneration/asymptomatic/4",
@@ -3113,7 +3114,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=These%20aging%2Drelated%20changes%20do%20not%20keep,and%20generally%20pain%2Dfree%20lives."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=These%20aging%2Drelated%20changes%20do%20not%20keep,and%20generally%20pain%2Dfree%20lives."
     },
     {
       "where": "detail/imaging/lbDegeneration/asymptomatic/5",
@@ -3137,7 +3138,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Small%20tears%20to%20the%20outer%20part,sometimes%20occur%20with%20aging."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Small%20tears%20to%20the%20outer%20part,sometimes%20occur%20with%20aging."
     },
     {
       "where": "detail/imaging/lbAnnularTear/asymptomatic/1",
@@ -3145,7 +3146,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Some%20people%20with%20disk%20tears%20have%20no%20pain%20at%20all."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Some%20people%20with%20disk%20tears%20have%20no%20pain%20at%20all."
     },
     {
       "where": "detail/imaging/lbAnnularTear/asymptomatic/2",
@@ -3153,7 +3154,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Others%20can%20have%20pain%20that%20lasts%20for%20weeks%2C%20months%2C%20or%20even%20longer."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Others%20can%20have%20pain%20that%20lasts%20for%20weeks%2C%20months%2C%20or%20even%20longer."
     },
     {
       "where": "detail/imaging/lbAnnularTear/asymptomatic/3",
@@ -3169,7 +3170,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=With%20age%2C%20intervertebral%20disks%20begin%20to%20wear%20away%20and%20shrink."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=With%20age%2C%20intervertebral%20disks%20begin%20to%20wear%20away%20and%20shrink."
     },
     {
       "where": "detail/imaging/lbFacetArthritis/meaning/2",
@@ -3177,7 +3178,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=the%20small%20joints%20located%20between%20each,back%20of%20the%20spine"
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=the%20small%20joints%20located%20between%20each,back%20of%20the%20spine"
     },
     {
       "where": "detail/imaging/lbFacetArthritis/meaning/3",
@@ -3185,7 +3186,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=to%20rub%20against%20one%20another.%20Pain%20and%20stiffness%20result."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=to%20rub%20against%20one%20another.%20Pain%20and%20stiffness%20result."
     },
     {
       "where": "detail/imaging/lbStenosis/meaning/1",
@@ -3193,7 +3194,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=This%20wear%20and%20tear%20can%20make,the%20spinal%20canal%20smaller."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=This%20wear%20and%20tear%20can%20make,the%20spinal%20canal%20smaller."
     },
     {
       "where": "detail/imaging/lbStenosis/meaning/2",
@@ -3201,7 +3202,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=when%20it%20gets%20too%20tight%2C%20these%20nerves%20can%20be%20squeezed"
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=when%20it%20gets%20too%20tight%2C%20these%20nerves%20can%20be%20squeezed"
     },
     {
       "where": "detail/imaging/lbStenosis/typical/1",
@@ -3209,7 +3210,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=People%20with%20spinal%20stenosis%20often%20feel,forward%20or%20sit%20down."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=People%20with%20spinal%20stenosis%20often%20feel,forward%20or%20sit%20down."
     },
     {
       "where": "detail/imaging/lbStenosis/typical/2",
@@ -3217,7 +3218,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Standing%20up%20straight%20or%20walking%20usually%20make%20the%20pain%20worse."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=Standing%20up%20straight%20or%20walking%20usually%20make%20the%20pain%20worse."
     },
     {
       "where": "detail/imaging/lbStenosis/typical/3",
@@ -3225,7 +3226,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=Numbness%20or%20tingling%20in%20buttocks%20or%20legs."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=Numbness%20or%20tingling%20in%20buttocks%20or%20legs."
     },
     {
       "where": "detail/imaging/lbSpondylolisthesis/meaning/1",
@@ -3265,7 +3266,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=Vertebral%20compression%20fractures%20are%20a%20common,pain%20in%20the%20elderly."
     },
     {
       "where": "detail/imaging/lbCompressionFracture/meaning/2",
@@ -3273,7 +3274,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/#:~:text=In%20people%20with%20osteoporosis%2C%20minor%20trauma"
+      "link": "https://www.orthoinfo.org/bodypart/back/low-back-pain/#:~:text=In%20people%20with%20osteoporosis%2C%20minor%20trauma"
     },
     {
       "where": "detail/imaging/lbCaudaCompression/meaning/1",
@@ -3281,7 +3282,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=This%20rare%20condition%20is%20considered%20a%20medical%20emergency%20that%20requires%20prompt%20treatment."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=This%20rare%20condition%20is%20considered%20a%20medical%20emergency%20that%20requires%20prompt%20treatment."
     },
     {
       "where": "detail/imaging/lbCaudaCompression/meaning/2",
@@ -3289,7 +3290,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=If%20the%20compression%20of%20the%20nerves,bowel%20and%2For%20bladder%20function."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=If%20the%20compression%20of%20the%20nerves,bowel%20and%2For%20bladder%20function."
     },
     {
       "where": "detail/imaging/lbCaudaCompression/meaning/3",
@@ -3297,7 +3298,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=You%20may%20also%20lose%20strength%20in,be%20able%20to%20walk."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=You%20may%20also%20lose%20strength%20in,be%20able%20to%20walk."
     },
     {
       "where": "detail/imaging/lbCaudaCompression/meaning/4",
@@ -3305,7 +3306,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/#:~:text=If%20these%20symptoms%20occur%2C%20you%20may%20need%20emergency%20surgery."
+      "link": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/#:~:text=If%20these%20symptoms%20occur%2C%20you%20may%20need%20emergency%20surgery."
     },
     {
       "where": "detail/imaging/nDegeneration/meaning/1",
@@ -3313,7 +3314,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=As%20the%20disks%20in%20the%20spine,and%20begin%20to%20bulge."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=As%20the%20disks%20in%20the%20spine,and%20begin%20to%20bulge."
     },
     {
       "where": "detail/imaging/nDegeneration/meaning/2",
@@ -3321,7 +3322,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Degenerative%20changes%20in%20the%20disks%20are%20often%20called%20arthritis%20or%20spondylosis."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Degenerative%20changes%20in%20the%20disks%20are%20often%20called%20arthritis%20or%20spondylosis."
     },
     {
       "where": "detail/imaging/nDegeneration/meaning/3",
@@ -3345,7 +3346,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
     },
     {
       "where": "detail/imaging/nDiscHerniation/meaning/1",
@@ -3353,7 +3354,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=When%20the%20herniated%20disk%20bulges%20out,area%20the%20nerve%20supplies."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=When%20the%20herniated%20disk%20bulges%20out,area%20the%20nerve%20supplies."
     },
     {
       "where": "detail/imaging/nDiscHerniation/asymptomatic/1",
@@ -3361,7 +3362,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Nearly%20half%20of%20all%20people%20middle%2Daged,not%20cause%20painful%20symptoms."
     },
     {
       "where": "detail/imaging/nDiscHerniation/typical/1",
@@ -3369,7 +3370,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=In%20most%20cases%2C%20the%20pain%20of,by%20the%20damaged%20nerve."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=In%20most%20cases%2C%20the%20pain%20of,by%20the%20damaged%20nerve."
     },
     {
       "where": "detail/imaging/nDiscHerniation/typical/2",
@@ -3377,7 +3378,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=in%20the%20fingers%20or%20hand%2C%20also%20known%20as%20paresthesia"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=in%20the%20fingers%20or%20hand%2C%20also%20known%20as%20paresthesia"
     },
     {
       "where": "detail/imaging/nForaminalStenosis/meaning/1",
@@ -3385,7 +3386,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=Nerve%20roots%20branch%20out%20from%20the,of%20the%20spinal%20vertebrae."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=Nerve%20roots%20branch%20out%20from%20the,of%20the%20spinal%20vertebrae."
     },
     {
       "where": "detail/imaging/nForaminalStenosis/meaning/2",
@@ -3393,17 +3394,15 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/#:~:text=It%20can%20also%20reveal%20whether%20there,damage%20to%20the%20disks."
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/#:~:text=It%20can%20also%20reveal%20whether%20there,damage%20to%20the%20disks."
     },
     {
       "where": "detail/imaging/nForaminalStenosis/meaning/3",
       "source": "statpearls-cervical-radiculopathy",
       "support": "partial",
       "result": "ok",
-      "link": "https://www.ncbi.nlm.nih.gov/books/NBK441828/#:~:text=disc%2Dosteophyte%20complexes%2C%20or%20facet%20joint%20hypertrophy,to%20direct%20root%20compression",
-      "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
-      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
+      "detail": "摘录逐字匹配",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK441828/#:~:text=disc%2Dosteophyte%20complexes%2C%20or%20facet%20joint%20hypertrophy,to%20direct%20root%20compression"
     },
     {
       "where": "detail/imaging/nCordCompression/meaning/1",
@@ -3411,7 +3410,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Cervical%20spondylotic%20myelopathy%20%28CSM%29%20is%20a,spinal%20cord%20becomes%20compressed"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=Cervical%20spondylotic%20myelopathy%20%28CSM%29%20is%20a,spinal%20cord%20becomes%20compressed"
     },
     {
       "where": "detail/imaging/nCordCompression/meaning/2",
@@ -3419,7 +3418,7 @@
       "support": "direct",
       "result": "ok",
       "detail": "摘录逐字匹配",
-      "link": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=An%20MRI%20scan%20can%20show%20spinal%20cord%20compression"
+      "link": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/#:~:text=An%20MRI%20scan%20can%20show%20spinal%20cord%20compression"
     },
     {
       "where": "detail/consideration/tensionHeadache/against/0/1",
@@ -3994,50 +3993,40 @@
       "source": "statpearls-cervical-radiculopathy",
       "support": "partial",
       "result": "ok",
-      "link": "https://www.ncbi.nlm.nih.gov/books/NBK441828/#:~:text=Axial%20neck%20pain%20typically%20presents%20as,by%20movement%20or%20posture.",
-      "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
-      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
+      "detail": "摘录逐字匹配",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK441828/#:~:text=Axial%20neck%20pain%20typically%20presents%20as,by%20movement%20or%20posture."
     },
     {
       "where": "detail/consideration/cervicogenicHeadache/supporting/4/1",
       "source": "statpearls-suboccipital",
       "support": "direct",
       "result": "ok",
-      "link": "https://www.ncbi.nlm.nih.gov/books/NBK567762/#:~:text=The%204%20muscles%20have%20been%20implicated,with%20the%20dura%20mater.",
-      "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
-      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
+      "detail": "摘录逐字匹配",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK567762/#:~:text=The%204%20muscles%20have%20been%20implicated,with%20the%20dura%20mater."
     },
     {
       "where": "detail/imaging/kEffusion/meaning/1",
       "source": "statpearls-knee-effusion",
       "support": "direct",
       "result": "ok",
-      "link": "https://www.ncbi.nlm.nih.gov/books/NBK532279/#:~:text=A%20knee%20effusion%20refers%20to%20an,within%20the%20knee%20joint.",
-      "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
-      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
+      "detail": "摘录逐字匹配",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK532279/#:~:text=A%20knee%20effusion%20refers%20to%20an,within%20the%20knee%20joint."
     },
     {
       "where": "detail/imaging/kEffusion/meaning/2",
       "source": "statpearls-knee-effusion",
       "support": "partial",
       "result": "ok",
-      "link": "https://www.ncbi.nlm.nih.gov/books/NBK532279/#:~:text=The%20most%20common%20cause%20of%20noninflammatory,2000%20cells%2FmL%2C%20is%20osteoarthritis.",
-      "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
-      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
+      "detail": "摘录逐字匹配",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK532279/#:~:text=The%20most%20common%20cause%20of%20noninflammatory,2000%20cells%2FmL%2C%20is%20osteoarthritis."
     },
     {
       "where": "detail/imaging/kEffusion/typical/1",
       "source": "statpearls-knee-effusion",
       "support": "direct",
       "result": "ok",
-      "link": "https://www.ncbi.nlm.nih.gov/books/NBK532279/#:~:text=The%20condition%20often%20presents%20with%20knee,limited%20range%20of%20motion.",
-      "method": "browser",
-      "browserCheckedAt": "2026-11-05T07:37:49.943Z",
-      "detail": "浏览器 DOM 摘录及锚点匹配；脚本访问：reCAPTCHA challenge"
+      "detail": "摘录逐字匹配",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK532279/#:~:text=The%20condition%20often%20presents%20with%20knee,limited%20range%20of%20motion."
     }
   ]
 }

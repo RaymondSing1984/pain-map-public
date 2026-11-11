@@ -191,21 +191,21 @@ export const SOURCES: EvidenceSource[] = [
     "id": "aaos-plantar",
     "title": "Plantar Fasciitis and Bone Spurs",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/plantar-fasciitis-and-bone-spurs/"
+    "url": "https://www.orthoinfo.org/bodypart/foot-ankle/plantar-fasciitis-and-bone-spurs/"
   },
   {
     "kind": "web",
     "id": "aaos-ankle",
     "title": "Sprained Ankle",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-ankle/"
+    "url": "https://www.orthoinfo.org/bodypart/foot-ankle/sprained-ankle/"
   },
   {
     "kind": "web",
     "id": "aaos-shin",
     "title": "Shin Splints",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/shin-splints/"
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/shin-splints/"
   },
   {
     "kind": "web",
@@ -857,126 +857,126 @@ export const SOURCES: EvidenceSource[] = [
     "id": "aaos-impingement",
     "title": "Shoulder Impingement/Rotator Cuff Tendinitis",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/"
+    "url": "https://www.orthoinfo.org/bodypart/shoulder/shoulder-impingementrotator-cuff-tendinitis/"
   },
   {
     "kind": "web",
     "id": "aaos-tennis",
     "title": "Tennis Elbow (Lateral Epicondylitis)",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/"
+    "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis/"
   },
   {
     "kind": "web",
     "id": "aaos-soft-tissue",
     "title": "Sprains, Strains, and Other Soft-Tissue Injuries",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/sprains-strains-and-other-soft-tissue-injuries/"
+    "url": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/sprains-strains-and-other-soft-tissue-injuries/"
   },
   {
     "kind": "web",
     "id": "aaos-low-back",
     "title": "Low Back Pain",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/"
+    "url": "https://www.orthoinfo.org/bodypart/back/low-back-pain/"
   },
   {
     "kind": "web",
     "id": "aaos-hip-bursitis",
     "title": "Hip Bursitis",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/hip-bursitis/"
+    "url": "https://www.orthoinfo.org/bodypart/hip-thigh/hip-bursitis/"
   },
   {
     "kind": "web",
     "id": "aaos-pfp",
     "title": "Patellofemoral Pain Syndrome",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/"
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/"
   },
   {
     "kind": "web",
     "id": "aaos-hamstring",
     "title": "Hamstring Muscle Injuries",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/hamstring-muscle-injuries/"
+    "url": "https://www.orthoinfo.org/bodypart/hip-thigh/hamstring-muscle-injuries/"
   },
   {
     "kind": "web",
     "id": "aaos-thigh-strain",
     "title": "Muscle Strains in the Thigh",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/muscle-strains-in-the-thigh/"
+    "url": "https://www.orthoinfo.org/bodypart/hip-thigh/muscle-strains-in-the-thigh/"
   },
   {
     "kind": "web",
     "id": "aaos-cervical-radiculopathy",
     "title": "Cervical Radiculopathy (Pinched Nerve)",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve/"
+    "url": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/"
   },
   {
     "kind": "web",
     "id": "aaos-dequervain",
     "title": "De Quervain's Tendinosis",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/de-quervains-tendinosis/"
+    "url": "https://www.orthoinfo.org/bodypart/hand-wrist/de-quervains-tendinosis/"
   },
   {
     "kind": "web",
     "id": "aaos-fai",
     "title": "Femoroacetabular Impingement",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/femoroacetabular-impingement/"
+    "url": "https://www.orthoinfo.org/bodypart/hip-thigh/femoroacetabular-impingement/"
   },
   {
     "kind": "web",
     "id": "aaos-meniscus",
     "title": "Meniscus Tears",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/meniscus-tears/"
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/"
   },
   {
     "kind": "web",
     "id": "aaos-patellar",
     "title": "Patellar Tendon Tear",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/patellar-tendon-tear/"
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellar-tendon-tear/"
   },
   {
     "kind": "web",
     "id": "aaos-collateral",
     "title": "Collateral Ligament Injuries",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/"
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/collateral-ligament-injuries/"
   },
   {
     "kind": "web",
     "id": "aaos-pes-anserine",
     "title": "Pes Anserine (Knee Tendon) Bursitis",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/"
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/pes-anserine-knee-tendon-bursitis/"
   },
   {
     "kind": "web",
     "id": "aaos-itb",
     "title": "Iliotibial Band (IT Band) Syndrome",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/iliotibial-band-it-band-syndrome/"
+    "url": "https://www.orthoinfo.org/diseases--conditions/sports-injuries/iliotibial-band-it-band-syndrome/"
   },
   {
     "kind": "web",
     "id": "aaos-quad",
     "title": "Quadriceps Tendon Tear",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/quadriceps-tendon-tear/"
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/quadriceps-tendon-tear/"
   },
   {
     "kind": "web",
     "id": "aaos-acl",
     "title": "Anterior Cruciate Ligament (ACL) Injuries",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/"
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/"
   },
   {
     "kind": "web",
@@ -990,14 +990,14 @@ export const SOURCES: EvidenceSource[] = [
     "id": "aaos-hip-oa",
     "title": "Osteoarthritis of the Hip",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-hip/"
+    "url": "https://www.orthoinfo.org/bodypart/hip-thigh/osteoarthritis-of-the-hip/"
   },
   {
     "kind": "web",
     "id": "aaos-cervical-myelopathy",
     "title": "Cervical Spondylotic Myelopathy: Spinal Cord Compression",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-spondylotic-myelopathy-spinal-cord-compression/"
+    "url": "https://www.orthoinfo.org/bodypart/neck/cervical-spondylotic-myelopathy-spinal-cord-compression/"
   },
   {
     "kind": "web",
@@ -1011,14 +1011,14 @@ export const SOURCES: EvidenceSource[] = [
     "id": "aaos-hnp-low-back",
     "title": "Herniated Disk in the Lower Back",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/herniated-disk-in-the-lower-back/"
+    "url": "https://www.orthoinfo.org/bodypart/back/herniated-disk-in-the-lower-back/"
   },
   {
     "kind": "web",
     "id": "aaos-lumbar-stenosis",
     "title": "Lumbar Spinal Stenosis",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/"
+    "url": "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/"
   },
   {
     "kind": "web",
@@ -1053,14 +1053,14 @@ export const SOURCES: EvidenceSource[] = [
     "id": "aaos-knee-arthritis",
     "title": "Arthritis of the Knee",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/"
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/arthritis-of-the-knee/"
   },
   {
     "kind": "web",
     "id": "aaos-stress-foot",
     "title": "Stress Fractures of the Foot and Ankle",
     "publisher": "AAOS OrthoInfo",
-    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/stress-fractures-of-the-foot-and-ankle/"
+    "url": "https://www.orthoinfo.org/bodypart/foot-ankle/stress-fractures-of-the-foot-and-ankle/"
   },
   {
     "kind": "web",

@@ -1,6 +1,6 @@
 // 联网逐句核对证据摘录：npm run verify:evidence
 // 对每条网页引用下载原文页，确认 quote 逐字出现（忽略空白与行内标签），并检查锚点 id 存在。
-// PubMed 页面用 NCBI E-utilities 取摘要文本，PMC 全文用 Europe PMC；有机器人验证的页面只记录、不核对。
+// PubMed 页面用 NCBI E-utilities 取摘要文本，PMC 全文和 NCBI Bookshelf（StatPearls）用 Europe PMC；有机器人验证的页面只记录、不核对（skipped）；无出处的范围声明单独计为 scope。
 // 结果写入 audits/evidence-trace-2026-10-20/verification.json；有失败或访问受阻项时以非零状态退出。
 // --browser-queue 导出受阻待办；--browser-results <file> 显式导入正常浏览器的逐条 DOM 核对结果；
 // --only / --skip <前缀> 选择范围（全站报告用 --skip detail/，精细地图用 --only detail/ --out ...）。
@@ -83,14 +83,17 @@ const cache = new Map<string, Promise<{ text: string; ids: Set<string>; status: 
 async function load(src: WebSource): Promise<{ text: string; ids: Set<string>; status: string }> {
   const pmid = src.url.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/)?.[1];
   const pmc = src.url.match(/\/(PMC\d+)\/?$/)?.[1];
+  // NCBI Bookshelf（StatPearls）原页有 reCAPTCHA：读 Europe PMC 的同书镜像，镜像可能比原页更新得慢
+  const nbk = src.url.match(/ncbi\.nlm\.nih\.gov\/books\/(NBK\d+)/)?.[1];
   const fetchUrl = pmid
     ? `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=${pmid}&rettype=abstract&retmode=text`
-    : pmc ? `https://www.ebi.ac.uk/europepmc/webservices/rest/${pmc}/fullTextXML` : src.url;
+    : pmc ? `https://www.ebi.ac.uk/europepmc/webservices/rest/${pmc}/fullTextXML`
+    : nbk ? `https://www.ebi.ac.uk/europepmc/webservices/rest/${nbk}/bookXML` : src.url;
   if (!cache.has(fetchUrl)) {
     cache.set(fetchUrl, (async () => {
       let res = pmid ? await ncbiQueued(fetchUrl) : await limitedFetch(fetchUrl);
       // Europe PMC 对个别文章返回 500（如 PMC8128601）：改读 PMC 原文页
-      if (pmc && res.status !== 200) res = await limitedFetch(src.url);
+      if ((pmc || nbk) && res.status !== 200) res = await limitedFetch(src.url);
       const body = await res.text();
       const ids = new Set([...body.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
       return { text: norm(pmid ? body : htmlToText(body)), ids, status: `HTTP ${res.status}` };
@@ -99,11 +102,11 @@ async function load(src: WebSource): Promise<{ text: string; ids: Set<string>; s
   return cache.get(fetchUrl)!;
 }
 
-interface Row { where: string; source: string; support: string; result: 'ok' | 'fail' | 'blocked' | 'skipped'; detail: string; link?: string; method?: 'browser'; browserCheckedAt?: string }
+interface Row { where: string; source: string; support: string; result: 'ok' | 'fail' | 'blocked' | 'skipped' | 'scope'; detail: string; link?: string; method?: 'browser'; browserCheckedAt?: string }
 
 async function check(where: string, c: Citation): Promise<Row> {
   const base = { where, source: c.source ?? '-', support: c.support };
-  if (!c.source) return { ...base, result: 'skipped', detail: '无出处（support=none）' };
+  if (!c.source) return { ...base, result: 'scope', detail: '本工具的范围声明，无需出处（support=none）' };
   const src = SOURCE_MAP[c.source];
   const link = citationUrl(src, c);
   if (src.access === 'botCheck') return { ...base, result: 'skipped', detail: '页面有机器人验证，未自动核对', link };
@@ -178,7 +181,7 @@ async function main() {
   }
   const rows = await Promise.all(selected.map(({ where, cite }) => check(where, cite)));
   const count = (r: Row['result']) => rows.filter(x => x.result === r).length;
-  const summary = { checkedAt: new Date().toISOString(), total: rows.length, ok: count('ok'), fail: count('fail'), blocked: count('blocked'), skipped: count('skipped'), browser: rows.filter(r => r.method === 'browser').length };
+  const summary = { checkedAt: new Date().toISOString(), total: rows.length, ok: count('ok'), fail: count('fail'), blocked: count('blocked'), skipped: count('skipped'), scope: count('scope'), browser: rows.filter(r => r.method === 'browser').length };
   mkdirSync(dirname(outFile), { recursive: true });
   writeFileSync(outFile, JSON.stringify({ summary, rows }, null, 2) + '\n');
   for (const r of rows.filter(x => x.result === 'fail' || x.result === 'blocked')) console.log(`${r.result.toUpperCase()} ${r.where} [${r.source}] ${r.detail}`);
