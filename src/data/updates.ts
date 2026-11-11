@@ -18,9 +18,9 @@ export const UPDATES: UpdateEntry[] = [
     verifiedAt: '2026-11-11T15:31:58Z',
     title: { zh: 'AAOS 链接迁移与全站复核', en: 'AAOS link migration and site-wide recheck', ja: 'AAOS リンクの移行とサイト全体の再確認' },
     summary: {
-      zh: 'AAOS OrthoInfo 网站迁到新域名，27 个来源链接改为新地址，420 条摘录在新地址全部匹配。主站 939 条：882 通过、1 失败（欧盟委员会 112 页面对脚本未返回正文，浏览器确认原句仍在）、56 条为本工具的范围声明，无需出处（此前记为“跳过”）；精细地图 501 条全部通过。StatPearls 6 条改在 Europe PMC 镜像上核对。',
-      en: 'AAOS OrthoInfo moved to a new domain; 27 source links now point to the new addresses and all 420 quotes matched there. Main site 939: 882 passed, 1 failed (the European Commission 112 page did not serve its text to the script; a browser confirmed the sentence was still there), 56 are scope statements of this tool that need no source (previously counted as skipped); detail maps 501 all passed. Six StatPearls quotes were checked on the Europe PMC mirror.',
-      ja: 'AAOS OrthoInfo が新ドメインに移転したため、出典リンク 27 件を新アドレスに変更し、抜粋 420 件すべてが新アドレスで一致。本サイト 939 件：合格 882、不合格 1（欧州委員会 112 ページがスクリプトに本文を返さず、ブラウザで原文の存在を確認）、56 件は本ツールの適用範囲の説明で出典不要（以前は「スキップ」と記載）。詳細マップ 501 件すべて合格。StatPearls の 6 件は Europe PMC のミラーで確認。',
+      zh: 'AAOS OrthoInfo 网站迁到新域名，27 个来源链接改为新地址，420 条摘录在新地址全部匹配。主站 939 条：882 通过、1 失败（欧盟委员会 112 页面对脚本未返回正文，浏览器确认原句仍在）、56 条为本工具的范围声明，无需出处（此前记为“跳过”）；精细地图 501 条全部通过。StatPearls 6 条脚本改在 Europe PMC 镜像上核对，并在浏览器中对 NCBI 原页面复核，全部匹配。',
+      en: 'AAOS OrthoInfo moved to a new domain; 27 source links now point to the new addresses and all 420 quotes matched there. Main site 939: 882 passed, 1 failed (the European Commission 112 page did not serve its text to the script; a browser confirmed the sentence was still there), 56 are scope statements of this tool that need no source (previously counted as skipped); detail maps 501 all passed. The script now checks six StatPearls quotes on the Europe PMC mirror; they were also rechecked on the NCBI pages in a browser and all matched.',
+      ja: 'AAOS OrthoInfo が新ドメインに移転したため、出典リンク 27 件を新アドレスに変更し、抜粋 420 件すべてが新アドレスで一致。本サイト 939 件：合格 882、不合格 1（欧州委員会 112 ページがスクリプトに本文を返さず、ブラウザで原文の存在を確認）、56 件は本ツールの適用範囲の説明で出典不要（以前は「スキップ」と記載）。詳細マップ 501 件すべて合格。StatPearls の 6 件はスクリプトで Europe PMC のミラーを確認し、ブラウザで NCBI の原ページも再確認、すべて一致。',
     },
     record: 'audits/recheck-2026-11-11/README.md',
   },

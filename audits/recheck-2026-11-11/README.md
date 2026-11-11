@@ -45,10 +45,25 @@
 | Leeds Community Healthcare（髌腱病） | 1 | 5 |
 | Royal Osteoporosis Society | 1 | 1 |
 
+## 原页面补核（用户本人的 Chrome，15:37–15:38）
+
+内置浏览器被 NCBI 的 reCAPTCHA 拦住；改用 Claude in Chrome 扩展在用户本人的 Chrome 里打开，验证自动通过（没有人工或脚本去完成验证码）。
+对页面 DOM 全文查找完整摘录，只规范空白和英文弯引号，7 条全部匹配：
+
+| 页面 | 条数 | 结果 |
+|---|---|---|
+| NCBI Bookshelf NBK441828（Cervical Radiculopathy） | 2 | 匹配 |
+| NCBI Bookshelf NBK567762（Suboccipital Muscles） | 1 | 匹配 |
+| NCBI Bookshelf NBK532279（Knee Effusion） | 3 | 匹配 |
+| 欧盟委员会 112 页面（`emergencyNumbers/10`，脚本报失败的那 1 条） | 1 | 匹配 |
+
+这 7 条没有导入 `verification.json`：StatPearls 6 条脚本已经通过镜像判为通过；欧盟 112 那条脚本结果是“未找到摘录”而不是“受阻”，
+按现有规则浏览器结果不能覆盖它，所以报告里仍记为失败 1 条。
+
 ## 剩余限制
 
-- StatPearls 6 条只在 Europe PMC 镜像上匹配。要在 NCBI 原页面确认，需要在通过了验证的正常浏览器里打开。
 - 欧盟 112 页面对脚本偶发返回非正文页，脚本报失败时需浏览器确认。
+- 脚本今后对 StatPearls 只读 Europe PMC 镜像，镜像可能比 NCBI 原页面更新得慢。
 - 医疗内容未经执业医师或物理治疗师审阅；标注出处不等于医学批准。
 
 ## 复现
