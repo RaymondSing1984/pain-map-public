@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-11-11T15:31:20.120Z",
+    "checkedAt": "2026-11-11T15:42:05.427Z",
     "total": 939,
-    "ok": 882,
-    "fail": 1,
+    "ok": 883,
+    "fail": 0,
     "blocked": 0,
     "skipped": 0,
     "scope": 56,
@@ -6296,8 +6296,8 @@
       "where": "emergencyNumbers/10",
       "source": "ec-112",
       "support": "direct",
-      "result": "fail",
-      "detail": "未找到摘录：112 is the European emergency phone number, available everywhere in the EU, free of charge.",
+      "result": "ok",
+      "detail": "摘录逐字匹配",
       "link": "https://digital-strategy.ec.europa.eu/en/policies/112#:~:text=112%20is%20the%20European%20emergency%20phone,EU%2C%20free%20of%20charge."
     },
     {

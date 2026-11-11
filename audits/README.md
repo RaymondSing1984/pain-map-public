@@ -1,6 +1,6 @@
 # 疼痛地图 · 医疗内容审核记录
 
-- [全站出处复核：AAOS 链接迁移与核对脚本调整（2026-11-11）](recheck-2026-11-11/README.md)：AAOS OrthoInfo 迁到 `www.orthoinfo.org`，27 个来源链接改为新地址；StatPearls 改在 Europe PMC 镜像上核对；56 条无出处的范围声明在报告里从“跳过”改标为 `scope`；删除不比对内容的 `collect-browser-evidence.mjs`。主站 939 条中 882 通过、1 失败（欧盟 112 页面，浏览器确认原句仍在）、56 范围声明；精细地图 501 条全部通过。
+- [全站出处复核：AAOS 链接迁移与核对脚本调整（2026-11-11）](recheck-2026-11-11/README.md)：AAOS OrthoInfo 迁到 `www.orthoinfo.org`，27 个来源链接改为新地址；StatPearls 改在 Europe PMC 镜像上核对；56 条无出处的范围声明在报告里从“跳过”改标为 `scope`；删除不比对内容的 `collect-browser-evidence.mjs`。主站 939 条中 883 通过、0 失败、56 范围声明；精细地图 501 条全部通过。
 
 - [v1.2.2 发版交接与 Claude 复核指南（2026-10-26）](release-handover-2026-10-26.md)：记录修复 NHS 腹痛重定向、急腹症引用校准、膝关节抗凝药就医警示、精细地图鉴别缺口，以及借助浏览器辅助验证突破 NCBI StatPearls 反爬拦截整合 4 篇权威文献（关节积液、脊髓病排他特征、椎间孔狭窄释义、枕下肌群支撑）；主站 939 条与精细地图 501 条证据全量通过（0 fail, 0 blocked），366 项测试全部通过，面向 Claude 发版前复核。
 

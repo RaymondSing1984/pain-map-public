@@ -6,14 +6,14 @@
 
 | 报告 | 总数 | 通过 | 失败 | 受阻 | 范围声明 | 其中浏览器补核 |
 |---|---|---|---|---|---|---|
-| 主站（[verification.json](../evidence-trace-2026-10-20/verification.json)，15:31:20） | 939 | 882 | 1 | 0 | 56 | 121 |
+| 主站（[verification.json](../evidence-trace-2026-10-20/verification.json)，15:42:05） | 939 | 883 | 0 | 0 | 56 | 121 |
 | 精细地图（[verification.json](../detail-map-2026-10-22/verification.json)，15:31:58） | 501 | 501 | 0 | 0 | 0 | 5 |
 
-- **失败 1 条**：`emergencyNumbers/10`（欧盟委员会 112 页面）。脚本拿到的页面里没有原句；同日在内置浏览器打开该页，原句
+- **欧盟委员会 112 页面（`emergencyNumbers/10`）时好时坏**：当天前三轮脚本核对通过，15:07–15:31 的几轮脚本拿到的页面里没有原句，15:42 这一轮又通过。失败期间在内置浏览器和用户的 Chrome 里打开该页，原句
   “112 is the European emergency phone number, available everywhere in the EU, free of charge.” 仍在。
-  与 [2026-10-22 复核](../verification-recheck-2026-10-22.md)记录的是同一个偶发问题；当天前三轮脚本核对该条是通过的。
+  与 [2026-10-22 复核](../verification-recheck-2026-10-22.md)记录的是同一个偶发问题。失败的那几轮没有保存脚本实际收到的页面，原因未查明；之后直接请求该页，返回的是含原句的正常正文。
 - 当天共跑了多轮。这台机器到 HSE、Cleveland Clinic、Kenhub、AAPM&R、Europe PMC 的连接不稳定，
-  个别轮次有页面连接失败；上表是最后一轮，没有受阻项。
+  个别轮次有页面连接失败；上表是最后一轮，没有失败和受阻项。
 
 ## 改动
 
@@ -55,10 +55,10 @@
 | NCBI Bookshelf NBK441828（Cervical Radiculopathy） | 2 | 匹配 |
 | NCBI Bookshelf NBK567762（Suboccipital Muscles） | 1 | 匹配 |
 | NCBI Bookshelf NBK532279（Knee Effusion） | 3 | 匹配 |
-| 欧盟委员会 112 页面（`emergencyNumbers/10`，脚本报失败的那 1 条） | 1 | 匹配 |
+| 欧盟委员会 112 页面（`emergencyNumbers/10`，当时脚本报失败） | 1 | 匹配 |
 
-这 7 条没有导入 `verification.json`：StatPearls 6 条脚本已经通过镜像判为通过；欧盟 112 那条脚本结果是“未找到摘录”而不是“受阻”，
-按现有规则浏览器结果不能覆盖它，所以报告里仍记为失败 1 条。
+这 7 条没有导入 `verification.json`：StatPearls 6 条脚本已经通过镜像判为通过；欧盟 112 那条在 15:42 的一轮里由脚本直接通过。
+脚本只在“受阻”（HTTP 401/403/429、验证页、连接失败）时才采用浏览器结果，“未找到摘录”不会被浏览器结果覆盖。
 
 ## 剩余限制
 
