@@ -2,7 +2,7 @@
 import { useLang } from './i18n';
 import { UPDATES, UPDATES_UI } from './data/updates';
 
-const REPO = 'https://github.com/RaymondSing1984/pain-map/blob/master/';
+const REPO = 'https://github.com/RaymondSing1984/pain-map-public/blob/master/';
 const utc = (iso: string) => iso.slice(0, 16).replace('T', ' ') + ' UTC';
 
 export function UpdatesPage() {
